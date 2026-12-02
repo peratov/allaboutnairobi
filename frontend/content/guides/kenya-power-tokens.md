@@ -1,8 +1,9 @@
 ---
-title: Kenya Power tokens - buying, retrieving and fixing problems
+title: "Kenya Power: buying tokens, checking a bill, fixing errors"
 short_title: Kenya Power tokens
-description: How to buy KPLC prepaid tokens by M-Pesa, retrieve a token that never arrived, fix meter errors, read your units, and report a blackout.
+description: Buying KPLC tokens by M-Pesa, getting back a token that never came, checking and paying a postpaid bill, meter errors, and reporting a blackout.
 date_created: 2026-09-28
+date_updated: 2026-12-02
 ---
 
 Most Nairobi flats have a **prepaid meter**: you buy electricity
@@ -36,6 +37,29 @@ The units are already assigned to your meter even if the SMS is late.
   media accounts, with your meter number and the M-Pesa transaction code.
 
 Do not pay again until you have checked: you will just buy more units.
+
+## Postpaid: checking and paying a bill
+
+A postpaid meter is read each month and you are sent a bill.
+
+- **Check the balance** by dialling **\*977#** and choosing the postpaid menu,
+  or on the self-service portal at kplc.co.ke, with your **account number**
+  (on any old bill, not the meter number).
+- **Pay** by M-Pesa to paybill **888888**, with the account number. Pay a
+  little before the due date: a payment takes time to show on the account.
+- **A bill that looks too high** is usually an **estimated** reading, when the
+  meter was not read. Read the meter yourself, photograph it, and ask Kenya
+  Power for an actual reading and a corrected bill.
+
+Landlords can ask Kenya Power to switch a postpaid meter to prepaid, which
+ends the arguments over shared bills.
+
+## A new connection
+
+New connections are applied for through Kenya Power, with the owner's
+details, an ID and the plot's location. The fee depends on how far the
+nearest transformer is, so it is quoted for each plot. In a flat, the landlord
+arranges this; as a tenant you should not have to.
 
 ## Common meter errors
 

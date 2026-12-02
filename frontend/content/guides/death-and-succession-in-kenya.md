@@ -1,8 +1,9 @@
 ---
-title: When someone dies in Kenya - burial and succession
+title: "When someone dies in Kenya: burial, succession and how long"
 short_title: Death and succession
 description: What to do when someone dies in Kenya - the burial permit and death certificate, funerals and repatriation, and how succession works for the estate.
 date_created: 2026-09-28
+date_updated: 2026-12-02
 ---
 
 Losing someone is hard enough without the paperwork. This guide sets out the
@@ -58,6 +59,37 @@ authority.
 5. **Confirmation** - after **six months**, the administrators apply for the
    grant to be confirmed, with an agreed distribution of the property.
 6. **Transfer** - property is then transferred to the beneficiaries.
+
+## What you need to file
+
+The court and an advocate will say exactly, but expect:
+
+- the **death certificate**,
+- the **chief's letter** listing the dead person's family,
+- **IDs** of the petitioners and the beneficiaries, and birth certificates for
+  children,
+- a **list of the assets and debts**, with documents such as title deeds,
+  logbooks and bank statements,
+- the **court forms**, among them the petition (P&A 80 where there is no
+  will) and the supporting affidavit (P&A 5), and the **written consent** of
+  the other beneficiaries.
+
+Where the family agrees, one petition with everyone's consent is the fastest
+route.
+
+## How long succession takes
+
+- **The objection period** after the notice in the Gazette is **30 days**.
+- **Confirmation** cannot be applied for until **six months** after the grant.
+- So an **uncontested** succession takes **about six months to a year** from
+  filing, depending on the court's diary.
+- A **disputed** one, where a relative objects or a second family appears,
+  can take **years**. Agreeing a distribution out of court, and filing it as a
+  consent, is what shortens it.
+
+Until the grant is confirmed, the administrators can manage the estate but
+cannot share it out. Banks will release money for funeral costs in some cases
+before that; ask the bank.
 
 ## Who inherits without a will
 

@@ -1,8 +1,9 @@
 ---
-title: Divorce in Kenya - how it works in court
+title: "Divorce in Kenya: requirements, process and how long"
 short_title: Divorce
 description: How divorce works in Kenya under the Marriage Act - grounds, filing a petition, contested and uncontested cases, dividing matrimonial property, and children.
 date_created: 2026-11-14
+date_updated: 2026-12-02
 ---
 
 Ending a marriage is hard, and the legal side can feel daunting. In Kenya,
@@ -40,6 +41,30 @@ applies to you.
 
 Courts may encourage **mediation** first, especially over children and
 property.
+
+## What you need to file
+
+- your **marriage certificate**, or proof of a customary or Islamic marriage,
+- the **petition**, setting out the grounds, with a **verifying affidavit**,
+- details of **children** and the arrangements proposed for them,
+- details of **matrimonial property**, if you are asking the court to divide
+  it.
+
+The court's filing fees are paid on the Judiciary's e-filing system, where
+divorce cases are now filed.
+
+## How long a divorce takes
+
+- **Uncontested**, where your spouse agrees and does not oppose: often **six
+  months to a year**, depending on the court.
+- **Contested**, especially over children or property: commonly **two years or
+  more**.
+- After the **decree nisi** there is a waiting period before it can be made
+  **absolute**. You are not divorced, and cannot remarry, until the decree
+  absolute is issued.
+
+Property and custody can be decided in separate cases, so a divorce can be
+final while those carry on.
 
 ## Customary marriages
 

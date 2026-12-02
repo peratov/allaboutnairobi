@@ -48,6 +48,14 @@ need more pages as much as it needs deeper ones, published at a pace.
 | senior-school-and-grade-10-placement | senior school fees, the 2027 school calendar (Grade 10 starts in January) |
 | receiving-paypal-payoneer-and-wise-payments | can I use PayPal, Wise, Revolut, Stripe, Zelle, Sendwave in Kenya |
 
+**Done on 2026-12-02:** passport (cost and timing in the title, a summary box,
+lost passports); Kenya Power (postpaid bills, new connections); Grade 10
+(results, reporting, the 2027 calendar); succession and divorce (what to file,
+how long); PayPal (Stripe, Revolut, Zelle and others); SHA (paybill 200222,
+not 222222). Driving on a foreign licence and foreigners owning land were
+already answered. **The Swahili rows are not worth chasing**: they are
+dictionary lookups ("a in swahili") that Google Translate answers.
+
 ## New pages: a clear intent nothing here answers
 
 | Guide | Evidence |

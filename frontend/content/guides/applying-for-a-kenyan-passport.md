@@ -1,13 +1,21 @@
 ---
-title: How to apply for or renew a Kenyan passport
+title: "Kenyan passport: cost, requirements and how long it takes"
 short_title: Getting a passport
-description: Step by step - applying for or renewing a Kenyan passport on eCitizen, the documents and fee, the biometrics appointment in Nairobi, and children's passports.
+description: What a Kenyan passport costs, the documents, applying or renewing on eCitizen, the Nyayo House appointment, how long it takes, and children's passports.
 date_created: 2026-09-28
+date_updated: 2026-12-02
 ---
 
 Kenyan passports are applied for online through [[eCitizen]] and then
 completed in person, where your photo and fingerprints are taken. The same
 process is used for a first passport and a renewal.
+
+!!! info "At a glance"
+    - **Cost:** KES {{ PASSPORT_FEE|shillings }}, for the 66-page booklet, the only one offered.
+    - **Apply:** online on eCitizen, then biometrics in person.
+    - **Where in Nairobi:** Nyayo House, or a Huduma Centre that offers passports.
+    - **How long:** often two to four weeks after biometrics; allow longer.
+    - **Bring:** ID or Maisha Card, birth certificate, photo, a recommender, and your old passport if renewing.
 
 ## The fee
 
@@ -56,6 +64,14 @@ SMS when the passport is ready, and you collect it in person with your ID
 and the old passport if renewing. Do not book non-refundable travel until the
 passport is in your hand.
 
+## A lost or stolen passport
+
+Report it to the police first and get an **abstract**, then apply on eCitizen
+for a **replacement**, which follows the same steps with the abstract
+uploaded. A lost passport is cancelled once reported, so do not use it again
+if it turns up. Abroad, a Kenyan mission can issue an **emergency travel
+document** to get you home.
+
 ## Children
 
 Children's passports are applied for by a parent on eCitizen. You need the
@@ -68,6 +84,8 @@ cannot sign, bring a court order or a death certificate as appropriate.
 Kenyans abroad also apply on eCitizen and choose the embassy or high
 commission where they will submit biometrics and collect. See
 [Kenyans abroad](/guides/kenyans-abroad-managing-things-from-afar).
+
+Sources: [Mwakilishi, 4 February 2026, on the 50-page booklet's withdrawal](https://mwakilishi.com/news/2026-02-04/50-page-passport-discontinued-applicants-must-pay-ksh-12500-for-66-page-version); [the Kenya High Commission in London on passports](https://kenyahighcom.org.uk/passports).
 
 ## Next
 

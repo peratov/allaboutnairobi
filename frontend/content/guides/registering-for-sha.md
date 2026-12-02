@@ -3,6 +3,7 @@ title: How to register for SHA in Kenya and check your status
 short_title: Registering for SHA
 description: Step by step - registering for SHA by *147# or online, adding family, what you pay if you are self-employed, and checking you are covered.
 date_created: 2026-09-28
+date_updated: 2026-12-02
 ---
 
 The [[SHA]] (Social Health Authority) replaced NHIF in October 2024. Every
@@ -64,8 +65,9 @@ hospital.
 
 ## Paying
 
-Pay through SHA's M-Pesa paybill as shown on the Afya Yangu site or by
-dialling \*147#. Use your ID number as the account number, and keep the
+Pay through SHA's own M-Pesa paybill, reported as **200222**, or by dialling
+\*147#. Check that the M-Pesa prompt names SHA before you enter your PIN: the
+government's **222222** paybill is for eCitizen and KRA, not SHA. Use your ID number as the account number, and keep the
 confirmation messages.
 
 ## Checking your status
@@ -91,6 +93,8 @@ services, and emergency and chronic-illness funds. It does not cover
 everything, and not every private hospital in Nairobi accepts it for every
 service. Ask the hospital what SHA will pay before a planned procedure. See
 [Healthcare in Nairobi](/guides/healthcare-in-nairobi).
+
+Sources: [The Kenya Times on paying SHA by M-Pesa, July 2026](https://thekenyatimes.com/latest-kenya-times-news/how-to-pay-your-sha-contributions-via-m-pesa/); [Faidi HR on the SHA paybill](https://faidihr.com/blog/sha-paybill).
 
 ## Next
 

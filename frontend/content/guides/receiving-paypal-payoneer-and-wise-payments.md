@@ -3,6 +3,7 @@ title: Receiving PayPal, Payoneer and Wise payments in Kenya
 short_title: PayPal, Payoneer and Wise
 description: How freelancers and online sellers in Kenya get paid from abroad - PayPal to M-Pesa, Payoneer, Wise and dollar bank accounts - with the fees and the tax.
 date_created: 2026-09-28
+date_updated: 2026-12-02
 ---
 
 Freelancers, remote workers and online sellers in Kenya are paid from abroad
@@ -48,6 +49,18 @@ Most Kenyan banks offer **US dollar accounts**. Getting paid in dollars and
 converting only when you need shillings avoids converting twice, and gives you
 the choice of when to convert. See
 [Opening a bank account](/guides/opening-a-bank-account).
+
+## Can I use it in Kenya? Other services people ask about
+
+| Service | In Kenya |
+| --- | --- |
+| **Stripe** | Not for a Kenyan business directly. Kenyan businesses use **Paystack**, which Stripe owns and which works in Kenya, or a company registered abroad. |
+| **Revolut**, **Monzo** | Accounts are only for residents of the countries they serve. Someone abroad can use them to **send** to a Kenyan bank account. |
+| **Zelle** | US accounts only. It cannot send money to Kenya. |
+| **Sendwave**, **WorldRemit**, **Remitly** | For people abroad sending **to** Kenya, usually straight to M-Pesa. See [Sending money to Kenya](/guides/sending-money-to-kenya). |
+
+Services change what they offer by country ([Paystack on its Kenya launch](https://paystack.com/blog/news-updates/kenya)), so check the provider's own list
+of supported countries before you rely on one.
 
 ## Which is cheapest?
 

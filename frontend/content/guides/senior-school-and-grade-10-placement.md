@@ -1,8 +1,9 @@
 ---
-title: Senior school and Grade 10 placement in Kenya explained
+title: "Grade 10 placement in Kenya: results, reporting and pathways"
 short_title: Senior school and Grade 10
-description: A parent's guide to Kenya's CBE senior school - the KJSEA assessment, the three pathways, choosing subjects and schools, and how Grade 10 placement works.
+description: How Grade 10 placement works, when KJSEA results and placements come out, the 2027 reporting date and term dates, and choosing a pathway.
 date_created: 2026-09-28
+date_updated: 2026-12-02
 ---
 
 Under Kenya's **Competency-Based Education (CBE)** system, learners move
@@ -11,6 +12,14 @@ entered senior school in January 2026. Instead of the old KCSE subject mix,
 learners now choose a **pathway** in Grade 9. Details are still being
 refined, so check announcements from the Ministry of Education and KNEC each
 year.
+
+!!! info "For January 2027"
+    - **KJSEA results:** the Ministry said on 20 November 2026 that it aims to
+      release them in December 2026. KNEC names the day.
+    - **Placement:** follows the results, before schools open.
+    - **Reporting:** Term 1 opens on **Monday 4 January 2027** for all schools,
+      Grade 10 included. Your child's admission letter gives the school's own
+      reporting arrangements.
 
 ## The KJSEA
 
@@ -57,11 +66,50 @@ Placement then depends on:
 - **Keep track of deadlines** and use only official Ministry systems; do not
   pay anyone who promises a place.
 
+## When results and placement come out
+
+KNEC releases KJSEA results first, and placement to senior schools follows.
+For the class going into Grade 10 in January 2027, the Ministry has said it
+aims to release results in December 2026 and place learners before schools
+open. Exact days, and how to check (online, by SMS or through the school),
+are announced by KNEC and the Ministry at release, so wait for them.
+
+**Do not pay anyone** who offers results early, a better placement or an
+admission letter. KNEC warns about these every year; placement letters come
+only through official channels.
+
+## Reporting to senior school
+
+Once placed, download or collect the **admission letter**, which lists what
+to bring, the fees and the reporting arrangements. Boarding schools send a
+list of items; day schools much less. Fees for public senior schools are set
+by the Ministry, and government capitation covers part of tuition, but
+boarding and other charges are paid by parents. Check the letter rather than
+a fee figure from social media.
+
+## The 2027 school calendar
+
+From the Ministry of Education's circular of 19 October 2026, as reported:
+
+| | Senior school | Pre-primary to junior school |
+| --- | --- | --- |
+| Term 1 | 4 January to 2 April | 4 January to 9 April |
+| Half-term | 19 to 28 February | 19 to 28 February |
+| Term 2 | 3 May to 30 July, half-term 9 to 20 June | the same |
+| Term 3 | 30 August to 5 November | the same |
+| KCSE | 8 to 26 November | - |
+| KPSEA, KJSEA | - | 1 to 5 November |
+
+The Ministry can revise these by a new circular, and has done so before,
+so check with the school before booking travel.
+
 ## Changing pathway
 
 The Ministry has allowed some learners to request a change of pathway or
 school after placement, within set windows. Ask the school's head, and follow
 official guidance.
+
+Sources: [Education News, 23 November 2026, on the 2027 calendar](https://educationnews.co.ke/news/2027-school-calendar-term-dates-holidays-and-national-examination-window); [Kahawatungu on the KJSEA release, November 2026](https://kahawatungu.com/kjsea-results-to-be-released-in-december-ahead-of-grade-10-placement-in-january-says-ogamba).
 
 ## Next
 
