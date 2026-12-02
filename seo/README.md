@@ -37,3 +37,12 @@ do not use it for Nairobi. A real baseline needs a Search Console export.
    until `ADSENSE_SLOT` is set in Vercel to a display ad unit's ID. Turn Auto
    ads off in the AdSense dashboard, or at least turn off in-page Auto ads and
    anchor and side-rail ads, once the slots are on.
+
+## 2026-12-02: the follow-up
+
+The thin guides and the batches are still the problem: the median guide is now
+456 words, and 205 pages have never been crawled. See
+[diagnosis-2026-12.md](diagnosis-2026-12.md) for the comparison with Accra and
+[guide-pipeline-2026-12.md](guide-pipeline-2026-12.md) for what to deepen and
+write next, from Kenya's autocomplete
+([kenya-backlog-2026-12.csv](kenya-backlog-2026-12.csv)).

@@ -1,8 +1,9 @@
 ---
 title: How to check your CRB status in Kenya and clear a listing
 short_title: CRB status
-description: How credit reference bureaus work in Kenya - your free credit report, disputing errors, clearing a negative listing, and getting a CRB clearance certificate.
+description: How to know if you are listed by a CRB in Kenya - getting your free report from all three bureaus, clearing a listing, disputes and clearance.
 date_created: 2026-09-28
+date_updated: 2026-12-02
 ---
 
 Kenya has three licensed **credit reference bureaus (CRBs)**: **Metropol**,
@@ -10,11 +11,31 @@ Kenya has three licensed **credit reference bureaus (CRBs)**: **Metropol**,
 digital loan apps report to them, and look at your record before lending.
 Employers also ask for CRB clearance for some jobs.
 
+## How to know if you are listed
+
+There is no single "CRB list" to search. Each bureau keeps its own record of
+you, so the only way to know is to **get your report from the bureaus**:
+
+1. Go to each bureau's **own website or app**: Metropol, TransUnion Kenya and
+   Creditinfo Kenya. Metropol also offers a USSD service; check the code on
+   its own site, as copies online disagree.
+2. Register with your **ID number** and the phone number in your name.
+3. Ask for your **credit report** (not only a "score").
+4. Look for any account marked **non-performing, default or written off**.
+   That is a negative listing. "Performing" and "closed" accounts are fine.
+
+Check all three. A lender may report to one bureau and not another, and a
+listing at one is enough for a bank using that bureau to refuse you.
+
+A lender must **warn you before listing you**: the CRB rules require a notice,
+usually by SMS or email, giving you time to pay first. If you never got one,
+say so when you dispute the listing.
+
 ## Your credit report
 
-You are entitled to **one free credit report a year from each bureau**. Request
-it through the bureau's website, app or USSD code, with your ID number.
-Further reports cost a small fee.
+You are entitled to **one free credit report a year from each bureau**, under
+the Banking (Credit Reference Bureau) Regulations, 2013. Further reports cost
+a small fee.
 
 The report shows your loans, whether you pay on time, and any **negative
 listing** - a default reported by a lender. A **positive** record helps you

@@ -1,0 +1,74 @@
+# What to write next for Nairobi (2026-12)
+
+From two sources, as All About Accra did in November:
+
+- **Google autocomplete for Kenya** (`gl=ke`): 15,114 suggestions from 49
+  stems, in [kenya-suggest-2026-12.json](kenya-suggest-2026-12.json), by
+  [autocomplete_kenya.py](autocomplete_kenya.py). Autocomplete shows only what
+  people actually type.
+- **Search Console**, the three months to 2026-11-30.
+
+[kenya-backlog-2026-12.csv](kenya-backlog-2026-12.csv) is every suggestion,
+strongest first, with the closest existing page
+([build_kenya_backlog.py](build_kenya_backlog.py)). Its word matching is
+rough: it calls "how much does a passport cost" a gap although the passport
+guide exists. Read a row before trusting its `kind`.
+
+Read [diagnosis-2026-12.md](diagnosis-2026-12.md) first. The site does not
+need more pages as much as it needs deeper ones, published at a pace.
+
+## The rules
+
+1. **Deepen before adding.** The 305 guides already cover most of what Kenyans
+   search for. Most demand in the backlog lands on an existing page that answers
+   it in a line, or not at all. Add the answer to that page.
+2. **A new page only for an intent no page has**, and only with something only
+   it holds: the steps, the office, the documents, a sourced figure.
+3. **No number typed into a guide.** Constants with a source, `last_verified`
+   and `fail_on`. Cost pages (MRI, DNA test, IVF) only where a hospital or
+   regulator publishes a price.
+4. **Ten to fifteen a week, with `publish_on`.** Never another burst.
+5. **Skip the navigational rows.** "kra portal", "sha login", "ntsa ecitizen
+   login" want the portal itself, and Google sends them there.
+
+## Deepen first: demand already landing on a page
+
+| Page | What people type that it does not answer well |
+| --- | --- |
+| applying-for-a-kenyan-passport | how much does a passport cost, how long it takes, requirements, applying online |
+| kenya-power-tokens | how to check a Kenya Power bill, postpaid paybill, KPLC self service, contacting Kenya Power |
+| death-and-succession-in-kenya | how long succession takes, its requirements |
+| divorce-in-kenya | how long a divorce takes, requirements |
+| getting-a-kenyan-driving-licence / driving-in-nairobi | driving in Kenya on a US or UK licence, can a foreigner drive |
+| buying-land-around-nairobi / buying-property-in-kenya | can a foreigner own land, buy a house (leasehold only, 99 years) |
+| kenya-eta-step-by-step | do I need an eTA for transit, entry requirements, yellow fever |
+| registering-for-sha | how to pay SHA, SHA registration for employers |
+| checking-your-nssf-statement | NSSF number, registration, USSD |
+| swahili-for-daily-life | 26 strong "in Swahili" rows: phrases people translate |
+| senior-school-and-grade-10-placement | senior school fees, the 2027 school calendar (Grade 10 starts in January) |
+| receiving-paypal-payoneer-and-wise-payments | can I use PayPal, Wise, Revolut, Stripe, Zelle, Sendwave in Kenya |
+
+## New pages: a clear intent nothing here answers
+
+| Guide | Evidence |
+| --- | --- |
+| Kenyan honours: what EGH, EBS, OGW, MBS, HSC and CBS mean | six separate "meaning in Kenya" rows, all in the top 2,000 |
+| Kenya Police, AP, GSU and the DCI: who does what | "difference between kenya police and ap / gsu / national police service" |
+| The 2027 school calendar: term dates and half-terms | "kenya 2027 school calendar", "2027 school calendar changes" |
+| Paying Netflix, DStv, GOtv and Spotify with M-Pesa | "how to pay netflix / dstv / gotv in kenya (via mpesa)" |
+| Checking a number plate and a car's owner on NTSA | "kenya number plate search (free)", "number plates by year" |
+| Getting a CR12 for a company | "how to apply for cr12 in kenya" |
+| Registering a CBO, a church or a foundation | three "how to register X in kenya" rows; one page each only if the process differs |
+| Standing for office in 2027: who can be an MCA, MP or governor | "requirements for mca / mp in kenya"; link from kenyas-2027-general-election |
+| Kenya's 47 counties and the old provinces | "list of counties", "former provinces", "how many counties" |
+| Nairobi postal codes | "nairobi postal code" |
+
+## Watch the season
+
+- **Grade 10 placement and school fees** run into January 2027. The placement
+  guide already ranks on page one; keep it current first.
+- **The 2027 election** (August 2027) will pull search steadily all year. The
+  election guide exists; candidate requirements and voter registration are
+  the obvious next pages.
+- **Christmas travel** ("cheapest flights", "SGR booking") peaks in the next
+  two weeks.
