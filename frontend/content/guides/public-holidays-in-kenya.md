@@ -88,6 +88,10 @@ See [Working in Kenya](/guides/working-in-kenya) and the
 - **Mashujaa Day, 20 October** - Heroes' Day.
 - **Jamhuri Day, 12 December** - independence in 1963 and the republic in
   1964.
+<!-- release: guides/kenyan-national-honours.md -->
+  National honours are announced around it: see [what EGH, EBS and OGW
+  mean](/guides/kenyan-national-honours).
+<!-- /release -->
 - **Utamaduni Day, 26 December** - culture day, formerly Boxing Day.
 
 ## Around Christmas

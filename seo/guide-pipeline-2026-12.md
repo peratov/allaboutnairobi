@@ -71,6 +71,10 @@ dictionary lookups ("a in swahili") that Google Translate answers.
 | Kenya's 47 counties and the old provinces | "list of counties", "former provinces", "how many counties" |
 | Nairobi postal codes | "nairobi postal code" |
 
+**Written on 2026-12-02, scheduled:** honours (3 December, linked from the
+holidays guide on that day), police services (6 December), Netflix, DStv and
+GOtv (9 December). The 2027 school calendar is covered in the Grade 10 guide.
+
 ## Watch the season
 
 - **Grade 10 placement and school fees** run into January 2027. The placement

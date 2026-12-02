@@ -1,0 +1,77 @@
+---
+title: "Paying Netflix, DStv and GOtv with M-Pesa"
+short_title: Netflix, DStv and GOtv
+description: Paying DStv and GOtv by M-Pesa paybill, paying Netflix and Spotify with the M-Pesa GlobalPay card, renewals, and what to do when a payment goes wrong.
+date_created: 2026-12-02
+publish_on: 2026-12-09
+---
+
+TV and streaming are paid two ways from [[M-Pesa]]. **DStv and GOtv** have
+their own **paybill** numbers. **Netflix, Spotify** and other international
+services take a card, and M-Pesa's **GlobalPay** card is that card.
+
+## DStv and GOtv by paybill
+
+| | Paybill | Account number |
+| --- | --- | --- |
+| **DStv** | **444900** | your **smartcard number**, on the card in the decoder or on screen |
+| **GOtv** | **423655** | your **IUC number**, on the sticker under the decoder |
+
+1. In M-Pesa choose **Lipa na M-Pesa**, then **Pay Bill**.
+2. Enter the paybill above, then the smartcard or IUC number as the account.
+3. Enter the amount for your package and your PIN.
+
+The service usually comes back within minutes. If it does not, use the
+**"clear error"** option in the MyDStv or MyGOtv app, with the decoder on
+and tuned to a channel.
+
+Check the number before you confirm. A payment to the wrong paybill has to be
+reversed by Safaricom, which can take days. DStv changed its packages and
+prices in November 2026, so check the current price in the app rather than
+an old figure.
+
+## Netflix, Spotify and other services: M-Pesa GlobalPay
+
+**M-PESA GlobalPay** is a virtual **Visa card** linked to your M-Pesa
+balance, made by Safaricom with Visa for paying international websites. Netflix
+lists it among the ways to pay in Kenya.
+
+1. Open the **M-PESA app** (or the M-PESA section of the MySafaricom app) and
+   choose **GlobalPay**. Create the card if you have not, and accept the
+   terms.
+2. Note the **card number, expiry date and CVV** the app shows.
+3. On Netflix, Spotify or the other service, choose to pay by **card** and
+   enter those details.
+4. Keep enough money in M-Pesa for each month's charge.
+
+What to know:
+
+- **Renewals are automatic.** Like any card, the service charges it each
+  month without asking you to approve it in M-Pesa. To stop, cancel the
+  subscription with the service, not in M-Pesa.
+- **Fuliza does not top it up.** A charge fails if your M-Pesa balance is
+  short.
+- **The price is in shillings or dollars**, depending on the service. A
+  dollar charge is converted at Safaricom's rate.
+- **Gambling and crypto sites** are blocked on GlobalPay.
+
+## When a payment goes wrong
+
+- **Money left M-Pesa but DStv or GOtv did not reconnect**: clear the error
+  first, then contact MultiChoice with the M-Pesa code.
+- **Wrong paybill or account**: call Safaricom on 100 with the transaction
+  code and ask for a reversal.
+- **Netflix says the card was declined**: check your M-Pesa balance, and
+  that the GlobalPay card is active in the app.
+
+Sources: [Netflix, how to pay in Kenya](https://help.netflix.com/en/node/116380/ke);
+[Safaricom, M-PESA GlobalPay](https://www.safaricom.co.ke/media-center-landing/frequently-asked-questions/m-pesa-globalpay);
+[The Kenya Times on Netflix renewals, September 2026](https://thekenyatimes.com/explainers/safaricom-explains-why-netflix-subscription-renewals-do-not-require-m-pesa-authorization/);
+[paybillke on DStv](https://paybillke.com/guides/pay-dstv-via-mpesa) and
+[GOtv](https://paybillke.com/guides/pay-gotv-via-mpesa).
+
+## Next
+
+- [M-Pesa and mobile money](/guides/mpesa-and-mobile-money)
+- [Home internet in Nairobi](/guides/home-internet-in-nairobi)
+- [Online shopping in Kenya](/guides/online-shopping-in-kenya)
