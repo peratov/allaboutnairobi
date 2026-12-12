@@ -957,7 +957,7 @@
 
 // --- Now in Nairobi ------------------------------------------------------------------
 //
-// One status bar across the top of the hero, as All About Accra's "Today in
+// One status bar above the hero, as All About Accra's "Today in
 // Accra" became: items side by side with hairline dividers, never wrapping.
 // Every item keeps its natural width and the spare room is shared out, so a
 // laptop fits them all on one line; where the row does not fit - always on a
@@ -970,7 +970,7 @@
 
 .now-strip {
 	display: block;
-	margin: 0 0 var(--l);
+	margin: 0 0 var(--m);
 }
 
 .now-list {
@@ -1027,7 +1027,7 @@
 		background: var(--c-border);
 	}
 
-	&.is-clock { flex-grow: 0; }
+	&.is-clock, &.is-fx { flex-grow: 0; }
 	// Only a holiday's name can run long enough to need cutting short.
 	&.is-star .now-text strong { max-width: 14rem; }
 }

@@ -1,7 +1,9 @@
 {#
-	"Now in Nairobi": a strip across the top of the hero with what is true
-	today - the time, the rains, the next public holiday, what is coming into
-	season and the days to AFCON. Each links to the page that says more.
+	"Now in Nairobi": one status bar above the hero, as on All About Accra and
+	Lagos, with what is true today - the time, the shilling, the rains, the
+	next public holiday, what is coming into season and the days to AFCON.
+	Each links to the page that says more. The shilling comes live from
+	/api/fx and stays hidden until it does, so it never shows a stale guess.
 
 	Rendered for the day the site was built; home-now.mjs redoes every item
 	against the reader's clock in East Africa Time and keeps the clock
@@ -26,6 +28,15 @@
 					<strong><span data-clock-time>{{ now.strftime('%H:%M') }}</span><span class="now-date" data-clock-date> &middot; {{ now.strftime('%a') }} {{ now.day }} {{ now.strftime('%b') }}</span></strong>
 				</span>
 			</span>
+		</li>
+		<li class="now-item is-fx" hidden>
+			<a class="now-link" href="{{ SITE_URL }}/tools/rate-checker" data-title-fx>
+				<svg class="now-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>
+				<span class="now-text">
+					<small>Shilling today</small>
+					<strong data-fx></strong>
+				</span>
+			</a>
 		</li>
 		<li class="now-item">
 			<a class="now-link" href="{{ SITE_URL }}/guides/weather-in-nairobi" data-title-rain>

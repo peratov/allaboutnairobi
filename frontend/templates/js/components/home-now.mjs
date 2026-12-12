@@ -86,6 +86,7 @@ class NairobiNow extends HTMLElement {
 		this.holidays = json('home-holidays-data') || [];
 		this.afcon = new Date(`${this.dataset.afcon}T00:00:00+03:00`).getTime();
 		this.render();
+		this.loadRates();
 		this.classList.add('is-live');
 		// The clock shows minutes, so it needs to tick only on the minute.
 		const tick = () => {
@@ -159,6 +160,40 @@ class NairobiNow extends HTMLElement {
 		const days = Math.floor((this.afcon - Date.now()) / DAY_MS);
 		if (afcon) afcon.hidden = !(days > 0);
 		if (days > 0) this.set('afcon-days', `${days.toLocaleString('en-GB')} ${days === 1 ? 'day' : 'days'}`);
+		this.fades();
+	}
+
+	/**
+	 * The shilling against the dollar and the euro, from the site's own
+	 * /api/fx (the browser never asks a rates provider). Kept for the
+	 * session, so moving between pages does not ask again. On any failure
+	 * the item stays hidden rather than show a guess.
+	 */
+	async loadRates() {
+		const item = this.querySelector('.now-item.is-fx');
+		if (!item) return;
+		let data = null;
+		try {
+			data = JSON.parse(sessionStorage.getItem('now-fx') || 'null');
+		} catch { /* storage off */ }
+		if (!data || Date.now() - data.at > 3600000) {
+			try {
+				const r = await fetch('/api/fx', { headers: { accept: 'application/json' } });
+				if (!r.ok) return;
+				const d = await r.json();
+				if (!d?.rates?.USD) return;
+				data = { at: Date.now(), usd: d.rates.USD, eur: d.rates.EUR, updated: d.updated };
+				try { sessionStorage.setItem('now-fx', JSON.stringify(data)); } catch { /* storage off */ }
+			} catch {
+				return;
+			}
+		}
+		const kes = (n) => n.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+		const text = data.eur ? `$1 KES ${kes(data.usd)} · €1 KES ${kes(data.eur)}` : `$1 KES ${kes(data.usd)}`;
+		this.set('fx', text);
+		const when = data.updated ? new Date(data.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'Africa/Nairobi' }) : '';
+		this.titled('fx', `Kenyan shillings to the US dollar${data.eur ? ' and the euro' : ''}: ${text}. A market rate${when ? ` set ${when}` : ''}; banks and bureaus add a margin. Open the rate checker.`);
+		item.hidden = false;
 		this.fades();
 	}
 
