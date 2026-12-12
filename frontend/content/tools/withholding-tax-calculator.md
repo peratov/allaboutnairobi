@@ -42,3 +42,29 @@ on your [[iTax]] account. On your annual return, the tax already withheld is
 credited against what you owe, and any excess can be refunded.
 
 See [Freelancing in Kenya](/guides/freelancing-in-kenya).
+
+## Questions people ask
+
+**Should I invoice the full fee or the amount after tax?** The full fee. The
+client deducts the withholding tax from what it pays you and sends it to KRA
+in your name. If you have agreed to receive a set amount, choose **The amount
+I want to receive** above, and invoice the larger figure it gives.
+
+**The client never sent a certificate. What now?** Withholding certificates
+are issued through iTax, and tax withheld in your name shows on your own
+account there. If it is missing, ask the client for the payment reference;
+until it appears, you cannot claim the credit.
+
+**What if I am below the threshold with one client but not another?** The
+threshold applies to each client's payments to you in a month, so one large
+client may withhold while a small one does not.
+
+**Is it the same for other payments?** No. Rent on business premises,
+dividends, interest and payments to non-residents each carry their own rate,
+and some large organisations also withhold part of the VAT on an invoice.
+This calculator covers professional and consultancy fees only.
+
+**Does it replace filing a return?** No. A resident still files an annual
+return, declares the full fees, and takes the withheld tax off what is owed.
+If more was withheld than is due, the difference can be claimed back. See
+[Filing your KRA return](/guides/filing-your-kra-return-with-a-p9).

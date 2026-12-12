@@ -47,3 +47,27 @@ A common rule of thumb is to keep rent under a third of take-home pay.
 Saving what is left? See [Saving and investing in
 Kenya](/guides/saving-and-investing-in-kenya) and the
 [savings calculator](/tools/savings-calculator).
+
+## Plan for the year, not just the month
+
+Some of the largest costs come once or twice a year, and a monthly budget
+that ignores them falls apart when they arrive. Set something aside each
+month for:
+
+- **School fees and uniforms**, mostly due in January, with smaller bills each
+  term.
+- **A rent increase or a move**, with a new [deposit and agency
+  fee](/tools/move-in-cost-calculator).
+- **Insurance renewals**: car, medical and home.
+- **December travel** upcountry or to the coast, when fares and bus tickets
+  rise.
+- **Your KRA return** by {{ TAX_RETURN_DEADLINE }}, if you have income beyond your salary.
+
+Divide each yearly cost by twelve and add it to **Everything else**.
+
+## An emergency fund
+
+Before you invest, aim to keep a few months of spending somewhere you can
+reach in a day, such as a money market fund. It covers a job loss or a
+hospital bill without a mobile loan. See [What mobile loans really
+cost](/guides/mobile-loans-true-cost).

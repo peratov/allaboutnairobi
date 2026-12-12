@@ -43,3 +43,27 @@ should make sure the seller clears them first.
 
 **[Land rates in Nairobi: the full guide ➞](/guides/land-rates-in-nairobi)**
 **[Nairobi County services ➞](/guides/nairobi-county-services)**
+
+## Questions people ask
+
+**Who pays, the owner or the tenant?** The owner. A lease can pass the cost
+on, but the county looks to the owner, and arrears stay with the land.
+
+**I own a flat. Do I get a bill?** Usually not directly. The rates for the
+whole block are charged on the land and recovered through the **service
+charge**, so ask the management company what the charge includes.
+
+**Why is my bill so different from my neighbour's?** Each plot has its own
+value on the roll, and some owners who objected to the 2019 roll still pay
+the old amount until the Valuation Board decides. Areas charged a flat rate
+per plot are different again.
+
+**How do I pay safely?** Through the county's own online services or the
+paybill printed on the bill, with the plot number as the account, and keep
+the receipt. Never pay into a person's account or a number sent to you by
+message.
+
+**What about land rent?** Leasehold land held from the national government
+also carries **land rent**, paid to the Ministry of Lands. It is a separate
+bill, and a transfer needs clearance on both. See [Land rates in
+Nairobi](/guides/land-rates-in-nairobi).

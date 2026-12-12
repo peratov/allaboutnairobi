@@ -244,7 +244,16 @@ def _tool_examples() -> dict:
                 "taxable": round(taxable), "paye": round(paye), "net": round(gross - nssf - shif - levy - paye),
                 "employer": round(gross + nssf + levy)}
 
+    def gross_net(gross):
+        return payslip(gross)["net"]
+
     out["salary"] = payslip(100_000)
+    # Cost of living: the gross pay that leaves KES 80,000 after deductions.
+    low, high = 80_000.0, 200_000.0
+    for _ in range(60):
+        mid = (low + high) / 2
+        low, high = (mid, high) if gross_net(mid) < 80_000 else (low, mid)
+    out["col"] = {"take_home": 80_000, **payslip(round(high))}
     basic = num("NAIROBI_MIN_WAGE_GENERAL_LABOURER")
     allowance = basic * num("HOUSING_ALLOWANCE_RATE") / 100
     out["staff"] = {**payslip(basic + allowance), "basic": round(basic), "allowance": round(allowance)}

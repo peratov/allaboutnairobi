@@ -45,3 +45,29 @@ following month** - a nil return if no rent came in. Keep your tenancy
 agreements and rent records.
 
 See [Being a landlord in Kenya](/guides/being-a-landlord-in-kenya).
+
+## Questions people ask
+
+**Is it a final tax?** Yes. For rent inside the monthly regime, the monthly
+tax is the end of it, so that rent does not go on your annual return again.
+
+**Can I deduct repairs, the agent or the mortgage?** No. The tax is on gross
+rent received, which is why it is simple, and why landlords with high costs
+sometimes do better on the ordinary annual return once their rent is above
+the upper limit.
+
+**What about shops and offices?** This tax is for **residential** rent only.
+Rent from commercial property is declared on the ordinary annual return, and
+some business tenants withhold part of the rent and pay it to KRA for you.
+
+**I own the house jointly. Who files?** Each owner declares their own share
+of the rent, on their own KRA PIN, so check where each share falls against
+the thresholds.
+
+**What if I file late?** Late filing and late payment both carry penalties
+and interest, and the return is due even in a month with no rent. Set a
+reminder for the 20th.
+
+**How do I work out the year's rent?** The thresholds are on a year's gross
+rent from all your residential property. The calculator multiplies this
+month by twelve, so if your rent varies, check the year's total yourself.

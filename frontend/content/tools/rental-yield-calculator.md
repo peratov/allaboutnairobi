@@ -48,3 +48,31 @@ That is a net yield of about {{ TOOL_EXAMPLES.yield.net_pct }}%, before any mort
 Rental income tax is charged at {{ MRI_RATE|percent }}% of gross rent, with no
 deductions. See [Being a landlord in Kenya](/guides/being-a-landlord-in-kenya)
 and [Buying property in Kenya](/guides/buying-property-in-kenya).
+
+## Is it a good yield?
+
+Compare the **net** yield with what the same money would earn without the
+work. A shilling money market fund averaged about
+{{ MMF_AVERAGE_YIELD|percent }}% a year before tax in the latest month on this
+site. A flat whose net yield is well below that earns less than cash each
+year, and only pays off if its value rises, which is not guaranteed and is
+hard to realise quickly.
+
+## Questions people ask
+
+**What should the price include?** Everything it cost to own the flat:
+the price, [stamp duty](/tools/stamp-duty-calculator), the advocate's fees and
+any furnishing you paid for. Leaving them out flatters the yield.
+
+**Should I count the mortgage?** Not here. The yield measures the property;
+interest measures the loan. If you borrow, compare your net income with the
+repayments separately in the [loan repayment
+calculator](/tools/loan-repayment-calculator).
+
+**How many months empty should I allow?** Ask agents how long similar flats
+in the block take to let, and allow for the weeks of repairs between tenants.
+Assuming none is the most common mistake.
+
+**Does off-plan change it?** The rent only starts when the flat is finished
+and let, so a delay of a year cuts the first years' return. See [Buying
+property in Kenya](/guides/buying-property-in-kenya).
