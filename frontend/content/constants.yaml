@@ -305,6 +305,14 @@ constants:
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
+  CR12_SEARCH_FEE:
+    value: 650
+    unit: shillings
+    description: Business Registration Service fee for an official search of a company (CR12) on eCitizen, as given by law firms and agents in 2026. https://www.ultimusadvisory.com/cr12-in-kenya-what-it-is-how-to-get-it-and-why-you-need-it/
+    source: Business Registration Service
+    last_verified: 2026-12-12
+    fail_on: 2027-07-01
+
   BUSINESS_NAME_FEE:
     value: 950
     unit: shillings

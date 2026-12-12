@@ -67,3 +67,6 @@ Not registered? See [Registering to vote](/guides/registering-to-vote-in-kenya).
 - [Registering to vote in Kenya](/guides/registering-to-vote-in-kenya)
 - [How Kenya is governed](/guides/how-kenya-is-governed)
 - [Public holidays in Kenya](/guides/public-holidays-in-kenya)
+<!-- release: guides/standing-for-office-in-kenya-2027.md -->
+- [Who can stand in 2027](/guides/standing-for-office-in-kenya-2027)
+<!-- /release -->

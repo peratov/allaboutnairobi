@@ -76,6 +76,9 @@ See [Moving to Nairobi](/guides/moving-to-nairobi#if-you-are-coming-to-work).
 ## Next
 
 - [Company annual returns](/guides/company-annual-returns)
+<!-- release: guides/getting-a-cr12-in-kenya.md -->
+- [Getting a CR12](/guides/getting-a-cr12-in-kenya)
+<!-- /release -->
 - [Registering for VAT](/guides/registering-for-vat)
 - [Registering a business in Kenya](/guides/registering-a-business-in-kenya)
 - [Turnover tax calculator](/tools/turnover-tax-calculator)

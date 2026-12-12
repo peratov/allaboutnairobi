@@ -66,3 +66,6 @@ Authority (IPOA)**.
 - [A short history of Nairobi](/guides/history-of-nairobi)
 - [Public holidays in Kenya](/guides/public-holidays-in-kenya)
 - [Kenya's 2027 general election](/guides/kenyas-2027-general-election)
+<!-- release: guides/kenyas-47-counties.md -->
+- [Kenya's 47 counties, listed](/guides/kenyas-47-counties)
+<!-- /release -->

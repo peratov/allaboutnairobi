@@ -75,6 +75,12 @@ dictionary lookups ("a in swahili") that Google Translate answers.
 holidays guide on that day), police services (6 December), Netflix, DStv and
 GOtv (9 December). The 2027 school calendar is covered in the Grade 10 guide.
 
+**Written on 2026-12-12, scheduled:** CR12 (14 December), standing for office
+in 2027 (16 December), the 47 counties (18 December). The number plate search
+is already answered in the used-car guide. **Nairobi postal codes are on
+hold**: Posta's office list only loads in a browser and the blog lists
+disagree, so no code is published until Posta's own list is checked.
+
 ## Watch the season
 
 - **Grade 10 placement and school fees** run into January 2027. The placement
