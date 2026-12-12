@@ -1,5 +1,15 @@
 {% extends "_layout.html" %}
 
+{#
+	Noindex since 2026-12-12, after All About Accra, whose 113 definitions of
+	70 to 150 words drew AdSense's "low value content". Here 39 of 45 were
+	under 65 words. /glossary carries every definition in full and stays
+	indexed; these pages stay up for the guides' links and tooltips. The
+	exception is a definition rewritten into a page of its own (`indexed:
+	true`), because people search for it by name: DSQ, kanjo and the like.
+#}
+{% if not entry.indexed|default(false) %}{% set page_robots = "noindex, follow" %}{% endif %}
+
 {% set metatitle = entry.title|default('What is "' + entry.local_term + '"?') %}
 {% set metadescription = entry.description %}
 

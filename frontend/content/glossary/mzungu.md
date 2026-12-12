@@ -4,6 +4,7 @@ local_term: Mzungu
 english_term: Foreigner, usually a white person
 language: Swahili
 description: What mzungu means, where the word comes from, whether it is rude, why children shout it, and the plural wazungu.
+indexed: true
 date_created: 2026-09-22
 date_updated: 2026-12-02
 aliases:

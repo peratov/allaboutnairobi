@@ -27,7 +27,7 @@ class VatCalculator extends HTMLElement {
 					[`VAT at ${rate}%`, money(vat)],
 					['Total', money(net + vat), 'total'],
 				]),
-				note('Standard-rated goods and services only. Some things are zero-rated or exempt, including many basic foods, and fuel is charged at a different rate.'),
+				note('Standard-rated goods and services only. Some things are zero-rated or exempt, including many basic foods.'),
 			];
 		});
 	}

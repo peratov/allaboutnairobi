@@ -1,4 +1,5 @@
 <p class="post-meta">
+	{%- if byline|default(false) -%}<span>By <a rel="author" href="{{ SITE_URL }}/about#author">{{ AUTHOR_NAME }}</a></span> {% endif -%}
 	{%- if entry.date_updated|default -%}
 		<span>Updated <time datetime="{{ entry.date_updated.strftime('%Y-%m-%d') }}">{{ entry.date_updated.strftime('%d %B %Y') }}</time></span>
 	{%- elif entry.date_created|default -%}

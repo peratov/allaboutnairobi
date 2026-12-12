@@ -22,6 +22,7 @@ from ursus.config import config
 from extensions.context_processors.compare import build_compare
 from extensions.release import is_released
 from extensions.ad_breaks import ad_breaks
+from extensions.figure_sources import figure_sources
 from extensions.context_processors.hero_map import build_hero_map
 from extensions.functions import (
     build_wikilinks_url,
@@ -96,6 +97,9 @@ ctx["TOOL_CONSTANTS"] = {
 
 # Site essentials
 ctx["SITE_NAME"] = "All About Nairobi"
+# Who the guides are by (the byline, the Article markup, /about#author) and who
+# /terms#your-rights names as running the site, so change it with both in mind.
+ctx["AUTHOR_NAME"] = "Yaw Eyram Anku"
 ctx["SITE_TAGLINE"] = "Free guides and tools for living in Nairobi, Kenya"
 ctx["SITE_DESCRIPTION"] = (
     "Practical, sourced guides to living in Nairobi: visas, housing, tax, "
@@ -152,12 +156,74 @@ def _constant_sources() -> dict:
             "checked": date.fromisoformat(str(checked)) if checked else None,
             "url": url,
             "host": url.split("/")[2].removeprefix("www.") if url else None,
-            "act": act.group(0) if act else None,
+            # A `source:` names the Act or the body that publishes a figure
+            # whose description carries no link; it is printed unlinked.
+            "act": spec.get("source") or (act.group(0) if act else None),
         }
     return out
 
 
 ctx["CONSTANT_SOURCES"] = _constant_sources()
+
+
+def _tool_examples() -> dict:
+    """
+    The worked examples on the calculators' own pages, after All About Accra,
+    so a reader (or a reviewer) without scripting still sees what each tool
+    works out. The inputs are round illustrations, called examples on the
+    page; every rate comes from the constants, so the examples move with them.
+    Amounts are whole shillings, as the calculators show them.
+    """
+    def num(name):
+        return float(ctx[name])
+
+    out = {}
+    # VAT: a price before VAT, and a price with VAT inside it.
+    vat = num("VAT_RATE") / 100
+    out["vat_net"] = 10000
+    out["vat_vat"] = round(10000 * vat)
+    out["vat_gross"] = 5800
+    out["vat_gross_net"] = round(out["vat_gross"] / (1 + vat))
+    out["vat_gross_tax"] = out["vat_gross"] - out["vat_gross_net"]
+    # Overtime: the general labourer's minimum wage, ten hours on working days
+    # and four on a rest day, at the regulations' normal week.
+    pay = num("NAIROBI_MIN_WAGE_GENERAL_LABOURER")
+    hourly = pay / (num("NORMAL_WEEKLY_HOURS") * 52 / 12)
+    normal = 10 * hourly * num("OVERTIME_RATE_NORMAL")
+    rest = 4 * hourly * num("OVERTIME_RATE_REST_DAY")
+    out.update(ot_pay=round(pay), ot_hourly=round(hourly), ot_normal_hours=10, ot_rest_hours=4,
+               ot_normal=round(normal), ot_rest=round(rest), ot_total=round(normal + rest))
+    # Stamp duty: a KES 8 million flat in Nairobi.
+    out["sd_price"] = 8_000_000
+    out["sd_duty"] = round(8_000_000 * num("STAMP_DUTY_URBAN") / 100)
+    # Savings: KES 100,000 left for a year at the average money market yield,
+    # interest added monthly and taxed at source, as the calculator does it.
+    balance, interest = 100_000.0, 0.0
+    keep = 1 - num("INTEREST_WHT_RATE") / 100
+    for _ in range(12):
+        earned = balance * num("MMF_AVERAGE_YIELD") / 100 / 12
+        interest += earned
+        balance += earned * keep
+    out.update(sav_start=100_000, sav_interest=round(interest), sav_tax=round(interest * (1 - keep)),
+               sav_end=round(balance))
+    # Leave: seven months into the leave year, five days taken.
+    per_month = num("ANNUAL_LEAVE_DAYS") / 12
+    out.update(leave_per_month=round(per_month, 2), leave_months=7, leave_taken=5,
+               leave_earned=round(per_month * 7, 2), leave_left=round(per_month * 7 - 5, 2))
+    # Mortgage: KES 150,000 take-home, 40% of it on repayments, over 20 years
+    # at the KMRC-backed rate, with a 10% deposit.
+    payment = 150_000 * 0.40
+    r, n = num("MORTGAGE_RATE_KMRC") / 100 / 12, 20 * 12
+    loan = payment * (1 - (1 + r) ** -n) / r
+    price = loan / 0.9
+    out.update(mtg_income=150_000, mtg_share=40, mtg_years=20, mtg_deposit_share=10,
+               mtg_payment=round(payment), mtg_loan=round(loan, -3), mtg_price=round(price, -3),
+               mtg_deposit=round(price - loan, -3),
+               mtg_duty=round(price * num("STAMP_DUTY_URBAN") / 100, -3))
+    return out
+
+
+ctx["TOOL_EXAMPLES"] = _tool_examples()
 
 _today = date.today()
 ctx["UPCOMING_HOLIDAYS"] = [
@@ -637,6 +703,7 @@ config.jinja_filters = {
     "count": to_count,
     "compact": to_compact,
     "slug": slugify_plain,
+    "figure_sources": figure_sources,
 }
 
 # CSS is inlined through {% scss %} in _layout.html, so the standalone Sass

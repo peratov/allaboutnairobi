@@ -3,6 +3,7 @@ title: About All About Nairobi
 short_title: About
 description: Why this site exists, who it is for, and how it keeps its figures from quietly going out of date.
 date_created: 2026-09-22
+date_updated: 2026-12-12
 ---
 
 All About Nairobi is a free, independent guide to living in Nairobi. It
@@ -26,8 +27,13 @@ rather than a hundred blog posts written once and abandoned.
   than write the same message again.
 
 It is not a tourism site or a relocation agency. Nothing here is sponsored.
-The site shows ads from Google, which pay for the time it takes to keep every
-figure checked; no guide is written or changed for an advertiser.
+The site shows ads from Google, which pay for the time it takes to keep the
+figures checked; no guide is written or changed for an advertiser.
+
+## Who writes it {: #author }
+
+The guides are written by **{{ AUTHOR_NAME }}**. To report a mistake or
+a gap, use the [contact page](/contact).
 
 ## How this site stays accurate
 

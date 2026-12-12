@@ -8,7 +8,8 @@
 	limits and its honeypot), and nothing on this page is published by sending
 	it. Without scripting, the page says how to send an event by email instead.
 #}
-{% set canonical_path = "/events/submit" %}
+{# A form, not a page to find: /events is the one to index. #}
+{% set page_robots = "noindex, follow" %}
 {% set metatitle = "List your event in Nairobi, free" %}
 {% set metadescription = "Running a concert, festival, meetup or market in Nairobi? Send it to the All About Nairobi events calendar. Free, checked by a person, listed within days." %}
 

@@ -23,6 +23,20 @@
 	border-top: 1px solid var(--c-border);
 	padding-top: var(--m);
 	margin-top: var(--xxl);
+
+	p { margin: 0 0 var(--s); }
+
+	summary {
+		cursor: pointer;
+		padding: var(--s) 0;
+	}
+
+	ul {
+		margin: 0 0 var(--s);
+		padding-left: var(--l, 1.5rem);
+	}
+
+	li { overflow-wrap: anywhere; }
 }
 
 // Home page

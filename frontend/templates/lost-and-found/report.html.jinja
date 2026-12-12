@@ -1,7 +1,8 @@
 {% extends "_layout.html" %}
 {% set page_styles = ['lostfound'] %}
 {# Indexable only once the service is live - see LOSTFOUND_LIVE in ursus_config.py. #}
-{% if LOSTFOUND_LIVE %}{% set canonical_path = "/lost-and-found/report" %}{% else %}{% set page_robots = "noindex, follow" %}{% endif %}
+{# A form drawn by script, with almost no text of its own: the hub is the page to index. #}
+{% set page_robots = "noindex, follow" %}
 {% set metatitle = "Report something lost or found in Nairobi" %}
 {% set metadescription = "List something you lost or found in Nairobi, free, in two minutes. Your number stays private; replies come to a private link." %}
 

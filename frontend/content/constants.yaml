@@ -23,6 +23,7 @@ constants:
     value: 24000
     unit: shillings
     description: The first KES 24,000 of monthly taxable pay is taxed at 10%.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -30,6 +31,7 @@ constants:
     value: 32333
     unit: shillings
     description: KES 24,001 to 32,333 a month is taxed at 25%.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -37,6 +39,7 @@ constants:
     value: 500000
     unit: shillings
     description: KES 32,334 to 500,000 a month is taxed at 30%.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -44,6 +47,7 @@ constants:
     value: 800000
     unit: shillings
     description: KES 500,001 to 800,000 a month is taxed at 32.5%; above that, 35%.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -51,6 +55,7 @@ constants:
     value: 10
     unit: percent
     description: First band.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -58,6 +63,7 @@ constants:
     value: 25
     unit: percent
     description: Second band.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -65,6 +71,7 @@ constants:
     value: 30
     unit: percent
     description: Third band.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -72,6 +79,7 @@ constants:
     value: 32.5
     unit: percent
     description: Fourth band.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -79,6 +87,7 @@ constants:
     value: 35
     unit: percent
     description: Monthly taxable pay above KES 800,000.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -88,6 +97,7 @@ constants:
     description: >-
       Personal relief for resident individuals, deducted from the tax
       calculated. KES 28,800 a year.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -95,6 +105,7 @@ constants:
     value: 30 June
     unit: text
     description: Individual income tax returns for the previous year are due on iTax by 30 June.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -115,6 +126,7 @@ constants:
     value: 9000
     unit: shillings
     description: Tier I ceiling from 1 February 2026 (was KES 8,000).
+    source: NSSF Act 2013
     last_verified: 2026-09-22
     fail_on: 2027-02-01
 
@@ -122,6 +134,7 @@ constants:
     value: 108000
     unit: shillings
     description: Tier II ceiling from 1 February 2026 (was KES 72,000).
+    source: NSSF Act 2013
     last_verified: 2026-09-22
     fail_on: 2027-02-01
 
@@ -131,6 +144,7 @@ constants:
     description: >-
       Largest monthly employee contribution: 6% of KES 108,000. The employer
       pays the same again.
+    source: NSSF Act 2013
     last_verified: 2026-09-22
     fail_on: 2027-02-01
 
@@ -140,6 +154,7 @@ constants:
     description: >-
       Social Health Insurance Fund contribution, 2.75% of gross pay, run by the
       Social Health Authority (SHA). Replaced NHIF in October 2024.
+    source: Social Health Insurance Act 2023
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -147,6 +162,7 @@ constants:
     value: 300
     unit: shillings
     description: Minimum monthly SHIF contribution.
+    source: Social Health Insurance Act 2023
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -170,6 +186,7 @@ constants:
     value: 30
     unit: percent
     description: Corporation tax for resident companies.
+    source: Income Tax Act
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -185,6 +202,7 @@ constants:
       worker) in Nairobi, Mombasa and Kisumu from 1 May 2026, after a 12% rise.
       Regulation of Wages (General) (Amendment) Order, 2026. Housing
       allowance of 15% is added where housing is not provided.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-22
     fail_on: 2027-05-01
 
@@ -233,6 +251,7 @@ constants:
     value: 250000
     unit: shillings
     description: Largest single M-Pesa transaction for a personal account. Safaricom.
+    source: Safaricom
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -240,6 +259,7 @@ constants:
     value: 500000
     unit: shillings
     description: Daily M-Pesa transaction limit, and the maximum balance. Safaricom.
+    source: Safaricom
     last_verified: 2026-09-22
     fail_on: 2027-07-01
 
@@ -251,6 +271,7 @@ constants:
     value: "999"
     unit: text
     description: Police, fire and ambulance. 112 also works from any mobile.
+    source: National Police Service
     last_verified: 2026-09-22
     fail_on: 2028-01-01
 
@@ -258,6 +279,7 @@ constants:
     value: "1199"
     unit: text
     description: Kenya Red Cross emergency line, toll free.
+    source: Kenya Red Cross
     last_verified: 2026-09-22
     fail_on: 2028-01-01
 
@@ -287,6 +309,7 @@ constants:
     value: 950
     unit: shillings
     description: Business Registration Service fee to search and register a business name on eCitizen.
+    source: Business Registration Service
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -294,6 +317,7 @@ constants:
     value: 4
     unit: percent
     description: Stamp duty on transfers of property in cities, municipalities and gazetted towns, including all of Nairobi.
+    source: Stamp Duty Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -301,6 +325,7 @@ constants:
     value: 2
     unit: percent
     description: Stamp duty on transfers of rural land.
+    source: Stamp Duty Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -310,6 +335,7 @@ constants:
     description: >-
       Housing allowance an employer must pay on top of basic minimum wage when
       it does not provide housing. Regulation of Wages (General) Order.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-23
     fail_on: 2027-05-01
 
@@ -320,6 +346,7 @@ constants:
       Monthly residential rental income tax for resident landlords, on gross
       rent, final tax. KRA gives 7.5% from 1 January 2024. The Finance Bill 2026
       proposed 10%; check KRA before filing.
+    source: Income Tax Act
     last_verified: 2026-09-23
     fail_on: 2027-01-01
 
@@ -327,6 +354,7 @@ constants:
     value: 280000
     unit: shillings
     description: Annual gross residential rent above which the monthly rental income regime applies, per KRA.
+    source: Income Tax Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -334,6 +362,7 @@ constants:
     value: 15000000
     unit: shillings
     description: Annual gross residential rent above which landlords file under the ordinary income tax rules instead.
+    source: Income Tax Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -348,6 +377,7 @@ constants:
     value: 25
     unit: percent
     description: Import duty on passenger cars, on the customs value. Calculators and KRA disagree at the margins; KRA's assessment decides.
+    source: EAC Common External Tariff
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -358,6 +388,7 @@ constants:
       Import Declaration Fee, on the customs value, for all imports (not just
       cars). 2.5% per PwC Worldwide Tax Summaries, checked 28 September 2026;
       corrected from 3.5%.
+    source: Miscellaneous Fees and Levies Act
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -365,6 +396,7 @@ constants:
     value: 2
     unit: percent
     description: Railway Development Levy, on the customs value.
+    source: Miscellaneous Fees and Levies Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -389,6 +421,7 @@ constants:
       Withholding tax on interest paid to resident individuals from money market
       funds, bank deposits, Treasury bills and most bonds. Final tax.
       Infrastructure bonds are exempt.
+    source: Income Tax Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -396,6 +429,7 @@ constants:
     value: 52
     unit: integer
     description: Normal working week under the Regulation of Wages (General) Order, 60 for night workers.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-23
     fail_on: 2028-01-01
 
@@ -403,6 +437,7 @@ constants:
     value: 1.5
     unit: decimal
     description: Overtime multiple on ordinary working days, general wage regulations.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-23
     fail_on: 2028-01-01
 
@@ -410,6 +445,7 @@ constants:
     value: 2
     unit: decimal
     description: Overtime multiple on rest days and public holidays, general wage regulations.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-23
     fail_on: 2028-01-01
 
@@ -424,6 +460,7 @@ constants:
     value: 1000000
     unit: shillings
     description: Annual gross turnover above which turnover tax applies.
+    source: Income Tax Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -431,6 +468,7 @@ constants:
     value: 25000000
     unit: shillings
     description: Annual gross turnover up to which turnover tax applies.
+    source: Income Tax Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -438,6 +476,7 @@ constants:
     value: 5
     unit: percent
     description: Withholding tax on management, professional, consultancy and training fees paid to residents.
+    source: Income Tax Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -445,6 +484,7 @@ constants:
     value: 24000
     unit: shillings
     description: Monthly aggregate of resident professional fees at or below which no withholding tax is due.
+    source: Income Tax Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -452,6 +492,7 @@ constants:
     value: 20
     unit: percent
     description: Withholding tax on management, professional and consultancy fees paid to non-residents.
+    source: Income Tax Act
     last_verified: 2026-09-23
     fail_on: 2027-07-01
 
@@ -466,6 +507,7 @@ constants:
     description: >-
       Ordinary 66-page passport, the only booklet offered on eCitizen since
       early 2026 (the 34- and 50-page booklets were withdrawn).
+    source: Department of Immigration Services
     last_verified: 2026-09-28
     fail_on: 2027-03-01
 
@@ -473,6 +515,7 @@ constants:
     value: 1050
     unit: shillings
     description: Certificate of good conduct from the DCI, KES 1,000 plus the KES 50 eCitizen convenience fee.
+    source: Directorate of Criminal Investigations
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -480,6 +523,7 @@ constants:
     value: 500
     unit: shillings
     description: Official land search on Ardhisasa, Ministry of Lands.
+    source: Ministry of Lands, Ardhisasa
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -487,6 +531,7 @@ constants:
     value: 30
     unit: integer
     description: Standard Kenya eTA fee in US dollars, etakenya.go.ke.
+    source: etakenya.go.ke
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -494,6 +539,7 @@ constants:
     value: 750
     unit: shillings
     description: NTSA e-sticker fee charged on every vehicle ownership transfer, on top of the transfer fee.
+    source: NTSA
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -506,6 +552,7 @@ constants:
     value: 8.78
     unit: decimal
     description: Weighted average rate of accepted bids, 91-day Treasury bill, CBK auction dated 28 September 2026.
+    source: Central Bank of Kenya
     last_verified: 2026-09-28
     fail_on: 2027-01-01
 
@@ -513,6 +560,7 @@ constants:
     value: 9.04
     unit: decimal
     description: Weighted average rate of accepted bids, 364-day Treasury bill, CBK auction dated 28 September 2026.
+    source: Central Bank of Kenya
     last_verified: 2026-09-28
     fail_on: 2027-01-01
 
@@ -520,6 +568,7 @@ constants:
     value: 50000
     unit: shillings
     description: Minimum face value of a non-competitive Treasury bill bid. CBK auction notices.
+    source: Central Bank of Kenya
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -531,6 +580,7 @@ constants:
       October 2026 (daily cumulative average across 30 funds), from fund
       managers' disclosures collected by Vasili Africa. Must match the KES
       average in content/geo/mmf.yaml, which the build checks.
+    source: Vasili Africa
     last_verified: 2026-11-10
     fail_on: 2027-01-01
 
@@ -538,6 +588,7 @@ constants:
     value: 3
     unit: percent
     description: Currency conversion charge on PayPal withdrawals to and top-ups from M-Pesa.
+    source: PayPal
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -549,6 +600,7 @@ constants:
     value: 80
     unit: integer
     description: Nairobi National Park daily conservation fee, non-resident adult, US dollars. KWS 2026 schedule.
+    source: Kenya Wildlife Service
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -556,6 +608,7 @@ constants:
     value: 1000
     unit: shillings
     description: Nairobi National Park daily conservation fee, Kenyan and East African citizen adult. KWS 2026 schedule.
+    source: Kenya Wildlife Service
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -563,6 +616,7 @@ constants:
     value: 100
     unit: integer
     description: Maasai Mara National Reserve daily fee, non-resident adult, 1 January to 30 June. Narok County.
+    source: Narok County
     last_verified: 2026-09-28
     fail_on: 2027-01-01
 
@@ -570,6 +624,7 @@ constants:
     value: 200
     unit: integer
     description: Maasai Mara National Reserve daily fee, non-resident adult, 1 July to 31 December. Narok County.
+    source: Narok County
     last_verified: 2026-09-28
     fail_on: 2027-01-01
 
@@ -577,6 +632,7 @@ constants:
     value: 10650
     unit: shillings
     description: Business Registration Service fee to register a private limited company on eCitizen, including stamp duty on a standard setup.
+    source: Business Registration Service
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -584,6 +640,7 @@ constants:
     value: 20134
     unit: shillings
     description: Monthly basic minimum wage for a night watchman in the cities zone (including Nairobi) from 1 May 2026, before housing allowance.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-28
     fail_on: 2027-05-01
 
@@ -591,6 +648,7 @@ constants:
     value: 19491
     unit: shillings
     description: Monthly basic minimum wage for waiters, cooks, turnboys and similar in the cities zone from 1 May 2026, as reported.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-28
     fail_on: 2027-05-01
 
@@ -598,6 +656,7 @@ constants:
     value: 27797
     unit: shillings
     description: Monthly basic minimum wage for a telephone operator, receptionist or storekeeper in the cities zone from 1 May 2026.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-28
     fail_on: 2027-05-01
 
@@ -605,6 +664,7 @@ constants:
     value: 30635
     unit: shillings
     description: Monthly basic minimum wage for a tailor or driver of a medium vehicle in the cities zone from 1 May 2026.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-28
     fail_on: 2027-05-01
 
@@ -612,6 +672,7 @@ constants:
     value: 40724
     unit: shillings
     description: Monthly basic minimum wage for a cashier, heavy commercial vehicle driver or Grade I artisan in the cities zone from 1 May 2026.
+    source: Regulation of Wages (General) Order
     last_verified: 2026-09-28
     fail_on: 2027-05-01
 
@@ -619,6 +680,7 @@ constants:
     value: 10000
     unit: shillings
     description: Dependant's pass issuance fee for dependants of work permit and permanent residence holders. KES 20,000 for dependants of Kenyan citizens; free for EAC citizens. immigration.go.ke.
+    source: Department of Immigration Services
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -626,6 +688,7 @@ constants:
     value: 20000
     unit: shillings
     description: Dependant's pass issuance fee for dependants of Kenyan citizens. immigration.go.ke.
+    source: Department of Immigration Services
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -640,6 +703,7 @@ constants:
     value: 5000
     unit: shillings
     description: Minimum monthly penalty HELB charges for each month a loan in repayment goes unpaid.
+    source: HELB
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -647,6 +711,7 @@ constants:
     value: 5
     unit: percent
     description: Withholding tax on dividends paid to resident individuals, including SACCO dividends. Final tax.
+    source: Income Tax Act
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -654,6 +719,7 @@ constants:
     value: 9.9
     unit: decimal
     description: Approximate lowest interest rate on KMRC-backed affordable home loans in 2026, for households earning up to about KES 150,000 a month.
+    source: Kenya Mortgage Refinance Company
     last_verified: 2026-09-28
     fail_on: 2027-03-01
 
@@ -661,6 +727,7 @@ constants:
     value: 7.5
     unit: percent
     description: M-Shwari facilitation fee on a 30-day loan. Safaricom and NCBA.
+    source: Safaricom
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -668,6 +735,7 @@ constants:
     value: 8
     unit: integer
     description: Maximum age in years from manufacture of a car a returning resident may import duty-free. KRA guidelines for returning residents.
+    source: Kenya Revenue Authority
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -682,6 +750,7 @@ constants:
     value: 1500
     unit: shillings
     description: Madaraka Express one-way economy fare, Nairobi to Mombasa. Kenya Railways.
+    source: Kenya Railways
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -689,6 +758,7 @@ constants:
     value: 4500
     unit: shillings
     description: Madaraka Express one-way first class fare, Nairobi to Mombasa. Kenya Railways.
+    source: Kenya Railways
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -713,6 +783,7 @@ constants:
     value: 200
     unit: shillings
     description: Business Registration Service fee to file a company's annual return (CR29) online.
+    source: Business Registration Service
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -720,6 +791,7 @@ constants:
     value: 20000
     unit: shillings
     description: Class D (employment) work permit processing fee, non-refundable. immigration.go.ke.
+    source: Department of Immigration Services
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -727,6 +799,7 @@ constants:
     value: 500000
     unit: shillings
     description: Class D work permit issuance fee per year. Free for citizens of EAC partner states. immigration.go.ke.
+    source: Department of Immigration Services
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
@@ -764,6 +837,7 @@ constants:
     description: >-
       EAC Common External Tariff (2022), lowest band - raw materials, capital
       goods, medicines and agricultural inputs. KRA applies the CET.
+    source: EAC Common External Tariff
     last_verified: 2026-11-10
     fail_on: 2027-07-01
 
@@ -771,6 +845,7 @@ constants:
     value: 10
     unit: percent
     description: EAC Common External Tariff (2022), intermediate goods.
+    source: EAC Common External Tariff
     last_verified: 2026-11-10
     fail_on: 2027-07-01
 
@@ -778,6 +853,7 @@ constants:
     value: 25
     unit: percent
     description: EAC Common External Tariff (2022), finished goods - most personal and retail imports.
+    source: EAC Common External Tariff
     last_verified: 2026-11-10
     fail_on: 2027-07-01
 
@@ -788,6 +864,7 @@ constants:
       EAC Common External Tariff fourth band, from 1 July 2022 - goods the EAC
       protects, such as dairy, meat, cotton, textiles and clothing, iron and
       steel, and furniture. Sensitive items can be higher still.
+    source: EAC Common External Tariff
     last_verified: 2026-11-10
     fail_on: 2027-07-01
 
@@ -798,6 +875,7 @@ constants:
       Import duty on mobile phones (HS 8517.13 and 8517.14) in Kenya, a
       one-year stay of the CET's 0% in the EAC Gazette of 30 June 2026, from
       1 July 2026.
+    source: EAC Common External Tariff
     last_verified: 2026-11-10
     fail_on: 2027-07-01
 
@@ -825,6 +903,7 @@ constants:
     value: 5000
     unit: shillings
     description: Maximum insurance relief per month (KES 60,000 a year). KRA FAQ; PwC.
+    source: Income Tax Act
     last_verified: 2026-11-10
     fail_on: 2027-07-01
 
@@ -835,6 +914,7 @@ constants:
       Most the Policyholders Compensation Fund pays on a single claim against
       an insurer placed under statutory management. Doubled from KES 250,000
       in January 2026. pcf.go.ke; Business Daily.
+    source: Policyholders Compensation Fund
     last_verified: 2026-11-10
     fail_on: 2027-11-01
 
@@ -865,6 +945,7 @@ constants:
     description: >-
       Minimum medical cover, in euros, that travel insurance must carry for a
       Schengen visa application. EU Visa Code, Article 15.
+    source: EU Visa Code
     last_verified: 2026-11-10
     fail_on: 2028-01-01
 
@@ -875,6 +956,7 @@ constants:
       Approximate assets of Kenya's money market funds, in KES billions, at 30
       June 2026 - 59 funds, about half of all collective investment scheme
       assets. CMA CIS report Q2 2026, as reported by Serrari and others.
+    source: Capital Markets Authority
     last_verified: 2026-11-10
     fail_on: 2027-06-30
 
@@ -882,6 +964,7 @@ constants:
     value: 59
     unit: integer
     description: Money market funds in the CMA collective investment scheme report for the quarter to 30 June 2026.
+    source: Capital Markets Authority
     last_verified: 2026-11-10
     fail_on: 2027-06-30
 
@@ -891,6 +974,7 @@ constants:
     description: >-
       Approximate assets of all collective investment schemes in Kenya, in KES
       billions, at 30 June 2026. CMA CIS report Q2 2026, as reported.
+    source: Capital Markets Authority
     last_verified: 2026-11-10
     fail_on: 2027-06-30
 
@@ -940,6 +1024,7 @@ constants:
     value: 550
     unit: shillings
     description: NTSA fee for a motor vehicle copy of records (vehicle search) on eCitizen. Reported by Kenyans.co.ke citing NTSA.
+    source: NTSA
     last_verified: 2026-11-14
     fail_on: 2027-06-30
 
@@ -947,6 +1032,7 @@ constants:
     value: 500
     unit: shillings
     description: Smallest instant fine for a minor traffic offence. Traffic (Minor Offences) Rules, as rolled out by NTSA in 2026.
+    source: Traffic (Minor Offences) Rules
     last_verified: 2026-11-14
     fail_on: 2027-06-30
 
@@ -954,6 +1040,7 @@ constants:
     value: 10000
     unit: shillings
     description: Largest instant fine for a minor traffic offence. Traffic (Minor Offences) Rules, as rolled out by NTSA in 2026.
+    source: Traffic (Minor Offences) Rules
     last_verified: 2026-11-14
     fail_on: 2027-06-30
 
@@ -961,6 +1048,7 @@ constants:
     value: 50
     unit: integer
     description: Maximum daytime noise in residential areas, in decibels. EMCA (Noise and Excessive Vibration Pollution) (Control) Regulations 2009.
+    source: EMCA Noise Regulations
     last_verified: 2026-11-14
     fail_on: 2027-11-14
 
@@ -968,6 +1056,7 @@ constants:
     value: 35
     unit: integer
     description: Maximum night-time noise in residential areas, in decibels. EMCA (Noise and Excessive Vibration Pollution) (Control) Regulations 2009.
+    source: EMCA Noise Regulations
     last_verified: 2026-11-14
     fail_on: 2027-11-14
 
@@ -975,6 +1064,7 @@ constants:
     value: 16
     unit: integer
     description: Youngest age to give blood in Kenya. Kenya National Blood Transfusion Service, as reported.
+    source: Kenya National Blood Transfusion Service
     last_verified: 2026-11-14
     fail_on: 2027-11-14
 
@@ -982,6 +1072,7 @@ constants:
     value: 65
     unit: integer
     description: Oldest age to give blood in Kenya. Kenya National Blood Transfusion Service, as reported.
+    source: Kenya National Blood Transfusion Service
     last_verified: 2026-11-14
     fail_on: 2027-11-14
 
@@ -989,6 +1080,7 @@ constants:
     value: 50
     unit: integer
     description: Minimum weight to give blood in Kenya, in kilograms. Kenya National Blood Transfusion Service, as reported.
+    source: Kenya National Blood Transfusion Service
     last_verified: 2026-11-14
     fail_on: 2027-11-14
 
@@ -1003,6 +1095,7 @@ constants:
     value: 30000
     unit: shillings
     description: Highest net monthly income, after tax, to qualify for state legal aid in a court case. Legal Aid (General) Regulations 2020.
+    source: Legal Aid (General) Regulations
     last_verified: 2026-11-14
     fail_on: 2027-11-14
 
@@ -1024,6 +1117,7 @@ constants:
     value: 2000
     unit: shillings
     description: Monthly Inua Jamii cash transfer paid to eligible older persons and people with severe disabilities. State Department for Social Protection.
+    source: State Department for Social Protection
     last_verified: 2026-11-14
     fail_on: 2027-07-01
 
@@ -1031,6 +1125,7 @@ constants:
     value: 70
     unit: integer
     description: Minimum age for the Inua Jamii Older Persons Cash Transfer. Treasury has proposed lowering it to 60.
+    source: State Department for Social Protection
     last_verified: 2026-11-14
     fail_on: 2027-07-01
 
@@ -1038,6 +1133,7 @@ constants:
     value: 150000
     unit: shillings
     description: Monthly income exempt from income tax for a person with a disability registered with NCPWD and holding a KRA exemption certificate. Income Tax (Persons with Disability) Order.
+    source: Income Tax Act
     last_verified: 2026-11-14
     fail_on: 2027-07-01
 
@@ -1052,6 +1148,7 @@ constants:
     value: 8
     unit: percent
     description: Annual interest rate on Hustler Fund personal loans, charged daily. Financial Inclusion Fund.
+    source: Financial Inclusion Fund
     last_verified: 2026-11-14
     fail_on: 2027-07-01
 
@@ -1059,6 +1156,7 @@ constants:
     value: 14
     unit: integer
     description: Repayment term in days for a Hustler Fund personal loan. Financial Inclusion Fund.
+    source: Financial Inclusion Fund
     last_verified: 2026-11-14
     fail_on: 2027-07-01
 
@@ -1066,6 +1164,7 @@ constants:
     value: 50000
     unit: shillings
     description: Highest Hustler Fund personal loan limit, reached through repayment history. Financial Inclusion Fund.
+    source: Financial Inclusion Fund
     last_verified: 2026-11-14
     fail_on: 2027-07-01
 
@@ -1073,6 +1172,7 @@ constants:
     value: 5
     unit: percent
     description: Share of each Hustler Fund loan set aside as savings for the borrower. Financial Inclusion Fund.
+    source: Financial Inclusion Fund
     last_verified: 2026-11-14
     fail_on: 2027-07-01
 
@@ -1080,6 +1180,7 @@ constants:
     value: 2000000
     unit: shillings
     description: Lowest fine for making, selling or using a banned plastic carrier bag, under the 2017 ban. NEMA.
+    source: NEMA
     last_verified: 2026-11-15
     fail_on: 2027-11-15
 
@@ -1087,6 +1188,7 @@ constants:
     value: 4000000
     unit: shillings
     description: Highest fine for making, selling or using a banned plastic carrier bag, under the 2017 ban. NEMA.
+    source: NEMA
     last_verified: 2026-11-15
     fail_on: 2027-11-15
 
@@ -1094,6 +1196,7 @@ constants:
     value: 4
     unit: integer
     description: Longest jail term for breaking the 2017 plastic carrier bag ban. NEMA.
+    source: NEMA
     last_verified: 2026-11-15
     fail_on: 2027-11-15
 
@@ -1111,6 +1214,7 @@ constants:
       Subjects in the KCSE mean grade since the 2023 exam - Mathematics, the
       best language (English, Kiswahili or Kenyan Sign Language) and the best
       five others. KNEC.
+    source: KNEC
     last_verified: 2026-11-23
     fail_on: 2027-11-23
 
@@ -1120,6 +1224,7 @@ constants:
     description: >-
       KCSE mean grade that typically qualifies a candidate for a university
       degree place through KUCCPS.
+    source: KUCCPS
     last_verified: 2026-11-23
     fail_on: 2027-11-23
 
@@ -1138,5 +1243,6 @@ constants:
     description: >-
       Central Bank of Kenya's inflation target, the midpoint of a 2.5% to
       7.5% band. CBK Monetary Policy Statement, June 2026.
+    source: Central Bank of Kenya
     last_verified: 2026-11-23
     fail_on: 2027-07-01

@@ -1,7 +1,25 @@
-{% if entry.date_updated|default %}
-	<p class="verified-notice no-print" data-nosnippet>
-		Figures on this page come from
-		<a href="{{ SITE_URL }}/about#how-this-site-stays-accurate">a single dated constants file</a>.
-		Always confirm fees at the office before you pay.
+{#
+	The foot of every guide, tool and template: which sources its figures were
+	checked against and when, and a way to say something is wrong. The sidebar
+	card that says so is hidden below 1100px, where most readers are.
+#}
+{% set figures = entry.body|figure_sources(CONSTANT_SOURCES) %}
+<div class="verified-notice no-print" data-nosnippet>
+	{% if figures.sources %}
+		<details>
+			<summary>Figures on this page last checked {{ figures.oldest.day }} {{ figures.oldest.strftime('%B %Y') }}{% if figures.sources|map(attribute='checked')|unique|list|length > 1 %} or later{% endif %}</summary>
+			<ul>
+				{% for source in figures.sources %}
+					<li>{% if source.url %}<a href="{{ source.url }}" rel="noopener" target="_blank">{{ source.label }}</a>{% else %}{{ source.label }}{% endif %}: {{ source.checked.day }} {{ source.checked.strftime('%B %Y') }}</li>
+				{% endfor %}
+			</ul>
+			{% if figures.unsourced %}<p>Some other figures here are not yet linked to a source. Confirm those before relying on them.</p>{% endif %}
+		</details>
+	{% elif figures.unsourced %}
+		<p>Some figures on this page are not yet linked to a source. Confirm them before relying on them.</p>
+	{% endif %}
+	<p>
+		Always confirm fees and requirements at the office before you pay.
+		Something wrong? <a href="{{ SITE_URL }}/contact">Report an error</a>.
 	</p>
-{% endif %}
+</div>

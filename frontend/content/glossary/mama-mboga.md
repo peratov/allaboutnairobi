@@ -4,6 +4,7 @@ local_term: Mama mboga
 english_term: Vegetable seller
 language: Swahili
 description: What mama mboga means in English, what she sells, why most Nairobi households buy from her, and how paying and haggling work.
+indexed: true
 date_created: 2026-09-22
 date_updated: 2026-12-02
 aliases:

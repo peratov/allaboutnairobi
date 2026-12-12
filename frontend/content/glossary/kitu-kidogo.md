@@ -4,6 +4,7 @@ local_term: Kitu kidogo
 english_term: A bribe
 language: Swahili
 description: What kitu kidogo means, how it is asked for at a roadblock or an office, how to decline without a scene, and where to report it.
+indexed: true
 date_created: 2026-09-22
 date_updated: 2026-12-02
 aliases:

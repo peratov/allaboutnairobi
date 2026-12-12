@@ -3,6 +3,7 @@ title: Terms and privacy
 short_title: Terms
 description: What this site collects, including for analytics and Google ads, what it promises (not much), and the limits of the information on it.
 date_created: 2026-01-10
+date_updated: 2026-12-12
 ---
 
 ## Privacy
@@ -27,11 +28,11 @@ site is marked so Clarity cannot capture what is typed into it. Your salary,
 your rent and your household budget are not in any session replay.
 
 {% if ADSENSE_CLIENT %}**This site shows ads from Google AdSense.** They pay for the time it
-takes to keep every figure checked and dated. Google and the advertisers it
-works with use cookies and similar storage to show those ads, to measure them
-and to stop fraud - including, where you allow it, cookies based on your
-earlier visits to this site and to other sites, which is how Google chooses
-ads it thinks will interest you. Readers in the European Economic Area, the
+takes to keep the figures checked and dated. Third-party
+vendors, including Google, use cookies and similar storage to show those ads,
+to measure them and to stop fraud. Where you allow it, Google's advertising
+cookies let it and its partners show you ads based on your earlier visits to
+this site and to other sites. Readers in the European Economic Area, the
 UK and Switzerland are asked first, through Google's own consent message,
 before any of that is set. Google explains what it does in
 [How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
@@ -271,8 +272,8 @@ connection that appears to come from outside Kenya is refused.
 
 ## Your rights, and who is responsible {: #your-rights }
 
-**Who.** The owner of All About Nairobi decides what personal data this site
-collects and is responsible for it - the "data controller", in the language of
+**Who.** All About Nairobi is run by {{ AUTHOR_NAME }}, who decides what
+personal data this site collects and is responsible for it - the "data controller", in the language of
 Kenya's Data Protection Act, 2019 and of the GDPR. Write to
 [{{ CONTACT_EMAIL }}](mailto:{{ CONTACT_EMAIL }}) or use the
 [contact page](/contact) about anything on this page.

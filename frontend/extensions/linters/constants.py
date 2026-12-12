@@ -201,6 +201,8 @@ class UndefinedConstantsLinter(RegexLinter):
             names |= {
                 "SITE_URL",
                 "SITE_NAME",
+                "AUTHOR_NAME",
+                "TOOL_EXAMPLES",
                 "SITE_TAGLINE",
                 "SITE_DESCRIPTION",
                 "CONTACT_EMAIL",

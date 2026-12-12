@@ -4,6 +4,7 @@ local_term: NTSA
 english_term: National Transport and Safety Authority
 language: Acronym
 description: What NTSA stands for, what it handles (driving licences, logbooks, inspection, matatu licensing) and how you deal with it on eCitizen.
+indexed: true
 date_created: 2026-09-22
 date_updated: 2026-12-02
 ---

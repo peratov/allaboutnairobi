@@ -37,7 +37,7 @@
 
 		<article class="section">
 			<h1>{{ entry.title }}</h1>
-			{% include "_blocks/postMeta.html" %}
+			{% with byline=true %}{% include "_blocks/postMeta.html" %}{% endwith %}
 
 			<div class="article-body{% if entry.rating_slug.startswith('guides/') or entry.rating_slug.startswith('tools/') %} is-reading{% endif %}">
 				{#
@@ -97,7 +97,7 @@
 		{% if entry.date_created|default %}"datePublished": "{{ entry.date_created.strftime('%Y-%m-%d') }}",{% endif %}
 		{% set _modified = entry.date_updated|default(entry.date_created|default(none)) %}
 		{% if _modified %}"dateModified": "{{ _modified.strftime('%Y-%m-%d') }}",{% endif %}
-		"author": { "@id": "{{ CANONICAL_ORIGIN }}/#organization" },
+		"author": { "@type": "Person", "@id": "{{ CANONICAL_ORIGIN }}/about#author", "name": {{ AUTHOR_NAME|tojson }}, "url": "{{ CANONICAL_ORIGIN }}/about#author" },
 		"publisher": { "@id": "{{ CANONICAL_ORIGIN }}/#organization" },
 		"image": "{{ CANONICAL_ORIGIN }}/staticimages/og-image.png",
 		"isPartOf": { "@id": "{{ CANONICAL_ORIGIN }}/#site" },

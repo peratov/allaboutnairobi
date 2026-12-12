@@ -3,6 +3,7 @@ title: Monthly budget planner for living in Nairobi
 short_title: Budget planner
 description: Plan a monthly budget for Nairobi - rent, tokens, food, transport, family and the rest - and see what is left to save. Saved only in your browser.
 date_created: 2026-09-23
+date_updated: 2026-12-12
 tool: budget-planner
 ---
 
@@ -10,6 +11,18 @@ Start from the example figures - a single person renting a one-bedroom in a
 mid-range area - and change every line to your own.
 
 {% tool "budget-planner" %}
+
+## Using it
+
+1. Enter your **take-home pay**, after PAYE, NSSF, SHA and the housing levy.
+2. Go down the lines and replace each example with your own figure. Use your
+   last two or three months of M-Pesa statements: the app lets you download
+   them, and most spending in Nairobi passes through it.
+3. Read the result: what is **left to save**, **rent as a share of
+   take-home**, and your **biggest line**.
+
+Your figures stay in this browser, so you can come back and change them.
+**Reset to the example figures** clears them.
 
 ## Getting the numbers right
 
@@ -20,3 +33,17 @@ mid-range area - and change every line to your own.
   are in [What living in Nairobi costs](/guides/cost-of-living-in-nairobi).
 
 A common rule of thumb is to keep rent under a third of take-home pay.
+
+## When the numbers do not add up
+
+- **Rent is the line that moves the total.** Moving one area further out, or
+  from a one-bedroom to a bedsitter, often saves more than every other line
+  together.
+- **Food and transport** come next. Buying at a market rather than a
+  supermarket, and a matatu rather than ride-hailing, add up over a month.
+- **Family and community** support is real spending for most Kenyans. Put in
+  what you actually send, not what you hope to.
+
+Saving what is left? See [Saving and investing in
+Kenya](/guides/saving-and-investing-in-kenya) and the
+[savings calculator](/tools/savings-calculator).

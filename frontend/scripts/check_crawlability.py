@@ -46,6 +46,9 @@ NOINDEX_PATHS = {
     "/lost-and-found/manage",
     "/lost-and-found/portal",
     "/lost-and-found/place",
+    # Forms: the hub and /events are the pages to index.
+    "/lost-and-found/report",
+    "/events/submit",
     # The owner's admin, behind Google sign-in.
     "/admin",
     # Noindex until LOSTFOUND_LIVE=1 at build time (see ursus_config.py), so
@@ -53,7 +56,6 @@ NOINDEX_PATHS = {
     # sitemap as well, which is harmless.
     "/lost-and-found",
     "/lost-and-found/join",
-    "/lost-and-found/report",
     # The same for Accra Pulse, until PULSE_LIVE=1: /terms#pulse links to it
     # from the first build, because the terms must describe it before it opens.
     "/pulse",
@@ -145,6 +147,8 @@ def main() -> int:
         if p not in known
         and not Path(p).suffix          # /js/..., /api/..., assets
         and not p.startswith(("/js/", "/api/", "/staticimages/", "/fonts/"))
+        # Most definitions are noindex since 2026-12-12; /glossary holds them all.
+        and not p.startswith("/glossary/")
     )
     if unlisted:
         print(f"{len(unlisted)} internally linked paths that are not in the sitemap:")

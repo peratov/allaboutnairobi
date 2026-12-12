@@ -4,6 +4,7 @@ local_term: DSQ
 english_term: Domestic staff quarters
 language: Acronym
 description: What DSQ means in a Kenyan house listing, what "3 bed + DSQ" gets you, renting a DSQ on its own, and what to check before you take one.
+indexed: true
 date_created: 2026-09-22
 date_updated: 2026-12-02
 aliases:

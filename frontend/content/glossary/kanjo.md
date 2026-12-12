@@ -4,6 +4,7 @@ local_term: Kanjo
 english_term: County enforcement officers
 language: Sheng
 description: What kanjo means in Nairobi, what the county's enforcement officers can and cannot do, and what to do if they clamp your car or stop your stall.
+indexed: true
 date_created: 2026-09-22
 date_updated: 2026-12-02
 aliases:
