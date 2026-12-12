@@ -3,6 +3,7 @@ title: Kenyan salary calculator - take-home pay after PAYE, NSSF, SHIF and Housi
 short_title: Salary calculator
 description: Work out your take-home pay in Kenya from your gross salary, or the gross you need for a take-home figure, with 2026 PAYE, NSSF, SHIF and Housing Levy.
 date_created: 2026-09-23
+date_updated: 2026-12-12
 tool: salary-calculator
 ---
 
@@ -10,6 +11,30 @@ Enter a monthly salary to see every deduction on a Kenyan payslip, or switch
 to "The take-home I want" to find the gross salary to ask for.
 
 {% tool "salary-calculator" %}
+
+## Using it
+
+Choose **My gross salary** to see what comes off it, or **The take-home I
+want** to find the gross to ask for in a job offer. Enter the monthly amount.
+The calculator lists each deduction, the taxable pay and what reaches your
+account.
+
+## A worked example
+
+A gross salary of KES {{ TOOL_EXAMPLES.salary.gross|shillings }} a month:
+
+| | KES |
+| --- | --- |
+| Gross pay | {{ TOOL_EXAMPLES.salary.gross|shillings }} |
+| NSSF | − {{ TOOL_EXAMPLES.salary.nssf|shillings }} |
+| SHIF | − {{ TOOL_EXAMPLES.salary.shif|shillings }} |
+| Housing Levy | − {{ TOOL_EXAMPLES.salary.levy|shillings }} |
+| Taxable pay | {{ TOOL_EXAMPLES.salary.taxable|shillings }} |
+| PAYE, after personal relief | − {{ TOOL_EXAMPLES.salary.paye|shillings }} |
+| **Take-home** | **{{ TOOL_EXAMPLES.salary.net|shillings }}** |
+
+The employer also pays its own NSSF and Housing Levy shares on top, so this
+job costs it about KES {{ TOOL_EXAMPLES.salary.employer|shillings }} a month.
 
 ## What it uses
 

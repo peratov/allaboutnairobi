@@ -3,6 +3,7 @@ title: Money market fund calculator for Kenya
 short_title: MMF calculator
 description: See what a Kenyan money market fund pays a day, a month and a year on your balance, and how savings grow with monthly top-ups - after the 15% withholding tax.
 date_created: 2026-11-10
+date_updated: 2026-12-12
 tool: mmf-calculator
 ---
 
@@ -12,6 +13,17 @@ and a year, after tax. The yield starts at the average for shilling funds in
 {{ MMF.period }}, {{ MMF_AVERAGE_YIELD }}%.
 
 {% tool "mmf-calculator" %}
+
+## Using it
+
+1. **Amount in the fund now**, and what you will **add every month**.
+2. **The fund's yield**, a year, before tax. It starts at the average; for a
+   particular fund, take its latest yield from the comparer below or from the
+   fund's app.
+3. **For how many months**.
+
+The result shows what you put in, the interest before tax, the withholding
+tax, the interest you keep and the balance at the end.
 
 ## How the interest is worked out
 

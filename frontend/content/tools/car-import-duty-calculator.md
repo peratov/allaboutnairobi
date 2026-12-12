@@ -3,6 +3,7 @@ title: Used car import duty calculator for Kenya
 short_title: Car import duty calculator
 description: Estimate import duty, excise duty, VAT, the Import Declaration Fee and Railway Development Levy on a used car brought into Kenya.
 date_created: 2026-09-23
+date_updated: 2026-12-12
 tool: car-import-duty-calculator
 ---
 
@@ -10,6 +11,17 @@ Most cars on Kenyan roads are imported used, and the taxes on them often come
 to more than the car itself. This gives a working estimate.
 
 {% tool "car-import-duty-calculator" %}
+
+## Using it
+
+1. **What you have.** Most people start from the car's **CRSP**, the value in
+   KRA's published list for that make and model. If a clearing agent has
+   already given you a **customs value**, choose that instead.
+2. **Age** from first registration, which lowers the value of a CRSP.
+3. **Fuel** and **engine size**, which set the excise rate.
+
+The result lists each tax, so you can compare it line by line with an agent's
+quote.
 
 ## How the taxes stack
 
@@ -31,3 +43,17 @@ The rest of the process - age limits, inspection, shipping and registration -
 is in [Importing a car to Kenya](/guides/importing-a-car-to-kenya).
 For anything other than a car, use the
 [import duty calculator](/tools/import-duty-calculator).
+
+## Questions people ask
+
+**Why is the agent's quote higher than this?** Duty is only part of the cost.
+Shipping, port and storage charges, the agent's own fee, inspection and NTSA
+registration all come on top.
+
+**Is a bigger engine much dearer?** Usually, because the excise rate rises
+with engine size and VAT is charged on the excise too. Run two engine sizes to
+see the difference.
+
+**Can I import a car older than the limit?** No. A used car must be within
+eight years of its first registration when it is imported, and an older one
+will not be cleared.

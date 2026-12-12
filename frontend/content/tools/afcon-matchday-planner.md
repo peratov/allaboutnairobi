@@ -3,6 +3,7 @@ title: AFCON 2027 matchday planner for Nairobi's stadiums
 short_title: AFCON matchday planner
 description: When to leave for an AFCON 2027 match at Raila Odinga Stadium, Kasarani or Nyayo, how long it takes, what it costs, and kickoff in Swahili time.
 date_created: 2026-09-28
+date_updated: 2026-12-12
 tool: afcon-matchday-planner
 tool_data: afcon
 ---
@@ -12,6 +13,17 @@ and the queue at the gate can take longer than the journey. Pick your stadium,
 where you are setting off from and the kickoff time.
 
 {% tool "afcon-matchday-planner" %}
+
+## Using it
+
+1. **Stadium** and **what kind of match**: a sell-out (Kenya, the opening
+   match, knockouts) or an ordinary group game.
+2. **How you are getting there**, and from which area. For ride-hailing, the
+   price per km, base fare and the surge you expect.
+3. **Kickoff time** and your **group size**.
+
+The planner works back from kickoff to the time to leave, and gives the cost
+of the trip for the group.
 
 ## How the times are worked out
 

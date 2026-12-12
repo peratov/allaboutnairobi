@@ -3,6 +3,7 @@ title: Nairobi land rates calculator
 short_title: Land rates calculator
 description: Work out the yearly Nairobi County land rates on a plot from its unimproved site value - the 2026 rate, the monthly equivalent and unpaid years.
 date_created: 2026-11-10
+date_updated: 2026-12-12
 tool: land-rates-calculator
 ---
 
@@ -11,6 +12,17 @@ a year** of a plot's **unimproved site value** - the value of the land alone,
 from the county's 2019 Draft Valuation Roll.
 
 {% tool "land-rates-calculator" %}
+
+## Using it
+
+Enter the plot's **unimproved site value** from your rates bill or the
+valuation roll, and any **years unpaid**. The calculator gives the rates for
+a year, a monthly amount to set aside, and the arrears before penalties.
+
+An example: a plot with an unimproved site value of KES
+{{ TOOL_EXAMPLES.land.value|shillings }} pays KES {{ TOOL_EXAMPLES.land.yearly|shillings }} a year at
+{{ NAIROBI_LAND_RATE|percent(3) }}%, or about KES
+{{ TOOL_EXAMPLES.land.monthly|shillings }} a month set aside.
 
 ## Where to find the value
 

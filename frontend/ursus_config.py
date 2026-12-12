@@ -220,6 +220,89 @@ def _tool_examples() -> dict:
                mtg_payment=round(payment), mtg_loan=round(loan, -3), mtg_price=round(price, -3),
                mtg_deposit=round(price - loan, -3),
                mtg_duty=round(price * num("STAMP_DUTY_URBAN") / 100, -3))
+
+    # Payroll, as templates/js/utils/payroll.mjs works it out: NSSF, SHIF and
+    # the Housing Levy come off before PAYE. Keep the two in step.
+    def payslip(gross):
+        rate = num("NSSF_RATE") / 100
+        nssf = (min(gross, num("NSSF_LOWER_EARNINGS_LIMIT")) * rate
+                + max(0, min(gross, num("NSSF_UPPER_EARNINGS_LIMIT")) - num("NSSF_LOWER_EARNINGS_LIMIT")) * rate)
+        shif = max(gross * num("SHIF_RATE") / 100, num("SHIF_MINIMUM"))
+        levy = gross * num("HOUSING_LEVY_RATE") / 100
+        taxable = max(0, gross - nssf - shif - levy)
+        tax, previous = 0.0, 0.0
+        for limit, band in (("PAYE_BAND_1_LIMIT", "PAYE_RATE_1"), ("PAYE_BAND_2_LIMIT", "PAYE_RATE_2"),
+                            ("PAYE_BAND_3_LIMIT", "PAYE_RATE_3"), ("PAYE_BAND_4_LIMIT", "PAYE_RATE_4"),
+                            (None, "PAYE_TOP_RATE")):
+            up_to = num(limit) if limit else float("inf")
+            if taxable <= previous:
+                break
+            tax += (min(taxable, up_to) - previous) * num(band) / 100
+            previous = up_to
+        paye = max(0, tax - num("PERSONAL_RELIEF_MONTHLY"))
+        return {"gross": round(gross), "nssf": round(nssf), "shif": round(shif), "levy": round(levy),
+                "taxable": round(taxable), "paye": round(paye), "net": round(gross - nssf - shif - levy - paye),
+                "employer": round(gross + nssf + levy)}
+
+    out["salary"] = payslip(100_000)
+    basic = num("NAIROBI_MIN_WAGE_GENERAL_LABOURER")
+    allowance = basic * num("HOUSING_ALLOWANCE_RATE") / 100
+    out["staff"] = {**payslip(basic + allowance), "basic": round(basic), "allowance": round(allowance)}
+
+    # Final dues: KES 60,000 a month, redundancy after four years, a day's
+    # pay as a thirtieth, ten unpaid days, seven days' leave, notice paid.
+    day = 60_000 / 30
+    severance = day * num("SEVERANCE_DAYS_PER_YEAR") * 4
+    notice = day * num("NOTICE_DAYS_MONTHLY_PAID")
+    out["dues"] = {"pay": 60_000, "years": 4, "day": round(day), "worked_days": 10, "worked": round(day * 10),
+                   "leave_days": 7, "leave": round(day * 7), "notice": round(notice),
+                   "severance": round(severance),
+                   "total": round(day * 10 + day * 7 + notice + severance)}
+
+    # Land rates on a plot whose unimproved site value is KES 10 million.
+    out["land"] = {"value": 10_000_000, "yearly": round(10_000_000 * num("NAIROBI_LAND_RATE") / 100)}
+    out["land"]["monthly"] = round(out["land"]["yearly"] / 12)
+
+    # A loan of KES 500,000 over 36 months at 14% a year, quoted both ways.
+    amount, rate, months = 500_000, 14, 36
+    def reducing(r_year):
+        r = r_year / 100 / 12
+        return amount * r / (1 - (1 + r) ** -months)
+    flat = (amount + amount * rate / 100 * months / 12) / months
+    low, high = 0.0, 300.0
+    for _ in range(80):
+        mid = (low + high) / 2
+        low, high = (mid, high) if reducing(mid) < flat else (low, mid)
+    out["loan"] = {"amount": amount, "rate": rate, "months": months,
+                   "reducing": round(reducing(rate)), "reducing_interest": round(reducing(rate) * months - amount),
+                   "flat": round(flat), "flat_interest": round(flat * months - amount),
+                   "flat_equivalent": round((low + high) / 2, 1)}
+
+    # Taxes on round monthly amounts.
+    out["mri"] = {"rent": 60_000, "tax": round(60_000 * num("MRI_RATE") / 100)}
+    out["tot"] = {"sales": 250_000, "tax": round(250_000 * num("TURNOVER_TAX_RATE") / 100)}
+    out["wht"] = {"fee": 100_000, "tax": round(100_000 * num("WHT_PROFESSIONAL_RESIDENT") / 100)}
+    out["wht"]["received"] = out["wht"]["fee"] - out["wht"]["tax"]
+    # Capital gains: bought for 6 million with 300,000 of buying costs, an
+    # extension of 700,000, sold for 9 million with 450,000 of selling costs.
+    cost = 6_000_000 + 300_000 + 700_000 + 450_000
+    out["cgt"] = {"sale": 9_000_000, "paid": 6_000_000, "buying": 300_000, "improvements": 700_000,
+                  "selling": 450_000, "cost": cost, "gain": 9_000_000 - cost,
+                  "tax": round((9_000_000 - cost) * num("CAPITAL_GAINS_TAX_RATE") / 100),
+                  "naive": round(9_000_000 * num("CAPITAL_GAINS_TAX_RATE") / 100)}
+
+    # Move-in: KES 45,000 rent, two months' deposit, half a month to the agent.
+    out["move"] = {"rent": 45_000, "deposit": 90_000, "agency": 22_500, "total": 45_000 + 90_000 + 22_500}
+
+    # Rental yield: a KES 8 million flat let at 50,000, one month empty, with
+    # 5,000 service charge, a 10% agent and 30,000 a year of repairs.
+    collected = 50_000 * 11
+    mri = collected * num("MRI_RATE") / 100 if num("MRI_LOWER_LIMIT") <= collected <= num("MRI_UPPER_LIMIT") else 0
+    net = collected - mri - collected * 0.10 - 5_000 * 12 - 30_000
+    out["yield"] = {"price": 8_000_000, "rent": 50_000, "gross_pct": round(100 * 50_000 * 12 / 8_000_000, 1),
+                    "collected": collected, "tax": round(mri), "agent": round(collected * 0.10),
+                    "service": 60_000, "repairs": 30_000, "net": round(net),
+                    "net_pct": round(100 * net / 8_000_000, 1)}
     return out
 
 

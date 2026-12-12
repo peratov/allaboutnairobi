@@ -3,6 +3,7 @@ title: Rental income tax calculator for Kenyan landlords
 short_title: Rental income tax calculator
 description: Work out monthly residential rental income tax in Kenya - a flat rate on gross rent, filed on iTax by the 20th of the next month.
 date_created: 2026-09-23
+date_updated: 2026-12-12
 tool: rental-income-tax-calculator
 ---
 
@@ -10,6 +11,17 @@ Resident landlords who let out homes pay a simple monthly tax: a flat
 percentage of the rent they receive, with no deductions.
 
 {% tool "rental-income-tax-calculator" %}
+
+## Using it
+
+Enter the **rent received** this month from all your residential units
+together, not the rent due. The rate starts at KRA's published figure; change
+it only if the law changes. The calculator says whether your rent falls
+inside the monthly regime, and the tax to pay.
+
+An example: KES {{ TOOL_EXAMPLES.mri.rent|shillings }} of rent received in a month means
+KES {{ TOOL_EXAMPLES.mri.tax|shillings }} of tax at {{ MRI_RATE|percent }}%, due by the 20th
+of the next month.
 
 ## Who pays it
 

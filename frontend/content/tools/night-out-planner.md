@@ -3,6 +3,7 @@ title: Night out planner - what a night out in Nairobi costs
 short_title: Night out planner
 description: Work out what a night out in Nairobi costs each and for the group - drinks, food, entry and the ride home - and how much to keep back to get home safely.
 date_created: 2026-11-23
+date_updated: 2026-12-12
 tool: night-out-planner
 ---
 
@@ -13,6 +14,18 @@ you and the group. The planner also tells you how much to keep back for the
 ride home.
 
 {% tool "night-out-planner" %}
+
+## Using it
+
+1. **People going**, and for each person the **drinks**, the **price of a
+   drink**, **food** and any **entry charge**. Take the prices from the menu
+   or the venue's page.
+2. **Getting there and back**: ride-hailing, matatu or a sober driver, the
+   fare each way, and how many share a car.
+3. **A buffer** for the rounds nobody planned.
+
+The result is the cost of the night for each person and the group, and the
+fare home to keep aside before the first drink.
 
 ## Getting home comes first
 
