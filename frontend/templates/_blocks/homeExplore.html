@@ -1,12 +1,12 @@
 {#
-	The home page's way into everything on this site that is not a guide:
-	AFCON 2027, what is in season, Nairobi Pulse, the flight map, the
-	constituency map, lost and found, the radio, the events and the data.
+	The home page's way into everything on this site that is not a guide.
 
-	A bento grid on a wide screen. On a phone, a grid of two columns, with
-	AFCON, the seasons card and Pulse across both and the rest as tiles: every
-	feature in sight in about a screen and a half, where a row you swipe showed
-	one card and hid seven.
+	Two groups, since 2026-12, after All About Accra. First, and given the
+	room, the things a reader does in the city: AFCON 2027 until the final,
+	Nairobi Pulse, lost and found and what is on. The first leads, as a big
+	card, and the rest stack beside it with the picture beside the words. Then
+	the things to look at and play with - the map, the flights, the data, the
+	radio, what is in season - as a row of tiles.
 
 	Pulse and lost and found are shown before their backends are live, marked
 	"Opening soon"; their pages say the same and do not ask for anything until
@@ -66,105 +66,141 @@
 {% set census = (INDICATORS.series|selectattr('id', 'equalto', 'nairobi-population')|list)[0] %}
 {% set live_stations = RADIO.stations|selectattr('stream')|list %}
 
+{# The cards that do something, in the order of how much they do: AFCON
+   until the final, then whichever of Pulse and lost and found is live, then
+   the events, which are always there; Pulse and lost and found follow, marked
+   "Opening soon", while they are not. The first leads. #}
+{% set featured = [] %}
+{% if AFCON.meta.ends and now.date() <= AFCON.meta.ends %}{% set _ = featured.append('afcon') %}{% endif %}
+{% if PULSE_LIVE %}{% set _ = featured.append('pulse') %}{% endif %}
+{% if LOSTFOUND_LIVE %}{% set _ = featured.append('lostfound') %}{% endif %}
+{% set _ = featured.append('events') %}
+{% if not PULSE_LIVE %}{% set _ = featured.append('pulse') %}{% endif %}
+{% if not LOSTFOUND_LIVE %}{% set _ = featured.append('lostfound') %}{% endif %}
+
 <article class="section explore" aria-labelledby="explore-heading">
 	<div class="explore-head">
 		<h2 id="explore-heading">Explore Nairobi</h2>
-		<p>Things to play with, not just read.</p>
+		<p>Use the city's own tools - and a few things to play with.</p>
+		<a class="home-more" href="{{ SITE_URL }}/tools">Everything to explore &#10142;</a>
 	</div>
 
-	<ul class="explore-grid">
-		{# The lead card: AFCON 2027, with its own live countdown. #}
-		<li class="explore-card explore-lead explore-afcon">
-			<a href="{{ SITE_URL }}/afcon">
-				<span class="explore-afcon-visual" aria-hidden="true">
-					<svg class="explore-pitch" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" focusable="false">
-						<rect class="explore-pitch-grass" width="320" height="180"/>
-						<path class="explore-pitch-line" d="M20 20h280v140H20zM160 20v140M20 60h40v60H20M300 60h-40v60h40"/>
-						<circle class="explore-pitch-line" cx="160" cy="90" r="26"/>
-						<defs>
-							<linearGradient id="explore-flag" x1="0" x2="1" y1="0" y2="0">
-								<stop offset="0" stop-color="#111"/><stop offset="0.3" stop-color="#111"/>
-								<stop offset="0.3" stop-color="#fff"/><stop offset="0.33" stop-color="#fff"/>
-								<stop offset="0.33" stop-color="#b30f1f"/><stop offset="0.67" stop-color="#b30f1f"/>
-								<stop offset="0.67" stop-color="#fff"/><stop offset="0.7" stop-color="#fff"/>
-								<stop offset="0.7" stop-color="#0a6b35"/><stop offset="1" stop-color="#0a6b35"/>
-							</linearGradient>
-						</defs>
-						<rect class="explore-pitch-flag" x="0" y="0" width="320" height="8"/>
-					</svg>
-				</span>
-				<span class="explore-text">
-					<span class="explore-kicker">AFCON 2027</span>
-					<strong>The Africa Cup of Nations comes to Nairobi</strong>
-					<span>Three stadiums, the key dates, tickets, and a planner for getting to every match.</span>
-					<afcon-countdown data-starts="{{ AFCON.meta.starts }}" data-ends="{{ AFCON.meta.ends }}"></afcon-countdown>
-					<span class="explore-cta">Plan your AFCON &#10142;</span>
-				</span>
-			</a>
-		</li>
-
-		{# What is in season: photos of what is good this month, rendered for the
-		   build month and swapped for the reader's by home-now.mjs. #}
-		{% set _months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] %}
-		<li class="explore-card explore-seasons">
-			<a href="{{ SITE_URL }}/seasons">
-				<home-seasons class="explore-seasons-visual" data-month="{{ now.month }}" data-base="{{ SITE_URL }}" aria-hidden="true">
-					<span class="explore-food" data-tiles>
-						{% for t in AGRICULTURE_HOME[now.month] %}
-							<span class="explore-food-tile is-{{ t.status }}">
-								<img src="{{ SITE_URL }}/staticimages/food/{{ t.id }}-thumb.webp" width="{{ t.w }}" height="{{ t.h }}" alt="" loading="lazy" decoding="async">
-								<span class="explore-food-name">{{ t.name }}</span>
-								<span class="explore-food-label">{{ t.label }}</span>
-							</span>
-						{% endfor %}
-					</span>
-				</home-seasons>
-				<span class="explore-text">
-					<span class="explore-kicker">In season</span>
-					<strong>What's good in <span data-month-name>{{ _months[now.month - 1] }}</span></strong>
-					<span>{{ AGRICULTURE['items']|length }} foods month by month, from mangoes to omena, and where Nairobi's food is grown.</span>
-					<span class="explore-cta">See the whole year &#10142;</span>
-				</span>
-			</a>
-		</li>
-
-		{# Nairobi Pulse: the constituencies' outlines with a heartbeat across
-		   them. No colours on the shapes - a picture in the map's answer colours
-		   would read as results. #}
-		<li class="explore-card explore-pulse">
-			<a href="{{ SITE_URL }}/pulse">
-				<span class="explore-visual explore-visual-pulse" aria-hidden="true">
-					{% if HERO_MAP %}
-						<svg class="explore-pulse-map" viewBox="{{ HERO_MAP.view_box }}" focusable="false">
-							{% for district in HERO_MAP.districts %}<path d="{{ district.d }}"/>{% endfor %}
+	<ul class="explore-grid explore-top" style="--feature-rows: {{ [featured|length - 1, 1]|max }}">
+		{% for name in featured %}
+		{% set size = 'is-lead' ~ (' is-alone' if featured|length == 1 else '') if loop.first else 'is-feature' %}
+		{% if name == 'afcon' %}
+			{# AFCON 2027, with its own live countdown, leads until the final. #}
+			<li class="explore-card explore-afcon {{ size }}">
+				<a href="{{ SITE_URL }}/afcon">
+					<span class="explore-afcon-visual" aria-hidden="true">
+						<svg class="explore-pitch" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" focusable="false">
+							<rect class="explore-pitch-grass" width="320" height="180"/>
+							<path class="explore-pitch-line" d="M20 20h280v140H20zM160 20v140M20 60h40v60H20M300 60h-40v60h40"/>
+							<circle class="explore-pitch-line" cx="160" cy="90" r="26"/>
+							<defs>
+								<linearGradient id="explore-flag" x1="0" x2="1" y1="0" y2="0">
+									<stop offset="0" stop-color="#111"/><stop offset="0.3" stop-color="#111"/>
+									<stop offset="0.3" stop-color="#fff"/><stop offset="0.33" stop-color="#fff"/>
+									<stop offset="0.33" stop-color="#b30f1f"/><stop offset="0.67" stop-color="#b30f1f"/>
+									<stop offset="0.67" stop-color="#fff"/><stop offset="0.7" stop-color="#fff"/>
+									<stop offset="0.7" stop-color="#0a6b35"/><stop offset="1" stop-color="#0a6b35"/>
+								</linearGradient>
+							</defs>
+							<rect class="explore-pitch-flag" x="0" y="0" width="320" height="8"/>
 						</svg>
-					{% endif %}
-					<svg class="explore-pulse-beat" viewBox="0 0 300 100" preserveAspectRatio="none" focusable="false">
-						<polyline points="0,62 92,62 104,62 114,30 126,88 138,14 150,74 160,62 196,62 206,48 214,62 300,62"/>
-					</svg>
-				</span>
-				<span class="explore-text">
-					<span class="explore-kicker">{% if PULSE_LIVE %}<span class="explore-live" aria-hidden="true"></span> Nairobi Pulse{% else %}Nairobi Pulse <span class="explore-soon">Opening soon</span>{% endif %}</span>
-					<strong>How does your constituency feel?</strong>
-					<span>Questions about the city, answered only from inside Nairobi, on a live map of all {{ MAP.constituencies|length }} constituencies.</span>
-					<span class="explore-cta">{% if PULSE_LIVE %}Vote and see the map{% else %}See how it will work{% endif %} &#10142;</span>
-				</span>
-			</a>
-		</li>
+					</span>
+					<span class="explore-text">
+						<span class="explore-kicker">AFCON 2027</span>
+						<strong>The Africa Cup of Nations comes to Nairobi</strong>
+						<span>Three stadiums, the key dates, tickets, and a planner for getting to every match.</span>
+						<afcon-countdown data-starts="{{ AFCON.meta.starts }}" data-ends="{{ AFCON.meta.ends }}"></afcon-countdown>
+						<span class="explore-cta">Plan your AFCON &#10142;</span>
+					</span>
+				</a>
+			</li>
+		{% elif name == 'pulse' %}
+			{# Nairobi Pulse: the constituencies' outlines with a heartbeat across
+			   them. No colours on the shapes - a picture in the map's answer colours
+			   would read as results. #}
+			<li class="explore-card explore-pulse {{ size }}">
+				<a href="{{ SITE_URL }}/pulse">
+					<span class="explore-visual explore-visual-pulse" aria-hidden="true">
+						{% if HERO_MAP %}
+							<svg class="explore-pulse-map" viewBox="{{ HERO_MAP.view_box }}" focusable="false">
+								{% for district in HERO_MAP.districts %}<path d="{{ district.d }}"/>{% endfor %}
+							</svg>
+						{% endif %}
+						<svg class="explore-pulse-beat" viewBox="0 0 300 100" preserveAspectRatio="none" focusable="false">
+							<polyline points="0,62 92,62 104,62 114,30 126,88 138,14 150,74 160,62 196,62 206,48 214,62 300,62"/>
+						</svg>
+					</span>
+					<span class="explore-text">
+						<span class="explore-kicker">{% if PULSE_LIVE %}<span class="explore-live" aria-hidden="true"></span> Nairobi Pulse{% else %}Nairobi Pulse <span class="explore-soon">Opening soon</span>{% endif %}</span>
+						<strong>How does your constituency feel?</strong>
+						<span>Questions about the city, answered only from inside Nairobi, on a live map of all {{ MAP.constituencies|length }} constituencies.</span>
+						<span class="explore-cta">{% if PULSE_LIVE %}Vote and see the map{% else %}See how it will work{% endif %} &#10142;</span>
+					</span>
+				</a>
+			</li>
+		{% elif name == 'lostfound' %}
+			{# Lost and found: two luggage tags, lost in laterite and found in
+			   forest, the colours they carry on every listing. #}
+			<li class="explore-card explore-lostfound {{ size }}">
+				<a href="{{ SITE_URL }}/lost-and-found">
+					<span class="explore-visual" aria-hidden="true">
+						<svg class="explore-tags" viewBox="0 0 120 96" focusable="false">
+							<path class="explore-tag-string" d="M60 4C40 6 30 14 26 34M60 4c8 10 10 26 6 46"/>
+							<g transform="translate(18 26) rotate(-12)">
+								<path class="explore-tag-lost" d="M14 0h46a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H14L0 25V13z"/>
+								<circle class="explore-tag-hole" cx="9" cy="19" r="3"/>
+								<text class="explore-tag-text" x="39" y="23" text-anchor="middle">LOST</text>
+							</g>
+							<g transform="translate(50 48) rotate(9)">
+								<path class="explore-tag-found" d="M14 0h46a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H14L0 25V13z"/>
+								<circle class="explore-tag-hole" cx="9" cy="19" r="3"/>
+								<text class="explore-tag-text" x="39" y="23" text-anchor="middle">FOUND</text>
+							</g>
+						</svg>
+					</span>
+					<span class="explore-text">
+						<span class="explore-kicker">Lost and found{% if not LOSTFOUND_LIVE %} <span class="explore-soon">Opening soon</span>{% endif %}</span>
+						<strong>Lost something? Found something?</strong>
+						<span>List it free. Your number is never shown, and malls and stations list what is handed in.</span>
+						<span class="explore-cta">{% if LOSTFOUND_LIVE %}Search or list{% else %}See how it will work{% endif %} &#10142;</span>
+					</span>
+				</a>
+			</li>
+		{% elif name == 'events' %}
+			<li class="explore-card explore-events {{ size }}">
+				<a href="{{ SITE_URL }}/events">
+					{# A calendar page, as decoration only: a real date here would go
+					   stale between builds, and the Coming up section further down
+					   carries the real ones, checked against the reader's clock. #}
+					<span class="explore-visual" aria-hidden="true">
+						<svg class="explore-calendar" viewBox="0 0 120 96" focusable="false">
+							<rect class="explore-calendar-page" x="4" y="8" width="112" height="84" rx="8"/>
+							<rect class="explore-calendar-top" x="4" y="8" width="112" height="20" rx="8"/>
+							<rect class="explore-calendar-top" x="4" y="18" width="112" height="10"/>
+							{% for row in range(4) %}{% for col in range(7) %}
+								<rect class="explore-calendar-day{% if (row, col) in [(1, 5), (2, 2), (3, 6)] %} is-on{% endif %}" x="{{ 10 + col * 15 }}" y="{{ 34 + row * 14 }}" width="11" height="10" rx="2"/>
+							{% endfor %}{% endfor %}
+						</svg>
+					</span>
+					<span class="explore-text">
+						<span class="explore-kicker">What's on</span>
+						<strong>Festivals, matches and holidays</strong>
+						<span>Soonest first. Past dates drop off by themselves.</span>
+						<span class="explore-cta">See what's on &#10142;</span>
+					</span>
+				</a>
+			</li>
+		{% endif %}
+		{% endfor %}
+	</ul>
 
-		<li class="explore-card explore-flights">
-			<a href="{{ SITE_URL }}/flights">
-				{{ flightBurst() }}
-				<span class="explore-text">
-					<span class="explore-kicker">Flights</span>
-					<strong>{{ FLIGHTS.destinations|length }} places you can fly nonstop</strong>
-					<span>Every route from JKIA on one map, and the airlines that fly it.</span>
-					<span class="explore-cta">See the routes &#10142;</span>
-				</span>
-			</a>
-		</li>
-
-		<li class="explore-card explore-map">
+	<h3 class="explore-sub">To look at and play with</h3>
+	<ul class="explore-grid explore-more">
+		<li class="explore-card explore-map is-tile">
 			<a href="{{ SITE_URL }}/map">
 				{# The 17 constituency shapes, from the same data the hero map draws.
 				   The hero map is hidden on a phone, and this is where a phone sees
@@ -187,35 +223,31 @@
 			</a>
 		</li>
 
-		{# Lost and found: two luggage tags, lost in laterite and found in
-		   forest, the colours they carry on every listing. #}
-		<li class="explore-card explore-lostfound">
-			<a href="{{ SITE_URL }}/lost-and-found">
-				<span class="explore-visual" aria-hidden="true">
-					<svg class="explore-tags" viewBox="0 0 120 96" focusable="false">
-						<path class="explore-tag-string" d="M60 4C40 6 30 14 26 34M60 4c8 10 10 26 6 46"/>
-						<g transform="translate(18 26) rotate(-12)">
-							<path class="explore-tag-lost" d="M14 0h46a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H14L0 25V13z"/>
-							<circle class="explore-tag-hole" cx="9" cy="19" r="3"/>
-							<text class="explore-tag-text" x="39" y="23" text-anchor="middle">LOST</text>
-						</g>
-						<g transform="translate(50 48) rotate(9)">
-							<path class="explore-tag-found" d="M14 0h46a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H14L0 25V13z"/>
-							<circle class="explore-tag-hole" cx="9" cy="19" r="3"/>
-							<text class="explore-tag-text" x="39" y="23" text-anchor="middle">FOUND</text>
-						</g>
-					</svg>
-				</span>
+		<li class="explore-card explore-flights is-tile">
+			<a href="{{ SITE_URL }}/flights">
+				{{ flightBurst() }}
 				<span class="explore-text">
-					<span class="explore-kicker">Lost and found{% if not LOSTFOUND_LIVE %} <span class="explore-soon">Opening soon</span>{% endif %}</span>
-					<strong>Lost something? Found something?</strong>
-					<span>List it free. Your number is never shown, and malls and stations list what is handed in.</span>
-					<span class="explore-cta">{% if LOSTFOUND_LIVE %}Search or list{% else %}See how it will work{% endif %} &#10142;</span>
+					<span class="explore-kicker">Flights</span>
+					<strong>{{ FLIGHTS.destinations|length }} places you can fly nonstop</strong>
+					<span>Every route from JKIA on one map, and the airlines that fly it.</span>
+					<span class="explore-cta">See the routes &#10142;</span>
 				</span>
 			</a>
 		</li>
 
-		<li class="explore-card explore-radio">
+		<li class="explore-card explore-data is-tile">
+			<a href="{{ SITE_URL }}/data">
+				<span class="explore-visual" aria-hidden="true">{{ censusLine(census) }}</span>
+				<span class="explore-text">
+					<span class="explore-kicker">In numbers</span>
+					<strong>{{ census.multiple|round(1) }}&times; the people of {{ census.first_year }}</strong>
+					<span>Nairobi and Kenya, charted over sixty years.</span>
+					<span class="explore-cta">See the charts &#10142;</span>
+				</span>
+			</a>
+		</li>
+
+		<li class="explore-card explore-radio is-tile">
 			<a href="{{ SITE_URL }}/radio">
 				<span class="explore-visual" aria-hidden="true"><span class="explore-eq"><i></i><i></i><i></i><i></i><i></i></span></span>
 				<span class="explore-text">
@@ -227,38 +259,27 @@
 			</a>
 		</li>
 
-		<li class="explore-card explore-events">
-			<a href="{{ SITE_URL }}/events">
-				{# A calendar page, as decoration only: a real date here would go
-				   stale between builds, and the Coming up section further down
-				   carries the real ones, checked against the reader's clock. #}
-				<span class="explore-visual" aria-hidden="true">
-					<svg class="explore-calendar" viewBox="0 0 120 96" focusable="false">
-						<rect class="explore-calendar-page" x="4" y="8" width="112" height="84" rx="8"/>
-						<rect class="explore-calendar-top" x="4" y="8" width="112" height="20" rx="8"/>
-						<rect class="explore-calendar-top" x="4" y="18" width="112" height="10"/>
-						{% for row in range(4) %}{% for col in range(7) %}
-							<rect class="explore-calendar-day{% if (row, col) in [(1, 5), (2, 2), (3, 6)] %} is-on{% endif %}" x="{{ 10 + col * 15 }}" y="{{ 34 + row * 14 }}" width="11" height="10" rx="2"/>
-						{% endfor %}{% endfor %}
-					</svg>
-				</span>
+		{# What is in season: photos of what is good this month, rendered for the
+		   build month and swapped for the reader's by home-now.mjs. #}
+		{% set _months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] %}
+		<li class="explore-card explore-seasons is-tile">
+			<a href="{{ SITE_URL }}/seasons">
+				<home-seasons class="explore-seasons-visual" data-month="{{ now.month }}" data-base="{{ SITE_URL }}" aria-hidden="true">
+					<span class="explore-food" data-tiles>
+						{% for t in AGRICULTURE_HOME[now.month] %}
+							<span class="explore-food-tile is-{{ t.status }}">
+								<img src="{{ SITE_URL }}/staticimages/food/{{ t.id }}-thumb.webp" width="{{ t.w }}" height="{{ t.h }}" alt="" loading="lazy" decoding="async">
+								<span class="explore-food-name">{{ t.name }}</span>
+								<span class="explore-food-label">{{ t.label }}</span>
+							</span>
+						{% endfor %}
+					</span>
+				</home-seasons>
 				<span class="explore-text">
-					<span class="explore-kicker">What's on</span>
-					<strong>Festivals, matches and holidays</strong>
-					<span>Soonest first. Past dates drop off by themselves.</span>
-					<span class="explore-cta">See what's on &#10142;</span>
-				</span>
-			</a>
-		</li>
-
-		<li class="explore-card explore-data">
-			<a href="{{ SITE_URL }}/data">
-				<span class="explore-visual" aria-hidden="true">{{ censusLine(census) }}</span>
-				<span class="explore-text">
-					<span class="explore-kicker">In numbers</span>
-					<strong>{{ census.multiple|round(1) }}&times; the people of {{ census.first_year }}</strong>
-					<span>Nairobi and Kenya, charted over sixty years.</span>
-					<span class="explore-cta">See the charts &#10142;</span>
+					<span class="explore-kicker">In season</span>
+					<strong>What's good in <span data-month-name>{{ _months[now.month - 1] }}</span></strong>
+					<span>{{ AGRICULTURE['items']|length }} foods month by month, from mangoes to omena, and where Nairobi's food is grown.</span>
+					<span class="explore-cta">See the whole year &#10142;</span>
 				</span>
 			</a>
 		</li>

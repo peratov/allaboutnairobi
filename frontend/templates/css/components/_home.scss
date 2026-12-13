@@ -38,19 +38,6 @@
 
 .explore-card { margin: 0; min-width: 0; }
 
-// AFCON 2027 leads beside what is in season; Nairobi Pulse is a band across
-// the whole grid; then two rows of thirds: flights, the map and lost and
-// found, then radio, events and the data.
-.explore-lead { grid-column: span 7; }
-.explore-seasons { grid-column: span 5; }
-.explore-pulse { grid-column: 1 / -1; }
-.explore-flights,
-.explore-map,
-.explore-lostfound,
-.explore-radio,
-.explore-events,
-.explore-data { grid-column: span 4; }
-
 .explore-card > a {
 	display: flex;
 	flex-direction: column;
@@ -115,8 +102,6 @@
 	font-weight: 700;
 	color: var(--c-text-link);
 }
-
-.explore-lead .explore-text strong { font-size: 1.45rem; }
 
 // Before Pulse and lost and found are live: a mark beside the kicker.
 .explore-soon {
@@ -325,13 +310,6 @@
 
 .explore-card > a:hover .explore-food-tile img { transform: scale(1.05); }
 
-// Beside AFCON on a wide screen the card is as tall as the game's, so the
-// photos take the height rather than leave it empty under the words.
-@media (min-width: 60.01rem) {
-	.explore-seasons-visual { flex: 1 1 auto; display: flex; }
-	.explore-food { flex: 1 1 auto; grid-auto-rows: minmax(7rem, 1fr); }
-	.explore-food-tile { aspect-ratio: auto; }
-}
 .explore-tag-string { fill: none; stroke: var(--c-text-light); stroke-width: 1.2; stroke-linecap: round; }
 .explore-tag-lost { fill: var(--c-laterite); }
 .explore-tag-found { fill: var(--c-forest); }
@@ -386,91 +364,10 @@
 }
 
 
-// --- a tablet --------------------------------------------------------------------
-//
-// Two columns: the game, the food and Pulse across both; flights and the map
-// side by side; lost and found across both, picture beside words; radio and
-// events side by side; the data across both.
-
-@media (max-width: 60rem) and (min-width: 40.01rem) {
-	.explore-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-	.explore-grid > .explore-card { grid-column: span 1; }
-	.explore-grid > .explore-lead,
-	.explore-grid > .explore-seasons,
-	.explore-grid > .explore-pulse,
-	.explore-grid > .explore-lostfound,
-	.explore-grid > .explore-data { grid-column: span 2; }
-	.explore-seasons .explore-food { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-	.explore-afcon-visual,
-	.explore-pitch { height: 11rem; min-height: 0; flex: 0 0 auto; }
-
-	.explore-lostfound > a,
-	.explore-data > a {
-		flex-direction: row;
-		align-items: stretch;
-
-		.explore-visual { flex: 0 0 38%; height: auto; min-height: 8rem; }
-	}
-}
-
-// --- a phone: a grid of two ----------------------------------------------------------
-//
-// The game, the food and Pulse across the screen; flights and the map, then
-// radio and events, as tiles in pairs - picture, kicker and name, the line of
-// detail left to the page; lost and found and the data across the screen,
-// picture beside words.
+// --- a phone: the calculators are a row you swipe ------------------------------------
+// (Explore Nairobi's layout is under "the layout" below.)
 
 @media (max-width: 40rem) {
-	.explore-grid {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-		gap: var(--s);
-		margin-top: var(--m);
-	}
-
-	.explore-grid > .explore-card { grid-column: span 1; }
-	.explore-grid > .explore-lead,
-	.explore-grid > .explore-seasons,
-	.explore-grid > .explore-pulse,
-	.explore-grid > .explore-lostfound,
-	.explore-grid > .explore-data { grid-column: span 2; }
-
-	.explore-card > a { flex-direction: column; }
-	.explore-card > a:hover { transform: none; box-shadow: none; }
-
-	.explore-text { padding: var(--s) var(--m) var(--m); }
-
-	.explore-afcon-visual,
-	.explore-pitch { height: 7.5rem; min-height: 0; flex: 0 0 auto; }
-	.explore-pulse .explore-visual { flex: 0 0 auto; height: 8rem; min-height: 0; }
-
-	.explore-lead .explore-text strong,
-	.explore-pulse .explore-text strong { font-size: 1.2rem; }
-
-	// The tiles: a shorter picture, and the kicker and name alone.
-	.explore-flights,
-	.explore-map,
-	.explore-radio,
-	.explore-events {
-		.explore-visual,
-		.explore-burst { flex: 0 0 auto; height: 6.5rem; min-height: 0; padding: var(--xs); }
-		.explore-eq { height: 3.5rem; }
-		.explore-text { padding: var(--s); gap: 0.1rem; }
-		.explore-text strong { font-size: 0.98rem; }
-		.explore-text > span:not(.explore-kicker) { display: none; }
-	}
-
-	.explore-burst-label { display: none; }
-
-	.explore-lostfound > a,
-	.explore-data > a {
-		flex-direction: row;
-		align-items: stretch;
-
-		.explore-visual { flex: 0 0 34%; height: auto; min-height: 7rem; padding: var(--xs); }
-		.explore-text { padding: var(--s) var(--m); }
-		.explore-text strong { font-size: 1rem; }
-	}
-
 	// Work it out stays a row you swipe: six calculators, all alike.
 	.home-tools .tool-cards {
 		display: flex;
@@ -942,14 +839,6 @@
 }
 
 .explore-pulse .explore-text strong { font-size: 1.35rem; }
-
-// Beside each other above a phone, like the bottom row: the map and its
-// heartbeat on the left, the invitation on the right.
-@media (min-width: 40.01rem) {
-	.explore-pulse > a { flex-direction: row; align-items: stretch; min-height: 12rem; }
-	.explore-pulse .explore-visual { flex: 0 0 46%; height: auto; min-height: 12rem; }
-	.explore-pulse .explore-text { justify-content: center; }
-}
 
 @media (prefers-reduced-motion: reduce) {
 	.explore-pulse-beat polyline { animation: none; stroke-dashoffset: 0; }
@@ -1875,3 +1764,181 @@ a.now-link {
 		contain-intrinsic-size: auto 40rem;
 	}
 }
+
+// --- the layout: what you use, then what you play with (2026-12) ---------------
+//
+// Two lists. .explore-top holds the cards that do something in the city -
+// AFCON until the final, Pulse, lost and found, the events, the first
+// leading (is-lead) and the rest stacked beside it (is-feature),
+// picture beside the words. --feature-rows, set by the template, is how many
+// rows the lead spans so it is always as tall as the stack. .explore-more
+// holds the things to look at and play with as tiles: six across on a wide
+// screen, three on a tablet, two on a phone, picture, label and title.
+// Until this, AFCON and the seasons shared the top row, Pulse was a band and
+// the rest were thirds. After All About Accra.
+
+.explore-sub {
+	display: flex;
+	align-items: center;
+	gap: var(--s);
+	margin: var(--l) 0 0;
+	font-family: var(--font-body);
+	font-size: var(--f-xs);
+	font-weight: 700;
+	letter-spacing: 0.07em;
+	text-transform: uppercase;
+	color: var(--c-text-light);
+
+	&::after { content: ""; flex: 1 1 auto; height: 1px; background: var(--c-border); }
+}
+
+.explore-more { margin-top: var(--s); }
+
+// The stack beside the lead in rows of one height, so it ends level.
+.explore-top { grid-auto-rows: 1fr; }
+
+// The lead: the picture fills what the stack beside it leaves.
+.explore-top > .is-lead {
+	grid-column: span 7;
+	grid-row: span var(--feature-rows, 2);
+
+	.explore-visual { flex: 1 1 auto; height: auto; min-height: 14rem; }
+	.explore-text { flex: 0 0 auto; padding: var(--l); }
+	.explore-text strong { font-size: 1.6rem; }
+	.explore-text > span:not(.explore-kicker):not(.explore-cta) { font-size: var(--f-body); }
+}
+
+// Pulse's heartbeat is drawn stretched to its box: in a tall lead, a band
+// across the middle, or the spikes run the height of the card.
+.explore-top > .is-lead .explore-pulse-beat { inset: auto 0; top: 30%; height: 40%; }
+
+.explore-top > .is-lead.is-alone {
+	grid-column: 1 / -1;
+	grid-row: auto;
+}
+
+.explore-top > .is-feature {
+	grid-column: span 5;
+
+	> a { flex-direction: row; align-items: stretch; }
+	.explore-visual { flex: 0 0 34%; height: auto; min-height: 8.5rem; }
+	.explore-text { justify-content: center; }
+	.explore-text strong { font-size: 1.15rem; }
+	.explore-cta { margin-top: var(--xs); }
+}
+
+// The tiles: no description (the title says what is behind each), except the
+// game's warning that it streams photos - a reader on a bundle should know.
+.explore-more { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.explore-more > .is-tile {
+	grid-column: auto;
+
+	.explore-visual,
+	.explore-burst,
+	.explore-road { flex: 0 0 auto; height: 6.5rem; min-height: 0; padding: var(--xs); }
+	.explore-burst,
+	.explore-road { padding: 0; }
+	.explore-visual .explore-spark { height: 100%; }
+	.explore-eq { height: 3rem; margin: 0; }
+	.explore-glyph { display: none; }
+
+	.explore-text { gap: 0.15rem; padding: var(--s) var(--s) var(--m); }
+	.explore-text strong { font-size: 0.98rem; line-height: 1.25; }
+	.explore-text > span:not(.explore-kicker):not(.explore-cta):not(.explore-note) { display: none; }
+	.explore-kicker { font-size: 0.7rem; letter-spacing: 0.06em; }
+	.explore-cta { font-size: var(--f-xs); }
+}
+
+.explore-more > .explore-shop { grid-column: 1 / -1; }
+
+@media (max-width: 70rem) {
+	.explore-more { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+// A tablet: the lead across the top, the rest in halves - and an odd one out
+// at the end takes the row.
+@media (max-width: 60rem) {
+	.explore-top > .is-lead { grid-column: 1 / -1; grid-row: auto; }
+	.explore-top > .is-lead .explore-visual { flex: 0 0 auto; height: 12rem; min-height: 0; }
+	.explore-top { grid-auto-rows: auto; }
+	.explore-top > .is-feature { grid-column: span 6; }
+	.explore-top > .is-feature:last-child:nth-child(even) { grid-column: 1 / -1; }
+}
+
+// A phone: the lead and each feature full width - the features a row with
+// the picture beside the words, description kept - then the tiles two to a
+// row. Everything in the order of the HTML; nothing is swiped or hidden.
+@media (max-width: 40rem) {
+	.explore-top,
+	.explore-more { gap: var(--s); margin-top: var(--m); }
+
+	.explore-top > .is-lead .explore-visual { height: 9rem; }
+	.explore-top > .is-lead .explore-text { padding: var(--m); }
+	.explore-top > .is-lead .explore-text strong { font-size: 1.3rem; }
+
+	.explore-top > .is-feature,
+	.explore-top > .is-feature:last-child:nth-child(even) { grid-column: 1 / -1; }
+	.explore-top > .is-feature .explore-visual { flex-basis: 32%; min-height: 7rem; padding: var(--xs); }
+	.explore-top > .is-feature .explore-text { padding: var(--s) var(--m); }
+	.explore-top > .is-feature .explore-text strong { font-size: 1.02rem; }
+	.explore-top > .is-feature .explore-text > span:not(.explore-kicker):not(.explore-cta) { font-size: var(--f-xs); line-height: 1.4; }
+
+	.explore-more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.explore-more > .is-tile .explore-cta { display: none; }
+	.explore-more > .is-tile .explore-visual,
+	.explore-more > .is-tile .explore-burst,
+	.explore-more > .is-tile .explore-road { height: 5.5rem; }
+}
+
+
+// Nairobi's own: AFCON's pitch fills the lead as Accra's picture does, and
+// the seasons tile shows two of this month's photos.
+.explore-top > .is-lead .explore-afcon-visual { flex: 1 1 auto; min-height: 14rem; }
+.explore-top > .is-lead .explore-pitch { min-height: 14rem; }
+.explore-top > .is-feature .explore-afcon-visual { flex: 0 0 34%; min-height: 8.5rem; }
+.explore-top > .is-feature .explore-pitch { min-height: 8.5rem; }
+
+.explore-more > .explore-seasons {
+	.explore-seasons-visual { flex: 0 0 auto; height: 6.5rem; padding: var(--xs); }
+	.explore-food { height: 100%; gap: var(--xs); grid-auto-rows: 100%; }
+	.explore-food-tile { aspect-ratio: auto; }
+	.explore-food-tile:nth-child(n + 3) { display: none; }
+	.explore-food-label { display: none; }
+}
+
+@media (max-width: 60rem) {
+	.explore-top > .is-lead .explore-afcon-visual,
+	.explore-top > .is-lead .explore-pitch { flex: 0 0 auto; height: 12rem; min-height: 0; }
+}
+
+@media (max-width: 40rem) {
+	.explore-top > .is-lead .explore-afcon-visual,
+	.explore-top > .is-lead .explore-pitch { height: 8rem; }
+	.explore-more > .explore-seasons .explore-seasons-visual { height: 5.5rem; }
+	.explore-burst-label { display: none; }
+	.explore-card > a:hover { transform: none; }
+}
+
+// Five tiles, not Accra's six: five across on a wide screen; on a tablet,
+// three then two halves; on a phone, pairs with the odd one across the row.
+.explore-more { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+
+@media (max-width: 70rem) {
+	.explore-more { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+	.explore-more > .is-tile { grid-column: span 2; }
+	.explore-more > .is-tile:nth-child(4),
+	.explore-more > .is-tile:nth-child(5) { grid-column: span 3; }
+}
+
+@media (max-width: 40rem) {
+	.explore-more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.explore-more > .is-tile,
+	.explore-more > .is-tile:nth-child(4) { grid-column: auto; }
+	.explore-more > .is-tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+// The heartbeat as a band in a narrow feature too, not spikes the card's height.
+.explore-top > .is-feature .explore-pulse-beat { inset: auto 0; top: 30%; height: 40%; }
+
+// "Opening soon" goes under a long kicker rather than squeezing it.
+.explore-kicker { flex-wrap: wrap; }
