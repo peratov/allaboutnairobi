@@ -113,6 +113,10 @@ self.addEventListener('fetch', (event) => {
 	// Mapillary. Its own deployment sets its own cache headers; leave it alone.
 	if (url.pathname === '/drive' || url.pathname.startsWith('/drive/')) return;
 
+	// The home page map's tiles: a few hundred small pictures a reader pans
+	// across once. Caching each would fill storage for nothing offline.
+	if (url.pathname.startsWith('/tiles/')) return;
+
 	// The admin and the functions: answers that carry private data, live
 	// counts that are wrong the moment they are cached, and a page that is
 	// useless offline. Nothing here goes near a cache, not even as a fallback.

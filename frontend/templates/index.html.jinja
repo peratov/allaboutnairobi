@@ -31,14 +31,27 @@
 	<main id="main" class="wide-column" aria-label="Main page">
 		{% include "_blocks/homeNow.html" %}
 
-		<section class="hero">
+		{#
+			The hero is a band, edge to edge, with a street map of Nairobi
+			behind it that can be dragged and zoomed (since 2026-12, after
+			All About Accra's): the headline, search and the popular pages over
+			its left side, a card that reads a sub-county once one is tapped,
+			then the figures. Styles in _hero-map.scss.
+		#}
+		{% set quick = [
+			('/guides/ecitizen-kra-pin-and-ids', 'KRA PIN', 'M3 6.5h18v11H3zM7.5 12.2a1.7 1.7 0 1 0 0-.1M12.5 10.5h5M12.5 13.5h3.5'),
+			('/guides/finding-housing', 'Finding a flat', 'M3.5 11 12 4l8.5 7M5.5 9.5V20h13V9.5M10 20v-5h4v5'),
+			('/guides/paye-and-taxes', 'PAYE and tax', 'M6 3.5h12v17H6zM9 7.5h6M9 11h1.5M13.5 11H15M9 14.5h1.5M13.5 14.5H15M9 18h6'),
+			('/tools/salary-calculator', 'Salary calculator', 'M4 7h16v11H4zM4 10.5h16M8 14.5h3M15 14.5h1'),
+			('/guides/mpesa-and-mobile-money', 'M-Pesa', 'M7.5 3h9v18h-9zM7.5 6h9M7.5 17.5h9M11.5 19.3h1'),
+			('/guides/getting-a-kenyan-driving-licence', 'Driving licence', 'M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4M4 11.5l6 1M14 12.5l6-1M12 14v6'),
+		] %}
+		<section class="hero hero-night">
+			{% include "_blocks/heroMap.html" %}
+			<div class="hero-frame">
 			<div class="hero-inner">
 			<div class="hero-text">
-			<p class="hero-eyebrow">
-				<span class="hero-eyebrow-dot" aria-hidden="true"></span>
-				<span class="hero-eyebrow-long">Free and independent &middot; </span>Updated {{ CONTENT_LAST_UPDATED.day }} {{ CONTENT_LAST_UPDATED.strftime('%B %Y') }}
-			</p>
-			<h1>Everything nobody tells you about living in <span class="hero-accent">Nairobi</span></h1>
+			<h1>Everything nobody tells you about living in <span class="hero-accent">Nairobi<svg class="hero-swoosh" viewBox="0 0 160 14" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M2 9.5C46 3.5 112 3.2 158 8.5" /><path d="M26 12.5C64 9.2 108 9.2 142 11.8" /></svg></span></h1>
 			<p class="hero-lede">
 				Free, independent guides to Kenyan paperwork, housing, money and daily
 				life &mdash; for new arrivals, returnees, and Nairobians who have never
@@ -52,19 +65,15 @@
 			<nav class="hero-quick" aria-label="Popular guides">
 				<span class="hero-quick-label">Popular</span>
 				<ul>
-					<li><a href="{{ SITE_URL }}/guides/ecitizen-kra-pin-and-ids">KRA PIN</a></li>
-					<li><a href="{{ SITE_URL }}/guides/finding-housing">Finding a flat</a></li>
-					<li><a href="{{ SITE_URL }}/guides/paye-and-taxes">PAYE and tax</a></li>
-					<li><a href="{{ SITE_URL }}/tools/salary-calculator">Salary calculator</a></li>
-					<li><a href="{{ SITE_URL }}/guides/mpesa-and-mobile-money">M-Pesa</a></li>
-					<li><a href="{{ SITE_URL }}/guides/getting-a-kenyan-driving-licence">Driving licence</a></li>
+					{% for href, label, icon in quick %}
+						<li><a href="{{ SITE_URL }}{{ href }}"><svg class="hero-quick-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="{{ icon }}" /></svg><span>{{ label }}</span></a></li>
+					{% endfor %}
 				</ul>
 			</nav>
 			</div>
-
-			{% include "_blocks/heroMap.html" %}
 			</div>
 
+			<div class="hero-foot">
 			<ul class="stat-row">
 				<li class="stat">
 					<span class="stat-value">{{ guides|length }}</span>
@@ -83,6 +92,8 @@
 					<span class="stat-label">to use, always</span>
 				</li>
 			</ul>
+			</div>
+			</div>
 		</section>
 
 		{% include "_blocks/homeExplore.html" %}

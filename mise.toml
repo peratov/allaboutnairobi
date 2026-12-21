@@ -57,6 +57,11 @@ description = "Re-verify the nightlife venues behind /tools/night-out-planner"
 dir = "frontend"
 run = "../.venv/Scripts/python.exe scripts/build_nightlife_data.py"
 
+[tasks.hero-tiles]
+description = "Redraw the home page hero's street map tiles from OpenStreetMap"
+dir = "frontend"
+run = "../.venv/Scripts/python.exe scripts/build_hero_tiles.py"
+
 [tasks.ratings-data]
 description = "Refetch reader ratings from GA4 and rewrite content/ratings.yaml"
 dir = "frontend"

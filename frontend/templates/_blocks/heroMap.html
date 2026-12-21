@@ -1,89 +1,74 @@
 {#
-	Who lives where: Nairobi's 11 census sub-counties in the home page hero,
-	shaded by one 2019 census figure at a time, after All About Accra's and
-	Tokyo's. The census counted people by sub-county, not constituency, so the
-	hero shades the units the figures belong to.
+	The map behind the home page hero: Nairobi as a street map you can drag
+	and zoom, with the 11 census sub-counties on it, after All About Accra's.
+	Tap a sub-county and a card reads it, layer by layer, from the 2019
+	census, which counted people by sub-county, not constituency.
 
-	Drawn whole at build time from HERO_MAP (hero_map.py): the first layer's
-	shading, its legend, a sentence about the county and the source, so it
-	reads, and every sub-county links into /map, with scripting off.
-	hero-map.mjs adds the layer chips and the tap: a sub-county's figures in
-	the panel rather than leaving the page, with the full map as the way on.
-
-	The steps are /map's quintiles, so a sub-county sits in the same step on both.
+	The tiles are drawn from OpenStreetMap by scripts/build_hero_tiles.py and
+	served from this site, so no tile service learns where anyone looks.
+	Leaflet is loaded by hero-map.mjs after the page; without scripting the
+	stage is the plain ground and a link to /map. The ground and the tiles
+	follow the reader's colour scheme.
 #}
-{% if HERO_MAP and HERO_MAP.areas %}
+{% if HERO_MAP and HERO_MAP.who %}
 	{% set who = HERO_MAP.who %}
-	{% set layer = who.default if who else None %}
-	<div class="hero-map" {% if who %}data-hero-map aria-labelledby="hero-map-heading"{% endif %}>
-		<div class="hero-map-head">
-			<div>
-				<p class="hero-map-kicker">Who lives where</p>
-				<h2 class="hero-map-title" id="hero-map-heading">Nairobi's {{ HERO_MAP.areas|length }} sub-counties</h2>
-			</div>
-			<a class="hero-map-link" href="{{ SITE_URL }}/map">Full map <span aria-hidden="true">&#10142;</span></a>
+	<div class="hero-map-stage" data-hero-map>
+		<div class="hero-map-canvas" data-hero-map-canvas role="region" aria-label="Street map of Nairobi. Drag it, or on a phone use two fingers or Explore the map, to move it; tap a sub-county to read it.">
+			<a class="hero-map-fallback" href="{{ SITE_URL }}/map">Open the map of Nairobi <span aria-hidden="true">&#10142;</span></a>
 		</div>
 
-		{% if who %}
-			<div class="hero-map-layers" role="group" aria-label="Shade the sub-counties by">
+		<div class="hero-map-controls" data-hero-map-controls hidden>
+			<label class="visually-hidden" for="hero-map-pick">Read a sub-county</label>
+			<select id="hero-map-pick" class="hero-map-pick" data-hero-map-pick>
+				<option value="">Find a sub-county&hellip;</option>
+				{% for id, d in who.districts.items()|sort(attribute='1.short') %}
+					<option value="{{ id }}">{{ d.short }}</option>
+				{% endfor %}
+			</select>
+			<div class="hero-map-zoom" role="group" aria-label="Zoom">
+				<button type="button" data-hero-map-zoom="in" aria-label="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14" /></svg></button>
+				<button type="button" data-hero-map-zoom="out" aria-label="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" /></svg></button>
+				<button type="button" data-hero-map-zoom="home" aria-label="Back to the whole city"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z" /></svg></button>
+			</div>
+		</div>
+
+		<p class="hero-map-hint" data-hero-map-hint role="status" aria-live="polite"></p>
+
+		{# On a phone: lift the map into a full-screen layer where one finger moves it. #}
+		<button type="button" class="hero-map-explore" data-hero-map-explore hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg>Explore the map</button>
+		<button type="button" class="hero-map-done" data-hero-map-done><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" /></svg>Close map</button>
+
+		{# The card: hidden until a sub-county is tapped. #}
+		<aside class="hero-map-card" data-hero-map-card aria-labelledby="hero-map-heading" hidden>
+			<div class="hero-map-head">
+				<div>
+					<p class="hero-map-kicker">Nairobi sub-county &middot; 2019 census</p>
+					<h2 class="hero-map-title" id="hero-map-heading" data-hero-map-title></h2>
+				</div>
+				<button type="button" class="hero-map-close" data-hero-map-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
+			</div>
+
+			<div class="hero-map-layers" role="group" aria-label="Show">
 				{% for l in who.layers %}
 					<button type="button" class="hero-map-layer" data-layer="{{ l.id }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ l.label }}</button>
 				{% endfor %}
 			</div>
-		{% endif %}
 
-		<div class="hero-map-stage">
-			<figure class="hero-map-figure">
-				<svg
-					class="hero-map-svg"
-					viewBox="{{ HERO_MAP.area_view_box }}"
-					role="group"
-					aria-labelledby="hero-map-svg-title"
-					focusable="false">
-					<title id="hero-map-svg-title">Nairobi by census sub-county{% if layer %}, shaded by {{ layer.title|lower }}{% endif %}</title>
-
-					{% for area in HERO_MAP.areas %}
-						<a
-							href="{{ SITE_URL }}/map#subcounty/{{ area.id }}"
-							data-district="{{ area.id }}"
-							{% if layer and layer.q[area.id] %}data-q="{{ layer.q[area.id] }}"{% endif %}
-							aria-label="{{ area.name }}{% if layer and layer.value[area.id] %}: {{ layer.title|lower }} {{ layer.value[area.id] }}{% endif %}">
-							<path class="hero-map-district" d="{{ area.d }}" />
-						</a>
-					{% endfor %}
-
-					{% if who %}
-						<g class="hero-map-labels" aria-hidden="true">
-							{% for id, label in who.labels.items() %}
-								<text x="{{ label.x }}" y="{{ label.y }}" data-label="{{ id }}">{{ label.text }}</text>
-							{% endfor %}
-						</g>
-					{% endif %}
-				</svg>
-
-				{% if layer %}
-					<figcaption class="hero-map-legend">
-						<strong class="hero-map-legend-title" data-legend-title>{{ layer.title }}</strong>
-						<ol class="hero-map-scale" data-legend-scale>
-							{% for step in layer.legend %}
-								<li><span class="hero-map-swatch" data-q="{{ step.q }}"></span>{{ step.text }}</li>
-							{% endfor %}
-						</ol>
-						<span class="hero-map-legend-note" data-legend-note>{{ layer.note }}</span>
-					</figcaption>
-				{% endif %}
-			</figure>
-
-			{% if layer %}
-				<div class="hero-map-panel" aria-live="polite" data-hero-map-panel>
-					<p class="hero-map-summary">{{ layer.summary|safe }} <span class="hero-map-hint">Tap a sub-county to see who lives there.</span></p>
+			<div class="hero-map-panel" aria-live="polite">
+				<div class="hero-map-stat">
+					<strong class="hero-map-big" data-hero-map-big></strong>
+					<span class="hero-map-big-label" data-hero-map-label></span>
 				</div>
-			{% endif %}
-		</div>
+				<div class="hero-map-rankline" data-hero-map-rankline>
+					<span class="hero-map-rank" data-hero-map-rank></span>
+					<span class="hero-map-ticks" aria-hidden="true">{% for i in range(who.count) %}<i></i>{% endfor %}<b data-hero-map-tick></b></span>
+				</div>
+				<p class="hero-map-facts" data-hero-map-facts></p>
+				<a class="hero-map-more" href="{{ SITE_URL }}/map" data-hero-map-more>Every figure on the full map <span aria-hidden="true">&rarr;</span></a>
+			</div>
+			<p class="hero-map-source" data-hero-map-source></p>
+		</aside>
 
-		{% if layer %}
-			<p class="hero-map-source" data-hero-map-source>{{ layer.source }}</p>
-			<script type="application/json" data-hero-map-data>{{ {'layers': who.layers, 'districts': who.districts, 'base': SITE_URL}|tojson }}</script>
-		{% endif %}
+		<script type="application/json" data-hero-map-data>{{ {'layers': who.layers, 'districts': who.districts, 'base': SITE_URL}|tojson }}</script>
 	</div>
 {% endif %}

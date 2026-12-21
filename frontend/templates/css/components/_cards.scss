@@ -47,7 +47,7 @@
 .hero {
 	position: relative;
 	overflow: hidden;
-	padding: var(--xxl) clamp(var(--m), 4vw, var(--xxl)) calc(var(--xxl) + 6px);
+	padding: var(--xxl) clamp(var(--m), 4vw, var(--xxl));
 	background:
 		radial-gradient(ellipse 55% 70% at 88% 30%, var(--c-highlight-soft), transparent 70%),
 		linear-gradient(180deg, var(--c-bg-page), var(--c-bg-page));
@@ -55,15 +55,6 @@
 	border-radius: var(--b-radius);
 	box-shadow: var(--shadow-card);
 	margin-bottom: var(--xl);
-
-	&::after {
-		content: "";
-		position: absolute;
-		inset: auto 0 0;
-		height: 6px;
-		background: repeating-linear-gradient(90deg, #b3261e 0 40px, #1c140e 40px 50px, #b3261e 50px 74px, #2f6690 74px 80px, #185c3c 80px 96px);
-		opacity: 0.9;
-	}
 }
 
 .hero h1 {
@@ -82,36 +73,11 @@
 	white-space: nowrap;
 }
 
-.hero .hero-eyebrow {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.55em;
-	margin: 0 0 var(--m);
-	padding: 0.3rem 0.8rem 0.3rem 0.65rem;
-	max-width: none;
-	font-size: var(--f-xs);
-	font-weight: 600;
-	letter-spacing: 0.02em;
-	color: var(--c-text-heading);
-	background: var(--c-bg-widget);
-	border: 1px solid var(--c-border);
-	border-radius: 999px;
-}
-
-.hero-eyebrow-dot {
-	flex: none;
-	width: 0.5rem;
-	height: 0.5rem;
-	border-radius: 50%;
-	background: var(--c-forest);
-	box-shadow: 0 0 0 3px color-mix(in srgb, var(--c-forest) 22%, transparent);
-}
-
 // A phone: a band like every .section - see _main.scss.
 @media (max-width: 40rem) {
 	.hero {
 		margin-inline: calc(var(--m) * -1);
-		padding: var(--xl) var(--m) calc(var(--xl) + 6px);
+		padding: var(--xl) var(--m);
 		border-width: 1px 0 0;
 		border-radius: 0;
 		box-shadow: none;
@@ -130,11 +96,6 @@
 
 @media (max-width: 40rem) {
 	.hero .hero-lede { font-size: 1.05rem; }
-}
-
-// One line on a phone: the date is the part that says the guides are kept up.
-@media (max-width: 26rem) {
-	.hero-eyebrow-long { display: none; }
 }
 
 .hero .search-form {
@@ -262,10 +223,6 @@
 @media (max-width: 30rem) {
 	.hero-quick ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.hero-quick a { padding-inline: 0.5rem; }
-}
-
-@supports not (color: color-mix(in srgb, red, red)) {
-	.hero-eyebrow-dot { box-shadow: none; }
 }
 
 .card-grid {

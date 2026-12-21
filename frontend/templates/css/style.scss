@@ -40,7 +40,7 @@
 @import "css/components/support";
 {% if 'map-frame' in styles %}@import "css/components/map-frame";{% endif %}
 {% if 'nairobi-map' in styles %}@import "css/components/nairobi-map";{% endif %}
-{% if 'hero-map' in styles %}@import "css/components/hero-map";{% endif %}
+{% if 'hero-map' in styles %}@import "css/components/leaflet";@import "css/components/hero-map";{% endif %}
 {% if 'subscribe' in styles %}@import "css/components/subscribe";{% endif %}
 {% if 'events' in styles %}@import "css/components/events";{% endif %}
 @import "css/components/theme-toggle";

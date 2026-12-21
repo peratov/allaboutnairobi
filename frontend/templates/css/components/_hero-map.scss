@@ -1,423 +1,898 @@
-// Who lives where: Nairobi's census sub-counties, shaded, in the home page hero,
-// after All About Accra's and Tokyo's.
+// The home page hero: a band, edge to edge, with a street map of Nairobi
+// behind it, after All About Accra's.
 //
-// Two columns on a wide screen, text first and map second; below that, the
-// map comes after the text, whole, at every width down to a phone. It is a
-// panel on map paper: what it is and the way to /map along the top, a row of
-// layers, the map with its legend, then a sentence about the region - or the
-// tapped sub-county's figures - and the source.
+// The map (Leaflet, on tiles this site draws from OpenStreetMap -
+// scripts/build_hero_tiles.py) fills the band and can be dragged and zoomed;
+// the headline, search and the popular pages sit over its left side behind a
+// scrim, and a glass card reads a district once one is tapped. Light or dark
+// with the reader's scheme, from the --hn-* variables below, and the tiles
+// swap with it.
 //
-// The five steps are /map's ramp (_map-frame.scss, .shade-quantile), on /map's cool
-// ground, because the palest step vanished against every warm ground tried.
+// From 60rem the map is the whole band and the text floats over it; the
+// text column lets pointer events through, so the map can be dragged from
+// behind it, and only its links, search and buttons take them. Narrower, the
+// text comes first, then the map (.hero-frame becomes display: contents, so
+// the stage can sit between the text and the foot), then the card when open.
 
-.hero-inner {
-	display: grid;
-	gap: var(--xl);
-	align-items: center;
-	grid-template-columns: 1fr;
+// Fixed, both schemes: the amber fills (dark text sits on them).
+$amber: #e4a359;
+$amber-2: #c9772f;
+
+// Everything else follows the reader's colour scheme, the way the palette
+// does: light on :root, dark under the same three-way test as
+// base/_variables.scss. The map's tiles swap with it (hero-map.mjs).
+@mixin hero-dark {
+	--hn-ground: #0c1511;
+	--hn-land: #18241f;
+	--hn-ink: #f6f0e4;
+	--hn-ink-2: rgba(240, 232, 218, 0.82);
+	--hn-ink-3: rgba(240, 232, 218, 0.62);
+	--hn-accent: #e4a359;
+	--hn-focus: #f4c27c;
+	--hn-line: rgba(240, 232, 218, 0.16);
+	--hn-glass: rgba(14, 26, 20, 0.82);
+	--hn-glass-solid: #12201a;
+	--hn-soft: rgba(240, 232, 218, 0.07);
+	--hn-edge: rgba(240, 232, 218, 0.2);
+	--hn-shade: rgba(0, 0, 0, 0.55);
+	--hn-halo: rgba(8, 15, 12, 0.8);
+	--hn-scrim: 8 15 12;
+	color-scheme: dark;
 }
 
-@media (min-width: 60rem) {
-	.hero-inner {
-		grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-		gap: var(--xxl);
+.hero-night {
+	--hn-ground: #f4efe5;
+	--hn-land: #f4efe5;
+	--hn-ink: #1d1712;
+	--hn-ink-2: rgba(29, 23, 18, 0.8);
+	--hn-ink-3: rgba(29, 23, 18, 0.64);
+	--hn-accent: #a4501a;
+	--hn-focus: #a4501a;
+	--hn-line: rgba(29, 23, 18, 0.14);
+	--hn-glass: rgba(252, 249, 243, 0.9);
+	--hn-glass-solid: #fcf9f3;
+	--hn-soft: rgba(29, 23, 18, 0.05);
+	--hn-edge: rgba(29, 23, 18, 0.16);
+	--hn-shade: rgba(70, 45, 20, 0.28);
+	--hn-halo: rgba(244, 239, 229, 0.9);
+	--hn-scrim: 244 239 229;
+	color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) .hero-night { @include hero-dark; }
+}
+:root[data-theme="dark"] .hero-night { @include hero-dark; }
+
+// The page column's edge, from the viewport's: where the card and the
+// controls line up with the text.
+$gutter: #{"max(var(--m), calc((100vw - var(--w-page)) / 2 + var(--m)))"};
+
+// Edge to edge: out of the page column by half the difference.
+html:has(.hero-night) { overflow-x: clip; }
+
+.hero-night {
+	isolation: isolate;
+	margin-inline: calc((100% - 100vw) / 2);
+	padding: 0;
+	color: var(--hn-ink);
+	background: var(--hn-ground);
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+
+	:focus-visible { outline: 2px solid var(--hn-focus); outline-offset: 2px; }
+
+	h1, h2 { color: var(--hn-ink); }
+}
+
+.hero-frame {
+	position: relative;
+	z-index: 2;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: var(--w-page);
+	margin-inline: auto;
+	padding: clamp(var(--xl), 5vw, 4rem) var(--m) var(--l);
+}
+
+// --- The text ---------------------------------------------------------------
+
+.hero-night .hero-text { position: relative; z-index: 2; }
+
+.hero-night h1 {
+	max-width: 14ch;
+	font-size: clamp(2.3rem, calc(1.2rem + 3.2vw), 3.75rem);
+	line-height: 1.04;
+	letter-spacing: -0.02em;
+	text-shadow: 0 4px 24px var(--hn-halo);
+}
+
+.hero-night .hero-accent {
+	position: relative;
+	display: inline-block;
+	color: var(--hn-accent);
+	background: none;
+	padding: 0;
+}
+
+.hero-swoosh {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -0.16em;
+	width: 100%;
+	height: 0.22em;
+	overflow: visible;
+	fill: none;
+	stroke: var(--hn-accent);
+	stroke-linecap: round;
+
+	path:first-child { stroke-width: 3.2; }
+	path:last-child { stroke-width: 1.6; opacity: 0.6; }
+}
+
+.hero-night p { color: var(--hn-ink-2); }
+
+.hero-night .hero-lede {
+	max-width: 42ch;
+	font-family: var(--font-heading);
+	font-size: clamp(1.02rem, calc(0.9rem + 0.35vw), 1.15rem);
+	line-height: 1.58;
+	text-shadow: 0 2px 12px var(--hn-halo);
+}
+
+// The search: one glass pill, lit amber when typed in.
+.hero-night .search-form {
+	max-width: 33rem;
+	padding: 0.3rem;
+	gap: 0.3rem;
+	background: var(--hn-soft);
+	border: 1.5px solid var(--hn-edge);
+	border-radius: 999px;
+	box-shadow: 0 18px 40px -22px var(--hn-shade);
+
+	&:focus-within {
+		border-color: var(--hn-accent);
+		box-shadow: 0 0 0 4px rgba(228, 163, 89, 0.22), 0 18px 40px -22px var(--hn-shade);
+	}
+
+	input[type="search"] {
+		min-width: 0;
+		min-height: 3rem;
+		padding-inline: 1.15rem 0.4rem;
+		color: var(--hn-ink);
+		background: transparent;
+		border: 0;
+		border-radius: 999px;
+		box-shadow: none;
+		outline: none;
+
+		&::placeholder { color: var(--hn-ink-3); }
+	}
+
+	button.has-label {
+		min-height: 3rem;
+		padding: 0 1.3rem 0 1.05rem;
+		color: #1c140e;
+		background: linear-gradient(135deg, $amber, $amber-2);
+		border: 0;
+		border-radius: 999px;
+		box-shadow: 0 8px 22px -8px rgba(228, 163, 89, 0.6);
 	}
 }
 
-.hero-map {
+.hero-night .hero-quick-label {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	color: var(--hn-ink-2);
+
+	&::after { content: ""; width: 4.5rem; height: 1px; background: var(--hn-edge); }
+}
+
+.hero-night .hero-quick {
+	margin-top: var(--l);
+
+	a {
+		justify-content: flex-start;
+		gap: 0.55rem;
+		min-height: 2.75rem;
+		padding: 0.35rem 0.9rem;
+		color: var(--hn-ink);
+		text-align: start;
+		background: var(--hn-glass);
+		border-color: var(--hn-edge);
+
+		&:hover, &:focus-visible {
+			color: var(--hn-ink);
+			background: rgba(228, 163, 89, 0.14);
+			border-color: var(--hn-accent);
+		}
+	}
+}
+
+.hero-quick-icon {
+	flex: none;
+	width: 1.15rem;
+	height: 1.15rem;
+	fill: none;
+	stroke: var(--hn-accent);
+	stroke-width: 1.6;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+
+// --- Layout -----------------------------------------------------------------
+
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr); }
+
+.hero-map-stage { position: relative; }
+
+.hero-map-canvas {
+	position: absolute;
+	inset: 0;
+	isolation: isolate;
+	background: var(--hn-land);
+	font: inherit;
+}
+
+// A wide screen: the map is the band; text and figures float over it.
+@media (min-width: 60rem) {
+	.hero-night { min-height: clamp(38rem, calc(100svh - 11rem), 48rem); }
+
+	.hero-frame {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		min-height: inherit;
+		// The map is dragged from behind the text; only what takes a tap
+		// takes one.
+		pointer-events: none;
+
+		a, button, input, select, label { pointer-events: auto; }
+	}
+
+	.hero-inner { grid-template-columns: minmax(0, 31rem); }
+
+	.hero-map-stage { position: absolute; inset: 0; z-index: 1; }
+
+	// Dark at the left, where the text is, and along the foot.
+	.hero-map-stage::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		z-index: 1;
+		pointer-events: none;
+		background:
+			linear-gradient(90deg, #{"rgb(var(--hn-scrim) / 0.9)"} 0, #{"rgb(var(--hn-scrim) / 0.72)"} calc(#{$gutter} + 26rem), #{"rgb(var(--hn-scrim) / 0)"} calc(#{$gutter} + 42rem)),
+			linear-gradient(0deg, #{"rgb(var(--hn-scrim) / 0.75)"} 0, #{"rgb(var(--hn-scrim) / 0)"} 9rem);
+	}
+
+	.hero-map-card {
+		position: absolute;
+		z-index: 2;
+		top: 1.5rem;
+		right: $gutter;
+		width: 22rem;
+	}
+
+	.hero-map-controls {
+		position: absolute;
+		z-index: 2;
+		right: $gutter;
+		bottom: 8.5rem;
+		flex-direction: column;
+		align-items: flex-end;
+	}
+
+	.has-chosen .hero-map-pick { display: none; }
+
+	.hero-foot { grid-template-columns: minmax(0, 31rem); }
+}
+
+// Narrower: the text, then the map, then the card, then the figures.
+@media (max-width: 59.99rem) {
+	.hero-night { display: flex; flex-direction: column; }
+	.hero-frame { display: contents; }
+
+	.hero-inner {
+		order: 1;
+		padding: var(--xl) clamp(var(--m), 4vw, var(--xxl)) var(--l);
+	}
+
+	// The map holds the height, so the card, when open, follows it.
+	.hero-map-stage { order: 2; }
+	.hero-map-canvas { position: relative; inset: auto; height: clamp(24rem, 68vh, 34rem); height: clamp(24rem, 68svh, 34rem); }
+
+	.hero-foot {
+		order: 3;
+		padding: var(--l) clamp(var(--m), 4vw, var(--xxl));
+	}
+
+	// The map's edges fade into the band.
+	.hero-map-stage::after {
+		content: "";
+		position: absolute;
+		inset: 0 0 auto;
+		height: clamp(24rem, 68vh, 34rem);
+		height: clamp(24rem, 68svh, 34rem);
+		z-index: 1;
+		pointer-events: none;
+		background:
+			linear-gradient(180deg, var(--hn-ground) 0, #{"rgb(var(--hn-scrim) / 0)"} 1.25rem),
+			linear-gradient(0deg, var(--hn-ground) 0, #{"rgb(var(--hn-scrim) / 0)"} 1.25rem);
+	}
+
+	.hero-map-controls {
+		position: absolute;
+		z-index: 2;
+		top: 0.75rem;
+		left: clamp(var(--m), 4vw, var(--xxl));
+		right: clamp(var(--m), 4vw, var(--xxl));
+		justify-content: space-between;
+	}
+
+	.hero-map-card {
+		position: relative;
+		z-index: 2;
+		margin: -2.5rem clamp(var(--m), 4vw, var(--xxl)) 0;
+	}
+
+	// On a tablet the card floats over the map's corner instead.
+	@media (min-width: 40rem) {
+		.hero-map-canvas, .hero-map-stage::after { height: 32rem; }
+
+		.hero-map-card {
+			position: absolute;
+			top: 4rem;
+			right: clamp(var(--m), 4vw, var(--xxl));
+			width: 21rem;
+			margin: 0;
+		}
+	}
+}
+
+// --- The map ----------------------------------------------------------------
+
+.hero-map-fallback {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	padding: 0.6rem 1rem;
+	font-weight: 700;
+	color: var(--hn-ink);
+	text-decoration: none;
+	background: var(--hn-glass);
+	border: 1px solid var(--hn-edge);
+	border-radius: 999px;
+}
+
+.hero-map-canvas.leaflet-container {
+	background: var(--hn-land);
+	font: inherit;
+	outline: none;
+}
+
+.hero-night .leaflet-control-attribution {
+	padding: 0.1rem 0.5rem;
+	font-size: 0.68rem;
+	color: var(--hn-ink-3);
+	background: var(--hn-glass);
+	border-top-left-radius: 0.5rem;
+
+	a { color: var(--hn-ink-2); }
+}
+
+
+.hero-night path.hm-district { transition: stroke-opacity 0.15s, fill-opacity 0.2s; }
+
+.hm-place {
+	pointer-events: none;
+
+	span {
+		position: absolute;
+		transform: translate(-50%, -50%);
+		white-space: nowrap;
+		font-size: 0.72rem;
+		font-weight: 600;
+		letter-spacing: 0.02em;
+		color: var(--hn-ink-2);
+		text-shadow: 0 0 3px var(--hn-ground), 0 0 6px var(--hn-ground), 0 1px 2px var(--hn-ground);
+	}
+
+	&.r1 span, &.r2 span {
+		font-size: 0.86rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--hn-ink);
+	}
+}
+
+// The marker on the chosen district: a pulsing dot and a glass tag above it.
+.hm-pin {
+	pointer-events: none;
+}
+
+.hm-pin-dot {
+	position: absolute;
+	left: -0.45rem;
+	top: -0.45rem;
+	width: 0.9rem;
+	height: 0.9rem;
+	border-radius: 50%;
+	background: #fff4dc;
+	border: 2px solid $amber;
+	box-shadow: 0 0 16px $amber;
+
+	&::before {
+		content: "";
+		position: absolute;
+		inset: -8px;
+		border-radius: 50%;
+		background: rgba(253, 224, 171, 0.55);
+		animation: hero-map-pulse 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+	}
+}
+
+.hm-pin-tag {
+	position: absolute;
+	left: 0;
+	bottom: 0.95rem;
+	display: grid;
+	padding: 0.35rem 0.7rem 0.4rem;
+	white-space: nowrap;
+	color: var(--hn-ink);
+	background: var(--hn-glass);
+	border: 1px solid var(--hn-edge);
+	border-radius: 0.75rem;
+	box-shadow: 0 12px 24px -10px var(--hn-shade);
+	transform: translateX(-50%);
+	animation: hero-map-in 0.3s ease-out;
+
+	strong { font-size: 0.85rem; line-height: 1.2; }
+	small { font-size: 0.72rem; color: var(--hn-ink-3); }
+}
+
+@keyframes hero-map-pulse {
+	0% { transform: scale(0.6); opacity: 0.95; }
+	70%, 100% { transform: scale(2.2); opacity: 0; }
+}
+
+@keyframes hero-map-in {
+	from { opacity: 0; translate: 0 6px; }
+	to { opacity: 1; translate: 0 0; }
+}
+
+// --- Controls and the hint --------------------------------------------------
+
+.hero-map-controls {
+	display: flex;
+	gap: 0.5rem;
+
+	&[hidden] { display: none; }
+}
+
+.hero-map-pick {
+	min-height: 2.5rem;
+	max-width: 13rem;
+	padding: 0 2rem 0 0.85rem;
+	font: inherit;
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: var(--hn-ink);
+	background: var(--hn-glass);
+	border: 1px solid var(--hn-edge);
+	border-radius: 999px;
+	cursor: pointer;
+}
+
+.hero-map-zoom {
 	display: flex;
 	flex-direction: column;
-	gap: var(--s);
-	min-width: 0;
-	padding: var(--m) var(--l);
-	background:
-		radial-gradient(var(--c-border) 1px, transparent 1.5px) 0 0 / 18px 18px,
-		var(--c-bg-page);
-	border: 1px solid var(--c-border);
-	border-radius: 22px;
-	box-shadow: var(--shadow-card), 0 30px 60px -40px rgba(60, 25, 5, 0.55);
+	gap: 0.4rem;
+
+	button {
+		display: grid;
+		place-items: center;
+		width: 2.5rem;
+		height: 2.5rem;
+		padding: 0;
+		color: var(--hn-ink);
+		background: var(--hn-glass);
+		border: 1px solid var(--hn-edge);
+		border-radius: 50%;
+		cursor: pointer;
+		backdrop-filter: blur(10px);
+		-webkit-backdrop-filter: blur(10px);
+
+		&:hover { border-color: var(--hn-accent); color: var(--hn-accent); }
+	}
+
+	svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 }
 
 @media (max-width: 59.99rem) {
-	.hero-map { width: 100%; max-width: 40rem; justify-self: center; }
+	.hero-map-zoom { flex-direction: row; }
 }
 
-@media (max-width: 30rem) {
-	.hero-map { padding: var(--m) var(--m) var(--s); border-radius: 18px; }
+.hero-map-hint {
+	position: absolute;
+	z-index: 3;
+	left: 50%;
+	top: 50%;
+	margin: 0;
+	padding: 0.55rem 1rem;
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: var(--hn-ink);
+	background: var(--hn-glass);
+	border-radius: 999px;
+	transform: translate(-50%, -50%);
+	pointer-events: none;
+	opacity: 0;
+	transition: opacity 0.2s;
+
+	&.is-on { opacity: 1; }
+	&:empty { display: none; }
+}
+
+// --- Exploring: the map full screen -----------------------------------------
+//
+// In the page, one finger scrolls past the map. "Explore the map" lifts it
+// into a fixed layer over the page where one finger moves it, as /map's full
+// screen does (not the Fullscreen API, which iOS gives only to video). It
+// pushes a history entry, so the back button comes out again.
+
+.hero-map-explore {
+	position: absolute;
+	z-index: 3;
+	left: 50%;
+	bottom: 1.25rem;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	min-height: 2.75rem;
+	padding: 0 1.15rem 0 0.95rem;
+	font: inherit;
+	font-size: 0.9rem;
+	font-weight: 700;
+	color: #1c140e;
+	background: linear-gradient(135deg, $amber, $amber-2);
+	border: 0;
+	border-radius: 999px;
+	box-shadow: 0 10px 26px -8px var(--hn-shade);
+	transform: translateX(-50%);
+	cursor: pointer;
+
+	&[hidden] { display: none; }
+
+	svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+}
+
+// Pinned to the foot of the map, not of the stage, which grows with the card.
+.hero-map-explore {
+	bottom: auto;
+	top: calc(clamp(24rem, 68vh, 34rem) - 4rem);
+	top: calc(clamp(24rem, 68svh, 34rem) - 4rem);
+}
+
+// On a phone the open card overlaps the map's foot by 2.5rem.
+.has-chosen .hero-map-explore {
+	top: calc(clamp(24rem, 68vh, 34rem) - 6.5rem);
+	top: calc(clamp(24rem, 68svh, 34rem) - 6.5rem);
+}
+
+@media (min-width: 40rem) {
+	.hero-map-explore, .has-chosen .hero-map-explore { top: 28rem; }
+}
+
+// Wide, the map drags anyway.
+@media (min-width: 60rem) {
+	.hero-map-explore { display: none; }
+}
+
+.hero-map-done { display: none; }
+
+html.hero-map-locked { overflow: hidden; }
+
+// The band isolates its layers; full screen has to rise above the header.
+.hero-night.has-full-map { isolation: auto; }
+
+.hero-map-stage.is-full {
+	position: fixed;
+	inset: 0;
+	z-index: 1000;
+	display: block;
+	background: var(--hn-land);
+
+	.hero-map-canvas { position: absolute; inset: 0; height: auto; }
+	&::after { display: none; }
+	.hero-map-explore { display: none; }
+
+	.hero-map-done {
+		position: absolute;
+		z-index: 3;
+		top: calc(0.75rem + env(safe-area-inset-top, 0px));
+		right: 0.75rem;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		min-height: 2.75rem;
+		padding: 0 1rem;
+		font: inherit;
+		font-size: 0.9rem;
+		font-weight: 700;
+		color: var(--hn-ink);
+		background: var(--hn-glass);
+		border: 1px solid var(--hn-edge);
+		border-radius: 999px;
+		box-shadow: 0 10px 24px -10px var(--hn-shade);
+		cursor: pointer;
+		backdrop-filter: blur(10px);
+		-webkit-backdrop-filter: blur(10px);
+
+		svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+	}
+
+	.hero-map-controls {
+		position: absolute;
+		top: calc(0.75rem + env(safe-area-inset-top, 0px));
+		left: 0.75rem;
+		right: 7.5rem;
+		bottom: auto;
+		flex-direction: row;
+		align-items: flex-start;
+		justify-content: flex-start;
+		flex-wrap: wrap;
+	}
+
+	.hero-map-zoom {
+		position: fixed;
+		right: 0.75rem;
+		bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+		flex-direction: column;
+	}
+
+	.hero-map-card {
+		position: absolute;
+		z-index: 2;
+		left: 0.75rem;
+		right: 0.75rem;
+		top: auto;
+		bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+		width: auto;
+		max-width: 26rem;
+		max-height: 60%;
+		margin: 0 auto;
+		overflow-y: auto;
+	}
+
+	&.has-chosen .hero-map-zoom { display: none; }
+}
+
+// --- The card ---------------------------------------------------------------
+
+.hero-map-card {
+	display: grid;
+	gap: 0.85rem;
+	min-width: 0;
+	padding: var(--m) var(--m) 0.85rem;
+	color: var(--hn-ink);
+	background: var(--hn-glass);
+	border: 1px solid var(--hn-edge);
+	border-radius: 1.4rem;
+	box-shadow: 0 24px 48px -16px var(--hn-shade);
+	backdrop-filter: blur(16px);
+	-webkit-backdrop-filter: blur(16px);
+	animation: hero-map-in 0.25s ease-out;
+
+	&[hidden] { display: none; }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+	.hero-map-card, .hm-pin-tag, .hero-map-zoom button, .hero-map-pick { background: var(--hn-glass-solid); }
 }
 
 .hero-map-head {
 	display: flex;
-	align-items: flex-end;
+	align-items: flex-start;
 	justify-content: space-between;
 	gap: var(--m);
 }
 
-// Scoped under .hero: `.hero p` in _cards.scss sets a 1.15rem grey
-// paragraph and outspecifies a bare class.
+// Scoped under .hero: `.hero p` in _cards.scss sets a 1.15rem paragraph and
+// outspecifies a bare class.
 .hero .hero-map-kicker {
 	margin: 0;
 	max-width: none;
-	font-size: var(--f-xs);
+	font-size: 0.68rem;
 	font-weight: 700;
-	letter-spacing: 0.08em;
+	letter-spacing: 0.14em;
 	text-transform: uppercase;
-	color: var(--c-laterite);
+	color: var(--hn-ink-3);
 }
 
 .hero .hero-map-title {
-	margin: 0.1rem 0 0;
-	font-size: clamp(1.2rem, calc(0.95rem + 0.8vw), 1.5rem);
+	margin: 0.15rem 0 0;
+	font-size: 1.45rem;
 	line-height: 1.15;
+	color: var(--hn-ink);
 }
 
-.hero-map-link {
+.hero-map-close {
 	flex: none;
-	font-size: var(--f-s);
-	font-weight: 600;
-	color: var(--c-text-link);
-	white-space: nowrap;
-	text-decoration: underline;
-	text-underline-offset: 0.2em;
+	display: grid;
+	place-items: center;
+	width: 2.25rem;
+	height: 2.25rem;
+	margin: -0.35rem -0.4rem 0 0;
+	padding: 0;
+	color: var(--hn-ink-2);
+	background: none;
+	border: 0;
+	border-radius: 50%;
+	cursor: pointer;
 
-	&:hover, &:focus-visible { color: var(--c-laterite); }
+	&:hover, &:focus-visible { color: var(--hn-ink); background: var(--hn-soft); }
+
+	svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 }
 
-// One row of layers that scrolls sideways when it does not fit. Without
-// scripting they would do nothing, so they are not drawn.
 .hero-map-layers {
-	display: none;
-	gap: 0.4rem;
-	margin-inline: calc(-1 * var(--l));
-	padding: 0.1rem var(--l) 0.25rem;
+	display: flex;
+	gap: 0.35rem;
+	margin-inline: calc(-1 * var(--m));
+	padding: 0.1rem var(--m) 0.2rem;
 	overflow-x: auto;
 	scrollbar-width: none;
 
 	&::-webkit-scrollbar { display: none; }
 }
 
-.js .hero-map-layers { display: flex; }
-
-@media (max-width: 30rem) {
-	.hero-map-layers { margin-inline: calc(-1 * var(--m)); padding-inline: var(--m); }
-}
-
 .hero-map-layer {
 	flex: none;
-	min-height: 2.25rem;
+	min-height: 2.15rem;
 	padding: 0 0.85rem;
 	font: inherit;
-	font-size: var(--f-s);
+	font-size: 0.8rem;
 	font-weight: 600;
-	color: var(--c-text-heading);
-	background: var(--c-bg-page);
-	border: 1px solid var(--c-border-strong);
+	color: var(--hn-ink);
+	background: var(--hn-soft);
+	border: 1px solid var(--hn-edge);
 	border-radius: 999px;
 	cursor: pointer;
 	transition: background-color 0.15s, border-color 0.15s, color 0.15s;
 
-	&:hover { border-color: var(--c-laterite); }
+	&:hover { border-color: var(--hn-accent); }
 
 	&[aria-pressed="true"] {
-		color: var(--c-bg-on-accent);
-		background: var(--c-laterite);
-		border-color: var(--c-laterite);
+		color: #1c140e;
+		background: $amber;
+		border-color: var(--hn-accent);
 	}
 }
 
-.hero-map-stage { display: grid; gap: var(--s); }
-
-.hero-map-figure { margin: 0; display: grid; gap: var(--s); }
-
-.hero-map-svg {
-	display: block;
-	width: 100%;
-	height: auto;
-	// The viewBox's own ratio, held before layout so nothing below moves.
-	aspect-ratio: 1.82 / 1;
-	background: var(--c-map-void);
-	border-radius: 12px;
-}
-
-.hero-map-district {
-	fill: var(--c-bg-widget-opaque);
-	stroke: var(--c-bg-page);
-	stroke-width: 7;
-	stroke-linejoin: round;
-	transition: fill 0.25s ease-out, opacity 0.2s;
-}
-
-// /map's five steps.
-.hero-map [data-q="1"] { --q: color-mix(in srgb, var(--c-laterite) 14%, var(--c-bg-page)); }
-.hero-map [data-q="2"] { --q: color-mix(in srgb, var(--c-laterite) 24%, var(--c-bg-page)); }
-.hero-map [data-q="3"] { --q: color-mix(in srgb, var(--c-laterite) 44%, var(--c-bg-page)); }
-.hero-map [data-q="4"] { --q: color-mix(in srgb, var(--c-laterite) 68%, var(--c-bg-page)); }
-.hero-map [data-q="5"] { --q: var(--c-laterite); }
-
-.hero-map a[data-q] .hero-map-district { fill: var(--q); }
-.hero-map-swatch[data-q] { background: var(--q); }
-
-.hero-map a { cursor: pointer; }
-.hero-map a:focus-visible { outline: none; }
-
-.hero-map a:hover .hero-map-district,
-.hero-map a:focus-visible .hero-map-district {
-	stroke: var(--c-text-heading);
-	stroke-width: 13;
-}
-
-.hero-map a.is-chosen .hero-map-district {
-	stroke: var(--c-text-heading);
-	stroke-width: 21;
-}
-
-// Sized in map units: one CSS pixel is one user unit inside an SVG, so this
-// is hero_map.py's LABEL_SIZE, about 9px on a phone and 12px on a laptop.
-.hero-map-labels text {
-	font-size: 150px;
-	font-weight: 700;
-	text-anchor: middle;
-	dominant-baseline: central;
-	fill: var(--c-text-heading);
-	stroke: var(--c-bg-page);
-	stroke-width: 34px;
-	stroke-linejoin: round;
-	paint-order: stroke;
-	pointer-events: none;
-}
-
-// The legend: what the steps hold, under the map.
-.hero-map-legend {
-	display: grid;
-	gap: 0.3rem;
-	font-size: var(--f-xs);
-	color: var(--c-text-light);
-}
-
-.hero-map-legend-title { color: var(--c-text-heading); font-size: var(--f-s); }
-
-.hero-map-scale {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.25rem 0.85rem;
-	margin: 0;
-	padding: 0;
-	list-style: none;
-
-	li {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.35rem;
-		margin: 0;
-		white-space: nowrap;
-	}
-}
-
-.hero-map-swatch {
-	flex: none;
-	width: 0.85rem;
-	height: 0.85rem;
-	border-radius: 3px;
-	box-shadow: inset 0 0 0 1px var(--c-border);
-}
-
-// The sentence about the region, or the tapped district. Holds its height,
-// so a tap moves nothing under it.
 .hero-map-panel {
-	padding: var(--s) var(--m);
-	background: var(--c-bg-widget-opaque);
-	border-radius: 12px;
-	border-inline-start: 3px solid var(--c-laterite);
+	display: grid;
+	gap: 0.6rem;
+	padding-top: 0.85rem;
+	border-top: 1px solid var(--hn-line);
 }
 
-.hero .hero-map-panel p {
+.hero-map-stat { display: grid; gap: 0.1rem; }
+
+.hero-map-big {
+	font-size: 2rem;
+	font-weight: 700;
+	line-height: 1.05;
+	letter-spacing: -0.01em;
+	color: var(--hn-ink);
+	font-variant-numeric: tabular-nums;
+	overflow-wrap: anywhere;
+}
+
+.hero-map-big-label { font-size: 0.82rem; color: var(--hn-ink-2); }
+
+.hero-map-rankline {
+	display: grid;
+	gap: 0.4rem;
+
+	&[hidden] { display: none; }
+}
+
+.hero-map-rank {
+	justify-self: start;
+	padding: 0.1rem 0.55rem;
+	font-size: 0.74rem;
+	font-weight: 700;
+	color: var(--hn-accent);
+	background: rgba(228, 163, 89, 0.14);
+	border-radius: 999px;
+}
+
+// Where the sub-county sits among the 11, lowest at the left.
+.hero-map-ticks {
+	position: relative;
+	display: flex;
+	justify-content: space-between;
+	height: 0.85rem;
+	align-items: center;
+
+	i { width: 2px; height: 0.45rem; background: var(--hn-edge); border-radius: 1px; }
+
+	b {
+		position: absolute;
+		top: 0;
+		width: 0.85rem;
+		height: 0.85rem;
+		margin-left: -0.425rem;
+		border-radius: 50%;
+		background: $amber;
+		box-shadow: 0 0 0 3px rgba(228, 163, 89, 0.25);
+		transition: left 0.3s ease-out;
+	}
+}
+
+.hero .hero-map-facts {
 	margin: 0;
 	max-width: none;
-	font-size: var(--f-s);
+	font-size: 0.86rem;
 	line-height: 1.5;
-	color: var(--c-text);
-}
+	color: var(--hn-ink-2);
 
-.hero .hero-map-summary strong { color: var(--c-laterite); }
-
-.hero-map-hint { color: var(--c-text-light); }
-
-.hero .hero-map-panel .hero-map-name {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: var(--s);
-	font-size: 1rem;
-
-	strong { color: var(--c-text-heading); }
-}
-
-.hero-map-close {
-	flex: none;
-	width: 2.25rem;
-	height: 2.25rem;
-	margin: -0.4rem -0.6rem -0.4rem 0;
-	font-size: 1.35rem;
-	line-height: 1;
-	color: var(--c-text-light);
-	background: none;
-	border: 0;
-	border-radius: 50%;
-	cursor: pointer;
-
-	&:hover, &:focus-visible { color: var(--c-text-heading); background: var(--c-bg-widget); }
-}
-
-.hero-map-figures {
-	display: grid;
-	grid-template-columns: repeat(3, minmax(0, 1fr));
-	gap: var(--s);
-	margin: 0.4rem 0;
-
-	div { margin: 0; min-width: 0; }
-
-	dt {
-		margin: 0;
-		font-size: var(--f-xs);
-		color: var(--c-text-light);
-	}
-
-	dd {
-		margin: 0;
-		font-weight: 700;
-		line-height: 1.3;
-		color: var(--c-text-heading);
-		overflow-wrap: anywhere;
-	}
-
-	small {
-		display: block;
-		font-size: var(--f-xs);
-		font-weight: 400;
-		color: var(--c-text-light);
-	}
+	&:empty { display: none; }
 }
 
 .hero-map-more {
-	font-size: var(--f-s);
-	font-weight: 600;
-}
+	justify-self: start;
+	font-size: 0.86rem;
+	font-weight: 700;
+	color: var(--hn-accent);
+	text-decoration: none;
 
-// A phone: three columns squeezed every value onto two or three lines, so the
-// figures are rows, label left and value right.
-@media (max-width: 30rem) {
-	.hero-map-panel { min-height: 10rem; }
-
-	.hero-map-figures {
-		grid-template-columns: 1fr;
-		gap: 0.2rem;
-
-		div {
-			display: flex;
-			align-items: baseline;
-			justify-content: space-between;
-			gap: var(--s);
-		}
-
-		dd { text-align: end; overflow-wrap: normal; }
-
-		small { display: inline; margin-inline-start: 0.35em; }
-	}
-}
-
-@media (min-width: 30.01rem) {
-	.hero-map-panel { min-height: 9.5rem; }
-}
-
-// The narrowest phones, where a households row can take two lines.
-// Measured at 375: the tallest panel is 157px.
-@media (max-width: 23rem) {
-	.hero-map-panel { min-height: 11.5rem; }
+	&:hover, &:focus-visible { text-decoration: underline; text-underline-offset: 0.2em; }
 }
 
 .hero .hero-map-source {
 	margin: 0;
 	max-width: none;
-	font-size: var(--f-xs);
-	color: var(--c-text-light);
+	font-size: 0.68rem;
+	line-height: 1.4;
+	color: var(--hn-ink-3);
+}
+
+// --- The foot: the figures ---------------------------------------
+
+.hero-foot {
+	display: grid;
+	gap: var(--l);
+	margin-top: var(--xl);
+	align-items: end;
+}
+
+
+.hero-night .stat-row {
+	margin: 0;
+	padding-top: var(--m);
+	border-top-color: var(--hn-line);
+}
+
+.hero-night .stat + .stat { border-inline-start-color: var(--hn-line); }
+.hero-night .stat-value { color: var(--hn-ink); }
+.hero-night .stat-label { color: var(--hn-ink-3); }
+
+
+@media (max-width: 40rem) {
+	.hero-night .hero-quick a { padding-inline: 0.7rem; gap: 0.45rem; }
+	.hero-foot { margin-top: var(--l); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.hero-map-district, .hero-map-layer { transition: none; }
-}
-
-// The steps without color-mix(): the laterite at each step's strength. See
-// _variables.scss.
-@supports not (color: color-mix(in srgb, red, red)) {
-	.hero-map [data-q] { --q: var(--c-laterite); }
-	.hero-map a[data-q="1"] .hero-map-district, .hero-map-swatch[data-q="1"] { opacity: 0.14; }
-	.hero-map a[data-q="2"] .hero-map-district, .hero-map-swatch[data-q="2"] { opacity: 0.24; }
-	.hero-map a[data-q="3"] .hero-map-district, .hero-map-swatch[data-q="3"] { opacity: 0.44; }
-	.hero-map a[data-q="4"] .hero-map-district, .hero-map-swatch[data-q="4"] { opacity: 0.68; }
-}
-
-// --- The hero around it (2026-11) -------------------------------------------
-//
-// A warm glow behind the map, a tighter headline, and the search as one pill
-// that lights as a whole when it is typed in.
-
-.hero {
-	padding-block: clamp(var(--xl), 5vw, 4.25rem) calc(clamp(var(--xl), 4vw, 3.5rem) + 6px);
-	background:
-		radial-gradient(ellipse 55% 70% at 88% 30%, var(--c-highlight-soft), transparent 70%),
-		radial-gradient(ellipse 45% 55% at 0% 100%, #d39a2a1c, transparent 70%),
-		var(--c-bg-page);
-}
-
-.hero h1 {
-	max-width: 15ch;
-	font-size: clamp(2.2rem, calc(1.25rem + 2.9vw), 3.5rem);
-	line-height: 1.05;
-	letter-spacing: -0.02em;
-	text-wrap: balance;
-}
-
-.hero .hero-lede { max-width: 44ch; line-height: 1.55; }
-
-.hero .search-form {
-	gap: 0.3rem;
-	max-width: 34rem;
-	padding: 0.3rem;
-	background: var(--c-bg-page);
-	border: 1.5px solid var(--c-border-strong);
-	border-radius: 999px;
-	box-shadow: 0 16px 36px -22px rgba(60, 25, 5, 0.6);
-	transition: border-color 0.15s, box-shadow 0.15s;
-
-	&:focus-within {
-		border-color: var(--c-laterite);
-		box-shadow: 0 0 0 4px var(--c-highlight-soft), 0 16px 36px -22px rgba(60, 25, 5, 0.6);
-	}
-
-	input[type="search"] {
-		min-width: 0;
-		min-height: 3rem;
-		padding-inline: 1.1rem 0.4rem;
-		background: transparent;
-		border: 0;
-		border-radius: 999px;
-		box-shadow: none;
-		outline: none;
-	}
-
-	button.has-label {
-		min-height: 3rem;
-		padding: 0 1.3rem 0 1.05rem;
-		border-radius: 999px;
-	}
-}
-
-.hero-quick a {
-	background: var(--c-bg-widget);
-	border-color: var(--c-border);
-}
-
-
-@media (max-width: 30rem) {
-	.hero .search-form button.has-label { padding: 0 1rem 0 0.85rem; }
+	.hero-map-layer, .hero-night path.hm-district { transition: none; }
+	.hm-pin-dot::before { animation: none; opacity: 0; }
+	.hm-pin-tag, .hero-map-card { animation: none; }
 }

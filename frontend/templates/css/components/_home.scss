@@ -859,7 +859,7 @@
 
 .now-strip {
 	display: block;
-	margin: 0 0 var(--m);
+	margin: 0 calc((100% - 100vw) / 2);
 }
 
 .now-list {
@@ -869,13 +869,14 @@
 	margin: 0;
 	padding: 4px;
 	list-style: none;
+	// The page column's edge, from the viewport's.
+	padding-inline: #{"max(var(--s), calc((100vw - var(--w-page)) / 2 + var(--m) - 4px))"};
 	background: var(--c-bg-widget-opaque);
-	border: 1px solid var(--c-border);
-	border-radius: 14px;
+	border-block: 1px solid var(--c-border);
 	overflow-x: auto;
 	overscroll-behavior-x: contain;
 	scroll-snap-type: x proximity;
-	scroll-padding: 0 4px;
+	scroll-padding-inline: #{"max(var(--s), calc((100vw - var(--w-page)) / 2 + var(--m) - 4px))"};
 	scrollbar-width: none;
 
 	&::-webkit-scrollbar { display: none; }
@@ -1006,16 +1007,7 @@ a.now-link {
 }
 
 @media (max-width: 40rem) {
-	// Edge to edge, one row to swipe, every item at its natural width.
-	.now-strip { margin: 0 calc(-1 * var(--m)) var(--m); }
-
-	.now-list {
-		border-radius: 0;
-		border-inline: 0;
-		padding: 4px var(--s);
-		scroll-padding: 0 var(--s);
-	}
-
+	// One row to swipe, every item at its natural width.
 	.now-item { flex-grow: 0; }
 
 	// The time alone: the date costs the rains their place on the first screen.
