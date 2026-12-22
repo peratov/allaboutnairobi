@@ -36,11 +36,13 @@ If there was also an HIV risk, you need [PEP](/guides/prep-and-pep-in-kenya) as 
 ## Where to go
 
 - **Public health centres and hospitals:** free or a small charge. Go early in the morning.
-- **Non-profit clinics,** such as Marie Stopes and Family Health Options Kenya: modest fees, private, used to young people
+- **Non-profit clinics,** such as MSI (Marie Stopes) and Family Health Options Kenya: modest fees, private, used to young people
 - **Private doctors:** for coils and advice if you have other illnesses
 - **Pharmacies:** pills, condoms and in many places injections
 
 Ask whether [SHA](/guides/registering-for-sha) or your insurance covers it.
+
+**Tell them about other medicines.** Some for TB, epilepsy and HIV make the pill and the implant weaker. The injection and the coils are not affected.
 
 ## Side effects, honestly
 
@@ -68,7 +70,7 @@ Health workers should give you confidential advice. The rules for people under 1
 
 ## Men
 
-Condoms and vasectomy are yours. A vasectomy takes 20 minutes, is done under local anaesthetic, and changes nothing about sex. Come along to the clinic, and share the cost.
+Condoms and vasectomy are yours. A vasectomy takes 20 minutes, is done under local anaesthetic, and changes nothing about sex. It does **not work straight away**: use another method for about three months, until a test shows no sperm. Come along to the clinic, and share the cost.
 
 *This page is general information. A nurse or doctor can match a method to your health.*
 

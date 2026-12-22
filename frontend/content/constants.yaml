@@ -102,11 +102,15 @@ constants:
     fail_on: 2027-07-01
 
   TAX_RETURN_DEADLINE:
-    value: 30 June
+    value: 30 April
     unit: text
-    description: Individual income tax returns for the previous year are due on iTax by 30 June.
-    source: Income Tax Act
-    last_verified: 2026-09-22
+    description: >-
+      Individual income tax returns, nil returns included, are due by the last
+      day of the fourth month after the year of income. In force 1 January
+      2027, so first for 2026 returns. It was 30 June before. Companies keep
+      the sixth month.
+    source: Finance Act 2026, sections 1 and 18 (section 52B, Income Tax Act)
+    last_verified: 2026-12-22
     fail_on: 2027-07-01
 
   # ===========================================================================
@@ -274,6 +278,17 @@ constants:
     source: National Police Service
     last_verified: 2026-09-22
     fail_on: 2028-01-01
+
+  AMBULANCE_NUMBER:
+    value: "922"
+    unit: text
+    description: >-
+      SHA 922 Lifeline, the national ambulance dispatch line launched on
+      5 August 2026. Free from every network, 24 hours, for anyone, registered
+      with SHA or not.
+    source: Capital FM via allAfrica, 5 August 2026
+    last_verified: 2026-12-22
+    fail_on: 2027-07-01
 
   RED_CROSS_EMERGENCY:
     value: "1199"

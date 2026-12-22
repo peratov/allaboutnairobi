@@ -3,6 +3,7 @@ title: Emergencies in Nairobi - numbers, ambulances and what to do
 short_title: Emergencies
 description: What to do in an emergency in Nairobi - the numbers to call, ambulances, fire, crime and gender-based violence, and what to save in your phone now.
 date_created: 2026-09-28
+date_updated: 2026-12-22
 ---
 
 Emergencies are easier to handle if you prepare before one happens. Save the
@@ -11,7 +12,10 @@ few documents to hand.
 
 ## The numbers
 
-- **Police, fire and ambulance:** **{{ EMERGENCY_NUMBER }}**, or **112** from
+- **Ambulance:** **{{ AMBULANCE_NUMBER }}**, the national ambulance line opened
+  in August 2026. The call is free on every network, day and night, and you do
+  not need to be registered with SHA.
+- **Police and fire:** **{{ EMERGENCY_NUMBER }}**, or **112** from
   any mobile.
 - **Kenya Red Cross emergency line:** **{{ RED_CROSS_EMERGENCY }}**, toll free.
 - **Gender-based violence helpline:** **1195**, toll free, 24 hours.
@@ -27,13 +31,14 @@ Also save:
 
 ## Medical emergencies
 
-1. **Call an ambulance**, or if it is faster and safe, drive or take a taxi to
+1. **Call an ambulance** on **{{ AMBULANCE_NUMBER }}**, or if it is faster and safe, drive or take a taxi to
    the nearest emergency department. In Nairobi traffic, the closest capable
    hospital is often the best choice.
 2. **Take your ID, insurance or SHA details**, and a list of medicines and
    allergies.
 3. **Private hospitals** stabilise emergencies, but may ask for a deposit or
-   insurance approval to admit you.
+   insurance approval to admit you. Under the 922 scheme SHA pays for the first
+   24 hours of emergency care at hospitals it has contracts with.
 
 See [Nairobi's main hospitals](/guides/hospitals-in-nairobi).
 
@@ -69,6 +74,8 @@ they are in danger. Take photos and details, and report to the police. See
 - **Keep copies** of your ID, passport and insurance on your phone and in the
   cloud.
 - **Tell someone** your plans when travelling outside the city.
+
+Source: [Capital FM on the 922 ambulance line](https://allafrica.com/stories/202608060070.html).
 
 ## Next
 

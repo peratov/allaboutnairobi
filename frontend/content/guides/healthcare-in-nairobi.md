@@ -3,6 +3,7 @@ title: Healthcare in Nairobi
 short_title: Healthcare
 description: SHA and SHIF, private insurance, the main hospitals, pharmacies, emergencies and ambulances, and health precautions for Nairobi and beyond.
 date_created: 2026-09-22
+date_updated: 2026-12-22
 ---
 
 Nairobi has the best healthcare in East Africa, if you can pay for it: large
@@ -63,7 +64,9 @@ rather than a kiosk, because counterfeit medicines exist.
 
 ## Emergencies
 
-- **Emergency number: {{ EMERGENCY_NUMBER }}**, or 112 from any mobile.
+- **Ambulance: {{ AMBULANCE_NUMBER }}**, the free national line opened in August
+  2026.
+- **Police and fire: {{ EMERGENCY_NUMBER }}**, or 112 from any mobile.
 - **Kenya Red Cross emergency line: {{ RED_CROSS_EMERGENCY }}**.
 - **Private ambulances** are often faster. Services include St John Ambulance,
   and many insurers and hospitals run their own. Save a number in your phone

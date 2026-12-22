@@ -3,6 +3,7 @@ title: Staying safe in Nairobi
 short_title: Safety
 description: The real risks in Nairobi and how people who live here manage them - phones and bags, getting around at night, scams, protests, and emergency numbers.
 date_created: 2026-09-22
+date_updated: 2026-12-22
 ---
 
 Most of daily life in Nairobi is uneventful. The risks are real, though, and
@@ -11,7 +12,8 @@ danger, statistically, is the road.
 
 ## Emergency numbers
 
-- **Police, fire, ambulance: {{ EMERGENCY_NUMBER }}**, or 112 from any mobile.
+- **Ambulance: {{ AMBULANCE_NUMBER }}**, free from any network.
+- **Police and fire: {{ EMERGENCY_NUMBER }}**, or 112 from any mobile.
 - **Kenya Red Cross: {{ RED_CROSS_EMERGENCY }}**.
 
 Save the number of your building's security, a private ambulance service and

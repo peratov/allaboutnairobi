@@ -24,7 +24,8 @@ Kajiado, Machakos, Murang'a and beyond. That includes:
 
 You do **not** normally need it for a plot inside a town or municipality, for
 land passing under a **will or succession**, or where the government is a
-party. Whether a "plot" on the edge of the city still counts as farmland is
+party. One catch: if the inheritance **splits** the land into two or more titles,
+you do need consent. Whether a "plot" on the edge of the city still counts as farmland is
 exactly what to ask a lawyer, because many titles in fast-growing areas still
 say so.
 

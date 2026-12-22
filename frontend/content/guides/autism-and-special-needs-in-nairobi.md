@@ -51,7 +51,7 @@ Visit during class. Are the children busy? Is anyone tied to a chair or alone in
 
 ## Registration and money
 
-Register with the **National Council for Persons with Disabilities**. It opens the door to tax relief for some parents, cash transfers for severe disability, and help with equipment and fees. See [Disability rights and support](/guides/disability-rights-and-support-in-kenya). Ask your insurer in writing what therapy it covers.
+Register with the **National Council for Persons with Disabilities**. It opens the door to help. A 2025 law promises **tax relief** to a parent caring full time for someone with a severe disability, but in November 2026 KRA's rules for it were still a draft. There are also cash transfers for severe disability and help with equipment and fees. See [Disability rights and support](/guides/disability-rights-and-support-in-kenya). Ask your insurer in writing what therapy it covers.
 
 ## Looking after yourselves
 
@@ -63,6 +63,8 @@ Register with the **National Council for Persons with Disabilities**. It opens t
 ## Safety
 
 Many autistic children wander, and love water. Fit high locks, put a phone number on their clothes or a wristband, and teach swimming early.
+
+Source: [KRA on the draft tax exemption rules](https://www.kra.go.ke/news-center/public-notices/2414-income-tax-persons-with-disabilities).
 
 ## Next
 

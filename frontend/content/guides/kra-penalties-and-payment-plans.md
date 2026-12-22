@@ -74,12 +74,14 @@ the country.
 ## Stop it happening again
 
 - File by **{{ TAX_RETURN_DEADLINE }}** every year, even with no income.
+  This is new: until 2026 the date was 30 June.
 - Keep your **email and phone** on iTax current. That is where notices go.
-- Put a yearly reminder in your phone for June.
+- Put a yearly reminder in your phone for **March**.
 - Never leave filing to a cyber café that keeps your password.
 
 Sources: [KRA, 2026 tax amnesty at a glance](https://www.kra.go.ke/2026-tax-amnesty-programme-at-a-glance);
-[KRA service charter](https://www.kra.go.ke/images/publications/KRA-Service-Charter-2026.pdf).
+[KRA service charter](https://www.kra.go.ke/images/publications/KRA-Service-Charter-2026.pdf);
+[Finance Act, 2026, section 18](https://www.kra.go.ke/images/publications/Finance-Act-2026.pdf).
 
 ## Next
 

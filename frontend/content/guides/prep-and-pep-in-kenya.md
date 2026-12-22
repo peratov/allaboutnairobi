@@ -35,7 +35,7 @@ PrEP works for people who do not have HIV but have a real chance of meeting it, 
 
 ## The six-month injection
 
-Kenya began giving **lenacapavir** in **late February 2026**, starting in Nairobi and other counties with many cases, and adding more in stages. The Ministry of Health says it is **free** in public facilities.
+Kenya began giving **lenacapavir** in **late February 2026**, starting in Nairobi and other counties with many cases, and adding more in stages. Supplies were short in the first months, so phone the clinic before you travel. The Ministry of Health says it is **free** in public facilities.
 
 - At the first visit you get **two injections and some tablets**.
 - Then come back every **six months**. Put the date in your phone.

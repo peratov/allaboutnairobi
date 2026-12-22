@@ -42,8 +42,8 @@ get the new design even if you lost the old one. Your ID number stays the same.
 ## What it costs
 
 The government waived the replacement fee for much of 2026, and extended that
-waiver once, to 30 October 2026. We found no announcement of a longer
-extension. Before the waiver the charge was about a thousand shillings, paid
+waiver once, to 30 October 2026. We found no Gazette notice of a longer
+extension, though one news site reported a promise to run it into 2027. Before the waiver the charge was about a thousand shillings, paid
 through [[eCitizen]]. Ask at the desk which rule applies on the day, and pay
 only against an eCitizen invoice, never in cash to a person.
 

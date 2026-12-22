@@ -11,8 +11,8 @@ If you are reading this for yourself, that is the hardest step done. If it is fo
 ## Talk to someone today
 
 - **1192** - free helpline of **NACADA**, the national authority on alcohol and drugs. Call it for yourself or about someone else.
-- **Befrienders Kenya, 0722 178 177** - if you feel you cannot go on
-- **999 or 112**, or the nearest casualty, for an overdose, a fit, or someone who will not wake up. Lay them on their side.
+- **Befrienders Kenya, 0722 178 177** - if you feel you cannot go on. Listings give **daytime hours, about 9am to 5pm**. At night call the Red Cross on **{{ RED_CROSS_EMERGENCY }}**, or go to casualty.
+- **{{ AMBULANCE_NUMBER }}**, the free ambulance line, or the nearest casualty, for an overdose, a fit, or someone who will not wake up. Lay them on their side.
 
 See [Mental health support](/guides/therapy-and-mental-health-in-nairobi) for more lines.
 

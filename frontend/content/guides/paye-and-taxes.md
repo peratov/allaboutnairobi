@@ -3,6 +3,7 @@ title: PAYE, NSSF, SHIF and the Housing Levy in Kenya
 short_title: PAYE and taxes
 description: How Kenyan payroll deductions work in 2026 - PAYE bands, personal relief, NSSF, SHIF and the Housing Levy - with a worked example and filing your return.
 date_created: 2026-09-22
+date_updated: 2026-12-22
 ---
 
 Four things come off a Kenyan salary before it reaches you: pension, health
@@ -84,7 +85,8 @@ matters more than NHIF did at higher salaries. See
 
 Everyone with a [[KRA PIN]] must file a return on [[iTax]] by
 **{{ TAX_RETURN_DEADLINE }}** for the previous calendar year, even if PAYE has
-already paid all the tax.
+already paid all the tax. Until 2026 the date was 30 June; it moved forward from
+1 January 2027.
 
 1. Ask your employer for your **P9 form**, which shows your pay and the tax
    deducted for the year.

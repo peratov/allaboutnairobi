@@ -46,9 +46,13 @@ You do not have to know which it was. Doctors treat the **signs**.
 It has to be the right kind for African snakes, given in a **hospital** that can handle an allergic reaction. Not every clinic has it. If you can, **phone ahead** while travelling: "We have a snake bite. Do you have antivenom?" In Nairobi try Kenyatta National Hospital and the larger private ones. County referral hospitals in snake
 areas, such as Kitui, Kilifi, Baringo and Taita Taveta, are used to it.
 
-Call **999, 112** or the Red Cross on **{{ RED_CROSS_EMERGENCY }}** if you have no transport. See [Ambulances](/guides/ambulances-in-nairobi).
+Call **{{ AMBULANCE_NUMBER }}**, the free national ambulance line, or the Red Cross on **{{ RED_CROSS_EMERGENCY }}** if you have no transport. See [Ambulances](/guides/ambulances-in-nairobi).
 
 Even with no signs at first, stay **24 hours** for observation. "Dry" bites happen, but you can't know in advance.
+
+## Compensation
+
+The state pays for injuries by some wild animals, but **snakes are not on the list** in the wildlife law. A court refused a claim on this ground in 2025. Leaders have asked for them to be put back, so check with the Kenya Wildlife Service if someone dies or is disabled.
 
 ## In Nairobi
 
@@ -67,6 +71,8 @@ If there is one in the house, shut the door, put a towel along the gap, keep chi
 Boots and long trousers, stay on the path, do not lift stones, and zip up the tent. For most travellers, road accidents are a hundred times the danger. See [Hiking near Nairobi](/guides/hiking-near-nairobi).
 
 *This is general first-aid information. Get medical help for every bite.*
+
+Source: [The Standard on the snakebite ruling](https://www.standardmedia.co.ke/business/amp/national/article/2001520564/bitten-but-not-covered-man-loses-sh2m-in-snakebite-court-battle).
 
 ## Next
 

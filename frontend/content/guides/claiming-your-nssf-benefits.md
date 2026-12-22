@@ -60,7 +60,8 @@ such as a residence visa and a sworn statement.
 4. You may be asked for fingerprints.
 5. Keep the **claim number** and follow up.
 
-NSSF says it aims to pay within about ten working days of a complete claim.
+Reports of NSSF's own target range from ten to fifteen working days after a
+complete claim.
 Incomplete ones take far longer. The usual hold-up is a name that does not
 match or months of missing contributions.
 

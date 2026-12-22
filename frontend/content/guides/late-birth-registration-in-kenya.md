@@ -70,7 +70,11 @@ because two records that disagree cause trouble for years.
 ## If the father is not named
 
 A birth can be registered without a father's name. The mother can register it
-alone. Adding a father's name later needs his agreement, or a court order.
+alone. Adding a father's name later is simplest with his agreement. The High
+Court ruled in 2016 that children of unmarried parents have a right to their
+father's name, but later judgments have not all followed it, so expect to need a
+DNA test and a lawyer if he refuses. **Removing** a father's name takes a court
+order.
 Unmarried parents who both want to be on the certificate should go together.
 
 !!! warning "Do not buy a certificate"
@@ -78,7 +82,9 @@ Unmarried parents who both want to be on the certificate should go together.
     that is not in the register fails the moment a school, embassy or
     immigration checks it, and using one is an offence.
 
-Sources: [the Births and Deaths (Late Registration) Rules](https://new.kenyalaw.org/akn/ke/act/ln/1971/154/eng@2024-10-01);
+Sources: [Oxford Human Rights Hub on the 2016 ruling](https://ohrh.law.ox.ac.uk/promoting-the-best-interests-of-the-child-kenyan-high-court-breathes-life-into-the-right-to-a-name-and-an-identity/);
+[Hapa Kenya on removing a name](https://hapakenya.com/2026/07/29/when-a-fathers-name-can-be-removed-from-a-childs-birth-certificate-in-kenya/);
+[the Births and Deaths (Late Registration) Rules](https://new.kenyalaw.org/akn/ke/act/ln/1971/154/eng@2024-10-01);
 [Business Radar on the eCitizen steps](https://businessradar.co.ke/ecitizen-late-birth-registration/).
 
 ## Next

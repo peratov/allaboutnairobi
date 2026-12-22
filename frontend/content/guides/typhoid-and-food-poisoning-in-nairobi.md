@@ -53,13 +53,16 @@ Fever, vomiting and diarrhoea can be **malaria**, especially after a trip to the
 - **Food:** hot, cooked and peeled. Look for a stall with a queue. See [Street food](/guides/street-food-in-nairobi).
 - **Salad, juice and ice** cause more trouble than meat.
 - **Leftovers:** in the fridge within two hours. After a long power cut, throw away meat and milk.
-- **Vaccines:** typhoid's gives good but not perfect cover for a few years. There is a cholera one, used in outbreaks.
+- **Vaccines:** since July 2025 children in Kenya get a **free typhoid vaccine at 9 months**, at any clinic that gives baby vaccines. It protects for at least four years. Older children and adults can pay for one privately. It is good but not perfect, so still wash hands. There is a cholera one, used in outbreaks.
 
 ## Did a restaurant do it?
 
 If several people who ate the same thing fall ill, report it to the **county public health office**, and keep the receipt. See [Nairobi county services](/guides/nairobi-county-services). Remember that illness can start anywhere from two hours to three days after the meal, so the last thing you ate is not always the cause.
 
 *General information, not medical advice. If in doubt, go.*
+
+Sources: [WHO Africa on the 2025 vaccination campaign](https://www.afro.who.int/node/22070);
+[Gavi on the typhoid vaccine in Kenya](https://www.gavi.org/vaccineswork/how-kenyas-new-typhoid-vaccine-rolled-out-heart-most-risk-communities).
 
 ## Next
 

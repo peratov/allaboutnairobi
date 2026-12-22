@@ -40,8 +40,8 @@ For the calendar year, which covers individuals and most small businesses:
 Farmers have a different pattern: three-quarters by the third date and the rest
 by the fourth.
 
-The balance falls due **before** the {{ TAX_RETURN_DEADLINE }} return deadline.
-People who wait for the return to pay find interest on it.
+The balance and the yearly return are now due on the **same day**. Until 2026
+the return came two months later, on 30 June. Pay late and interest is added.
 
 ## How much to pay
 

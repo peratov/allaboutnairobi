@@ -49,8 +49,9 @@ money. It should appear in your own account.
 3. If one is missing, ask the client. It usually means they deducted the tax and
    never sent it to KRA.
 
-No certificate, no credit. Chase it in the same month. In June, with the
-accounts person on leave, it is much harder.
+No certificate, no credit. Chase it in the same month. In April, with
+everyone else asking and your return due by {{ TAX_RETURN_DEADLINE }}, it is
+much harder.
 
 ## Claiming it in your return
 

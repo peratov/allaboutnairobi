@@ -3,12 +3,18 @@ title: How to file your KRA return with a P9 in Kenya
 short_title: Filing with a P9
 description: Step by step for employees - getting your P9, filing the employment income return on iTax, claiming reliefs, and what to do if it says you owe tax.
 date_created: 2026-09-28
+date_updated: 2026-12-22
 ---
 
 If you had a salary last year, PAYE was taken off every month, but you still
 have to file an annual return by **{{ TAX_RETURN_DEADLINE }}**. For most
 employees it is a matter of copying figures from one form, the **P9**, into
 [[iTax]].
+
+!!! info "The deadline moved from 30 June to 30 April"
+    The Finance Act, 2026 brought it forward from 1 January 2027, so your
+    return for **2026** is due by **30 April 2027**. Ask for your P9 early.
+    See the [Finance Act, 2026, section 18](https://www.kra.go.ke/images/publications/Finance-Act-2026.pdf) and [KRA on the Finance Act, 2026](https://www.kra.go.ke/finance-act-2026-what-it-means-for-you).
 
 ## Get your P9
 

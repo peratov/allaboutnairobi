@@ -3,6 +3,7 @@ title: What to do after a car accident in Kenya
 short_title: After a car accident
 description: What to do after a road accident in Kenya - safety at the scene, photos and details, reporting to the police, the police abstract, and your insurance claim.
 date_created: 2026-11-15
+date_updated: 2026-12-22
 ---
 
 A crash is frightening, and what you do in the first hour shapes everything
@@ -13,8 +14,8 @@ something worse.
 ## At the scene
 
 1. **Stop.** Leaving the scene of an accident is an offence.
-2. **Check for injuries.** If anyone is hurt, call **{{ EMERGENCY_NUMBER }}**
-   for an ambulance and the police. Don't move an injured person unless they
+2. **Check for injuries.** If anyone is hurt, call **{{ AMBULANCE_NUMBER }}**
+   for an ambulance and **{{ EMERGENCY_NUMBER }}** for the police. Don't move an injured person unless they
    are in danger where they are. See [Emergencies in Nairobi](/guides/emergencies-in-nairobi).
 3. **Make the scene safe.** Hazard lights on, and put out your warning
    triangles behind the car.

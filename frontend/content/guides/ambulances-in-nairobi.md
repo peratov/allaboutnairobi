@@ -6,10 +6,11 @@ date_created: 2027-02-24
 publish_on: 2027-02-24
 ---
 
-There is no single ambulance service in Nairobi that always comes. There are several, run by the county, charities, hospitals and private companies. The time to choose one is today, not at 2am with someone on the floor.
+Since August 2026 Kenya has had one national ambulance number, **{{ AMBULANCE_NUMBER }}**. It is new, so keep a second and third number too: the county, charities, hospitals and private companies all run ambulances, and no single one always comes. The time to choose one is today, not at 2am with someone on the floor.
 
 ## Numbers to save now
 
+- **{{ AMBULANCE_NUMBER }}** - the national line, run from the Social Health Authority's dispatch centre in Nairobi. The call is **free on every network**, day and night. They find the nearest available ambulance.
 - **{{ RED_CROSS_EMERGENCY }}** - Kenya Red Cross and its ambulance service
 - **{{ EMERGENCY_NUMBER }}** or **112** - police emergency line, which can call others
 - the **private ambulance company** your insurance uses. It is on your card.
@@ -26,7 +27,7 @@ Private ambulances charge, often **before or on arrival**, depending on distance
 1. **Medical insurance:** most policies include it if you call **their** number and not another.
 2. **Membership:** companies sell yearly cover for a person, family, school or office for a modest sum. For a family with small children or an older parent, it is good value.
 3. **Your estate or employer** may already have a contract. Ask.
-4. **SHA** has an emergency fund meant to cover ambulances and emergency care. How well it works in practice varies, so ask the hospital.
+4. **{{ AMBULANCE_NUMBER }}:** the government says SHA's emergency fund pays for the ambulance and the **first 24 hours** of emergency treatment, whether or not you are registered. We found little reporting yet on how well this works, so ask before you are moved to another hospital.
 
 ## What to say
 
@@ -45,7 +46,9 @@ Stay on the line. They may talk you through first aid.
 
 **Wait for an ambulance** if the person may have hurt their **neck or back**, cannot be moved, is not breathing properly or needs oxygen.
 
-**Go by car or taxi** if traffic is bad, the hospital is near, and they can sit: for example, a deep cut, a child with a fever, or many strokes and heart attacks, where minutes matter most. In Nairobi the honest answer is often to go. Phone the hospital on the way, put on hazard lights, and drive safely.
+**Go by car or taxi** if the hospital is near and they can sit: for example, a deep cut or a child with a fever.
+
+**Heart attack or stroke:** call first. An ambulance can treat a heart that stops on the way, and a car cannot. But minutes matter, so if they cannot tell you one is close, go by car at once, with a second adult beside the patient. The patient must never drive. Phone the hospital on the way, put on hazard lights, and drive safely.
 
 Ride-hailing drivers may refuse. A neighbour's car is faster. Agree with one in advance.
 
@@ -62,6 +65,9 @@ A one-day first-aid course from the Red Cross or St John costs less than a dinne
 ## Where to go
 
 Choose a hospital with **casualty open 24 hours, and an ICU**. See [Hospitals in Nairobi](/guides/hospitals-in-nairobi). By law, a hospital must **stabilise an emergency patient before asking for a deposit**. If you are refused, say "This is an emergency under Article 43 of the Constitution," and ask for the name of the person in charge.
+
+Sources: [Capital FM on the 922 ambulance line](https://allafrica.com/stories/202608060070.html);
+[Dawan Africa on the dispatch centre](https://www.dawan.africa/news/president-ruto-launches-922-lifeline-to-cut-emergency-response-times-nationwide).
 
 ## Next
 

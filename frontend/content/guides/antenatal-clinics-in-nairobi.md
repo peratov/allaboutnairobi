@@ -10,7 +10,7 @@ Go to your first clinic as soon as you know, ideally **before 12 weeks**. Many w
 
 ## How many visits?
 
-The World Health Organization advises **eight contacts** in a pregnancy. Four is the least that Kenya has long asked for. A normal pattern is one before 12 weeks, then about every month, and every two weeks or weekly at the end.
+**Eight contacts** in a pregnancy. The World Health Organization advises it, and Kenya adopted it in 2022 in place of the old four. A normal pattern is one before 12 weeks, then about every month, and every two weeks or weekly at the end.
 
 ## The first visit
 
@@ -41,7 +41,7 @@ Clinics in Kenya should not tell you the sex for the purpose of choosing. Many t
 | Same doctor? | Rarely | Often |
 | If things go wrong | Referral hospitals have specialists | Depends on the hospital |
 
-You can mix: a public clinic for routine visits and a private scan. Check whether [SHA](/guides/registering-for-sha) is paid up **now**, because you will want it for the birth, and ask what it covers at that hospital. See [Giving birth in Nairobi](/guides/giving-birth-in-nairobi).
+You can mix: a public clinic for routine visits and a private scan. Check whether [SHA](/guides/registering-for-sha) is paid up **now**, because you will want it for the birth, and ask what it covers at that hospital. Under the 2026 rules, births at **level 2 and 3** public facilities are free for registered members. See [Giving birth in Nairobi](/guides/giving-birth-in-nairobi).
 
 ## Go to hospital today if you have
 
@@ -69,6 +69,9 @@ Do not wait for clinic day, and do not wait for your husband or mother-in-law to
 One in several women feels low or very anxious during pregnancy or after. It is common, and it can be treated. Tell the nurse, or see [Mental health support](/guides/therapy-and-mental-health-in-nairobi).
 
 *General information only. Follow the advice of your own clinic.*
+
+Sources: [LSTM on eight antenatal contacts in Kenya](https://lstmed.ac.uk/news/eight-and-more-antenatal-care-contacts-in-pregnancy-is-it-feasible/);
+[Ministry of Health on the 2026 tariffs](https://health.go.ke/node/2432).
 
 ## Next
 

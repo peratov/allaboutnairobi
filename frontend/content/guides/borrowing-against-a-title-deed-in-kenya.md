@@ -54,11 +54,11 @@ payment and the land is "sold". Never:
 
 The Land Act sets out stages, and a lender who skips one can be stopped by a court:
 
-1. A **statutory notice** saying what you owe, with time to put it right. It is up to
-   three months.
+1. A **statutory notice** saying what you owe, with time to put it right. For missed
+   payments that is **three months, counted from the day you are served**.
 2. A second notice that the lender intends to **sell**, with at least 40 days.
 3. A fresh **valuation**, because the lender must try to get a fair price.
-4. The **auctioneer's** notice, and then a public auction.
+4. The **auctioneer's** notice, normally 45 days, and then a public auction.
 
 At any stage before the hammer falls you can **pay up and save it**. Better, ask the bank to
 let you **sell it yourself**: an auction brings the lowest price of all.

@@ -107,3 +107,11 @@ and regulated: HELB becoming TEFA (private university students, older loans),
 KNEC becoming KNEAC, and school levies. Also: the 2027 dates for the last KCSE,
 the county bursary judgment, 2027 senior school fees, TSC's entry grades, the
 next KDF and police adverts, the 2027 ACCA exams, and Eid dates.
+
+**The health, legal and money guides were fact-checked on 2026-12-22.** The two
+big finds: individual tax returns are due 30 April from 2027 (Finance Act 2026,
+s.18; nil returns too, the 31 January date was only in the Bill), and the free
+national ambulance line, 922. Check again: how 922 performs, whether Parliament
+kept the 2026 SHA tariffs (Legal Notice 78), the ID replacement fee after 30
+October 2026, KRA's disability exemption rules (draft in November 2026), snakes
+in a new wildlife law, and lenacapavir's later counties.

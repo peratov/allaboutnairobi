@@ -3,12 +3,20 @@ title: How to file a KRA nil return on iTax in Kenya
 short_title: Filing a nil return
 description: Step by step - who should file a nil return, how to do it on iTax in five minutes, the deadline and the penalty for missing it.
 date_created: 2026-09-28
+date_updated: 2026-12-22
 ---
 
 Everyone with a [[KRA PIN]] must file an income tax return every year by
 **{{ TAX_RETURN_DEADLINE }}**, even in a year with no income. If you had no
 taxable income at all, that return is a **nil return**. It takes a few minutes
 on [[iTax]].
+
+!!! info "The deadline moved from 30 June to 30 April"
+    The Finance Act, 2026 brought it forward from 1 January 2027, so your
+    return for **2026** is due by **30 April 2027**. Nil returns have the same
+    date. Some reports say 31 January, but that was in the Bill, not in the Act
+    that passed.
+    See the [Finance Act, 2026, section 18](https://www.kra.go.ke/images/publications/Finance-Act-2026.pdf) and [KRA on the Finance Act, 2026](https://www.kra.go.ke/finance-act-2026-what-it-means-for-you).
 
 ## Should you file a nil return?
 

@@ -3,6 +3,7 @@ title: Tax on crypto in Kenya
 short_title: Crypto tax
 description: How crypto is taxed in Kenya since the Digital Asset Tax was repealed - excise on platform fees, income tax on trading and crypto pay, records to keep.
 date_created: 2026-11-10
+date_updated: 2026-12-22
 ---
 
 Kenya's crypto tax rules changed in 2025. The headline tax most people heard

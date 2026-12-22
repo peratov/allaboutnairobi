@@ -3,6 +3,7 @@ title: Nairobi's main hospitals - which to use and what to expect
 short_title: Hospitals in Nairobi
 description: A guide to Nairobi's major private and public hospitals - where they are, what they are known for, emergencies, costs and paying with SHA or insurance.
 date_created: 2026-09-28
+date_updated: 2026-12-22
 ---
 
 Nairobi has the best-equipped hospitals in East Africa, and people travel
@@ -40,8 +41,8 @@ routine visits.
 
 ## Emergencies
 
-- Call **{{ EMERGENCY_NUMBER }}** or the Kenya Red Cross on
-  **{{ RED_CROSS_EMERGENCY }}** for an ambulance. Many private hospitals and
+- Call **{{ AMBULANCE_NUMBER }}**, the free national ambulance line, or the Kenya
+  Red Cross on **{{ RED_CROSS_EMERGENCY }}**. Many private hospitals and
   ambulance services have their own numbers, and some insurers include
   ambulance cover - save the numbers in your phone.
 - **Go to the nearest emergency department** that can treat you; big private

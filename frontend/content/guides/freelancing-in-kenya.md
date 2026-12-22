@@ -3,6 +3,7 @@ title: Freelancing in Kenya
 short_title: Freelancing
 description: Working for yourself in Kenya - registering, invoicing through eTIMS, withholding tax from Kenyan clients, getting paid from abroad, and your own NSSF and SHIF.
 date_created: 2026-09-23
+date_updated: 2026-12-22
 ---
 
 Nairobi has a large freelance workforce - designers, developers, writers,
@@ -40,7 +41,7 @@ the [withholding tax calculator](/tools/withholding-tax-calculator).
 ## Tax
 
 You file an **annual income tax return** on [[iTax]] by
-{{ TAX_RETURN_DEADLINE }}, declaring your freelance income and claiming the
+{{ TAX_RETURN_DEADLINE }} (it was 30 June until 2026), declaring your freelance income and claiming the
 withholding tax already deducted. Keep records of income and expenses, which
 reduce your taxable profit. Small businesses may be able to use turnover tax
 instead - ask an accountant, as some professional services are excluded.
