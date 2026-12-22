@@ -89,7 +89,11 @@ class CollectionsProcessor(EntryContextProcessor):
             # in Jinja means a recursive macro, and the index wants the number
             # beside every heading so a reader can see the shape of the site
             # before scrolling into it.
-            collection["entry_count"] = len(entries_in_collection(collection))
+            # Pages held back by `publish_on` are not in the context, and must not
+            # be counted, or the number promises guides the list does not show.
+            collection["entry_count"] = sum(
+                uri in context["entries"] for uri in entries_in_collection(collection)
+            )
 
     def process_entry(self, context: Context, entry_uri: EntryURI) -> None:
         if Path(entry_uri).name == "collections.yaml":

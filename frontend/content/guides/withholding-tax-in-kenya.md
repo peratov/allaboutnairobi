@@ -1,0 +1,85 @@
+---
+title: "Withholding tax in Kenya: why you were paid less"
+short_title: "Withholding tax"
+description: "Why a client took 5% off your invoice in Kenya, which payments carry withholding tax, how to get the certificate, and how to claim the money back."
+date_created: 2027-01-12
+publish_on: 2027-01-12
+---
+
+You invoice for KES 100,000 and KES 95,000 arrives. Your client has not cheated
+you. They have paid part of **your income tax** to KRA for you, and you can
+claim it later, if the paperwork exists.
+
+## What it is
+
+**Withholding tax** is income tax collected by the person paying, before you get
+the money. The payer sends it to KRA against **your** [[KRA PIN]]. For most
+resident freelancers it is an advance on your yearly bill, not an extra tax.
+
+## Common rates for residents
+
+- **Professional, consultancy and management fees:** {{
+  WHT_PROFESSIONAL_RESIDENT }}%, on invoices of KES {{
+  WHT_PROFESSIONAL_THRESHOLD|shillings }} or more in a month
+- **Interest from a bank:** {{ INTEREST_WHT_RATE }}%, and usually final
+- **Dividends** from Kenyan companies: {{ DIVIDEND_WHT_RATE }}%, and final
+
+For someone **not resident** in Kenya, professional fees carry {{
+WHT_PROFESSIONAL_NONRESIDENT }}%, unless a tax treaty says less. Other payments
+such as royalties, commissions and some contract work have rates of their own.
+
+Work out what you should receive with the [withholding tax
+calculator](/tools/withholding-tax-calculator).
+
+## Final or not?
+
+- **Final** means that is the end of it: you do not add that income to your
+  return. Bank interest and dividends for individuals work this way.
+- **Not final** means it counts towards your bill. Fees for your work are in
+  this group. If your real rate is higher, you pay the difference. If you earned
+  very little, you may be due a refund.
+
+## Get the certificate
+
+The payer creates a **withholding certificate** in iTax when they send the
+money. It should appear in your own account.
+
+1. Log in to [[iTax]] and look under **Certificates**.
+2. Match them against your invoices, every quarter.
+3. If one is missing, ask the client. It usually means they deducted the tax and
+   never sent it to KRA.
+
+No certificate, no credit. Chase it in the same month. In June, with the
+accounts person on leave, it is much harder.
+
+## Claiming it in your return
+
+The certificates feed into your income tax return, in the section for
+withholding tax. Check that the total agrees with your own list. Then:
+
+- **income** goes in at the **full invoice amount**, not what reached your bank
+- the tax withheld is taken off what you owe
+- any excess is carried forward or refunded. Refunds are slow.
+
+## Setting your price
+
+Quote the full amount and say "less applicable taxes". If a client promises you
+a **net** figure, agree in writing who pays the tax. If you are VAT-registered,
+remember that VAT is on top, and some clients withhold a small part of that as
+well.
+
+## If you are the one paying
+
+A business that pays a consultant must **deduct, send and certify**. KRA wants it
+within days, not months. If you do not deduct, KRA can ask you for the tax. Ask
+every supplier for a PIN and an eTIMS invoice. See [eTIMS for small
+businesses](/guides/etims-for-small-businesses).
+
+Source: [KRA, types of taxes](https://kra.go.ke/individual/filing-paying/types-of-taxes).
+Finance Acts change the rates, usually from July.
+
+## Next
+
+- [Freelancing](/guides/freelancing-in-kenya)
+- [Instalment tax](/guides/instalment-tax-in-kenya)
+- [PAYE and taxes](/guides/paye-and-taxes)

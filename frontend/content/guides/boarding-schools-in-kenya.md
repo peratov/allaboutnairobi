@@ -1,0 +1,78 @@
+---
+title: "Boarding schools in Kenya: choosing, costs and first term"
+short_title: "Boarding schools"
+description: "Is boarding right for your child? Public and private boarding schools in Kenya, what to look for on a visit, safety, fees, homesickness and warning signs."
+date_created: 2027-01-06
+publish_on: 2027-01-06
+---
+
+Many Kenyan parents went to boarding school, and either loved it or still talk about the beans. Things have changed. Policy now favours **day schooling for younger children**, and the state has discouraged boarding before junior school. For senior school it's still very common.
+
+## Is it right for this child?
+
+It can be good if:
+
+- the day school near you is weak, or the trip is two hours
+- home is crowded, unsafe or moving about
+- your child is independent and **wants** to go
+
+Think again if they're under 12, have a health problem that needs watching, wet the bed, are already being bullied, or if the real reason is that you're tired. That is allowed, but there may be other answers.
+
+Talk **with** them. A child who's had a say settles sooner.
+
+## Kinds
+
+| Kind | About |
+| --- | --- |
+| National and large public schools | Strong results, big numbers, places by selection |
+| County and sub-county public | Closer, cheaper, mixed quality |
+| Private Kenyan | Smaller, wide range of price |
+| International boarding | Expensive, foreign curriculum, weekly boarding |
+| **Weekly boarding** | Home on Friday. Worth looking for. |
+
+For places in public senior schools, see [Grade 10 placement](/guides/senior-school-and-grade-10-placement).
+
+## Visit, and look in the right places
+
+Everyone shows you the laboratory. Ask to see:
+
+1. a **dormitory**: beds not touching, windows without locked bars, two exits, fire extinguishers. Kenyan children have **died in dormitory fires**. If the doors are locked from outside at night, leave.
+2. **toilets and showers**, and count them
+3. the **kitchen** at noon
+4. the **sick room**, and who's there at 2am
+5. the **matron**. You'll be trusting her more than the head.
+6. pupils at break. Do they look at teachers or away?
+
+Then ask: How do you deal with bullying? Give me an example. Can my child ring home? How do you punish? (**Caning is illegal**.) What counselling is there? What's the last serious incident?
+
+## Money
+
+Fee note, plus uniform, box, mattress, bedding, shoes, sanitary items, trips, pocket money, transport and "development". Get the full list before the first term, because it can equal another term's fees. Government sets **maximum fees** for public schools. Ask for receipts for anything more. See [Bursaries](/guides/bursaries-and-scholarships-in-kenya).
+
+## The box
+
+Label **everything**. Two padlocks, spare keys with the matron. Plain things, since good ones vanish. Medicine goes to the nurse with a note. A photo from home. Phones are usually forbidden.
+
+## The first month
+
+- Say goodbye **cheerfully, and go**. Cry in the car.
+- Almost every child is homesick. It usually fades in two or three weeks.
+- Write **letters**. They read them fifty times.
+- When they ring in tears, listen, and don't promise to come and fetch them tonight. Ask, "What was one good thing?"
+- Go to **every** visiting day.
+
+## Warning signs
+
+Something's wrong if there are marks they can't explain, lost weight, wet beds, falling grades, sudden silence, fear of one person, or begging not to go back with **no reason** given. Believe them. Go there the same day. Ask to see them alone.
+
+For abuse, call **116** (Childline, free) and the police, and don't let the school "handle it inside". Teachers who abuse can be struck off and jailed.
+
+## Coming home
+
+The first two days they'll sleep and eat. Don't open the report book at the door. Make their bed, cook what they like, and wait. They'll talk on day three, in the car, looking the other way.
+
+## Next
+
+- [Senior school and Grade 10](/guides/senior-school-and-grade-10-placement)
+- [What school costs](/guides/what-school-really-costs-in-nairobi)
+- [Bursaries and scholarships](/guides/bursaries-and-scholarships-in-kenya)

@@ -1,0 +1,82 @@
+---
+title: "New number plates in Kenya: how to apply and collect"
+short_title: "Number plates"
+description: "Replacing old plates with the reflective new-generation ones - who needs them, applying on eCitizen, lost or stolen plates, personalised plates and collection."
+date_created: 2027-02-22
+publish_on: 2027-02-22
+---
+
+Kenya has been moving every vehicle to **reflective plates with a hologram and a serial number**, which are harder to copy. New cars get them automatically. For older ones you apply, and the process is easier than the queue at the collection counter suggests.
+
+## Do you have to change?
+
+The new plates were launched in 2022, and the first deadline, in 2024, passed without most cars having them. NTSA has pushed government vehicles hardest. We found **no firm date for private cars** at the end of 2026, but that can change with one notice. You will need them anyway when you:
+
+- **transfer** a vehicle to a new owner
+- replace a **lost, stolen or damaged** plate
+- register for the first time
+
+If you are [buying a used car](/guides/buying-a-used-car-in-kenya), ask the seller about it before you pay.
+
+## How to apply
+
+1. Sign in at **serviceportal.ntsa.go.ke** with [[eCitizen]].
+2. Choose **reflective number plates**, then your vehicle.
+3. Check that the details match your logbook.
+4. Choose a **collection point**, such as a [[Huduma Centre]] near you.
+5. Pay. Recent reports give about **KES 3,000 for a pair** and roughly half for one, plus the convenience fee.
+6. Wait for the message that they are ready.
+
+The vehicle has to be in **your name** in NTSA's system. If it is not, finish the [logbook transfer](/guides/transferring-a-car-logbook) first. That is the most common block.
+
+## Collecting
+
+Go yourself with:
+
+- your **original ID**
+- the **old plates**, which you hand in
+- the logbook or a copy
+- the payment receipt
+
+If you send someone, write a letter of authority and give them a copy of your ID. Don't leave plates uncollected for months. NTSA has complained of thousands lying about.
+
+Fit them **straight away**, with proper screws. Theft of plates is real, so use tamper-proof screws or have them riveted.
+
+## Lost or stolen plates
+
+1. Report to the **police** the same day, and get an abstract. Someone may be using your number for a crime.
+2. Apply for a replacement, and upload the abstract.
+3. Keep a copy of both in the car. Do not drive for weeks with a handwritten card.
+
+If you get fines for places you have never been, your number may have been **copied**. Take the abstract and proof of where you were to NTSA.
+
+## Plate series, in brief
+
+| Plate | Means |
+| --- | --- |
+| K + two letters, digits, letter | Private and most commercial vehicles |
+| KM followed by letters | Motorcycles |
+| GK | Government |
+| CD, UN and similar, red or blue | Embassies and agencies |
+| KD or trade plate | Dealers' cars on test |
+| ZD and others | Trailers |
+
+Electric vehicles have been given **green** plates.
+
+## Personalised plates
+
+You can have a chosen word or number for a high fee, set by law and running to hundreds of thousands of shillings or more. Apply on the same portal. NTSA refuses anything rude, political or already taken.
+
+## Don't
+
+- cover the plate with tinted plastic, bend it or paint it
+- buy one made on Kirinyaga Road. It is an offence, and cameras now read plates.
+- pay an "agent" more than the fee
+
+With **camera fines** spreading, a dirty or wrong plate costs money. See [Traffic offences and fines](/guides/traffic-offences-and-fines-in-kenya).
+
+## Next
+
+- [Transferring a logbook](/guides/transferring-a-car-logbook)
+- [Traffic offences and fines](/guides/traffic-offences-and-fines-in-kenya)
+- [Buying a used car](/guides/buying-a-used-car-in-kenya)

@@ -60,9 +60,6 @@
     - uri: guides/shipping-belongings-to-kenya.md
     - uri: guides/applying-for-a-kenyan-passport.md
     - uri: guides/applying-for-visas-from-nairobi.md
-    - uri: guides/certificate-of-good-conduct.md
-    - uri: guides/getting-a-birth-certificate.md
-    - uri: guides/changing-your-name-in-kenya.md
 
 - id: housing
   type: guides
@@ -127,6 +124,35 @@
     - uri: guides/buying-off-plan-in-kenya.md
     - uri: guides/airbnb-hosting-in-nairobi.md
     - uri: guides/housing-levy-and-boma-yangu.md
+    - uri: guides/living-in-parklands.md
+    - uri: guides/living-in-buruburu.md
+    - uri: guides/living-in-umoja-and-kayole.md
+    - uri: guides/living-in-embakasi-and-pipeline.md
+    - uri: guides/living-in-utawala-and-ruai.md
+    - uri: guides/living-in-kamulu-and-joska.md
+    - uri: guides/living-in-kasarani-and-mwiki.md
+    - uri: guides/living-in-roysambu-and-zimmerman.md
+    - uri: guides/living-in-kahawa.md
+    - uri: guides/living-in-ruiru.md
+    - uri: guides/living-in-juja.md
+    - uri: guides/living-in-thika.md
+    - uri: guides/living-in-tatu-city.md
+    - uri: guides/living-in-kiambu-town.md
+    - uri: guides/living-in-kikuyu-and-kinoo.md
+    - uri: guides/living-in-ngong.md
+    - uri: guides/living-in-limuru-and-tigoni.md
+    - uri: guides/living-in-eastleigh.md
+    - uri: guides/living-in-nairobi-west-and-madaraka.md
+    - uri: guides/living-in-the-nairobi-cbd.md
+    - uri: guides/cooking-gas-in-nairobi.md
+    - uri: guides/buying-home-appliances-in-nairobi.md
+    - uri: guides/power-cuts-and-reporting-outages-in-nairobi.md
+    - uri: guides/water-bills-and-connections-in-nairobi.md
+    - uri: guides/damp-and-mould-in-nairobi-homes.md
+    - uri: guides/mosquitoes-at-home-in-nairobi.md
+    - uri: guides/better-wifi-at-home-in-nairobi.md
+    - uri: guides/gardening-in-nairobi.md
+    - uri: guides/buying-a-mattress-in-nairobi.md
 
 - id: money-and-work
   type: guides
@@ -172,10 +198,6 @@
     - uri: guides/checking-a-financial-firm-is-licensed-in-kenya.md
     - uri: guides/complaining-about-a-bank-in-kenya.md
     - uri: guides/consumer-rights-in-kenya.md
-    - uri: guides/small-claims-court-in-kenya.md
-    - uri: guides/free-legal-aid-in-kenya.md
-    - uri: guides/finding-a-lawyer-in-kenya.md
-    - uri: guides/your-data-protection-rights-in-kenya.md
     - uri: guides/checking-your-crb-status.md
     - uri: guides/checking-your-nssf-statement.md
     - uri: guides/pensions-in-kenya.md
@@ -185,6 +207,27 @@
     - uri: guides/credit-cards-in-kenya.md
     - uri: guides/paying-for-online-services-from-kenya.md
     - uri: guides/changing-money-in-nairobi.md
+    - uri: guides/fuliza-explained.md
+    - uri: guides/reversing-an-mpesa-payment.md
+    - uri: guides/getting-an-mpesa-statement.md
+    - uri: guides/pesalink-rtgs-and-bank-transfers-in-kenya.md
+    - uri: guides/mpesa-globalpay-virtual-card.md
+    - uri: guides/buying-us-shares-from-kenya.md
+    - uri: guides/claiming-your-nssf-benefits.md
+    - uri: guides/kra-penalties-and-payment-plans.md
+    - uri: guides/instalment-tax-in-kenya.md
+    - uri: guides/withholding-tax-in-kenya.md
+    - uri: guides/getting-out-of-debt-in-kenya.md
+    - uri: guides/being-a-loan-guarantor-in-kenya.md
+    - uri: guides/funeral-cover-in-kenya.md
+    - uri: guides/buying-a-phone-on-credit-in-kenya.md
+    - uri: guides/reading-your-payslip-in-kenya.md
+    - uri: guides/joint-bank-accounts-in-kenya.md
+    - uri: guides/saving-for-your-child-in-kenya.md
+    - uri: guides/budgeting-on-a-kenyan-salary.md
+    - uri: guides/car-loans-in-kenya.md
+    - uri: guides/bank-charges-in-kenya.md
+    - uri: guides/borrowing-against-a-title-deed-in-kenya.md
 
 - id: work-and-business
   type: guides
@@ -196,7 +239,6 @@
     - uri: guides/finding-a-job-in-nairobi.md
     - uri: guides/working-abroad-from-kenya.md
     - uri: guides/working-in-tech-in-nairobi.md
-    - uri: guides/learning-to-code-in-nairobi.md
     - uri: guides/government-jobs-in-kenya.md
     - uri: guides/working-in-kenya.md
     - uri: guides/understanding-a-salary-offer.md
@@ -232,6 +274,31 @@
     - uri: guides/becoming-an-mpesa-agent.md
     - uri: guides/starting-a-mitumba-business.md
     - uri: guides/starting-a-poultry-farm-near-nairobi.md
+    - uri: guides/mpesa-till-paybill-or-pochi.md
+    - uri: guides/government-funds-for-youth-and-women-in-kenya.md
+    - uri: guides/starting-a-matatu-business-in-kenya.md
+    - uri: guides/starting-a-taxi-business-in-nairobi.md
+    - uri: guides/registering-a-cbo-in-kenya.md
+    - uri: guides/closing-a-company-in-kenya.md
+    - uri: guides/government-tenders-in-kenya.md
+    - uri: guides/kebs-mark-and-product-certification-in-kenya.md
+    - uri: guides/food-handler-certificate-in-kenya.md
+    - uri: guides/liquor-licence-in-nairobi.md
+    - uri: guides/starting-a-restaurant-in-nairobi.md
+    - uri: guides/renting-a-shop-or-office-in-nairobi.md
+    - uri: guides/selling-online-in-kenya.md
+    - uri: guides/starting-a-salon-or-barbershop-in-nairobi.md
+    - uri: guides/starting-a-kiosk-or-duka-in-nairobi.md
+    - uri: guides/starting-a-daycare-in-nairobi.md
+    - uri: guides/starting-a-laundry-or-car-wash-in-nairobi.md
+    - uri: guides/supplying-supermarkets-in-kenya.md
+    - uri: guides/becoming-a-content-creator-in-kenya.md
+    - uri: guides/dairy-farming-near-nairobi.md
+    - uri: guides/small-scale-farming-near-nairobi.md
+    - uri: guides/bookkeeping-and-invoicing-for-small-businesses-in-kenya.md
+    - uri: guides/exporting-from-kenya.md
+    - uri: guides/resigning-from-a-job-in-kenya.md
+    - uri: guides/writing-a-cv-for-jobs-in-kenya.md
 
 - id: getting-around
   type: guides
@@ -263,6 +330,15 @@
     - uri: guides/travelling-to-uganda-and-tanzania-from-nairobi.md
     - uri: guides/nairobi-to-mombasa.md
     - uri: guides/car-hire-in-nairobi.md
+    - uri: guides/psv-badge-in-kenya.md
+    - uri: guides/new-number-plates-in-kenya.md
+    - uri: guides/buying-a-motorbike-in-kenya.md
+    - uri: guides/electric-cars-and-bikes-in-kenya.md
+    - uri: guides/learning-to-drive-in-nairobi.md
+    - uri: guides/road-signs-in-kenya.md
+    - uri: guides/car-breakdowns-and-towing-in-nairobi.md
+    - uri: guides/servicing-your-car-in-nairobi.md
+    - uri: guides/driving-long-distance-in-kenya.md
 
 - id: health-and-safety
   type: guides
@@ -295,28 +371,36 @@
     - uri: guides/domestic-violence-and-protection-orders-in-kenya.md
     - uri: guides/safety-in-nairobi.md
     - uri: guides/protests-and-demonstrations-in-nairobi.md
-    - uri: guides/reporting-a-crime-and-lost-documents.md
+    - uri: guides/nairobi-fly-burns.md
+    - uri: guides/prep-and-pep-in-kenya.md
+    - uri: guides/contraception-in-kenya.md
+    - uri: guides/antenatal-clinics-in-nairobi.md
+    - uri: guides/dna-testing-in-kenya.md
+    - uri: guides/typhoid-and-food-poisoning-in-nairobi.md
+    - uri: guides/snake-bites-in-kenya.md
+    - uri: guides/dog-bites-and-rabies-in-kenya.md
+    - uri: guides/ambulances-in-nairobi.md
+    - uri: guides/kidney-disease-and-dialysis-in-kenya.md
+    - uri: guides/asthma-and-allergies-in-nairobi.md
+    - uri: guides/physiotherapy-in-nairobi.md
+    - uri: guides/alcohol-and-drug-help-in-nairobi.md
+    - uri: guides/autism-and-special-needs-in-nairobi.md
+    - uri: guides/sickle-cell-disease-in-kenya.md
+    - uri: guides/cervical-cancer-and-hpv-vaccine-in-kenya.md
+    - uri: guides/prostate-health-in-kenya.md
+    - uri: guides/tuberculosis-in-kenya.md
+    - uri: guides/getting-a-second-medical-opinion-in-kenya.md
 
 - id: family-and-daily-life
   type: guides
   title: Family and daily life
   short_title: Daily life
   symbol: shopping
-  description: Family life in Nairobi - schools and daycare, shopping, births and marriages, and Kenya's public holiday calendar.
+  description: Family life in Nairobi - children and daycare, shopping, births and marriages, and Kenya's public holiday calendar.
   entries:
-    - uri: guides/schools-in-nairobi.md
-    - uri: guides/homeschooling-in-kenya.md
-    - uri: guides/international-schools-in-nairobi.md
-    - uri: guides/senior-school-and-grade-10-placement.md
-    - uri: guides/kcse-results-and-certificates.md
     - uri: guides/nairobi-with-kids.md
     - uri: guides/adoption-in-kenya.md
     - uri: guides/daycare-and-preschool-in-nairobi.md
-    - uri: guides/studying-in-nairobi.md
-    - uri: guides/studying-abroad-from-kenya.md
-    - uri: guides/student-accommodation-in-nairobi.md
-    - uri: guides/applying-to-university-in-kenya.md
-    - uri: guides/tvet-colleges-and-learning-a-trade.md
     - uri: guides/pets-in-nairobi.md
     - uri: guides/shopping-in-nairobi.md
     - uri: guides/markets-in-nairobi.md
@@ -337,14 +421,65 @@
     - uri: guides/death-and-succession-in-kenya.md
     - uri: guides/making-a-will-in-kenya.md
     - uri: guides/funerals-in-kenya.md
-    - uri: guides/affidavits-and-commissioners-for-oaths-in-kenya.md
+    - uri: guides/buying-a-second-hand-phone-in-kenya.md
+    - uri: guides/phone-and-laptop-repair-in-nairobi.md
+    - uri: guides/groceries-in-nairobi.md
+    - uri: guides/mitumba-shopping-in-nairobi.md
+    - uri: guides/gifts-and-flowers-in-nairobi.md
+    - uri: guides/maasai-market-and-souvenirs-in-nairobi.md
+    - uri: guides/dating-in-nairobi.md
+    - uri: guides/making-friends-in-nairobi.md
+    - uri: guides/ramadan-and-eid-in-nairobi.md
+    - uri: guides/childrens-parties-in-nairobi.md
+    - uri: guides/adopting-a-dog-in-nairobi.md
+    - uri: guides/kenyas-communities-and-languages.md
+    - uri: guides/presidents-of-kenya.md
+    - uri: guides/kenyas-flag-anthem-and-national-symbols.md
+
+- id: learning
+  type: guides
+  title: "Schools, colleges and learning"
+  short_title: Learning
+  symbol: education
+  description: Schools, exams, HELB, colleges, professional courses and languages - how education works in Kenya and how to pay for it.
+  entries:
+    - uri: guides/schools-in-nairobi.md
+    - uri: guides/international-schools-in-nairobi.md
+    - uri: guides/homeschooling-in-kenya.md
+    - uri: guides/senior-school-and-grade-10-placement.md
+    - uri: guides/kcse-results-and-certificates.md
+    - uri: guides/applying-to-university-in-kenya.md
+    - uri: guides/tvet-colleges-and-learning-a-trade.md
+    - uri: guides/studying-in-nairobi.md
+    - uri: guides/student-accommodation-in-nairobi.md
+    - uri: guides/studying-abroad-from-kenya.md
+    - uri: guides/learning-to-code-in-nairobi.md
+    - uri: guides/special-needs-education-in-kenya.md
+    - uri: guides/bursaries-and-scholarships-in-kenya.md
+    - uri: guides/kenyas-school-system-explained.md
+    - uri: guides/choosing-a-senior-school-pathway.md
+    - uri: guides/applying-for-a-helb-loan.md
+    - uri: guides/studying-at-kmtc.md
+    - uri: guides/becoming-a-teacher-in-kenya.md
+    - uri: guides/accounting-qualifications-in-kenya.md
+    - uri: guides/english-tests-in-nairobi.md
+    - uri: guides/learning-a-language-in-nairobi.md
+    - uri: guides/recognition-of-foreign-qualifications-in-kenya.md
+    - uri: guides/boarding-schools-in-kenya.md
+    - uri: guides/what-school-really-costs-in-nairobi.md
+    - uri: guides/igcse-or-cbe-in-kenya.md
+    - uri: guides/private-kcse-candidates-in-kenya.md
+    - uri: guides/lessons-for-children-in-nairobi.md
+    - uri: guides/internships-and-attachment-in-kenya.md
+    - uri: guides/joining-the-police-or-army-in-kenya.md
+    - uri: guides/masters-and-online-degrees-in-kenya.md
 
 - id: exploring
   type: guides
   title: Exploring Nairobi
   short_title: Exploring
   symbol: exploring
-  description: Wildlife inside the city, museums, markets, nights out and trips beyond.
+  description: Wildlife inside the city, museums, food, nights out and sport in Nairobi.
   entries:
     - uri: guides/things-to-do-in-nairobi.md
     - uri: guides/festivals-and-events-in-nairobi.md
@@ -353,12 +488,6 @@
     - uri: guides/places-of-worship-in-nairobi.md
     - uri: guides/nairobi-in-48-hours.md
     - uri: guides/nairobi-national-park.md
-    - uri: guides/visiting-kenyas-national-parks.md
-    - uri: guides/maasai-mara-from-nairobi.md
-    - uri: guides/weekend-getaways-from-nairobi.md
-    - uri: guides/lake-nakuru-from-nairobi.md
-    - uri: guides/lamu-from-nairobi.md
-    - uri: guides/choosing-a-safari-company.md
     - uri: guides/where-to-stay-in-nairobi.md
     - uri: guides/is-nairobi-safe-for-tourists.md
     - uri: guides/kenyan-food-and-eating-out.md
@@ -372,18 +501,102 @@
     - uri: guides/smoking-and-shisha-laws-in-kenya.md
     - uri: guides/live-music-in-nairobi.md
     - uri: guides/history-of-nairobi.md
-    - uri: guides/day-trips-from-nairobi.md
     - uri: guides/sport-and-fitness-in-nairobi.md
     - uri: guides/watching-football-in-nairobi.md
     - uri: guides/running-in-nairobi.md
     - uri: guides/cycling-in-nairobi.md
     - uri: guides/golf-in-nairobi.md
-    - uri: guides/hiking-near-nairobi.md
-    - uri: guides/climbing-mount-kenya.md
     - uri: guides/parks-and-green-spaces-in-nairobi.md
     - uri: guides/libraries-and-bookshops-in-nairobi.md
     - uri: guides/volunteering-in-nairobi.md
     - uri: guides/registering-an-ngo-in-kenya.md
+    - uri: guides/karura-forest.md
+    - uri: guides/giraffe-centre.md
+    - uri: guides/sheldrick-elephant-orphanage.md
+    - uri: guides/karen-blixen-museum.md
+    - uri: guides/nairobi-national-museum.md
+    - uri: guides/nairobi-railway-museum.md
+    - uri: guides/birdwatching-in-nairobi.md
+    - uri: guides/cinemas-and-theatre-in-nairobi.md
+    - uri: guides/indian-food-in-nairobi.md
+    - uri: guides/ethiopian-and-somali-food-in-nairobi.md
+    - uri: guides/swahili-and-coastal-food-in-nairobi.md
+    - uri: guides/brunch-and-rooftops-in-nairobi.md
+    - uri: guides/adventure-and-days-out-in-nairobi.md
+
+- id: documents-and-law
+  type: guides
+  title: "Documents, land and the law"
+  short_title: Documents and law
+  symbol: identity
+  description: Lost IDs, certificates, title deeds, courts and complaints - which office in Kenya does what, and what to bring.
+  entries:
+    - uri: guides/finding-a-lawyer-in-kenya.md
+    - uri: guides/free-legal-aid-in-kenya.md
+    - uri: guides/small-claims-court-in-kenya.md
+    - uri: guides/affidavits-and-commissioners-for-oaths-in-kenya.md
+    - uri: guides/changing-your-name-in-kenya.md
+    - uri: guides/getting-a-birth-certificate.md
+    - uri: guides/certificate-of-good-conduct.md
+    - uri: guides/your-data-protection-rights-in-kenya.md
+    - uri: guides/reporting-a-crime-and-lost-documents.md
+    - uri: guides/replacing-a-lost-id-in-kenya.md
+    - uri: guides/kenyan-passport-for-a-child.md
+    - uri: guides/late-birth-registration-in-kenya.md
+    - uri: guides/getting-a-death-certificate-in-kenya.md
+    - uri: guides/authenticating-documents-for-use-abroad.md
+    - uri: guides/replacing-a-lost-title-deed-in-kenya.md
+    - uri: guides/cautions-and-caveats-on-land-in-kenya.md
+    - uri: guides/land-disputes-in-kenya.md
+    - uri: guides/subdividing-land-in-kenya.md
+    - uri: guides/land-control-board-consent-in-kenya.md
+    - uri: guides/your-rights-if-arrested-in-kenya.md
+    - uri: guides/bail-and-bond-in-kenya.md
+    - uri: guides/complaining-about-the-police-in-kenya.md
+    - uri: guides/reporting-corruption-in-kenya.md
+    - uri: guides/complaining-to-the-ombudsman-in-kenya.md
+    - uri: guides/requesting-government-information-in-kenya.md
+    - uri: guides/mediation-in-kenya.md
+    - uri: guides/checking-a-court-case-in-kenya.md
+    - uri: guides/auctioneers-and-debt-collectors-in-kenya.md
+    - uri: guides/bankruptcy-in-kenya.md
+
+- id: trips
+  type: guides
+  title: "Trips from Nairobi"
+  short_title: Trips
+  symbol: environment
+  description: Weekends and day trips from Nairobi - lakes, parks, mountains and the coast, with how to get there, what it costs and when to go.
+  entries:
+    - uri: guides/weekend-getaways-from-nairobi.md
+    - uri: guides/day-trips-from-nairobi.md
+    - uri: guides/visiting-kenyas-national-parks.md
+    - uri: guides/choosing-a-safari-company.md
+    - uri: guides/maasai-mara-from-nairobi.md
+    - uri: guides/lake-nakuru-from-nairobi.md
+    - uri: guides/lamu-from-nairobi.md
+    - uri: guides/hiking-near-nairobi.md
+    - uri: guides/climbing-mount-kenya.md
+    - uri: guides/lake-naivasha-from-nairobi.md
+    - uri: guides/hells-gate-from-nairobi.md
+    - uri: guides/mount-longonot-hike.md
+    - uri: guides/ngong-hills-hike.md
+    - uri: guides/amboseli-from-nairobi.md
+    - uri: guides/tsavo-from-nairobi.md
+    - uri: guides/diani-from-nairobi.md
+    - uri: guides/watamu-and-malindi-from-nairobi.md
+    - uri: guides/nanyuki-and-ol-pejeta-from-nairobi.md
+    - uri: guides/fourteen-falls-and-ol-donyo-sabuk.md
+    - uri: guides/tea-farm-visits-in-limuru.md
+    - uri: guides/lake-magadi-from-nairobi.md
+    - uri: guides/samburu-from-nairobi.md
+    - uri: guides/eldoret-and-iten-from-nairobi.md
+    - uri: guides/kakamega-forest-from-nairobi.md
+    - uri: guides/aberdares-from-nairobi.md
+    - uri: guides/kericho-from-nairobi.md
+    - uri: guides/nyeri-from-nairobi.md
+    - uri: guides/machakos-from-nairobi.md
+    - uri: guides/camping-near-nairobi.md
 
 - id: calculators
   type: tools

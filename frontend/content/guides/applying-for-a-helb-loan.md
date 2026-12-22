@@ -1,0 +1,81 @@
+---
+title: "How to apply for a HELB loan and scholarship in Kenya"
+short_title: "Applying for HELB"
+description: "Applying for university or college funding in Kenya - who qualifies, documents, means testing and bands, guarantors, appeals, and what repayment really means."
+date_created: 2027-01-01
+publish_on: 2027-01-01
+---
+
+Government help for students comes as a **scholarship**, which you don't repay, and a **loan** from the Higher Education Loans Board (HELB), which you do. You apply for both in one place. The most common reason for getting less than you need is a form filled in badly.
+
+## Who can apply
+
+- Kenyan citizens with a place at a recognised **university** or **TVET** college
+- Placed through **KUCCPS**, for government scholarships. Students who applied privately may get a loan but not the scholarship. Check this for your intake.
+- Continuing students, who must apply **each year** where asked
+- Postgraduates and employed students, through separate products
+
+The funding model that began in 2023 has been challenged in court and adjusted. Read the notice for **your** year on **hef.co.ke** and **helb.co.ke**.
+
+## What you need
+
+1. National ID (or the birth certificate if under 18)
+2. An **email and a phone line in your own name**
+3. KCSE index number and year
+4. **Admission letter**, with the registration number
+5. Parents' or guardians' **IDs**, or a death certificate
+6. A **passport photo**
+7. Your own **bank account** or mobile money line, for the upkeep
+8. **Two guarantors**, with their ID numbers and registered phone lines. A parent can be one.
+9. Papers on school fees paid before, bursaries, or [disability](/guides/disability-rights-and-support-in-kenya)
+
+## Steps
+
+1. Open an account on the portal, with your own details. **Do not let a cyber café use its email.**
+2. Fill in everything about home: who earns, how much, brothers and sisters in school, land, illness.
+3. Upload clear scans.
+4. **Read it all again**, then submit.
+5. Download and print the form if yours needs signatures, and get them.
+6. Watch your SMS and portal. Answer questions quickly.
+
+For 2026/27 the window for new students opened in **July**. Do it in the **first week**. The site is slowest on the last day.
+
+## How they decide
+
+A **means test** puts households in **bands**. The neediest get the largest scholarship and a loan, with little left for the family. Better-off homes get more loan and less scholarship. The portal checks what you say against other records.
+
+So be exact, and don't guess. If you write that a parent earns KES 80,000 when it's 18,000, no one will correct it for you.
+
+## If the band is wrong
+
+**Appeal** on the portal inside the time given. Explain in five plain sentences, with papers: a redundancy letter, medical bills, a chief's letter, a sister's fee structure. Appeals do succeed. Meanwhile, speak to the **dean of students**, who may let you register while you wait.
+
+## The money
+
+Tuition goes straight to the **institution**. The upkeep loan comes to you, by bank or mobile, usually in two parts a year. It's often **late**, so arrive with enough for the first six weeks. If tuition hasn't reached the school, show them the portal page.
+
+## You will have to repay it
+
+- After studies there is a period of grace, normally **a year**, and then monthly payments.
+- Undergraduate interest is low compared with any bank.
+- **Penalties** add up each month if you ignore it, and it shows on your credit record.
+- Employers must deduct it when HELB tells them to. Tell them yourself.
+- You need a **clearance or compliance certificate** for many jobs.
+
+Borrow what you need, not all you're offered. See [HELB repayment and clearance](/guides/helb-loans-repayment-and-clearance).
+
+## Other money
+
+Put in for the [NG-CDF and county bursaries](/guides/bursaries-and-scholarships-in-kenya) in the same month. Ask your university about **work-study**, and look for part-time jobs.
+
+!!! warning
+    HELB staff never ask for a fee or your PIN by phone. Adverts that promise "HELB in 24 hours" are after your ID.
+
+Sources: [The Star on the 2026/27 applications](https://www.the-star.co.ke/news/2026-07-10-helb-opens-202627-loan-scholarship-applications);
+[Kenyans.co.ke on what HELB asks for](https://www.kenyans.co.ke/news/124371-helb-lists-requirements-students-ahead-july-loan-application-portal-opening).
+
+## Next
+
+- [HELB loans](/guides/helb-loans-repayment-and-clearance)
+- [Bursaries and scholarships](/guides/bursaries-and-scholarships-in-kenya)
+- [Applying to university](/guides/applying-to-university-in-kenya)

@@ -1,0 +1,67 @@
+---
+title: "Karen Blixen Museum, Nairobi: visiting the farmhouse"
+short_title: "Karen Blixen Museum"
+description: "What to expect at the Karen Blixen Museum - the house from Out of Africa, guided tours, tickets, the garden, the story it leaves out, and lunch nearby."
+date_created: 2027-01-28
+publish_on: 2027-01-28
+---
+
+"I had a farm in Africa, at the foot of the Ngong Hills." This is that farm, or at least its house: a low stone bungalow with a deep veranda and the hills behind, exactly as she wrote. The **Karen Blixen Museum** is small. An hour does it, and two if you like gardens.
+
+## The basics
+
+- **Where:** Karen Road, in Karen, about 45 minutes from the city centre
+- **Open:** daily, usually 8.30am to 5.30pm or 6pm, holidays included
+- **Run by:** the National Museums of Kenya, which charges different rates for citizens, East Africans, residents and visitors
+- **Paying:** cashless. Fees are on [the museums' website](https://museums.or.ke).
+
+The ticket includes a **guide**, who takes you round in small groups. They know a lot. A tip is welcome but not demanded.
+
+## Who was she?
+
+**Karen Blixen** was a Danish writer who came in 1914 to marry a baron and grow coffee. The land was too high for it. The marriage failed, the factory burned, and prices fell. In 1931 she sold up and went home. She wrote *Out of Africa* under the name **Isak Dinesen**. The 1985 film, with Meryl Streep and Robert Redford, made the house
+famous. It was filmed partly nearby, not inside these rooms.
+
+## What you see
+
+- **The house**, furnished as it was, with a mixture of her things and pieces from the film
+- her lamp on the veranda, lit to show **Denys Finch Hatton** that she was home
+- the **kitchen**, with its iron stove, and a talk about **Kamante**, the cook she wrote about
+- the **garden**, lawns and old trees, and the **coffee machinery** in the woods
+- the view of the [Ngong Hills](/guides/ngong-hills-hike), best in the morning
+
+Photography rules inside have changed, so ask. Weddings and photo shoots in the garden need a booking.
+
+## The story it leaves out
+
+The farm stood on **land taken from Africans**. The Kikuyu families she called "squatters" had lived there before it had a white owner, and they had to work in exchange for staying. Her book is beautifully written and affectionate, and it sees them mostly as part of the scenery. Kenyan writers such as **Ngũgĩ wa Thiong'o** have criticised it
+sharply. A good guide will talk about this if you ask. It makes the visit better.
+
+And the suburb? Many say Karen is named after her. Others, including the company that sold the plots, pointed to a different Karen, the chairman's daughter.
+
+## Getting there
+
+- **Ride-hailing** is simplest
+- **Matatu:** route 24 from town to Karen, and then on along Karen Road, or a boda
+- **Parking** is free and there is plenty
+
+## Best time
+
+On weekday mornings you may have it to yourself. Tour groups come at about eleven and at two. In July and August wear a jacket.
+
+## Nearby
+
+- **Lunch and coffee:** there are garden restaurants and a Swedish-built coffee house on the same road
+- **[Giraffe Centre](/guides/giraffe-centre)** and the [elephant orphanage](/guides/sheldrick-elephant-orphanage): 15 to 20 minutes
+- **Kazuri Beads**, a women's workshop where you see ceramic beads being made. It is free to visit on weekdays, and the shop is good.
+- **Finch Hatton's grave**, in the Ngong Hills
+
+## Read first
+
+*Out of Africa*, or just its first chapter. Then read *Weep Not, Child* by Ngũgĩ, for the same hills seen from the other side. Both are sold in [Nairobi's bookshops](/guides/libraries-and-bookshops-in-nairobi).
+
+## Next
+
+- [Museums and galleries](/guides/museums-and-galleries-in-nairobi)
+- [Giraffe Centre](/guides/giraffe-centre)
+- [Karen and Lang'ata](/guides/living-in-karen-and-langata)

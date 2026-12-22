@@ -1,0 +1,92 @@
+---
+title: "How to complain about the police in Kenya"
+short_title: "Police complaints"
+description: "Reporting police misconduct in Kenya - IPOA, the Internal Affairs Unit and the Ombudsman, what evidence to keep, and what happens to a complaint."
+date_created: 2026-12-30
+publish_on: 2026-12-30
+---
+
+Bribe demands, beatings, a refusal to record your report, a case that goes
+nowhere: each has an official place to complain, outside the station that
+caused the problem. Complaints do get results, but mostly when they come with
+dates, names and evidence.
+
+## Who handles what
+
+- **IPOA**, the Independent Policing Oversight Authority, is civilian and
+  independent. Go here for deaths, serious injury, assault, unlawful arrest
+  and serious misconduct.
+- **The Internal Affairs Unit** is the police's own complaints unit. It deals
+  with discipline, lateness, rudeness and corruption by officers.
+- **The EACC** takes [bribery and
+  corruption](/guides/reporting-corruption-in-kenya).
+- **The Ombudsman** handles delay and inaction, such as a station that will
+  not answer you.
+- **KNCHR**, the human rights commission, takes abuse of rights generally.
+
+You do not have to complain at the police station first, though you can.
+
+## How to reach IPOA
+
+- **Call 1559**, toll-free
+- **Email** complaints@ipoa.go.ke
+- Use the **online form** on ipoa.go.ke
+- **Visit** its office in Nairobi or a regional office
+
+You can complain for someone else, and you can stay **anonymous**. A named
+complaint is easier to follow up, and you can ask for your name to be kept
+confidential.
+
+## What to put in it
+
+- **When and where** it happened, as exactly as you can
+- What happened, in order, in plain words
+- Officers' **names, service numbers**, station and vehicle registration
+- **Witnesses** and their phone numbers
+- The **OB number**, if anything was recorded
+- Photos, video, messages and **[[M-Pesa]] records**
+
+If you were hurt, go to a hospital **the same day**. Get treatment notes, and
+ask for the **P3 form**, which records injuries for a criminal case. Take
+photographs before bruises fade.
+
+## Being recorded, and recording
+
+Filming police in a public place is not in itself an offence, but do not
+obstruct them. Send the video to someone you trust straight away, in case the
+phone is taken.
+
+## What happens next
+
+1. You get a **reference number**. Keep it.
+2. IPOA screens the complaint. It investigates serious cases itself, and
+   passes others to the police or another body.
+3. If it finds a crime, it sends the file to the **Director of Public
+   Prosecutions**.
+4. It should tell you the outcome.
+
+It is slow, often many months. Follow up in writing with the reference number,
+and send new evidence as you find it.
+
+## Traffic stops and bribes
+
+Do not pay. Ask for the offence to be written down and for a proper charge or
+[fine](/guides/traffic-offences-and-fines-in-kenya). Note the place, the time and the
+officer's number, and report it. If you have already paid by mobile money, the
+record is evidence.
+
+## If you are afraid
+
+Tell a lawyer or a human rights organisation before you file, and leave a copy
+of the complaint with someone outside the area. Kenya has a **Witness
+Protection Agency** for serious cases.
+
+Source: [IPOA, frequently asked questions](https://www.ipoa.go.ke/ipoa/faqs).
+
+## Next
+
+- [Police services explained](/guides/kenyan-police-services-explained)
+<!-- release: guides/your-rights-if-arrested-in-kenya.md -->
+- [If you are arrested](/guides/your-rights-if-arrested-in-kenya)
+<!-- /release -->
+- [Crime and lost documents](/guides/reporting-a-crime-and-lost-documents)

@@ -1,0 +1,87 @@
+---
+title: "Your rights if you are arrested in Kenya"
+short_title: "If you are arrested"
+description: "What the police must tell you, the 24-hour rule, silence, lawyers, phone calls, searches, and what to do if a friend is arrested in Nairobi."
+date_created: 2027-01-15
+publish_on: 2027-01-15
+---
+
+Kenya's Constitution gives strong rights to anyone who is arrested, citizen or
+not. **Article 49** is the one to remember. Knowing it calmly is worth more
+than arguing on the roadside.
+
+## What you are entitled to
+
+- To be told **promptly, in a language you understand**, why you are being
+  arrested.
+- To **stay silent**, and to be told what happens if you speak.
+- To **contact a lawyer** and other people whose help you need.
+- Not to be forced to make a **confession**.
+- To be held **separately** from people already serving sentences.
+- To be brought before a **court within 24 hours**, or by the end of the next
+  court day if the 24 hours end outside court hours.
+- To be released on **bond or bail**, on reasonable terms, unless there is a
+  compelling reason not to. See [Bail and bond](/guides/bail-and-bond-in-kenya).
+
+If the offence can only be punished with a fine or **six months or less** in
+prison, you should not be kept in custody at all.
+
+## At the moment of arrest
+
+1. **Stay calm and do not resist**, even if the arrest is wrong. You argue it
+   later.
+2. Ask: "Am I under arrest? What for? Which station are we going to?"
+3. Note the officer's **name and service number**. Officers in plain clothes
+   should show identification.
+4. **Call or text one person** with the station's name.
+5. Give your name and ID. Beyond that, "I would like to speak to my lawyer
+   first" is a complete answer.
+
+## At the station
+
+Your arrest should be entered in the **Occurrence Book (OB)**. Ask for the **OB
+number**. Your belongings should be listed and signed for. Read anything
+before you sign it, and write "not agreed" beside what is untrue. You should
+not be made to pay for anything. **Police bond is free**, and cash bail comes
+with an official receipt.
+
+Under-18s have extra protection: a parent or guardian should be told, and
+children should not be held with adults.
+
+## Searches
+
+Police generally need a **warrant** to search a home. There are exceptions,
+such as an urgent search during an investigation. Ask to see the warrant, ask
+to be present, and keep your own list of what is taken. A phone is private
+property. You can decline to unlock it and ask for a lawyer.
+
+## If someone you know is arrested
+
+1. Find out **which station**. Start with the one nearest to where it
+   happened, and ask for the OB number.
+2. Take their **ID, medicine, food and warm clothes**.
+3. Ask the officer in charge about **bond** straight away.
+4. If they are not brought to court in time, a lawyer can ask the High Court
+   to order it.
+
+## Foreigners
+
+You have the same rights, and may ask for your **embassy** to be told. Your
+embassy can give you a list of lawyers, but cannot get you released. Carry a
+copy of your passport and permit.
+
+## If the police break the rules
+
+Write down times, names and injuries the same day, and see a doctor. Complain
+to the [Independent Policing Oversight
+Authority](/guides/complaining-about-the-police-in-kenya).
+
+Sources: [Constitution of Kenya, Article 49](https://new.kenyalaw.org/akn/ke/act/2010/constitution/eng@2010-09-03);
+the [Bail and Bond Policy Guidelines](https://www.klrc.go.ke/index.php/mandate/bail-and-bond-policy-guidelines/619-introduction).
+General information, not legal advice.
+
+## Next
+
+- [Bail and bond](/guides/bail-and-bond-in-kenya)
+- [Free legal aid](/guides/free-legal-aid-in-kenya)
+- [Protests and demonstrations](/guides/protests-and-demonstrations-in-nairobi)

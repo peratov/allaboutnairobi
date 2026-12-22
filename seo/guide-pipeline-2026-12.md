@@ -90,3 +90,18 @@ disagree, so no code is published until Posta's own list is checked.
   the obvious next pages.
 - **Christmas travel** ("cheapest flights", "SGR booking") peaks in the next
   two weeks.
+
+## The 500 (written 2026-12-22)
+
+189 guides, taking the site from 311 to 500, scheduled at 11 to 13 a week
+(two a day, Monday to Saturday) from 28 December 2026 to mid-April 2027. No guide
+links to one that comes out later: guides that link to each other share a day,
+and a "Next" link to a later page waits in a release block.
+
+Three new subjects on the guides page: Learning, Documents and law, Trips. The
+existing guides on those subjects moved into them.
+
+**Check again when they go live:** the 2027 dates for the last KCSE (KNEC),
+TSC's new entry grades, the next KDF and police adverts, the HELB window, and
+Eid dates. The rest of the Learning guides give general advice and were
+not checked line by line against a source.

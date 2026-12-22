@@ -1,0 +1,68 @@
+---
+title: "Nairobi National Museum: what to see and how long"
+short_title: "Nairobi National Museum"
+description: "Planning a visit to the Nairobi National Museum and Snake Park - the must-see rooms, Turkana Boy, tickets, time needed, children and getting there safely."
+date_created: 2027-03-08
+publish_on: 2027-03-08
+---
+
+Kenya has the best record of early humans anywhere, and much of it is in one building on **Museum Hill**. The **Nairobi National Museum** is also about birds, the country's peoples and its painters. If you see one museum in Nairobi, see this one.
+
+## The basics
+
+- **Where:** Museum Hill, off Kipande Road, five minutes from the CBD and Westlands
+- **Open:** every day, about 8.30am to 5.30pm
+- **Tickets:** separate rates for citizens, East Africans, residents and visitors, and lower ones for children. A **combined ticket** with the Snake Park is cheaper than two. Cashless. Check [museums.or.ke](https://museums.or.ke).
+- **Time:** two hours for the highlights. Half a day with the snakes and gardens.
+
+## Don't miss
+
+1. **The human story.** The hall of skulls, and **Turkana Boy**, an almost complete skeleton 1.6 million years old, found by Lake Turkana in 1984. Few places in the world let you stand this close to where we come from. Ask if the originals are on view, since casts are sometimes shown.
+2. **The Hall of Mammals**, with a model of **Ahmed**, the giant elephant of Marsabit, who was so famous in the 1970s that the president gave him guards.
+3. **Birds of East Africa**, hundreds and hundreds of them, in cases. It is old-fashioned and wonderful.
+4. **Cycles of Life**, how Kenya's communities mark birth, growing up, marriage and death
+5. **The history of Kenya** rooms, from trade on the coast to independence
+6. **Joy Adamson's paintings** of people in traditional dress, and of flowers
+
+Outside is a big statue of **Louis Leakey**, and a lifesize Ahmed.
+
+## Snake Park
+
+Next door, with pythons, mambas, cobras, puff adders, crocodiles and tortoises, behind glass or walls. A keeper may let you hold a harmless one. It shows which snakes matter and which do not, and that is useful if you live here.
+
+It is ageing in places. If you dislike animals in small spaces, use the time in the botanic garden instead.
+
+## With children
+
+- Begin with the snakes, then Ahmed, then the skulls. Leave before they are tired.
+- There is a café, lawn to run on, and clean toilets.
+- School groups fill the place on weekday mornings in term time. Go after two.
+
+## Guides
+
+You can hire one at the entrance. Say how long you have and what interests you. A good guide makes the human story come alive. Without one, read the panels in order, because the rooms are not obvious.
+
+## Getting there
+
+- **On foot** from the CBD it is 20 to 25 minutes, over busy Uhuru Highway. By day it is fine with company. After four, take a car.
+- **Matatus** to Westlands and Parklands pass Museum Hill roundabout.
+- **Parking** inside, for a fee
+
+## Around it
+
+- **Michuki Park**, along the river, clean and green again
+- **Nairobi Gallery**, in the old Provincial Commissioner's office in town, with Joseph Murumbi's collection. See [Museums and galleries](/guides/museums-and-galleries-in-nairobi).
+- **Ngara market** and lunch in [Parklands](/guides/living-in-parklands)
+- [Karura Forest](/guides/karura-forest), 15 minutes by car
+
+## Is it worth it?
+
+Yes. The lighting is uneven, and a few labels are older than the visitors. But the things themselves are astonishing, and at the citizen rate it costs less than a pizza. Go on a rainy afternoon.
+
+## Next
+
+- [Museums and galleries](/guides/museums-and-galleries-in-nairobi)
+- [History of Nairobi](/guides/history-of-nairobi)
+<!-- release: guides/nairobi-railway-museum.md -->
+- [Railway Museum](/guides/nairobi-railway-museum)
+<!-- /release -->

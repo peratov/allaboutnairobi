@@ -1,0 +1,81 @@
+---
+title: "Getting foreign qualifications recognised in Kenya"
+short_title: "Recognising qualifications"
+description: "Equating a foreign degree, A-levels or IGCSE in Kenya - KNQA, CUE and KNEC, documents, professional councils, timing, and proving a Kenyan certificate abroad."
+date_created: 2027-01-07
+publish_on: 2027-01-07
+---
+
+You come home with a degree from Manchester or Mumbai, and HR asks for a "recognition letter". It isn't an insult. Kenya has had many fake certificates, so public employers check everyone. The trick is to go to the **right office** the first time.
+
+## Who does what
+
+| Qualification | Office |
+| --- | --- |
+| Foreign school certificates: IGCSE, A-level, high-school diploma | **KNEC**, for equating to KCSE |
+| Foreign degrees and diplomas | **Kenya National Qualifications Authority (KNQA)**, and the **Commission for University Education (CUE)** for degrees |
+| Foreign technical certificates | KNQA |
+| Medicine, nursing, law, engineering, teaching, accounting and others | The **professional council** as well |
+
+Responsibility between CUE and KNQA has been argued over and moved. **Ask the employer or university which letter they accept**, and get that one.
+
+## What you'll need
+
+1. ID or passport
+2. **Certificate and full transcript**
+3. **Certified translation** if it isn't in English
+4. Your earlier certificates, such as KCSE. They check you were qualified to **start** the course.
+5. Proof the institution is **accredited** in its own country
+6. The passport pages or student visa that show you were **there**, for a course taught on campus
+7. The fee, on the invoice in the portal
+
+Scan them in colour, whole pages, with names that make sense.
+
+## How it goes
+
+1. Apply online, on the office's portal or [[eCitizen]].
+2. They write to your university to **confirm**. This is the slow part.
+3. They compare the level and length with the Kenyan framework.
+4. You get a letter or certificate, such as "equivalent to a Bachelor's degree, KNQF level 7".
+
+Allow **four to eight weeks**, and longer if your university ignores emails. Speed it up: write to the registry yourself, and give them a consent form.
+
+## Reasons for refusal
+
+- the university, or that campus, isn't accredited
+- an online course that isn't recognised **in its home country**
+- the course was much shorter than normal
+- you didn't have the entry requirements
+- names differ between papers. Bring a [deed poll or affidavit](/guides/changing-your-name-in-kenya).
+
+You can ask for a review with new documents. Don't buy a second letter from a man in Nairobi West.
+
+## IGCSE and A-level students
+
+For a Kenyan public university you apply to KNEC for **equation** of your results, normally with at least the right number of subjects at the right grades. Do it as soon as you get the results, because the university window is short. See [IGCSE or CBE](/guides/igcse-or-cbe-in-kenya).
+
+## Professions
+
+Recognition doesn't let you **practise**. Doctors, nurses, lawyers, engineers, architects and teachers need registration too, and may have to sit exams or do a supervised period. Write to the council **before** you fly home, and ideally before you start a course abroad.
+
+## The other way round
+
+To use a **Kenyan** certificate abroad:
+
+1. Have the issuing body **confirm** it: KNEC, or the university
+2. Get it stamped by the Ministry of Foreign Affairs. See [Authenticating documents](/guides/authenticating-documents-for-use-abroad).
+3. Get a credential evaluation if the country wants one, such as WES for Canada and the US or ENIC for the UK. They want transcripts sent **directly** by your university. Pay the registry's fee, and follow up weekly.
+
+## Lost certificates
+
+KNEC and universities replace them slowly, with a police abstract and an affidavit. See [KCSE results and certificates](/guides/kcse-results-and-certificates).
+
+## Employers
+
+If you hire, you can check a KCSE or a degree with the issuer, with the person's consent. A surprising number fail. See [Data protection rights](/guides/your-data-protection-rights-in-kenya).
+
+## Next
+
+- [Authenticating documents](/guides/authenticating-documents-for-use-abroad)
+- [KCSE certificates](/guides/kcse-results-and-certificates)
+- [Working in Kenya](/guides/working-in-kenya)
