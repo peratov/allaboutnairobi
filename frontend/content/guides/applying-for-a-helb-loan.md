@@ -8,12 +8,19 @@ publish_on: 2027-01-01
 
 Government help for students comes as a **scholarship**, which you don't repay, and a **loan** from the Higher Education Loans Board (HELB), which you do. You apply for both in one place. The most common reason for getting less than you need is a form filled in badly.
 
+!!! info "HELB is becoming TEFA"
+    A law signed on 9 December 2026 replaces HELB with the **Tertiary
+    Education Funding Authority (TEFA)**, which also takes over the
+    Universities Fund. HELB loans are not cancelled: they move to TEFA. Until
+    an official notice says otherwise, keep using HELB's own portal and
+    payment numbers, and ignore any message that asks you to pay "TEFA".
+
 ## Who can apply
 
 - Kenyan citizens with a place at a recognised **university** or **TVET** college
-- Placed through **KUCCPS**, for government scholarships. Students who applied privately may get a loan but not the scholarship. Check this for your intake.
+- Placed through **KUCCPS**, for government scholarships. Under the new law, reports say loans will go only to students at **public** universities, colleges and TVET institutions. If you're joining a **private** university, don't count on one.
 - Continuing students, who must apply **each year** where asked
-- Postgraduates and employed students, through separate products
+- Postgraduates and employed students, through separate products. Ask whether these continue.
 
 The funding model that began in 2023 has been challenged in court and adjusted. Read the notice for **your** year on **hef.co.ke** and **helb.co.ke**.
 
@@ -56,8 +63,9 @@ Tuition goes straight to the **institution**. The upkeep loan comes to you, by b
 
 ## You will have to repay it
 
-- After studies there is a period of grace, normally **a year**, and then monthly payments.
-- Undergraduate interest is low compared with any bank.
+- After studies there is a period of grace. HELB's has been **a year**; the new law allows up to **24 months**.
+- Interest is capped at **{{ STUDENT_LOAN_INTEREST_CAP }}% a year**, far below any bank.
+- Deductions from pay are capped at **{{ STUDENT_LOAN_DEDUCTION_CAP }}%** of what you earn. It isn't clear yet whether the new terms cover older loans.
 - **Penalties** add up each month if you ignore it, and it shows on your credit record.
 - Employers must deduct it when HELB tells them to. Tell them yourself.
 - You need a **clearance or compliance certificate** for many jobs.
@@ -72,7 +80,8 @@ Put in for the [NG-CDF and county bursaries](/guides/bursaries-and-scholarships-
     HELB staff never ask for a fee or your PIN by phone. Adverts that promise "HELB in 24 hours" are after your ID.
 
 Sources: [The Star on the 2026/27 applications](https://www.the-star.co.ke/news/2026-07-10-helb-opens-202627-loan-scholarship-applications);
-[Kenyans.co.ke on what HELB asks for](https://www.kenyans.co.ke/news/124371-helb-lists-requirements-students-ahead-july-loan-application-portal-opening).
+[Kenyans.co.ke on what HELB asks for](https://www.kenyans.co.ke/news/124371-helb-lists-requirements-students-ahead-july-loan-application-portal-opening);
+[tech-ish on TEFA replacing HELB](https://tech-ish.com/2026/12/16/helb-replaced-by-tefa-student-loans-kenya/).
 
 ## Next
 

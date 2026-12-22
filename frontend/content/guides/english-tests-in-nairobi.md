@@ -19,7 +19,7 @@ Ask for a **waiver**. Many universities accept a good **KCSE English grade**, or
 | **IELTS Academic** | University, nurses, doctors | Accepted nearly everywhere |
 | **IELTS General Training** | Work and migration, Canada, Australia | Easier reading |
 | **IELTS for UKVI** | Some UK visas | Same test, special booking. **Choose this if UKVI asks.** |
-| **TOEFL iBT** | US and many others | On computer |
+| **TOEFL iBT** | US and many others | On computer. Scored **1 to 6** since January 2026, instead of 0 to 120 |
 | **PTE Academic** | UK, Australia, others | Computer-marked, fast results |
 | **Duolingo** | Many US and some other universities | At home, cheapest. **Not for most visas.** |
 | **OET** | Health workers | Health situations |
@@ -35,7 +35,7 @@ You need a valid **passport**. The name on the booking must match it letter by l
 ## The day
 
 - Arrive an hour early, with the **same** passport. Phones are locked away.
-- About three hours: listening, reading, writing, and a **speaking** part. IELTS speaking is with a person, others are with a microphone.
+- Two to three hours: listening, reading, writing, and a **speaking** part. IELTS speaking is with a person, others are with a microphone.
 - Eat. Use the toilet before you begin.
 
 ## Six weeks that work
@@ -58,13 +58,16 @@ If you're above 6.0 already, free official materials and two mock tests may be e
 
 ## Results
 
-IELTS on computer comes in a few days, and on paper in about two weeks. They last **two years**. Ask for a remark if one part is far below your others. It costs money, which you get back if the score goes up. Some tests let you retake **one part** only.
+IELTS results come in a few days. The test is **moving to computer only**, country by country, from 2026, so practise typing your essays. If you'd rather write by hand, ask the centre whether it still offers that. Results last **two years**. Ask for a remark if one part is far below your others. It costs money, which you get back if the score goes up. IELTS on computer also has a **One Skill Retake**, for one part only. Ask first whether your university or visa office accepts it.
 
 ## Fake certificates
 
 Someone will offer you a "genuine certificate without sitting the exam". Every university and visa office checks the number online. You'd lose the money, the place and perhaps the right to a visa for **ten years**.
 
 Then see [Studying abroad](/guides/studying-abroad-from-kenya) and [Applying for visas](/guides/applying-for-visas-from-nairobi).
+
+Sources: [IELTS on the move to computer](https://ielts.org/news-and-insights/updates-to-ielts-test-delivery);
+[ETS on the 2026 TOEFL](https://www.ets.org/toefl/institutions/ibt/upcoming-updates-jan-2026.html).
 
 ## Next
 

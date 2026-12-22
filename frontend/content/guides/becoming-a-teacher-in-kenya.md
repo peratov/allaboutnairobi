@@ -25,7 +25,7 @@ Teachers Service Commission **before** you choose two subjects. If an older rule
 
 **Subjects that are short of teachers:** mathematics, physics, chemistry, biology, computing, technical subjects, and at times Kiswahili, music and French. If you like one of these, you will wait less.
 
-Colleges must be registered with the ministry. Applications to public ones go through **KUCCPS**.
+Colleges must be registered with the ministry. A law of December 2026 turns 32 public teacher colleges into campuses of one **Kenya Teachers Training College**, so names on letters will change. Applications to public ones go through **KUCCPS**.
 
 ## Register with the TSC
 
@@ -66,7 +66,8 @@ There are training requirements for keeping the licence, union membership, medic
 Before you decide, **help in a class** for two weeks. If you go home tired and smiling, you've got your answer.
 
 Sources: [The Standard on the new entry rules](https://standardmedia.co.ke/education/article/2001563462/tsc-eases-teacher-entry-rules-expands-recognised-qualifications);
-[Nation on teachers who were locked out](https://nation.africa/kenya/news/education/new-tsc-rules-take-effect-open-window-for-teachers-who-were-locked-out-5688958).
+[Nation on teachers who were locked out](https://nation.africa/kenya/news/education/new-tsc-rules-take-effect-open-window-for-teachers-who-were-locked-out-5688958);
+[Pulse on the six education laws of December 2026](https://www.pulse.co.ke/story/what-six-education-laws-signed-by-ruto-change-for-parents-teachers-students-and-schools-2026120912442650727).
 
 ## Next
 

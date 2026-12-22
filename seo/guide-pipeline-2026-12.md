@@ -101,7 +101,9 @@ and a "Next" link to a later page waits in a release block.
 Three new subjects on the guides page: Learning, Documents and law, Trips. The
 existing guides on those subjects moved into them.
 
-**Check again when they go live:** the 2027 dates for the last KCSE (KNEC),
-TSC's new entry grades, the next KDF and police adverts, the HELB window, and
-Eid dates. The rest of the Learning guides give general advice and were
-not checked line by line against a source.
+**The Learning guides were fact-checked on 2026-12-22**, and the six education
+laws signed on 9 December 2026 are in them. Check again when they are gazetted
+and regulated: HELB becoming TEFA (private university students, older loans),
+KNEC becoming KNEAC, and school levies. Also: the 2027 dates for the last KCSE,
+the county bursary judgment, 2027 senior school fees, TSC's entry grades, the
+next KDF and police adverts, the 2027 ACCA exams, and Eid dates.

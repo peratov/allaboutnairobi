@@ -3,12 +3,22 @@ title: KCSE results and certificates
 short_title: KCSE certificates
 description: Checking KCSE results, collecting certificates from your school, verifying them for jobs, and what to do about a lost KCPE or KCSE certificate through KNEC.
 date_created: 2026-11-14
+date_updated: 2026-12-22
 ---
 
 Your **KCSE** certificate is asked for again and again - for university and
 college, jobs, the police, the military and many government services. The
 **Kenya National Examinations Council** (KNEC) runs the exams and issues the
 certificates.
+
+!!! info "KNEC is becoming KNEAC"
+    A law signed on 9 December 2026 replaces KNEC with the **Kenya National
+    Educational Assessments Council**. Certificates with KNEC's name stay
+    valid, and exams already planned go ahead. Use KNEC's site and offices
+    until the new council announces its own.
+
+The same law makes it an **offence** for a school to hold back a certificate
+over unpaid fees, once it takes effect.
 
 ## Getting your results
 
@@ -61,6 +71,8 @@ Use only KNEC's official site - not agents who promise faster results.
 
 The same applies to **KCPE** certificates. For the newer CBC assessments,
 see [Senior school and Grade 10 placement](/guides/senior-school-and-grade-10-placement).
+
+Source: [tech-ish on the new assessments council](https://tech-ish.com/2026/12/17/knec-replaced-kneac-exams-certificates-kenya/).
 
 ## Next
 

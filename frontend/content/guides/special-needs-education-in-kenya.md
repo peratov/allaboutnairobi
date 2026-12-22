@@ -55,16 +55,16 @@ parents pay for a **learning assistant**. Agree who that person answers to.
 
 ## Exams
 
-KNEC gives candidates with disabilities **extra time, braille or large print, adapted papers, a reader or a sign-language interpreter**. The school applies **a year or more ahead**, with the assessment report. Ask in writing in the first term of the exam year.
+KNEC gives candidates with disabilities **extra time, braille or large print, adapted papers, a reader or a sign-language interpreter**. The school marks the child's needs when it **registers** the candidate, which is early in the exam year, and late changes are refused. So have the assessment report ready, and ask in writing, the year **before**. Children on the stage-based route have their own Grade 6 assessment, called KILEA.
 
 ## Money
 
-Public special schools get more per child from the government, though boarding and equipment still cost. Ask about:
+The Basic Education Act, 2026 promises more support for learners with disabilities. Public special schools get more per child from the government, though boarding and equipment still cost. Ask about:
 
 - the disability council's **education help**
 - NG-CDF and county **[bursaries](/guides/bursaries-and-scholarships-in-kenya)**, some with places kept for children with disabilities
 - charities for the deaf, blind, cerebral palsy and autism
-- tax relief for parents
+- **income tax exemption for parents** and guardians of someone with a severe disability. The Persons with Disabilities Act, 2025 allows it; the detailed rules were still a draft in 2026, so ask the council and KRA where it stands
 
 Private schools and therapy centres can be very expensive. Compare what's **included**.
 
@@ -77,6 +77,10 @@ National **vocational** institutes for people with disabilities teach tailoring,
 Write to the head, then the board, the **sub-county education office** and the National Gender and Equality Commission. For abuse, call **116**, the free Childline.
 
 If you are only starting to wonder about your child, read [Autism and special needs](/guides/autism-and-special-needs-in-nairobi).
+
+Sources: [EY on the 2025 disability law](https://www.ey.com/en_gl/technical/tax-alerts/kenyas-new-persons-with-disabilities-act-adds-tax-exemptions);
+[KRA's draft rules for parents](https://www.kra.go.ke/images/publications/The-draft-Income-Tax-Persons-with-Disabilities-Parents-or-Guardians-Tax-Exemptions-Regulations-2026.pdf);
+[Pulse on the six education laws of December 2026](https://www.pulse.co.ke/story/what-six-education-laws-signed-by-ruto-change-for-parents-teachers-students-and-schools-2026120912442650727).
 
 ## Next
 

@@ -32,7 +32,7 @@ Fifteen to twenty lessons normally get a five-year-old across the pool.
 ## Music
 
 - Start with **piano or keyboard, recorder or violin** at about six or seven. Guitar when their fingers reach.
-- Teachers go to homes, or there are schools of music such as the Kenya Conservatoire in town, and others in Westlands, Karen and along Ngong Road.
+- Teachers go to homes, or there are schools of music such as the Kenya Conservatoire of Music at the Kenya Cultural Centre on Harry Thuku Road, and others in Westlands, Karen and along Ngong Road.
 - **Rent or borrow** the instrument for the first term.
 - Ten minutes of practice daily. Sit with them.
 - Grade exams (ABRSM, Trinity) suit some children and frighten others. They aren't the point.

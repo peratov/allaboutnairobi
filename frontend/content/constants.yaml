@@ -1226,6 +1226,30 @@ constants:
     last_verified: 2026-11-23
     fail_on: 2027-11-23
 
+  STUDENT_LOAN_INTEREST_CAP:
+    value: 4
+    unit: percent
+    description: Most a government student loan can charge a year under the Tertiary Education, Placement and Funding Act, 2026.
+    source: https://tech-ish.com/2026/12/16/helb-replaced-by-tefa-student-loans-kenya/
+    last_verified: 2026-12-22
+    fail_on: 2027-07-01
+
+  STUDENT_LOAN_DEDUCTION_CAP:
+    value: 15
+    unit: percent
+    description: Most an employer can deduct from earnings for a student loan under the Tertiary Education, Placement and Funding Act, 2026.
+    source: https://tech-ish.com/2026/12/16/helb-replaced-by-tefa-student-loans-kenya/
+    last_verified: 2026-12-22
+    fail_on: 2027-07-01
+
+  SENIOR_BOARDING_FEE_CAP:
+    value: 53554
+    unit: shillings
+    description: Most a parent pays a year for boarding at a public senior school, 2026 Gazette notice. Lower at some schools.
+    source: https://www.capitalfm.co.ke/news/2026/02/kenya-senior-school-fees-gazette-2026
+    last_verified: 2026-12-22
+    fail_on: 2027-12-22
+
   KCSE_UNIVERSITY_ENTRY_GRADE:
     value: C+
     unit: text

@@ -49,7 +49,7 @@ If you're thinking of changing, do it at the **start of a stage**. Get a tutor f
 
 ## University, exactly
 
-- **Kenyan public:** IGCSE and A-level results must be equated by [KNEC](/guides/recognition-of-foreign-qualifications-in-kenya). Selection through KUCCPS is built around the national exam, so many go in as privately sponsored students, at higher fees.
+- **Kenyan public:** IGCSE and A-level results must be equated by [KNEC](/guides/recognition-of-foreign-qualifications-in-kenya). KUCCPS places students on the **Kenyan exam only**, so you apply directly to the university as a self-sponsored student, at higher fees. That usually means no government scholarship either.
 - **Kenyan private:** easier. They publish their own requirements.
 - **Two extra years:** IGCSE alone, at 16, isn't enough for most degrees. Budget for A-levels, a foundation year or a diploma.
 
@@ -68,6 +68,8 @@ If you're thinking of changing, do it at the **start of a stage**. Get a tutor f
 4. Trust how your child looks walking out.
 
 A good teacher in a modest school beats a famous curriculum with a bored one. See [Schools in Nairobi](/guides/schools-in-nairobi) for where to begin.
+
+Source: [Tutopiya, quoting KUCCPS](https://www.tutopiya.com/blog/country-guides/cbc-vs-igcse-vs-a-level-kenya/).
 
 ## Next
 

@@ -20,7 +20,7 @@ Every employer wants experience, and nobody wants to give you the first bit. An 
 ## When to apply
 
 - **May to August attachment:** write in **January and February**
-- **Government internships:** the Public Service Commission advertises on its website, usually once a year. Ministries, counties and state bodies have their own.
+- **Government internships:** the Public Service Commission's programme runs for **12 months** with a stipend. The last main round opened at the end of **July 2026** and closed in mid-August. Ministries and state bodies advertise others, and a larger national programme has been announced for 2027, so check its site from January.
 - **Banks, telecoms, auditors, manufacturers:** trainee programmes open from about September to March
 - **NGOs and UN:** all year. See [UN and NGO jobs](/guides/un-and-ngo-jobs-in-nairobi).
 
@@ -71,6 +71,9 @@ Many attachments are unpaid. Ask kindly, "Is there help with transport or lunch?
 Ask for a **reference letter**, and permission to give your supervisor's number. Ask straight out, "Do you expect any openings? I'd like to be told." Say thank you to the tea lady and the driver as well. Write to your supervisor every three months. Most jobs here come through somebody who remembers you were useful.
 
 Then on to [Finding a job in Nairobi](/guides/finding-a-job-in-nairobi), with something for the "experience" box at last.
+
+Sources: [The Star on the July 2026 round](https://the-star.co.ke/news/2026-07-28-state-announces-vacancies-and-internship-openings);
+[The Standard on the larger programme](https://www.standardmedia.co.ke/nairobi/article/2001563119/psc-sets-new-rule-for-50000-public-service-internships).
 
 ## Next
 

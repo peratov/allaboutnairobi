@@ -22,7 +22,7 @@ The fee on the website is the beginning of the conversation. In most Nairobi pri
 | **Devices** and software | Junior school up |
 | Clubs: swimming, music, chess | Termly |
 | Trips | One or two a year, some abroad |
-| Exam fees | Grades 9 and 12, IGCSE |
+| Exam fees | IGCSE, A-level and IB. The state has been paying for the national exams, though it has talked of stopping. |
 | Insurance, medical | Yearly |
 | Holiday care or tuition | Holidays |
 | Birthdays, fun days, teacher gifts | They add up |
@@ -31,7 +31,11 @@ Ask the bursar for a **real bill** for a child in that year, with names removed.
 
 ## Public schools
 
-Tuition is free in public primary and junior schools. But there are uniform, lunch programme, exams, a watchman, desks. Extra levies need the ministry's approval, and a child **may not be sent home** for a contribution parents didn't agree to. Ask for the board's minute, politely. Then pay if you can. The roof really does leak.
+The **Basic Education Act, 2026** says that no public school may charge **tuition**, and that any other charge needs the **Education Cabinet Secretary's approval**. In practice there are still uniforms, lunch, a watchman, desks.
+
+In public **senior schools**, day students were to pay no fees in 2026, and boarders up to **KES {{ SENIOR_BOARDING_FEE_CAP|shillings }}** a year. Check the notice for this year.
+
+If you're asked for something else, ask who approved it. Ask for the board's minute, politely. Then pay if you can. The roof really does leak.
 
 ## Comparing two schools
 
@@ -55,7 +59,7 @@ And ask: how much have fees **risen** in each of the last three years? Do they f
 
 Write to the bursar **before** the term opens, with an offer: "KES 20,000 now and 10,000 on the 5th of each month." Schools prefer that to silence. Ask about [bursaries](/guides/bursaries-and-scholarships-in-kenya).
 
-Private schools can refuse a child for unpaid fees, but they shouldn't shame them in front of others. Holding on to results or a **leaving certificate** is a common fight. Courts have often sided with children, while telling parents to pay.
+Private schools can refuse a child for unpaid fees, but they shouldn't shame them in front of others. Holding on to a national **exam certificate** over fees is no longer just unfair: a law signed in December 2026 makes it an offence, with a fine or prison. You still owe the money, so agree a plan.
 
 ## Changing school
 
@@ -66,6 +70,10 @@ Moving to a cheaper school isn't failure. A calm home with the bills paid teache
 ## Save for it
 
 Divide the **whole-year** figure by twelve, and move it on payday. See [Saving for your child](/guides/saving-for-your-child-in-kenya). For how schools differ, read [Schools in Nairobi](/guides/schools-in-nairobi) and [International schools](/guides/international-schools-in-nairobi).
+
+Sources: [Oraro & Company on the Basic Education Act, 2026](https://www.oraro.co.ke/the-basic-education-act-2026-recognition-of-comprehensive-schools-and-the-reformation-of-basic-education-governance/);
+[Capital FM on the gazetted senior school fees](https://www.capitalfm.co.ke/news/2026/02/kenya-senior-school-fees-gazette-2026);
+[tech-ish on the new assessments council](https://tech-ish.com/2026/12/17/knec-replaced-kneac-exams-certificates-kenya/).
 
 ## Next
 

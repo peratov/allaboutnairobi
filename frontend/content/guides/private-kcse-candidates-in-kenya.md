@@ -13,6 +13,12 @@ People sit **KCSE** at 19 and at 60. Some want a better grade, others never had 
 !!! warning
     **The 2027 exam is the last KCSE.** KNEC has said that there will be no KCSE series after it, for schools or for private candidates. If you want to sit or repeat it, 2027 is the year. Ask KNEC what will replace it for adults before you plan beyond that.
 
+!!! info "KNEC is becoming KNEAC"
+    A law signed on 9 December 2026 replaces KNEC with the **Kenya National
+    Educational Assessments Council**. Certificates with KNEC's name stay
+    valid, and exams already planned go ahead. Use KNEC's site and offices
+    until the new council announces its own.
+
 Then ask: what do I need it for?
 
 | You want | Perhaps instead |
@@ -31,7 +37,7 @@ Then ask: what do I need it for?
 
 ## Registering
 
-For the 2026 exam, registration ran from **16 February to 31 March**. Watch knec.ac.ke from January for the 2027 dates, because there's no next year to fall back on. It's done online, by a centre.
+For the 2026 exam, registration ran from **16 February to 31 March**. Watch knec.ac.ke from January for the 2027 dates, because there's no next year to fall back on. In 2025 repeaters were sent to a separate **July** sitting, so ask which one applies to you. Registration is online, through the sub-county education office or a centre.
 
 1. Find a **centre that takes private candidates**. The sub-county education office has the list.
 2. Take your ID or birth certificate, earlier result slip, and photographs.
@@ -43,7 +49,7 @@ Don't pay "someone at KNEC".
 
 ## Subjects
 
-You need **at least seven** for a mean grade, including English, Kiswahili and mathematics, plus sciences and others in the required groups. As a repeater you **sit all seven again** if you want a new mean grade.
+You need **at least seven** for a mean grade, including English, Kiswahili and mathematics, plus sciences and others in the required groups. As a repeater you **sit all seven again** if you want a new certificate with a new mean grade. With fewer, you get only a result slip for those subjects. You can't add a subject that you didn't take the first time.
 
 Choose without a laboratory in mind. Chemistry, biology and physics have **practicals**, so ask the centre for lab time, and expect to pay. Subjects with projects, such as agriculture or computer studies, may not be open to private candidates.
 
@@ -77,7 +83,9 @@ You aren't the oldest. Someone's grandmother will be in the next row, and she'll
 
 Sources: [The Standard on the last KCSE series](https://www.standardmedia.co.ke/education/article/2001551672/knec-call-for-kcse-candidates-as-curtain-falls-on-8-4-4-education-system);
 [Nation on the qualifying test](https://nation.africa/kenya/news/education/kcse-students-without-kcpe-will-sit-new-test-before-2027-exams-5510346);
-[The Standard on 2026 registration](https://www.standardmedia.co.ke/education/article/2001542707/knec-opens-kcse-registration-for-8-4-4-candidates).
+[The Standard on 2026 registration](https://www.standardmedia.co.ke/education/article/2001542707/knec-opens-kcse-registration-for-8-4-4-candidates);
+[Nation on the rules for repeaters](https://nation.africa/kenya/news/education/new-rules-issued-ahead-of-mid-year-kcse-exams--4902284);
+[tech-ish on the new assessments council](https://tech-ish.com/2026/12/17/knec-replaced-kneac-exams-certificates-kenya/).
 
 ## Next
 

@@ -60,7 +60,7 @@ Pay by semester rather than for the whole course.
 
 - Your employer: ask, and read the **bond**
 - [Bursaries and scholarships](/guides/bursaries-and-scholarships-in-kenya). Fully funded places abroad often open around September for the next year.
-- HELB has offered loans to postgraduate students. Check what is open now: [Applying for a HELB loan](/guides/applying-for-a-helb-loan).
+- HELB has offered loans to postgraduate students, but it's being replaced by a new authority. Check what is open now: [Applying for a HELB loan](/guides/applying-for-a-helb-loan).
 - A SACCO loan, repaid over the length of the course
 
 ## Finishing

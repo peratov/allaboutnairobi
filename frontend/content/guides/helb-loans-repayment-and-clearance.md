@@ -3,12 +3,26 @@ title: HELB loans in Kenya - applying, repaying and clearance
 short_title: HELB loans
 description: How HELB student loans work - applying, when repayment starts, penalties for missed payments, checking your balance, and getting a compliance certificate.
 date_created: 2026-09-28
+date_updated: 2026-12-22
 ---
 
 The **Higher Education Loans Board (HELB)** lends to Kenyan students at
 universities and colleges. Under the newer funding model, HELB loans sit
 alongside government scholarships, assessed by need. Repaying on time matters:
 HELB status is checked by many employers and by public-service recruiters.
+
+!!! info "HELB is becoming TEFA"
+    A law signed on 9 December 2026 replaces HELB with the **Tertiary
+    Education Funding Authority (TEFA)**, which also takes over the
+    Universities Fund. HELB loans are not cancelled: they move to TEFA. Until
+    an official notice says otherwise, keep using HELB's own portal and
+    payment numbers, and ignore any message that asks you to pay "TEFA".
+
+Under the new law, reports say interest is capped at
+**{{ STUDENT_LOAN_INTEREST_CAP }}% a year**, employers can't deduct more than
+**{{ STUDENT_LOAN_DEDUCTION_CAP }}%** of earnings, and repayment starts within
+24 months of finishing. Whether that covers loans you already have is not
+settled, so follow HELB's current terms below until it says.
 
 ## Applying
 
@@ -51,6 +65,9 @@ repayments and statement.
 
 Apply on the HELB portal or through [[eCitizen]]. See
 [Clearance certificates for jobs](/guides/clearance-certificates-for-jobs).
+
+Sources: [tech-ish on TEFA replacing HELB](https://tech-ish.com/2026/12/16/helb-replaced-by-tefa-student-loans-kenya/);
+[Education News on existing loans](https://educationnews.co.ke/news/as-tefa-replaces-helb-what-happens-to-student-debt).
 
 ## Next
 

@@ -46,6 +46,17 @@ You'll see levels, not positions:
 
 At junior school each is split into two, which makes eight points in all. "ME" isn't an average mark: it means your child is **where they should be**. Ask the teacher, "What's the next thing to work on?" That's more useful than, "What number is she?"
 
+## New laws
+
+The President signed **six education laws on 9 December 2026**. The parts that parents will notice:
+
+- Public schools can't charge **tuition** or set **admission tests**.
+- Grades 1 to 9 on one site are now legally one **comprehensive school**, under one principal.
+- The exams body, KNEC, is being replaced by a new **assessments council**.
+- HELB is being replaced by a new funding authority. See [Applying for a HELB loan](/guides/applying-for-a-helb-loan).
+
+Much of it waits for regulations, so expect the changes to come slowly.
+
 ## Pathways
 
 At senior school every student takes some common subjects, and chooses three more in one of three **pathways**:
@@ -75,6 +86,9 @@ Public primary and junior schools charge no tuition, but there are uniforms, mea
 ## New to Kenya?
 
 A child can join at any grade, normally by **age** and a short test. You need the birth certificate, the last report and immunisation record. The school registers them on the ministry's information system, so ask for that number. If you may move again, compare with [IGCSE and other curricula](/guides/igcse-or-cbe-in-kenya).
+
+Sources: [Pulse on the six education laws of December 2026](https://www.pulse.co.ke/story/what-six-education-laws-signed-by-ruto-change-for-parents-teachers-students-and-schools-2026120912442650727);
+[Oraro & Company on the Basic Education Act, 2026](https://www.oraro.co.ke/the-basic-education-act-2026-recognition-of-comprehensive-schools-and-the-reformation-of-basic-education-governance/).
 
 ## Next
 

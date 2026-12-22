@@ -8,14 +8,18 @@ publish_on: 2027-01-01
 
 More help with fees exists than most families know, and much of it goes to those who **ask early, with complete papers**. None of it is quick. Treat it as a small job, with a folder and a calendar.
 
+!!! warning "Public bursaries are before the courts"
+    **County bursaries** are partly frozen: court orders since 2025 restrict them until judges decide whether counties may pay school fees at all. Some counties pay under an agreement with the ministry. **NG-CDF** survived its own case in 2026, but the High Court also found faults in how its bursaries are given. A new law makes the **Jomo Kenyatta Foundation** keep one national record of who gets what. So ask each office, "Are you paying this year?", and don't count on one source.
+
 ## The main sources
 
 | Source | For | Where to ask |
 | --- | --- | --- |
 | **NG-CDF bursary** | Secondary, college, university | Your constituency office |
-| **County bursary** | Secondary, vocational, some others | Ward administrator, county website |
+| **County bursary**, where it's running | Secondary, vocational, some others | Ward administrator, county website |
 | **Government scholarship and [HELB loan](/guides/applying-for-a-helb-loan)** | University and TVET | Higher education funding portal |
 | **Foundation scholarships** | Bright students from poor homes, mostly at the start of senior school | Bank branches, online |
+| **Elimu scholarship** | Needy students entering Grade 10 | Ministry of Education and the Jomo Kenyatta Foundation |
 | **Presidential and ministry schemes** | Orphans and very needy children | School, children's office |
 | **School's own fund** | Students already there | Head, bursar |
 | **Churches, mosques, SACCOs, employers** | Members' children | Ask |
@@ -24,7 +28,7 @@ Well-known foundation programmes include those of the big banks, such as Equity'
 
 ## When
 
-- **After the national exams**, from about November to January: foundations take applications. Windows are short, sometimes two or three weeks.
+- **After the national exams**, from about November to January: foundations take applications. Windows are short, sometimes two or three weeks. For Grade 10 in 2027, the Elimu scholarship closed on 24 December 2026, before schools opened.
 - **January to March:** NG-CDF and county forms for the year
 - **Before each term:** ask about top-ups.
 - **On admission:** university funding
@@ -70,6 +74,12 @@ Governments of Britain, the US, Germany, China, India, Turkey, Hungary and other
 ## If nothing comes
 
 Talk to the school **before** opening day. Ask to pay weekly, or in maize, beans or work. A child should not be kept at home while forms are in a queue. And start [saving](/guides/saving-for-your-child-in-kenya) a little each month for next year.
+
+Sources: [Kenyans.co.ke on the NG-CDF appeal](https://www.kenyans.co.ke/news/120538-court-appeal-overturns-high-court-ruling-striking-down-ng-cdf);
+[Kenyans.co.ke on the June 2026 bursary ruling](https://www.kenyans.co.ke/news/124683-high-court-declares-current-bursary-system-unconstitutional);
+[Citizen on the county bursary orders](https://citizen.digital/article/court-certifies-urgent-bid-to-clarify-scope-of-bursary-orders-ahead-of-new-financial-year-n390629);
+[Pulse on the six education laws of December 2026](https://www.pulse.co.ke/story/what-six-education-laws-signed-by-ruto-change-for-parents-teachers-students-and-schools-2026120912442650727);
+[Kenya Times on the 2027 Elimu scholarship](https://thekenyatimes.com/education/ministry-of-education-opens-2027-scholarship-opportunities-for-grade-10-learners/).
 
 ## Next
 

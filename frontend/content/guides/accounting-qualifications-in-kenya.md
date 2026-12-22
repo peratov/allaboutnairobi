@@ -22,18 +22,18 @@ Job adverts for accounts work in Nairobi usually say "CPA(K) or equivalent". Beh
 
 ## Getting in
 
-For CPA, the usual minimum is a KCSE mean of **C+**, and some colleges also want C+ in **English and mathematics**. With less, start with **ATD**, which takes much lower grades (KASNEB's booklet mentions a mean of D), and move up. For ACCA you need the equivalent of two A-levels and three O-levels, or a foundation route. A degree or diploma may get you **exemptions**. Check current rules
+For CPA, the usual minimum is a KCSE mean of **C+**. A degree, or grade C in six IGCSEs, also gets you in. With a **C-** start with **ATD**, and with a **D** start with KASNEB's **CAMS** certificate, and move up from there. For ACCA you need the equivalent of two A-levels and three O-levels, or a foundation route. A degree or diploma may get you **exemptions**. Check current rules
 at kasneb.or.ke and accaglobal.com.
 
 Exemptions cost money too, and you may miss a foundation you need. Think before you take all of them.
 
 ## CPA in outline
 
-There are three levels, each with several papers, and sittings **a few times a year**. You also do ethics and practical experience. With steady work, people take **two and a half to four years**. After passing you apply to **ICPAK** for membership, and only then can you write CPA(K) after your name.
+There are three levels, Foundation, Intermediate and Advanced, with six or so papers each and sittings in **April, August and December**. KASNEB allows about a year for each level, and one more for the **year of practical experience**. Without that year you attend a work simulation workshop. There's an ethics workshop too. After passing you apply to **ICPAK** for membership, and only then can you write CPA(K) after your name.
 
 ## ACCA in outline
 
-Thirteen papers before exemptions, an ethics module and **36 months** of supervised experience. Four sittings a year, on computer. Fees are in **pounds**, so the shilling's fall hurts. Count registration, a yearly subscription, every exam and books.
+Until now it has been thirteen papers before exemptions, an ethics module and **36 months** of supervised experience, with four sittings a year. The qualification is being **redesigned in 2027**: the first new exams are due from July, the higher ones from September, with **eleven** required exams after the foundations. If you're starting now, ask a tutor which version you'll sit. Fees are in **pounds**, so the shilling's fall hurts. Count registration, a yearly subscription, every exam and books.
 
 ## Which should I choose?
 
@@ -48,14 +48,14 @@ Colleges in the CBD, Westlands and along Thika Road offer day, evening, weekend 
 
 1. Ask for **pass rates by paper**, and compare them with the national ones.
 2. Sit in on a class.
-3. Pay by the **paper**, not for the full course.
+3. Pay by the **sitting**, not for the full course.
 4. Does it include **marked mock exams**?
 
-Self-study works for people with discipline. Use the official syllabus, a recent text, and **past papers under time**. That last thing is worth more than anything else.
+ATD is taught only: KASNEB requires classes and counts tests during the course. For CPA, self-study works for people with discipline. Use the official syllabus, a recent text, and **past papers under time**. That last thing is worth more than anything else.
 
 ## Passing
 
-- Two papers a sitting if you work. Three or four if you don't.
+- KASNEB makes you book **at least three papers** of a level at a time, unless you have exemptions or credits. If you work, stay at three.
 - Two hours a day beats ten on a Sunday.
 - Do the **questions** from week one, and don't save them for the end.
 - In the exam, attempt everything. Easy marks sit at the start of each question.
@@ -68,6 +68,9 @@ Employers often pay if you agree to stay a year or two. [HELB](/guides/applying-
 ## Getting the first job
 
 You don't need to finish first. With one level done, look for assistant, junior audit and bookkeeping jobs. Learn **Excel** properly, plus one accounting package, [iTax](/guides/ecitizen-kra-pin-and-ids) and [eTIMS](/guides/etims-for-small-businesses). See [Finding a job in Nairobi](/guides/finding-a-job-in-nairobi). Keeping books for two small businesses is experience too.
+
+Sources: [KASNEB's qualifications booklet, 2026](https://www.kasneb.or.ke/sites/default/files/2026-04/QUALIFICATIONS%20BOOKLET.pdf);
+[ACCA on the 2027 qualification](https://www.accaglobal.com/uk/en/qualifications/future-qualifications.html).
 
 ## Next
 

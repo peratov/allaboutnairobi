@@ -6,7 +6,7 @@ date_created: 2027-01-06
 publish_on: 2027-01-06
 ---
 
-Many Kenyan parents went to boarding school, and either loved it or still talk about the beans. Things have changed. Policy now favours **day schooling for younger children**, and the state has discouraged boarding before junior school. For senior school it's still very common.
+Many Kenyan parents went to boarding school, and either loved it or still talk about the beans. Things have changed. In 2022 the ministry said that it would end boarding up to Grade 9. It then dropped the plan for junior schools. For senior school it's still very common.
 
 ## Is it right for this child?
 
@@ -47,7 +47,7 @@ Then ask: How do you deal with bullying? Give me an example. Can my child ring h
 
 ## Money
 
-Fee note, plus uniform, box, mattress, bedding, shoes, sanitary items, trips, pocket money, transport and "development". Get the full list before the first term, because it can equal another term's fees. Government sets **maximum fees** for public schools. Ask for receipts for anything more. See [Bursaries](/guides/bursaries-and-scholarships-in-kenya).
+Fee note, plus uniform, box, mattress, bedding, shoes, sanitary items, trips, pocket money, transport and "development". Get the full list before the first term, because it can equal another term's fees. Government sets **maximum fees** for public schools. For senior school boarders in 2026 it was up to **KES {{ SENIOR_BOARDING_FEE_CAP|shillings }}** a year. Anything more needs approval, so ask for it, and for a receipt. See [Bursaries](/guides/bursaries-and-scholarships-in-kenya).
 
 ## The box
 
@@ -70,6 +70,9 @@ For abuse, call **116** (Childline, free) and the police, and don't let the scho
 ## Coming home
 
 The first two days they'll sleep and eat. Don't open the report book at the door. Make their bed, cook what they like, and wait. They'll talk on day three, in the car, looking the other way.
+
+Sources: [Nation on the boarding plan being dropped](https://nation.africa/kenya/news/education/ministry-drops-plan-to-abolish-boarding-schools-4090092);
+[Capital FM on the gazetted senior school fees](https://www.capitalfm.co.ke/news/2026/02/kenya-senior-school-fees-gazette-2026).
 
 ## Next
 

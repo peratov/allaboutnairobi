@@ -12,8 +12,8 @@ Nairobi is a very good place to learn a language. Half the world's organisations
 
 | Language | Look at |
 | --- | --- |
-| **French** | Alliance Française, Monrovia Street, and its library and events |
-| **German** | Goethe-Institut, Maendeleo House area |
+| **French** | Alliance Française, at the corner of Loita and Monrovia Streets, and its library and events |
+| **German** | Goethe-Institut, Maendeleo House, at the same corner |
 | **Spanish, Italian, Portuguese** | Cultural institutes, embassies, university centres |
 | **Chinese** | Confucius Institutes at public universities |
 | **Japanese, Korean, Arabic** | Embassies' cultural centres, universities, mosques for Arabic |
@@ -29,7 +29,7 @@ Most follow the European scale: **A1, A2** beginner, **B1, B2** independent, **C
 
 From zero, **A2** takes about 200 hours of study, and **B2** about 600. With class twice a week and homework that's one year to A2 and two and a half to B2. Anyone selling "fluent in three months" is selling something else.
 
-**What do you need?** Nursing in Germany usually asks for B2. Family visas often A1. UN jobs that ask for French mean B2 and up in practice. Au pair is A1 or A2.
+**What do you need?** Nursing in Germany asks for B1 or B2, depending on the state, and B2 is the safe target. For a visa, the German embassy in Nairobi accepts certificates issued in Kenya only from **Goethe or ÖSD**, and no more than a year old. Family visas often A1. UN jobs that ask for French mean B2 and up in practice. Au pair is A1 or A2.
 
 ## Choosing a class
 
@@ -71,6 +71,9 @@ Many schools offer French, German or Chinese from junior school. If yours stops,
 ## Keep going
 
 Most stop in month four. Pay for a term, tell a friend, and book an exam date. Nothing helps your grammar like a deadline.
+
+Sources: [German embassy in Nairobi](https://nairobi.diplo.de/ke-en/service/visa-entry/2631298-2631298);
+[Make it in Germany on nursing](https://www.make-it-in-germany.com/en/looking-for-foreign-professionals/entry-employment/visa-requirements/nursing-professionals).
 
 ## Next
 
