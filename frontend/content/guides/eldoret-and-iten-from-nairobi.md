@@ -11,7 +11,7 @@ There is a small town on the edge of a cliff where Olympic champions jog past th
 ## Getting there
 
 - **By air:** 45 to 60 minutes from JKIA or Wilson to Eldoret airport. See [our flights page](/flights).
-- **By road:** about 310 kilometres through Nakuru, six hours or more. The stretch through Mau Summit is slow behind lorries.
+- **By road:** about 310 kilometres through Nakuru, six hours or more. The road is being widened as far as Mau Summit, so expect diversions as well as lorries.
 - **By bus or shuttle:** all day from town, and overnight too.
 - **Eldoret to Iten:** a matatu or taxi, 45 minutes.
 

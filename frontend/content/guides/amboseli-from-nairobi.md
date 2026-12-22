@@ -32,9 +32,8 @@ The old lake bed is dust or a shallow sheet of water, depending on the year.
 
 ## Fees
 
-Amboseli is in KWS's **premium** group, so it costs more than most parks. Fees are per person per day, and you pay online before arrival. Citizens, residents and visitors pay very different amounts, and rates went up in October 2025. See [KWS's
-tariff](https://www.kws.go.ke/sites/default/files/2025-09/KWS%20Conservation%20Fee%20October%20%202025.pdf). Bring the ID that proves your rate. The county and communities have been given a bigger part in running the park, so check who you
-are paying before a trip.
+Amboseli is in KWS's **premium** group, so it costs more than most parks. Fees are per person per day, and you pay online before arrival. Citizens, residents and visitors pay very different amounts, and rates went up in October 2025. A court suspended the new rates that month, and we found no final ruling, so go by what the payment page shows. See [KWS's
+tariff](https://www.kws.go.ke/sites/default/files/2025-09/KWS%20Conservation%20Fee%20October%20%202025.pdf). Bring the ID that proves your rate. The park is being handed over to **Kajiado County** in steps, and in July 2026 a court paused the handover. Payment was still through eCitizen. Use only that, and check before a trip.
 
 ## Where to stay
 
@@ -59,6 +58,9 @@ muddy.
 - A visit to a Maasai village should have a **price agreed first**, with the village and not only the driver.
 
 To go with a company, read [Choosing a safari company](/guides/choosing-a-safari-company).
+
+Sources: [The Standard on the court order over KWS fees](https://www.standardmedia.co.ke/courts/article/2001530987/court-bars-kws-from-charging-new-conservation-rates);
+[The Star on the court order](https://the-star.co.ke/counties/rift-valley/2026-07-13-court-halts-kajiado-takeover-of-amboseli-national-park).
 
 ## Next
 

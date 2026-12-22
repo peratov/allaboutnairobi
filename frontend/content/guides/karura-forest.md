@@ -13,7 +13,7 @@ garden.
 
 | Gate | Good for |
 | --- | --- |
-| Limuru Road (A), opposite Belgium's embassy side | Lily lake, main trails, the café |
+| Limuru Road (A), opposite the Belgian embassy | Lily lake, main trails, the café |
 | Kiambu Road (C) | Waterfall, caves, bikes, families |
 | Kenya Forest Service side, Kiambu Road | Quick access, runners |
 | Sigiria side (by Muthaiga and Thigiri) | Quieter, dogs, short loops |
@@ -51,7 +51,7 @@ Trail junctions are **numbered**. Photograph the map at the gate.
 
 ## Opening times and safety
 
-It is open every day from about **6am to 6pm**. Be out before the gates close, as it gets dark fast. Karura was once dangerous. Since it was fenced and given scouts, it has become one of the safest green places in Nairobi. Still:
+It is open every day from about **6am to 6pm**, and the last tickets are sold around 5.30pm. Be out before the gates close, as it gets dark fast. Karura was once dangerous. Since it was fenced and given scouts, it has become one of the safest green places in Nairobi. Still:
 
 - Do not cut through the fence or walk alone in far corners late in the day.
 - Save the rangers' number from your ticket.

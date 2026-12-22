@@ -14,7 +14,7 @@ It will happen at six in the evening, in the rain, in the middle lane. A little 
 2. If you are in a live lane and it won't move, get everyone **out on the safe side** and behind a barrier. Do not stand between cars.
 3. Put a **warning triangle** 50 metres behind you, more on a fast road. The law says you must carry two.
 4. At night, use a torch and a reflective jacket.
-5. Call for help. On the **Expressway or a superhighway**, look for the operator's patrol number. They tow you to an exit.
+5. Call for help. If anyone is hurt, the free ambulance number is **{{ AMBULANCE_NUMBER }}**, with **{{ EMERGENCY_NUMBER }}** for police. On the **Expressway or a superhighway**, look for the operator's patrol number. They tow you to an exit.
 
 **Feel unsafe where you are?** Stay in, lock the doors, windows up, and call. Or drive slowly on a flat tyre to a petrol station. A rim costs less than you do.
 

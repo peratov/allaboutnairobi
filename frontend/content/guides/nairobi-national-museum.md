@@ -12,12 +12,12 @@ Kenya has the best record of early humans anywhere, and much of it is in one bui
 
 - **Where:** Museum Hill, off Kipande Road, five minutes from the CBD and Westlands
 - **Open:** every day, about 8.30am to 5.30pm
-- **Tickets:** separate rates for citizens, East Africans, residents and visitors, and lower ones for children. A **combined ticket** with the Snake Park is cheaper than two. Cashless. Check [museums.or.ke](https://museums.or.ke).
+- **Tickets:** fees rose in May 2026. An adult pays **KES {{ MUSEUM_FEE_CITIZEN|shillings }}** as a Kenyan or East African citizen, **US${{ MUSEUM_FEE_RESIDENT_USD }}** as a resident or other African, and **US${{ MUSEUM_FEE_FOREIGN_USD }}** from elsewhere. Children pay less. A **combined ticket** with the Snake Park, KES {{ MUSEUM_COMBINED_CITIZEN|shillings }} for citizens, is cheaper than two. Pay on eCitizen. Check [museums.or.ke](https://museums.or.ke).
 - **Time:** two hours for the highlights. Half a day with the snakes and gardens.
 
 ## Don't miss
 
-1. **The human story.** The hall of skulls, and **Turkana Boy**, an almost complete skeleton 1.6 million years old, found by Lake Turkana in 1984. Few places in the world let you stand this close to where we come from. Ask if the originals are on view, since casts are sometimes shown.
+1. **The human story.** The hall of skulls, and **Turkana Boy**, an almost complete skeleton 1.6 million years old, found by Lake Turkana in 1984. Few places in the world let you stand this close to where we come from. Ask if the originals are on view, since casts are sometimes shown. The government said in November 2026 that Turkana Boy will move to **Uhuru Gardens**, without giving a date.
 2. **The Hall of Mammals**, with a model of **Ahmed**, the giant elephant of Marsabit, who was so famous in the 1970s that the president gave him guards.
 3. **Birds of East Africa**, hundreds and hundreds of them, in cases. It is old-fashioned and wonderful.
 4. **Cycles of Life**, how Kenya's communities mark birth, growing up, marriage and death
@@ -58,6 +58,9 @@ You can hire one at the entrance. Say how long you have and what interests you. 
 ## Is it worth it?
 
 Yes. The lighting is uneven, and a few labels are older than the visitors. But the things themselves are astonishing, and at the citizen rate it costs less than a pizza. Go on a rainy afternoon.
+
+Sources: [National Museums of Kenya, 2026 admission fees](https://museums.or.ke/wp-content/uploads/2026/04/Revision-of-NMK-admission-fees-2026-Website.pdf);
+[Kenyans.co.ke on the Turkana Boy move](https://www.kenyans.co.ke/news/129450-felix-koskei-confirms-uhuru-gardens-site-turkana-boy-exhibit-new-changes).
 
 ## Next
 

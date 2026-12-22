@@ -16,7 +16,7 @@ Working parents in Nairobi will pay well for one thing: to stop worrying at elev
 | Daycare centre | to 4 years | Staff, more rules |
 | Pre-primary (PP1, PP2) | 4 - 5 years | A school, with county registration and trained teachers |
 
-Early childhood education and childcare are the **county's** job. Nairobi has its own rules on childcare facilities. Go to the sub-county **education and social services** office with your plan, and ask for the present list before you rent.
+Early childhood education and childcare are the **county's** job. Nairobi has had its own childcare law since 2017, and published draft regulations under it for comment in 2025. We could not confirm that they are in force. Go to the sub-county **education and social services** office with your plan, and ask for the present list before you rent.
 
 ## Usually needed
 
@@ -72,6 +72,8 @@ Workplaces are a good market. Firms with many staff have duties about mothers an
 Let parents **visit at any time**, unannounced. Send one photo and two lines a day. Put the menu, the routine and your licences on the wall. Five happy mothers in one block will fill the rest. For what they'll ask you, read [Daycare and preschool in Nairobi](/guides/daycare-and-preschool-in-nairobi).
 
 Start with six children. Run it well for a term. Then grow.
+
+Source: [Nairobi City County on the draft childcare regulations](https://nairobi.go.ke/notice-public-participation-proposed-framework-pre-primary-teacher-management-proposed-nairobi-city-county-childcare-facilities-regulations-2025).
 
 ## Next
 

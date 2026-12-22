@@ -34,8 +34,7 @@ You **must** have a ranger or guide, because of buffalo, elephants and fog. Go w
 
 ## The tree hotels
 
-**Treetops**, where Princess Elizabeth was staying in 1952 when her father died, and **The Ark** are lodges beside waterholes on the eastern edge. You watch elephant, buffalo and hyena come to salt at night, from indoors. A bell or buzzer wakes you. Check which is open, as Treetops has
-been closed for long periods.
+**Treetops**, where Princess Elizabeth was staying in 1952 when her father died, and **The Ark** are lodges beside waterholes on the eastern edge. You watch elephant, buffalo and hyena come to salt at night, from indoors. A bell or buzzer wakes you. Treetops reopened in 2024 after three years shut. Ring before you plan around either.
 
 ## The vehicle
 

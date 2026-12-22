@@ -21,8 +21,8 @@ Prices fall as you go north. A two-bedroom flat in Kiambu town costs clearly les
 
 ## The commute
 
-Kiambu Road has long had **one lane each way**, and everyone uses it. A crash or a stalled lorry near Muthaiga can hold thousands of people for an hour. Widening it has
-been promised, and roadworks bring delays of their own, so ask residents about the present state.
+Kiambu Road has long had **one lane each way**, and everyone uses it. A crash or a stalled lorry near Muthaiga can hold thousands of people for an hour. A
+four-lane road from Muthaiga to Ndumberi was approved and signed for, with the launch reported for 2027. Expect years of roadworks, and ask how close your block is to it.
 
 - **Thindigua to town:** 25 minutes at noon, 75 or more at 7.30am
 - **To Gigiri and Westlands:** the **Northern Bypass** is the reason many UN and embassy staff live here
@@ -60,6 +60,8 @@ People who work at **Gigiri, Runda, Two Rivers or from home**. Couples who want 
 at the Muthaiga roundabout.
 
 Compare it with [Ruaka](/guides/living-in-ruaka-and-thika-road), across the valley on Limuru Road, which has more transport and less green.
+
+Source: [Kenyans.co.ke on Kiambu Road](https://www.kenyans.co.ke/news/129736-ruto-launch-construction-four-lane-kiambu-road-2027).
 
 ## Next
 

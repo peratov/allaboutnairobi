@@ -115,3 +115,26 @@ national ambulance line, 922. Check again: how 922 performs, whether Parliament
 kept the 2026 SHA tariffs (Legal Notice 78), the ID replacement fee after 30
 October 2026, KRA's disability exemption rules (draft in November 2026), snakes
 in a new wildlife law, and lenacapavir's later counties.
+
+## Fact-check of the last 110 guides (22 December 2026)
+
+Work and business, getting around, trips, exploring, housing and family life.
+All 110 were read; the claims most likely to hurt or mislead a reader were
+checked against sources. Three live guides changed too: traffic fines, shisha
+and day trips (gorge closure), all with `date_updated`. Museum fees are now
+constants (`MUSEUM_*`, `BLIXEN_*`).
+
+Could not be confirmed, and worded that way or left out: PSV badge fee and
+validity, KWS fee case outcome, Pochi charges after October 2026, whether
+Nairobi's childcare regulations are in force, CBO registration fee.
+
+Recheck in January 2027, before these guides come out:
+
+- NTSA instant fines: tribunal order of 2 December (hearing was 9 December)
+- Hell's Gate gorge reopening; Amboseli handover; KWS fees case
+- Rironi to Naivasha road: which sections opened, and tolls
+- Alcohol, tobacco and shisha bills or rules
+- Parliament's fix for the Community Groups Registration Act
+- YouTube thresholds on 1 February 2027
+- Turkana Boy's move to Uhuru Gardens; Gikomba redevelopment
+- Yearly inspection for private cars

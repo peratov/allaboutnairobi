@@ -49,6 +49,8 @@ A [SACCO](/guides/saccos-in-nairobi) of riders often lends at a better rate.
 
 One passenger only. No small children in front.
 
+If you will carry passengers for money, expect more. NTSA is building a **national register of boda riders** and aims to train and license a million by the end of 2027, starting in Migori. Nairobi County has its own **permit rules**. Ask your SACCO what it needs now.
+
 ## The helmet
 
 Spend more on it than you planned. It should be tight without hurting, stay on when you push it up from behind, and have a proper certification mark. The plastic shells sold for a few hundred shillings are hats. Replace it after a crash. Carry a thin cap for passengers.
@@ -67,6 +69,9 @@ A proper school teaches braking, turning and hazards in about ten hours. Most ri
 ## Running costs
 
 Fuel, oil every 2,000 kilometres or so, tyres, chain, insurance, parking, SACCO fees. Keep a small repair fund. And lock it to something: two locks, under a light, with a hidden tracker if you can.
+
+Sources: [Kenyans.co.ke on the boda register](https://www.kenyans.co.ke/news/130432-ntsa-begins-boda-registration-licensing-programme-ahead-2027-deadline);
+[Nairobi City County on its boda boda rules](https://nairobi.go.ke/nairobi-city-county-moves-to-streamline-boda-boda-sector-with-new-regulations).
 
 ## Next
 

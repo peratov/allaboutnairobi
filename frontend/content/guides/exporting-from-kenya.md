@@ -42,7 +42,7 @@ This paper lets your buyer pay **less duty or none**. Which one depends on where
 - **COMESA and AfCFTA** countries: their own
 - **European Union:** EUR.1 or an origin declaration, under Kenya's trade agreement with the EU
 - **United Kingdom:** the similar UK agreement
-- **United States:** the AGOA scheme and tariffs have changed often. Ask the buyer's customs broker for **today's** rate before you quote.
+- **United States:** the AGOA scheme, which lets many Kenyan goods in duty-free, was extended in September 2026 to **31 December 2028**. Kenya's place in it is reviewed every year, and other US tariffs keep changing, so ask the buyer's customs broker for **today's** rate before you quote.
 
 KRA issues most of them. The Chamber of Commerce issues the ordinary kind.
 
@@ -87,6 +87,8 @@ Exports are generally **zero-rated** for VAT, so you may claim back what you pai
 Send **one box** to one buyer. See what customs asks, how it arrives, what broke and what you really earned. Put it right, and send ten.
 
 Going the other way? See [Importing goods into Kenya](/guides/importing-goods-into-kenya).
+
+Source: [Nation on the AGOA extension](https://nation.africa/kenya/news/trump-saves-thousands-of-kenyan-jobs-as-agoa-extended-to-2028-5584620).
 
 ## Next
 

@@ -19,7 +19,7 @@ A legal kiosk needs the **landowner's and the county's** agreement. One on a roa
 
 ## Papers
 
-A single [business permit](/guides/nairobi-business-permit) covers a small shop. If you repack or cook, you need **public health** clearance too. Drinks, cigarettes and medicines have their own rules. Do not sell painkillers beyond simple ones, or loose cigarettes.
+A single [business permit](/guides/nairobi-business-permit) covers a small shop. If you repack or cook, you need **public health** clearance too. Drinks, cigarettes and medicines have their own rules. Do not sell painkillers beyond simple ones, or single cigarettes, which the tobacco law forbids.
 
 ## First stock
 

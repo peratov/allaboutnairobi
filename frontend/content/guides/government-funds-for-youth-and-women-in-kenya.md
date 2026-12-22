@@ -30,6 +30,7 @@ Authority (msea.go.ke) for another.
 
 - You apply by phone on `*254#`, under NYOTA. It is **free**.
 - You need your ID, and a disability card if it applies.
+- NYOTA does **not** sign people up through links, and nobody may charge you to apply. Fake sites and apps copy it.
 - Places are shared out by ward, and there are far more applicants than places.
 
 Officials have said different things about whether a Hustler Fund default counts

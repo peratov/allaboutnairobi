@@ -66,12 +66,16 @@ Budget a little for a tailor. A big blazer taken in looks made for you. See [Fab
 - Closed shoes. It is wet, and there are handcarts. When someone shouts "*Beba!*" jump.
 - Go with a friend, first time.
 - Gikomba has had many fires. Notice the ways out.
+- Parts of Gikomba were **demolished** in March and December 2026, for the river clean-up and a new market. Sellers have moved, many shoe traders to Kamukunji grounds. Ask before you go to a stall you knew.
 
 ## Selling it yourself
 
 You may start to think you could do this. Many do. Read [Starting a mitumba business](/guides/starting-a-mitumba-business) for what a bale costs and how people lose money.
 
 And when your own cupboard is full, give things to a children's home, or sell them back to a stall. That's the circle.
+
+Sources: [Kenyans.co.ke on the December demolitions](https://www.kenyans.co.ke/news/129966-gikomba-market-sections-demolished-overnight-police-fire-teargas-traders);
+[The Star on the relocated traders](https://www.the-star.co.ke/news/2026-03-31-6300-gikomba-traders-relocated-ahead-of-market-upgrade).
 
 ## Next
 

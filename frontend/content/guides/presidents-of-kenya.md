@@ -20,7 +20,7 @@ Kenya has had **five presidents** since it became a republic on 12 December 1964
 
 ## Jomo Kenyatta, 1964 - 1978
 
-A leader of the struggle against British rule, jailed from 1953 for managing Mau Mau, which he denied. He became prime minister at independence on 12 December 1963, and president a year later. He's called ***Mzee*** and the founding father. *Harambee*, pulling together, was his word. His time brought schools, roads and growth, and also a one-sided
+A leader of the struggle against British rule, jailed from 1953 for managing Mau Mau, which he denied. He became prime minister on 1 June 1963, led the country to independence that December, and was president a year later. He's called ***Mzee*** and the founding father. *Harambee*, pulling together, was his word. His time brought schools, roads and growth, and also a one-sided
 sharing-out of land and the murders of rivals, including **Tom Mboya** in 1969 and **J.M. Kariuki** in 1975. He died in Mombasa on 22 August 1978.
 
 ## Daniel arap Moi, 1978 - 2002

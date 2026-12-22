@@ -13,7 +13,7 @@ also easy to spend the whole of Sunday evening in a queue of lorries on the way 
 
 There are two roads, and which you take matters.
 
-- **The upper road (A8)** through Limuru and Kinungi is faster, busy with lorries, and under major works to widen it in places.
+- **The upper road (A8)** through Limuru and Kinungi is faster, busy with lorries, and being widened to a dual carriageway. New lanes were due to open in stages from December 2026, so expect diversions.
 - **The lower road** through Mai Mahiu drops down the escarpment past the famous viewpoints. It is prettier, narrow, slow behind trucks, and has been cut by floods and landslides
   in heavy rain.
 
@@ -42,7 +42,7 @@ places to stay are. The [SGR](/guides/nairobi-to-mombasa) line has a station at 
 ## Staying over
 
 Choices run from campsites with hot showers and a bar, through cottages and self-catering houses, to old lakeside hotels. Prices jump on **long weekends**, in the December holidays and during the **Safari
-Rally**, which is usually held around Naivasha in the first half of the year. Book those a month or two ahead or go another week.
+Rally**, set for **18 to 21 March** in 2027. Book those a month or two ahead or go another week.
 
 The lake has **risen a lot** in recent years, and some older camps have lost their shoreline. Ask for recent photographs.
 
@@ -63,6 +63,9 @@ Fuel, a boat shared by five or six, park fees if you do Hell's Gate, and lunch. 
 It is good all year. **January and February, and June to October,** are driest. In the long rains the lake is green and the rooms are cheap, but check the lower road is open.
 
 Coming home, leave **before 3pm or after 8pm** on a Sunday, or on Monday morning. If you drive in the dark, watch for unlit lorries. See [Driving in Nairobi](/guides/driving-in-nairobi).
+
+Sources: [Kenyans.co.ke on the Rironi to Naivasha opening](https://www.kenyans.co.ke/news/129777-rironi-naivasha-highway-section-be-opened-december-20-ps-kiptoo-announces);
+[Nation on the 2027 rally calendar](https://www.nation.africa/kenya/sports/motorsports/safari-rally-included-in-wrc-2027-calendar-5624838).
 
 ## Next
 

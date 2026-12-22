@@ -36,7 +36,7 @@ cheaper and much quieter.
 - **Karen, Lang'ata, the airport:** the **Southern Bypass** starts near Kikuyu, and is the area's secret advantage
 - **Naivasha and Nakuru:** you are already on the way out
 
-Major works to widen the highway towards Rironi and beyond affect this stretch. Ask people how it is this month. There is also a commuter train
+The highway is being widened from Rironi, just beyond Kikuyu, to Mau Summit, and traffic for it passes through here. Ask people how it is this month. There is also a commuter train
 to Kikuyu on some services. Check [the timetable](/guides/commuter-trains-in-nairobi).
 
 ## The hospital and the schools

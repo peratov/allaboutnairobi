@@ -12,7 +12,7 @@ publish_on: 2027-03-12
 
 - **By road:** about 200 kilometres, up Thika Road through Kenol and Karatina, or by Nyeri. Three to four hours. The road is being made into a dual carriageway in parts, so there may be diversions.
 - **By shuttle:** comfortable vans leave from town all day.
-- **By train:** a weekly passenger train has run on the old metre-gauge line on Fridays, returning on Sundays. It is slow, cheap and fun. Check with Kenya Railways whether it is running.
+- **By train:** a weekly passenger train leaves Nairobi on Friday morning, takes most of the day, and comes back on Sunday. It is slow, cheap and fun. It has been cancelled at times, so check with Kenya Railways that week.
 - **By air:** a short flight from Wilson.
 
 ## Ol Pejeta

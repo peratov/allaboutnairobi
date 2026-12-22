@@ -32,11 +32,11 @@ If something is found, you are treated, tested again and then cleared. You do no
 
 Take your **ID** and a passport photo, and go in the morning. Results take one to three days. The fee is set by the county and is modest. For five or more staff, ask if a team can come to **you**.
 
-Avoid certificates sold without a test. Inspectors know who signs them.
+Avoid certificates sold without a test. Fakes have been found in the hundreds in Nairobi, and inspectors check.
 
 ## How often
 
-Every **six months** in most counties, Nairobi among them. Write all the dates on one wall chart, and put half your staff on a different cycle, so that you never have a day with nobody.
+Usually every **six months**. The expiry date is on the certificate, so go by that. Write all the dates on one wall chart, and put half your staff on a different cycle, so that you never have a day with nobody.
 
 ## The premises are separate
 

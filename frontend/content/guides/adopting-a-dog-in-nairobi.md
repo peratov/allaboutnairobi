@@ -58,7 +58,7 @@ Walk away from: delivery in a box, "KC papers extra", three breeds at the same t
 - Parvo and distemper: keep a puppy off the street until two weeks after its last injection.
 - **Poison** left for strays, and thrown over walls by thieves. Teach it to eat only from you.
 
-Nairobi County requires a **dog licence**. Ask at the county's veterinary office. See [Pets in Nairobi](/guides/pets-in-nairobi) for vets and kennels.
+Nairobi County law requires a **dog licence**, and you need the rabies certificate to get one. Ask at the county's veterinary office. See [Pets in Nairobi](/guides/pets-in-nairobi) for vets and kennels.
 
 ## A pet or a guard?
 
@@ -78,6 +78,8 @@ Walk it every day. On a lead, with bags in your pocket. [Karura](/guides/karura-
 ## If it doesn't work
 
 Tell the shelter you got it from. Early. Leaving a dog at a gate in Kitengela is a crime against somebody who trusted you.
+
+Source: [Nairobi City County Dog Control and Welfare Act](https://kenya.eregulations.org/media/NairobiCityCountyDogControlandWelfareAct_2015.pdf).
 
 ## Next
 

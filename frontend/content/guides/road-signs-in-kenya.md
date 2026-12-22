@@ -47,7 +47,7 @@ Kenya drives on the **left** and uses signs close to British and international o
 | Main roads, matatus, buses, lorries | 80 km/h |
 | Dual carriageways, cars | 110 km/h |
 
-A **sign always overrides** the table. Cameras are now used on some roads, and fines rise with how much you are over. See [Traffic offences and fines](/guides/traffic-offences-and-fines-in-kenya).
+A **sign always overrides** the table. Speed guns and cameras are used on some roads, and fines rise with how much you are over. The automatic fines have been fought over in court, so check the latest. See [Traffic offences and fines](/guides/traffic-offences-and-fines-in-kenya).
 
 ## Who goes first?
 

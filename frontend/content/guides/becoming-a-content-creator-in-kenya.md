@@ -13,7 +13,7 @@ A few Kenyan creators earn more than bank managers. Most earn their data back, i
 | Source | Comes when |
 | --- | --- |
 | **Brand deals** | You have a clear audience, even 5,000 |
-| **YouTube ads** | 1,000 subscribers and 4,000 watch hours in a year, or 10 million Shorts views in 90 days |
+| **YouTube ads** | 1,000 subscribers and 4,000 watch hours in a year, or 10 million Shorts views in 90 days. From **1 February 2027**, reported to double to 8,000 hours or 20 million views |
 | **TikTok gifts, Facebook and Instagram bonuses** | Rules change a lot. Check each for Kenya. |
 | **Affiliate links** | People trust your reviews |
 | **Your own product, course or event** | You know what they ask for |
@@ -52,7 +52,7 @@ It's income like any other. A Kenyan agency or brand may take **{{ WHT_PROFESSIO
 
 ## The law
 
-- **Filming in public** for business can need a **Kenya Film Classification Board or Film Commission** permit, and a county one. Ask before a big shoot. See [Flying drones](/guides/flying-drones-in-kenya) too.
+- **Filming in public** for business can need a **filming licence from the Kenya Film Classification Board**, applied for online, and a county permit. Ask before a big shoot. See [Flying drones](/guides/flying-drones-in-kenya) too.
 - Get **consent** from people you show, above all children. Courts have ordered creators and businesses to pay for photographs used without it. See [Data protection](/guides/your-data-protection-rights-in-kenya).
 - **Music:** use the platform's library, or a licence.
 - Insults, false stories and sharing private pictures can land you in court.
@@ -65,6 +65,9 @@ Set hours. Turn off notifications after nine. Do not read comments when you're t
 ## A plan for the first six months
 
 One good piece a week, same day. Answer every comment. Each month look at the best and make two more like it. At month six, look for your first small paid job.
+
+Sources: [Nation on YouTube's new thresholds](https://nation.africa/kenya/life-and-style/youtube-tightens-rules-for-kenyan-creators-chasing-online-money-5556794);
+[KFCB on filming licences](https://www.kfcb.go.ke/).
 
 ## Next
 

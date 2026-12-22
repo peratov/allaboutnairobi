@@ -22,6 +22,12 @@ A **community based organisation** or **self-help group** certificate lets a gro
 
 Groups are registered under the **Community Groups Registration Act, 2022**, by the **State Department for Social Protection**, through its officers in each sub-county and [[Huduma Centre]]s. The Act covers self-help groups, CBOs and similar bodies whose members join freely.
 
+!!! warning "A court has ruled against this law"
+    In September 2026 the High Court found the Act **unconstitutional**, because
+    Parliament had not consulted the public properly. The judge suspended the
+    ruling to give Parliament time to fix it, so registration goes on for now.
+    Ask the officer what has changed before you pay.
+
 Ask the officer for the present **minimum number of members and the fee**, since we could not confirm either from an official page. Ten or more members is commonly quoted.
 
 ## What to prepare
@@ -76,7 +82,8 @@ Read it aloud at a meeting, and have everyone sign.
 Anyone who asks for a fee to "release" a grant is a thief.
 
 Sources: [Community Groups Registration Act](https://judy.legal/legislation/akn/ke/act/2022/30);
-[an FAQ booklet on the Act](https://cff.or.ke/wp-content/uploads/2024/02/CGR-Act-FAQs-booklet.pdf).
+[an FAQ booklet on the Act](https://cff.or.ke/wp-content/uploads/2024/02/CGR-Act-FAQs-booklet.pdf);
+[Citizen Digital on the court ruling](https://citizen.digital/article/high-court-declares-community-groups-registration-act-unconstitutional-n389933).
 
 ## Next
 

@@ -71,7 +71,9 @@ Go back within a week, politely, with the receipt. If they refuse, get another g
 
 ## Commercial vehicles
 
-They need a yearly NTSA [inspection](/guides/motor-vehicle-inspection-in-kenya). Do your service the week before. Rules for older private cars have been proposed, so watch for changes.
+They need a yearly NTSA [inspection](/guides/motor-vehicle-inspection-in-kenya). Do your service the week before. A yearly inspection for private cars over four years old was due to start in July 2026, but the High Court suspended it and NTSA told police not to enforce it. NTSA still wants it, so watch for changes in 2027.
+
+Source: [The Star on the suspended inspections](https://the-star.co.ke/news/2026-07-01-court-suspends-mandatory-private-vehicle-inspections).
 
 ## Next
 

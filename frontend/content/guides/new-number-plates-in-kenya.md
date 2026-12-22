@@ -61,7 +61,7 @@ If you get fines for places you have never been, your number may have been **cop
 | KD or trade plate | Dealers' cars on test |
 | ZD and others | Trailers |
 
-Electric vehicles have been given **green** plates.
+Electric vehicles have had **green** plates since February 2026. Don't confuse them with the older green KD dealer plates.
 
 ## Personalised plates
 
@@ -73,7 +73,9 @@ You can have a chosen word or number for a high fee, set by law and running to h
 - buy one made on Kirinyaga Road. It is an offence, and cameras now read plates.
 - pay an "agent" more than the fee
 
-With **camera fines** spreading, a dirty or wrong plate costs money. See [Traffic offences and fines](/guides/traffic-offences-and-fines-in-kenya).
+As **camera fines** spread, a dirty or wrong plate costs money. See [Traffic offences and fines](/guides/traffic-offences-and-fines-in-kenya).
+
+Source: [The Standard on green plates](https://www.standardmedia.co.ke/business/amp/motoring/article/2001540319/what-the-new-green-number-plates-for-electric-vehicles-mean).
 
 ## Next
 

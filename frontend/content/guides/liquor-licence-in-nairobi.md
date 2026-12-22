@@ -55,14 +55,14 @@ If you are refused, ask for reasons, and appeal to the board, then to court.
 
 ## Hours
 
-National rules have set bar hours of **5pm to 11pm on weekdays, and from 2pm at weekends**. Hotels, clubs and some others have different ones. Governments announce changes, and courts stop them. Your licence says what applies to you. See [Alcohol laws in Kenya](/guides/alcohol-laws-in-kenya).
+National rules have set bar hours of **5pm to 11pm on weekdays, and from 2pm at weekends**. Hotels, clubs and some others have different ones. Governments announce changes, and courts stop them. Nairobi has its own liquor law, which a new county bill would replace. Your licence says what applies to you. See [Alcohol laws in Kenya](/guides/alcohol-laws-in-kenya).
 
 ## Rules that shut people down
 
-- selling to anyone **under 18**. Ask for ID. A 2025 national policy proposed 21, so watch this.
+- selling to anyone **under 18**. Ask for ID. A **bill before Parliament since November 2026** would raise the age to 21, with far heavier fines. It was not law when we checked.
 - drinks without a **KRA excise stamp**. Scan with the *Soma Label* app.
 - **noise** without a permit. See [Noise and neighbours](/guides/noise-and-neighbours-in-nairobi).
-- smoking inside, and [shisha](/guides/smoking-and-shisha-laws-in-kenya), which is banned
+- smoking inside, and [shisha](/guides/smoking-and-shisha-laws-in-kenya), where the law is in dispute. Stay away from it until that is settled
 - no **music licence**: you need one to play recorded music in public
 - spirits in small sachets, or home-distilled drink
 
@@ -73,6 +73,9 @@ The licence belongs to a **person and a place**. It does not come with the fridg
 ## Money
 
 Stock walks out of bars. Count **bottles and tills every night**, buy only from distributors, get [eTIMS](/guides/etims-for-small-businesses) invoices, and have a camera over the counter. Budget for the off-days when inspectors come. If your plan only works when you are breaking the hours, it doesn't work.
+
+Sources: [Kenyans.co.ke on the alcohol bill](https://www.kenyans.co.ke/news/129185-parliament-bill-proposes-drinking-age-21-ksh2-levy);
+[The Standard on the Nairobi bill](https://www.standardmedia.co.ke/sports/amp/business/2001541499/new-nairobi-bill-to-regulate-sale-of-alcohol).
 
 ## Next
 

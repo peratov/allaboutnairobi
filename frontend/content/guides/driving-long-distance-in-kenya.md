@@ -13,7 +13,7 @@ Every December half of Nairobi drives home, and the news counts the dead. Most o
 | Road | Know this |
 | --- | --- |
 | Nairobi - Mombasa (A8), 480 km | Two lanes, endless lorries. Bad spots around Salama, Kibwezi and Voi. |
-| Nairobi - Nakuru - Eldoret (A8) | Fog and brakes failing on the Limuru and Kinungi descents. Works to widen it. |
+| Nairobi - Nakuru - Eldoret (A8) | Fog and brakes failing on the Limuru and Kinungi descents. Being widened as far as Mau Summit: diversions, and new lanes opening in stages from December 2026. |
 | Mai Mahiu road | Steep, narrow, landslides in heavy rain |
 | Nakuru - Kisumu by Mau Summit | Bends, potholes, fog around Londiani |
 | Nairobi - Nanyuki - Isiolo | Good, works in parts, speed bumps in every town |
@@ -63,7 +63,9 @@ If water is over the road and **moving**, turn back. Thirty centimetres can carr
 
 ## If something goes wrong
 
-Red Cross on **{{ RED_CROSS_EMERGENCY }}**, police on **{{ EMERGENCY_NUMBER }}** or 112. See [Breakdowns](/guides/car-breakdowns-and-towing-in-nairobi). Note the kilometre marker, or the last town you passed.
+Ambulance on **{{ AMBULANCE_NUMBER }}** (free), Red Cross on **{{ RED_CROSS_EMERGENCY }}**, police on **{{ EMERGENCY_NUMBER }}** or 112. See [Breakdowns](/guides/car-breakdowns-and-towing-in-nairobi). Note the kilometre marker, or the last town you passed.
+
+Source: [Kenyans.co.ke on the Rironi to Naivasha opening](https://www.kenyans.co.ke/news/129777-rironi-naivasha-highway-section-be-opened-december-20-ps-kiptoo-announces).
 
 ## Next
 

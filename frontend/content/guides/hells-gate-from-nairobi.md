@@ -18,7 +18,7 @@ It lies just south of [Lake Naivasha](/guides/lake-naivasha-from-nairobi), about
 
 ## Paying
 
-It is a KWS park, so you pay **online, before the gate**, and take your ID to prove the rate. Citizens, residents and visitors pay different amounts, and the rates changed in October 2025. Current figures are on
+It is a KWS park, so you pay **online, before the gate**, and take your ID to prove the rate. Citizens, residents and visitors pay different amounts, and the rates went up in October 2025. A court suspended the new rates that month, and we found no final ruling, so go by what the KWS payment page shows on the day. The 2025 figures are on
 [KWS's tariff](https://www.kws.go.ke/sites/default/files/2025-09/KWS%20Conservation%20Fee%20October%20%202025.pdf).
 
 ## Cycling
@@ -39,6 +39,13 @@ Keep a distance from **buffalo**, especially single males. If one looks at you, 
 
 **Ol Njorowa** is a narrow, twisting canyon with warm springs trickling down the walls. Whether visitors may go in has changed over the years, after **flash floods killed people**, including a group of young people in 2012
 and others in 2019.
+
+!!! warning "Closed for the El Niño rains"
+    In November 2026 KWS closed the gorge for the whole El Niño rainy season.
+    We found no reopening date. The notice covered the gorge, not the
+    whole park. Ask KWS before you travel.
+
+If it is open again:
 
 - Go **only with a ranger or an official guide**, and only if KWS says it is open that day.
 - Never enter if it is raining, or if there are clouds over the hills. The water comes from far away, with no warning.
@@ -64,6 +71,9 @@ A day is enough: arrive by 8.30am, ride before it gets hot, eat, then the pool o
 ## Is it good for children?
 
 Yes, from about eight on their own bike. Younger ones can be driven round. Under fives will find it hot.
+
+Sources: [The Standard on the court order over KWS fees](https://www.standardmedia.co.ke/courts/article/2001530987/court-bars-kws-from-charging-new-conservation-rates);
+[Citizen Digital on the gorge closure](https://citizen.digital/article/hell-gates-devils-kitchen-to-be-closed-during-el-nino-rains-n393578).
 
 ## Next
 

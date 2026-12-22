@@ -36,7 +36,7 @@ If you learn on a manual, you can drive both. Most cars in Nairobi are automatic
 2. **Theory:** road signs, rules and the model town board
 3. **Practice** with the red **L** plates and a licensed instructor
 4. **Test**, booked by the school. Examiners ask about signs and the board, and then you drive, usually including parking and a hill start.
-5. Pay for and collect the **smart licence**
+5. Pay for and collect your **licence**. A new version of the smart card was stopped by a court in May 2026, and cards already issued stay valid.
 
 See [Road signs in Kenya](/guides/road-signs-in-kenya) for revision.
 
@@ -71,6 +71,8 @@ More in [Driving in Nairobi](/guides/driving-in-nairobi).
 ## Already drive, but rusty?
 
 Many schools sell **refresher lessons** by the hour, in your car or theirs. They are good if you come from a country that drives on the right, or have been away for ten years.
+
+Source: [The Star on the court order](https://www.the-star.co.ke/news/2026-06-06-court-suspends-ntsa-pesa-print-smart-driving-licence-deal).
 
 ## Next
 

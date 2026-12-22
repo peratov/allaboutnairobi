@@ -49,7 +49,7 @@ Take the advertised figure and subtract a quarter to a third. Hills, speed and a
 
 ## Tax
 
-Fully electric vehicles pay **lower excise duty** than petrol ones, reported at 10% in 2026, with import duty still charged on ready-built cars. VAT relief on electric bikes, buses and batteries has been argued about in each Finance Act. Check the position on the day, with a clearing agent or the [car import duty
+Fully electric vehicles pay **lower excise duty** than petrol ones, reported at 10% in 2026, with import duty still charged on ready-built cars. The Finance Act 2026 kept zero VAT for some items but tied it to exact customs codes for bicycles and batteries, and electric motorcycles and buses were reported as still zero-rated. This gets argued about every June. Check the position on the day, with a clearing agent or the [car import duty
 calculator](/tools/car-import-duty-calculator).
 
 ## Buying a used electric car

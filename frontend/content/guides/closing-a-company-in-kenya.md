@@ -43,7 +43,7 @@ On [[eCitizen]], go to the **Business Registration Service** and lodge a **notic
 
 ## Striking off a company
 
-For a company that **has not traded for some months, has no debts and is not in court**:
+For a company that **has not traded or changed its name for three months, has no debts and is not in court**:
 
 1. The directors pass a **resolution**.
 2. Bring the **[annual returns](/guides/company-annual-returns)** up to date. The registrar will not go on without them, nor without beneficial ownership details.
@@ -74,6 +74,8 @@ You can keep a company **dormant** if you may use it again. It still has to file
 ## Keep the papers
 
 Keep tax and staff records for at least **five to seven years**, in a box or a cloud folder that someone else can also open.
+
+Source: [Rödl on striking off a Kenyan company](https://roedl.com/insights/deregistration-company-kenya-beneficial-ownership-information-registrar).
 
 ## Next
 

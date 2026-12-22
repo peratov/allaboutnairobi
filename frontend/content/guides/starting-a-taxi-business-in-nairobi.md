@@ -40,7 +40,7 @@ Fill in a real week. Not your best.
 
 If the last line is below what a shop job pays, change something: hours, area, car or trade.
 
-The government licenses the apps, and has set a **cap on commission**. Check your statement against it.
+The government's 2022 rules **capped commission at 18%**, but in September 2026 the High Court stopped NTSA from enforcing the cap. What the app takes is now a matter between you and the company, so read the driver agreement and compare apps. The government has also promised rules on minimum fares.
 
 ## Renting a car to drive
 
@@ -76,6 +76,8 @@ You are in **business**. File a return, keep app statements and fuel receipts, a
 ## Will you still be doing it in five years?
 
 The car loses value with each trip. Put aside something from every week for the next one, or it ends when the engine does. Many drivers use it as a bridge while they build something else. See [Small business ideas](/guides/small-business-ideas-in-nairobi).
+
+Source: [Kenyans.co.ke on the commission ruling](https://www.kenyans.co.ke/news/126753-high-court-blocks-enforcement-18-commission-cap-ride-hailing-platforms).
 
 ## Next
 

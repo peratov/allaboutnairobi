@@ -53,7 +53,7 @@ If you're fasting, tell your manager in the first week. Offer cover at Christmas
 
 ## Eid al-Fitr
 
-This ends the month: morning prayers on open grounds such as Sir Ali Muslim Club, new clothes, visits, children with coins, *biryani*, *mahamri*, *kaimati*. **It's a public holiday in Kenya.** The date is confirmed late, so don't book something you can't move. See [Public holidays](/guides/public-holidays-in-kenya).
+This ends the month: morning prayers on open grounds such as Sir Ali Muslim Club, new clothes, visits, children with coins, *biryani*, *mahamri*, *kaimati*. **It's a public holiday in Kenya.** In 2027 it should fall on **9 or 10 March**. The date is confirmed late, so don't book something you can't move. See [Public holidays](/guides/public-holidays-in-kenya).
 
 **Eid al-Adha** is about 70 days later, expected around **16 to 17 May 2027**. Families who can, sacrifice a goat, sheep or camel, and share the meat with the poor. It has often been declared a holiday too.
 

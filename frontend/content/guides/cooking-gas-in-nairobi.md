@@ -18,12 +18,13 @@ The cylinder costs far more the first time, because you are buying the bottle. A
 
 ## Can you swap brands?
 
-Mostly, yes. Under the exchange system, dealers take an empty cylinder of a recognised brand and give you a full one of another. Some refuse less common brands or battered bottles. A well-known brand is easiest to swap in any estate.
+Often, yes, but it isn't a right. Since the rules changed in 2019, swapping depends on agreements between the companies. Many dealers will still take an empty cylinder of a well-known brand and give you a full one of another. Some refuse less common brands or battered bottles. A well-known brand is easiest to swap in any estate.
 
 ## Are you getting what you paid for?
 
 - The empty weight, or **tare**, is stamped on the collar. Full weight = tare + gas.
 - Ask the seller to **weigh it in front of you**. A good one has a scale.
+- The seller must have an **EPRA licence** and the brand owner's permission to sell that brand.
 - The **seal** should be whole and carry the brand's name.
 - Look for the **test date**, rust, dents and a bent valve. Refuse any you do not like.
 
@@ -63,6 +64,9 @@ Newer blocks have **piped gas** with a meter. Ask what it costs per unit, who re
 An electric pressure cooker beside a 6 kg cylinder is the cheapest combination for many homes. For what electricity costs, see [Kenya Power tokens](/guides/kenya-power-tokens).
 
 Fuel prices are not capped for LPG the way they are for petrol, so compare. The regulator is EPRA, and you can report illegal refilling to it.
+
+Sources: [EPRA, safety notice to cylinder sellers, February 2026](https://epra.go.ke/sites/default/files/2026-02/Safety%20Requirements%20for%20LPG%20Cylinder%20Wholesalers%20and%20Retailers%20Notice.pdf);
+[Citizen Digital on the exchange rules](https://www.citizen.digital/business/new-rules-bar-kenyans-from-exchanging-gas-cylinder-brands-257806).
 
 ## Next
 

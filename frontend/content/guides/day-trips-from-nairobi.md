@@ -3,6 +3,7 @@ title: Day trips from Nairobi
 short_title: Day trips
 description: Hikes, lakes, craters, tea farms and prehistoric sites within a few hours of Nairobi - and which trips are better done overnight.
 date_created: 2026-09-22
+date_updated: 2026-12-22
 ---
 
 Leave early. Getting out of Nairobi is the slow part, and a 6am start can halve
@@ -21,8 +22,9 @@ About two hours north-west, down the Rift Valley escarpment. The viewpoints on
 the way down are worth a stop.
 
 - **Hell's Gate National Park** - one of the few parks where you can walk or
-  cycle among zebra, giraffe and buffalo, with a gorge walk at the end. Hire
-  a bike at the gate.
+  cycle among zebra, giraffe and buffalo, and hire a
+  bike at the gate. The **gorge** was closed in November 2026 for the El Niño
+  rains, because of flash floods. Ask KWS whether it has reopened.
 - **Lake Naivasha** - boat rides among hippos and birds, and walking safaris
   on **Crescent Island**.
 

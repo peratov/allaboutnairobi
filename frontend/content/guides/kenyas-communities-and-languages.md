@@ -16,7 +16,7 @@ Ask a Nairobian where they're from, and there are two answers: the estate, and *
 | **Nilotic** | Kalenjin, Luo, Maasai, Turkana, Samburu, Teso | Rift Valley, lake, north |
 | **Cushitic** | Somali, Borana, Rendille, Orma | North and north-east |
 
-There are also Kenyan **Asians, Arabs and Europeans**, some here for five generations. The government recognised Kenyans of Asian descent as the **44th community** in 2017, and has since recognised others, including the Makonde and people of Zimbabwean Shona origin.
+There are also Kenyan **Asians, Arabs and Europeans**, some here for five generations. The government recognised Kenyans of Asian descent as the **44th community** in 2017, a few months after the **Makonde** became the 43rd. It has since given citizenship to other long-settled groups, among them people of Zimbabwean **Shona** origin.
 
 ## How many
 

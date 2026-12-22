@@ -76,7 +76,7 @@ and the money in them, to a helpful cousin.
 
 Sources: [Safaricom, M-Pesa business till](https://www.safaricom.co.ke/lipa-na-m-pesa/m-pesa-business-till);
 [The Star, explainer on Lipa na M-Pesa](https://www.the-star.co.ke/news/2025-03-13-explainer-what-to-know-about-lipa-na-m-pesa).
-Check the current tariff before you choose.
+Safaricom cut several business charges in August 2026, some of them only until the end of October. Check the current tariff on its own site before you choose.
 
 ## Next
 

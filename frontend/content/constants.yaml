@@ -627,6 +627,54 @@ constants:
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
+  MUSEUM_FEE_CITIZEN:
+    value: 350
+    unit: shillings
+    description: Nairobi National Museum adult entry for Kenyan and East African citizens.
+    source: "National Museums of Kenya fee notice, Legal Notice 79 of 2025, in force 7 May 2026"
+    last_verified: 2026-12-22
+    fail_on: 2027-12-31
+
+  MUSEUM_COMBINED_CITIZEN:
+    value: 600
+    unit: shillings
+    description: Nairobi National Museum and Snake Park combined adult ticket for Kenyan and East African citizens.
+    source: "National Museums of Kenya fee notice, Legal Notice 79 of 2025, in force 7 May 2026"
+    last_verified: 2026-12-22
+    fail_on: 2027-12-31
+
+  MUSEUM_FEE_RESIDENT_USD:
+    value: 9
+    unit: dollars
+    description: Nairobi National Museum and Karen Blixen Museum adult entry for residents and other Africans in US dollars.
+    source: "National Museums of Kenya fee notice, Legal Notice 79 of 2025, in force 7 May 2026"
+    last_verified: 2026-12-22
+    fail_on: 2027-12-31
+
+  MUSEUM_FEE_FOREIGN_USD:
+    value: 18
+    unit: dollars
+    description: Nairobi National Museum adult entry for visitors from outside Africa in US dollars.
+    source: "National Museums of Kenya fee notice, Legal Notice 79 of 2025, in force 7 May 2026"
+    last_verified: 2026-12-22
+    fail_on: 2027-12-31
+
+  BLIXEN_FEE_CITIZEN:
+    value: 550
+    unit: shillings
+    description: Karen Blixen Museum adult entry for Kenyan and East African citizens.
+    source: "National Museums of Kenya fee notice, Legal Notice 79 of 2025, in force 7 May 2026"
+    last_verified: 2026-12-22
+    fail_on: 2027-12-31
+
+  BLIXEN_FEE_FOREIGN_USD:
+    value: 17
+    unit: dollars
+    description: Karen Blixen Museum adult entry for visitors from outside Africa in US dollars.
+    source: "National Museums of Kenya fee notice, Legal Notice 79 of 2025, in force 7 May 2026"
+    last_verified: 2026-12-22
+    fail_on: 2027-12-31
+
   NNP_FEE_CITIZEN:
     value: 1000
     unit: shillings

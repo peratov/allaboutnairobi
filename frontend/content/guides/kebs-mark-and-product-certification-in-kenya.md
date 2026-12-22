@@ -47,7 +47,7 @@ Leave space for the S-mark with **your permit number under it**. Do not print 10
 3. An officer **inspects** and takes samples.
 4. The **laboratory** tests them. This takes the most time.
 5. Put right what they find.
-6. You get a **permit**, valid for a set time, usually a year or two, and then renew.
+6. You get a **permit**, valid for **two years**, and then renew.
 
 Allow **one to three months**. Most delays are because of missing papers or a failed first sample.
 
@@ -66,13 +66,15 @@ Supermarkets want one. It comes from **GS1 Kenya**, for a joining fee and a year
 
 ## Checking a mark as a buyer
 
-Send the code by SMS to **20023**, in the form shown on the KEBS website, or use its app: *SM#permit number*. It should answer with the maker's name. If the name is different, do not eat it. Report it to KEBS's toll-free line. See [Consumer rights](/guides/consumer-rights-in-kenya).
+Send the code by SMS to **20023**, in the form shown on the KEBS website, or use its app: *SM#permit number*. It should answer with the maker's name. If the name is different, do not eat it. Report it to KEBS's toll-free line, **1545**. See [Consumer rights](/guides/consumer-rights-in-kenya).
 
 ## Is it worth it?
 
 If you sell to friends and at markets, start with public health and good labels. As soon as you want shelves, schools or hotels, you cannot do without it. Using a **fake or borrowed** mark can mean a large fine or prison, and your stock is destroyed.
 
 For how to get in with the big shops, see [Supplying supermarkets](/guides/supplying-supermarkets-in-kenya).
+
+Source: [KEBS, quality assurance FAQs](https://kebs.org/wp-content/uploads/2024/11/FAQs-Quality-Assurance.pdf).
 
 ## Next
 

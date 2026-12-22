@@ -11,8 +11,8 @@ publish_on: 2027-01-28
 ## The basics
 
 - **Where:** Karen Road, in Karen, about 45 minutes from the city centre
-- **Open:** daily, usually 8.30am to 5.30pm or 6pm, holidays included
-- **Run by:** the National Museums of Kenya, which charges different rates for citizens, East Africans, residents and visitors
+- **Open:** daily, 8.30am to 5.30pm, holidays included
+- **Run by:** the National Museums of Kenya, which raised its fees in May 2026. An adult pays KES {{ BLIXEN_FEE_CITIZEN|shillings }} as a Kenyan or East African citizen, US${{ MUSEUM_FEE_RESIDENT_USD }} as a resident or other African, and US${{ BLIXEN_FEE_FOREIGN_USD }} from elsewhere
 - **Paying:** cashless. Fees are on [the museums' website](https://museums.or.ke).
 
 The ticket includes a **guide**, who takes you round in small groups. They know a lot. A tip is welcome but not demanded.
@@ -59,6 +59,8 @@ On weekday mornings you may have it to yourself. Tour groups come at about eleve
 ## Read first
 
 *Out of Africa*, or just its first chapter. Then read *Weep Not, Child* by Ngũgĩ, for the same hills seen from the other side. Both are sold in [Nairobi's bookshops](/guides/libraries-and-bookshops-in-nairobi).
+
+Source: [National Museums of Kenya, 2026 admission fees](https://museums.or.ke/wp-content/uploads/2026/04/Revision-of-NMK-admission-fees-2026-Website.pdf).
 
 ## Next
 
