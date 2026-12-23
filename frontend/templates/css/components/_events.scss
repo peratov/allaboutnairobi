@@ -20,6 +20,16 @@
 .event[data-category="family"] { --event-accent: color-mix(in srgb, var(--c-laterite) 55%, var(--c-gold)); }
 .event[data-category="civic"] { --event-accent: var(--c-text-light); }
 
+// With scripting, paint "Next up" and the chips from the first frame, as
+// events-filter.mjs will, and not the next event's own card in the list.
+// Adding them above the list when the script ran was layout shift 0.23 on a
+// phone (2026-11). !important to beat the reset's [hidden] rule.
+html.js:not(.events-ready) {
+	.event-next.is-built { display: block !important; }
+	.event-filters { display: flex !important; }
+	.event[data-featured-build] { display: none; }
+}
+
 // --- the filter chips ---------------------------------------------------------------
 
 .event-filters {
@@ -320,6 +330,17 @@
 
 	&:hover { border-color: var(--event-accent); background: color-mix(in srgb, var(--event-accent) 10%, var(--c-bg-page)); }
 	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+
+	// Sent to a calendar from this device: a tick, in forest, and the word.
+	.event-calendar-done { display: none; }
+	&.is-added {
+		color: var(--c-forest);
+		border-color: color-mix(in srgb, var(--c-forest) 45%, var(--c-border));
+		background: color-mix(in srgb, var(--c-forest) 8%, var(--c-bg-page));
+
+		.event-calendar-add { display: none; }
+		.event-calendar-done { display: block; }
+	}
 }
 
 // Room beside the title and the first line for the button. Not :has(), which
@@ -877,6 +898,7 @@ ul.event-submit-preview {
 // --- the poster on the form ---------------------------------------------------------
 
 .event-poster-pick {
+	position: relative; // holds the hidden input, which made the page scroll sideways
 	display: flex;
 	align-items: center;
 	flex-wrap: wrap;
@@ -887,6 +909,10 @@ ul.event-submit-preview {
 // drawn as nothing; its label is the target.
 .event-poster-file {
 	position: absolute;
+	left: 0;
+	max-width: 1px;
+	padding: 0;
+	border: 0;
 	width: 1px;
 	height: 1px;
 	opacity: 0;
@@ -934,4 +960,301 @@ ul.event-submit-preview {
 	border: 0;
 	text-decoration: underline;
 	cursor: pointer;
+}
+
+
+// =============================================================================
+// Add to calendar: the sheet (js/components/calendar-sheet.mjs)
+//
+// A native <dialog>, opened with showModal(): a sheet from the bottom on a
+// phone, a box in the middle above that. It asks which calendar, then says
+// what happened and the one step left. Appended to <body>, so nothing here
+// may rely on .events-page or .home-events around it.
+// =============================================================================
+
+.event-subscribe {
+	display: flex;
+	align-items: center;
+	gap: var(--m);
+	margin: var(--l) 0 0;
+	padding: var(--m) var(--l);
+	color: var(--c-text);
+	text-decoration: none;
+	background: color-mix(in srgb, var(--c-forest) 7%, var(--c-bg-page));
+	border: 1px solid color-mix(in srgb, var(--c-forest) 30%, var(--c-bg-page));
+	border-radius: 12px;
+	transition: border-color 160ms ease, transform 160ms ease;
+
+	&:hover { border-color: var(--c-forest); color: var(--c-text); }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+}
+
+.event-subscribe-icon {
+	display: grid;
+	place-items: center;
+	flex: 0 0 auto;
+	width: 2.75rem;
+	height: 2.75rem;
+	color: var(--c-forest);
+	background: var(--c-bg-page);
+	border-radius: 50%;
+
+	svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+}
+
+.event-subscribe-words {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+	gap: 0.15rem;
+	min-width: 0;
+
+	strong { font-family: var(--font-heading); font-size: 1.1rem; color: var(--c-text-heading); }
+	span { font-size: var(--f-s); color: var(--c-text-light); }
+}
+
+.event-subscribe-go {
+	flex: 0 0 auto;
+	padding: 0.55rem 1rem;
+	font-weight: 700;
+	color: var(--c-bg-on-accent);
+	background: var(--c-forest);
+	border-radius: 999px;
+}
+
+@media (max-width: 40rem) {
+	.event-subscribe { padding: var(--m); gap: var(--s) var(--m); }
+	.event-subscribe-icon { width: 2.25rem; height: 2.25rem; }
+	.event-subscribe-go { padding: 0.5rem 0.8rem; font-size: var(--f-s); }
+}
+
+html.cal-locked { overflow: hidden; }
+
+.cal-sheet {
+	box-sizing: border-box;
+	width: #{"min(28rem, calc(100vw - 2rem))"};
+	max-height: calc(100vh - 2rem);
+	max-height: calc(100dvh - 2rem);
+	margin: auto;
+	padding: 0;
+	overflow: auto;
+	color: var(--c-text);
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border);
+	border-radius: 16px;
+	box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+	opacity: 0;
+	transform: translateY(12px) scale(0.98);
+	transition: opacity 180ms ease, transform 180ms ease;
+
+	&.is-open { opacity: 1; transform: none; }
+	&::backdrop { background: rgba(20, 14, 8, 0.55); }
+}
+
+.cal-sheet-grip { display: none; }
+
+.cal-sheet-close {
+	position: absolute;
+	top: var(--s);
+	right: var(--s);
+	display: grid;
+	place-items: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	padding: 0;
+	color: var(--c-text-light);
+	background: none;
+	border: 0;
+	border-radius: 50%;
+	cursor: pointer;
+
+	svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+	&:hover { color: var(--c-text); background: var(--c-bg-widget); }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 0; }
+}
+
+.cal-sheet-body { padding: var(--l); }
+
+.cal-sheet-title {
+	margin: 0 2.5rem var(--m) 0;
+	font-size: 1.3rem;
+	line-height: 1.25;
+}
+
+.cal-lede { margin: 0 0 var(--m); font-size: 0.95rem; color: var(--c-text-light); }
+
+.cal-event {
+	margin: 0 0 var(--m);
+	padding: var(--m);
+	background: var(--c-bg-widget);
+	border-left: 4px solid var(--c-laterite);
+	border-radius: 8px;
+
+	p { margin: 0; }
+}
+.cal-event-title { font-weight: 700; color: var(--c-text-heading); }
+.cal-event-when { margin-top: 2px !important; }
+.cal-event-where { margin-top: 2px !important; font-size: var(--f-s); color: var(--c-text-light); }
+
+.cal-note {
+	margin: 0 0 var(--m);
+	padding: var(--s) var(--m);
+	font-size: 0.9rem;
+	color: var(--c-text-light);
+	background: var(--c-bg-widget);
+	border-radius: 8px;
+
+	strong { color: var(--c-text); }
+	&.is-warning { color: var(--c-text); background: color-mix(in srgb, var(--c-gold) 16%, var(--c-bg-page)); }
+	&.is-done { color: var(--c-text); background: color-mix(in srgb, var(--c-forest) 10%, var(--c-bg-page)); }
+}
+
+.cal-options {
+	display: flex;
+	flex-direction: column;
+	gap: var(--s);
+	margin: 0 0 var(--m);
+}
+
+a.cal-option,
+a.cal-option:visited {
+	display: flex;
+	align-items: center;
+	gap: var(--m);
+	min-height: 3.5rem;
+	padding: var(--s) var(--m);
+	color: var(--c-text);
+	text-decoration: none;
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border);
+	border-radius: 10px;
+	transition: border-color 140ms ease, background 140ms ease;
+
+	&:hover { border-color: var(--c-laterite); background: var(--c-bg-widget); }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+	&.is-usual { border-color: var(--c-forest); }
+}
+
+.cal-option-icon {
+	display: grid;
+	place-items: center;
+	flex: 0 0 auto;
+	width: 2.4rem;
+	height: 2.4rem;
+	color: var(--c-laterite);
+	background: var(--c-bg-widget);
+	border-radius: 8px;
+
+	svg { width: 1.3rem; height: 1.3rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+}
+
+.cal-option-words { display: flex; flex-direction: column; min-width: 0; }
+.cal-option-label { font-weight: 700; color: var(--c-text-heading); }
+.cal-option-usual {
+	align-self: flex-start;
+	margin-top: 2px;
+	padding: 0 0.45em;
+	font-size: 0.72rem;
+	font-weight: 700;
+	color: var(--c-forest);
+	border: 1px solid currentColor;
+	border-radius: 999px;
+}
+.cal-option-hint { font-size: 0.85rem; color: var(--c-text-light); }
+
+.cal-remember {
+	display: flex;
+	align-items: center;
+	gap: var(--s);
+	min-height: 2.75rem;
+	margin: 0 0 var(--m);
+	font-size: 0.95rem;
+	cursor: pointer;
+
+	input { width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--c-forest); }
+}
+
+.cal-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--s);
+	justify-content: flex-end;
+}
+
+.cal-button,
+a.cal-button,
+a.cal-button:visited {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	text-decoration: none;
+	min-height: 2.75rem;
+	padding: 0 1.1rem;
+	font: inherit;
+	font-weight: 700;
+	color: var(--c-text);
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border-strong);
+	border-radius: 999px;
+	cursor: pointer;
+
+	&:hover { background: var(--c-bg-widget); }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+	&.is-primary { color: var(--c-bg-on-accent); background: var(--c-forest); border-color: var(--c-forest); }
+}
+
+.cal-done { text-align: center; }
+.cal-done .cal-sheet-title { margin: var(--s) 0 var(--s); }
+.cal-done .cal-note { text-align: left; }
+.cal-done-icon {
+	display: inline-grid;
+	place-items: center;
+	color: var(--c-forest);
+
+	svg { width: 3.25rem; height: 3.25rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+}
+.cal-done-event { margin: 0 0 var(--s); font-weight: 700; color: var(--c-text-heading); }
+.cal-done-step { margin: 0 0 var(--m); }
+.cal-address {
+	box-sizing: border-box;
+	width: 100%;
+	margin: 0 0 var(--m);
+	padding: 0.6rem 0.75rem;
+	font: inherit;
+	font-size: 16px; // under 16px, iOS zooms the page on focus
+	color: var(--c-text);
+	background: var(--c-bg-widget);
+	border: 1px solid var(--c-border);
+	border-radius: 8px;
+}
+
+// A phone: a sheet from the bottom, the full width, the buttons a thumb's reach.
+@media (max-width: 40rem) {
+	.cal-sheet {
+		width: 100%;
+		max-width: 100%;
+		max-height: 88vh;
+		max-height: 88dvh;
+		margin: auto 0 0;
+		border-width: 1px 0 0;
+		border-radius: 18px 18px 0 0;
+		transform: translateY(100%);
+		transition: transform 220ms ease, opacity 120ms ease;
+
+		&.is-open { transform: none; }
+	}
+	.cal-sheet-grip {
+		display: block;
+		width: 2.5rem;
+		height: 4px;
+		margin: var(--s) auto 0;
+		background: var(--c-border-strong);
+		border-radius: 2px;
+	}
+	.cal-sheet-body { padding: var(--m) var(--m) calc(var(--l) + env(safe-area-inset-bottom, 0px)); }
+	.cal-actions .cal-button { flex: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.cal-sheet, .event-subscribe { transition: none; }
 }

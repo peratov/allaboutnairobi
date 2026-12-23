@@ -19,6 +19,8 @@ shows a date that has passed.
 """
 
 import logging
+import re
+import unicodedata
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -64,6 +66,20 @@ HOLIDAY_NOTES = {
     "Utamaduni Day": "Culture day, on 26 December. Formerly Boxing Day.",
     "Idd-ul-Fitr": "The end of Ramadan. The date depends on the moon and is confirmed by gazette notice.",
 }
+
+
+def event_uid(title: str, starts: date) -> str:
+    """
+    The event's identity in a calendar, the same in the feed and in a file
+    made from one card - so adding an event twice, or subscribing after
+    adding one, updates it rather than leaving two copies.
+
+    Spelled exactly as the browser spelled it before 2026-12 (lower case,
+    then decomposed, then anything not a-z or 0-9 becomes a hyphen), so the
+    events readers already added keep their identity too.
+    """
+    slug = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", str(title).lower())).strip("-")
+    return f"{slug}-{starts.isoformat()}@allaboutnairobi.com"
 
 
 def _as_date(value) -> date | None:
@@ -149,6 +165,7 @@ class EventsProcessor(ContextProcessor):
             event["starts"], event["ends"] = starts, ends
             event["is_multi_day"] = ends != starts
             event["computed"] = False
+            event["uid"] = event_uid(event.get("title", ""), starts)
             dated.append(event)
 
         return dated, annual
@@ -171,8 +188,9 @@ class EventsProcessor(ContextProcessor):
                 "area": "Nationwide",
                 # No note rather than a filler one: "A statutory public holiday"
                 # repeated the card's own tag and cost every card a line.
-                "description": HOLIDAY_NOTES.get(name),
+                "description": HOLIDAY_NOTES.get(name.replace(" (estimated)", "")),
                 "computed": True,
+                "uid": event_uid(name.replace(" (estimated)", ""), holiday_date),
             })
 
         return events

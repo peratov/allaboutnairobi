@@ -3,7 +3,7 @@ title: Terms and privacy
 short_title: Terms
 description: What this site collects, including for analytics and Google ads, what it promises (not much), and the limits of the information on it.
 date_created: 2026-01-10
-date_updated: 2026-12-12
+date_updated: 2026-12-23
 ---
 
 ## Privacy
@@ -215,6 +215,18 @@ event taken down, [ask us](/contact).
 **Email.** If email is set up, you are sent a note that the event arrived, and
 another when it is listed or cannot be, through the same email delivery
 service as lost and found.
+
+**Adding events to your calendar.** Add to calendar on the events page
+hands the event to the calendar you choose: Google Calendar and Outlook
+open their own pages with the event filled in, so Google or Microsoft see
+that event and your choice, under their own privacy notices; a calendar
+file is made on your device and sent nowhere. Subscribing to every event
+means your calendar app asks this site for the list from time to time, as
+any calendar subscription does. We count which option was chosen and the
+broad kind of device - added to the day's totals, nothing about you - and
+your browser keeps a note on this device of the events you added, the
+calendar you asked it to remember and whether you subscribed, so the
+button can say "Added".
 
 ## Nairobi Pulse {: #pulse }
 

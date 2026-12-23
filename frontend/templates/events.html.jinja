@@ -68,6 +68,28 @@
 				your browser cached weeks ago.
 			</p>
 
+			{#
+				Every event at once: a subscription to the feeds
+				renderers/calendar_feed.py writes, so the reader's calendar keeps
+				itself up to date. calendar-sheet.mjs turns this into a sheet
+				offering Google, Apple and Outlook; without scripting it is a link
+				to the feed itself. In the HTML from the start, so nothing moves.
+			#}
+			<a class="event-subscribe" id="calendar" href="{{ CANONICAL_ORIGIN }}/calendar/events.ics"
+				data-calendar-all
+				data-feed="{{ CANONICAL_ORIGIN }}/calendar/events.ics"
+				data-feed-holidays="{{ CANONICAL_ORIGIN }}/calendar/events-and-holidays.ics"
+				aria-haspopup="dialog">
+				<span class="event-subscribe-icon" aria-hidden="true">
+					<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 13.5h2M14 13.5h2M8 16.5h2M14 16.5h2"/></svg>
+				</span>
+				<span class="event-subscribe-words">
+					<strong>Every event in your calendar</strong>
+					<span>Subscribe once - new events appear by themselves</span>
+				</span>
+				<span class="event-subscribe-go">Add all</span>
+			</a>
+
 			{# Organisers can send their own; a person checks each before it is here. #}
 			<aside class="event-submit-banner" aria-label="List your event">
 				<span class="event-submit-banner-icon" aria-hidden="true">
@@ -81,14 +103,17 @@
 			</aside>
 
 			{#
-				The next real event, large. Filled by events-filter.mjs from the
-				first card still to come - against the reader's clock, so it is
-				never one that has passed - and left out without scripting, when
-				the list below says the same thing.
+				The next real event, large. Drawn here as of the build, so it paints
+				with the page instead of pushing the list down when the script runs
+				(layout shift 0.23, 2026-11); events-filter.mjs then checks it
+				against the reader's clock and swaps in the right one if the build
+				is behind. Left out without scripting, when the list says the same.
 			#}
-			<section class="event-next" data-event-next hidden aria-labelledby="event-next-label">
+			{% set build_next = namespace(event=none) %}
+			{% for month in EVENTS.months %}{% for event in month.events %}{% if build_next.event is none and not event.get('computed') %}{% set build_next.event = event %}{% endif %}{% endfor %}{% endfor %}
+			<section class="event-next{% if build_next.event %} is-built{% endif %}" data-event-next hidden aria-labelledby="event-next-label">
 				<h2 class="event-next-label" id="event-next-label">Next up</h2>
-				<ul class="event-list" data-event-next-list></ul>
+				<ul class="event-list" data-event-next-list>{% if build_next.event %}{{ event_card(build_next.event, next=true) }}{% endif %}</ul>
 			</section>
 
 			{% if EVENTS.categories %}
@@ -121,7 +146,7 @@
 					<section class="event-month-group" data-event-month>
 						<h2 class="event-month-heading">{{ month.label }}</h2>
 						<ul class="event-list">
-							{% for event in month.events %}{{ event_card(event) }}{% endfor %}
+							{% for event in month.events %}{{ event_card(event, featured=(event is sameas build_next.event)) }}{% endfor %}
 						</ul>
 					</section>
 				{% endfor %}
@@ -162,9 +187,10 @@
 				Each listing here carries where it came from and when it was last checked.
 			</p>
 			<p>
-				<strong>Know something that should be here?</strong>
-				&mdash; <a href="mailto:{{ CONTACT_EMAIL }}?subject=Event%20for%20the%20Nairobi%20events%20page">Send it to us</a>,
-				with a date and a link.
+				<strong>Running something, or know something that should be here?</strong>
+				&mdash; <a href="{{ SITE_URL }}/events/submit">List it here</a>, free. A person
+				checks every event before it goes on this page, and you hear by email
+				when it does.
 			</p>
 			<p class="tool-note">
 				Always check the organiser's own page before travelling. Dates in Nairobi
@@ -174,7 +200,12 @@
 			<p>
 				&mdash; <a href="{{ SITE_URL }}/guides/public-holidays-in-kenya">Public holidays in Kenya &#8658;</a><br>
 				&mdash; <a href="{{ SITE_URL }}/guides/things-to-do-in-nairobi">Things to do in Nairobi &#8658;</a><br>
-				&mdash; <a href="{{ SITE_URL }}/guides/day-trips-from-nairobi">Day trips from Nairobi &#8658;</a>
+				&mdash; <a href="{{ SITE_URL }}/guides/day-trips-from-nairobi">Day trips from Nairobi &#8658;</a><br>
+				&mdash; <a href="{{ SITE_URL }}/guides/festivals-and-events-in-nairobi">Festivals and events through the year &#8658;</a><br>
+				&mdash; <a href="{{ SITE_URL }}/guides/live-music-in-nairobi">Live music in Nairobi &#8658;</a><br>
+				&mdash; <a href="{{ SITE_URL }}/guides/nightlife-in-nairobi">Nightlife in Nairobi &#8658;</a><br>
+				&mdash; <a href="{{ SITE_URL }}/afcon">AFCON 2027 in Nairobi &#8658;</a><br>
+				&mdash; <a href="{{ SITE_URL }}/guides/list-your-event-in-nairobi">Organising something? How to get it listed and seen &#8658;</a>
 			</p>
 		</article>
 	</main>

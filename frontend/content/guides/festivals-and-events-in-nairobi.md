@@ -9,7 +9,8 @@ date_updated: 2026-12-23
 Nairobi's calendar is busy year-round, with sport, trade shows, music,
 food and culture. Exact dates change every year, so use this guide for the
 shape of the year and check organisers' announcements - or the
-[events page](/events) - for this year's dates.
+[events page](/events) - for this year's dates. You can add any event there to
+your phone's calendar, or subscribe to all of them.
 
 ## Through the year
 
@@ -78,6 +79,9 @@ Check that the ticket has a code, the name of the seller and a refund rule if it
 ## Free things
 
 Gallery openings, university concerts, church choirs, park runs and cultural-centre film nights cost nothing or nearly so, and are where many residents make their first friends.
+
+Organising one yourself? See
+[how to get it listed and seen](/guides/list-your-event-in-nairobi).
 
 ## Next
 

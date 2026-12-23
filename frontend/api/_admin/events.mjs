@@ -202,8 +202,16 @@ async function github(env, path, init = {}) {
 	});
 	const payload = await response.json().catch(() => ({}));
 	if (response.status === 409 || response.status === 422) throw new HttpError(409, 'The calendar changed since you opened it. Reload and make the change again.', 'stale');
-	if (response.status === 401 || response.status === 403 || response.status === 404) {
-		throw new HttpError(503, init.method === 'PUT' ? 'GitHub refused the commit: GITHUB_TOKEN needs Contents read and write on this repository.' : 'GitHub refused: check GITHUB_TOKEN can read this repository.', 'github');
+	// Three different refusals, each with its own fix. Fine-grained tokens
+	// always expire, so 401 is the one that will come back.
+	if (response.status === 401) {
+		throw new HttpError(503, 'GitHub no longer accepts GITHUB_TOKEN: it has expired or been revoked. Make a new fine-grained token with Contents read and write on this repository, put it in Vercel as GITHUB_TOKEN, and redeploy.', 'github-token');
+	}
+	if (response.status === 403) {
+		throw new HttpError(503, init.method === 'PUT' ? 'GitHub refused the commit: GITHUB_TOKEN works, but needs Contents read and write on this repository.' : 'GitHub refused: GITHUB_TOKEN works, but cannot read the contents of this repository.', 'github');
+	}
+	if (response.status === 404) {
+		throw new HttpError(503, `GITHUB_TOKEN cannot see ${repoOf(env)}: give the token access to this repository.`, 'github');
 	}
 	if (!response.ok) throw new HttpError(502, `GitHub answered ${response.status}.`, 'github');
 	return payload;

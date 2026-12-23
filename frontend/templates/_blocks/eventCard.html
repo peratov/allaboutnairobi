@@ -4,7 +4,7 @@
 	so events-filter.mjs - expiry against the reader's clock, "in 3 weeks", the
 	calendar file - works on either page from the same attributes.
 #}
-{% macro event_card(event) %}
+{% macro event_card(event, next=false, featured=false) %}
 	{#
 		Every date the browser needs is on the element, in ISO form, so
 		events-filter.mjs can re-check expiry against the reader's own clock
@@ -15,20 +15,24 @@
 		A public holiday tells you what is shut, not what to go to, and there
 		are fifteen a year: drawn as a compact row, so the events stand out.
 	#}
-	<li class="event{% if not event.get('starts') %} event-annual{% endif %}{% if event.get('computed') %} event-holiday{% endif %}{% if event.get('image') %} has-poster{% endif %}"
+	<li class="event{% if not event.get('starts') %} event-annual{% endif %}{% if event.get('computed') %} event-holiday{% endif %}{% if event.get('image') %} has-poster{% endif %}{% if next %} is-next{% endif %}"{% if featured %} data-featured-build{% endif %}
 		data-category="{{ event.category }}"
 		data-title="{{ event.title }}"
 		{% if event.get('venue') or event.get('area') %}data-place="{{ event.get('venue') or event.get('area') }}"{% endif %}
 		{% if event.get('url') %}data-url="{{ event.url }}"{% endif %}
 		{% if event.get('ends') %}data-ends="{{ event.ends.isoformat() }}"{% endif %}
+		{% if event.get('uid') %}data-uid="{{ event.uid }}"{% endif %}
+		{% if event.get('time') %}data-time="{{ event.time }}"{% endif %}
+		{% if event.get('organiser') %}data-organiser="{{ event.organiser }}"{% endif %}
 		{% if event.get('starts') %}data-starts="{{ event.starts.isoformat() }}"{% endif %}>
 
 		{% if event.get('starts') %}
 			{#
 				The calendar button sits under the date, in the space the card's
 				text leaves there anyway. Full width under the description it added
-				50px to each of fifteen cards. Revealed by events-filter.mjs, which
-				writes the file.
+				50px to each of fifteen cards. Revealed by events-filter.mjs; a tap
+				opens the sheet in js/components/calendar-sheet.mjs, and once an
+				event has been sent to a calendar on this device it reads "Added".
 			#}
 			<div class="event-side">
 				{# The weekday is how people plan: "the Sunday" is the question. #}
@@ -38,8 +42,9 @@
 					<span class="event-month">{{ event.starts.strftime('%b') }}</span>
 				</time>
 				<button type="button" class="event-calendar" data-event-calendar title="Add to calendar" hidden>
-					<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>
-					<span>Add</span>
+					<svg class="event-calendar-add" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>
+					<svg class="event-calendar-done" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 15l2.5 2.5 4.5-5"/></svg>
+					<span data-event-calendar-word>Add</span>
 				</button>
 			</div>
 		{% else %}

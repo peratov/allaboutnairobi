@@ -14,18 +14,278 @@
 #   * An event that happens every year but whose dates are not yet announced
 #     gets `annual: true` and a `when` note, and NO date. Never invent one.
 #
+#   * An annual fixture whose next date IS announced is listed once, dated, as
+#     Safari Rally Kenya is. When it has passed, put the `annual` entry back.
+#
 #   * `source` and `last_verified` work the way they do in constants.yaml.
 #
 # Categories: culture, music, tech, business, sport, food, family, civic
 # =============================================================================
 
 meta:
-  last_reviewed: 2026-09-22
+  last_reviewed: 2026-12-23
   note: >-
     Curated by hand. Dated listings appear only once an organiser has announced
     them; the public holidays are computed.
 
 events:
+
+  - title: "Old Mutual New Year's Eve fireworks"
+    starts: 2026-12-31
+    time: "From 2pm; fireworks at midnight"
+    venue: "Old Mutual Tower, Hospital Road"
+    area: "Upper Hill"
+    category: family
+    url: https://nairobieventsguide.com/event/old-mutual-fireworks-show-2026/
+    description: >-
+      The fireworks many Nairobians look up for at midnight, set off
+      from the Old Mutual Tower. There is a gathering in Upper Hill from
+      the afternoon, and the display shows from much of the city. Leave
+      time for the traffic home.
+    source: "https://nairobieventsguide.com/event/old-mutual-fireworks-show-2026/"
+    last_verified: 2026-12-23
+
+  - title: "FLYTE New Year's Eve"
+    starts: 2026-12-31
+    time: "6pm to 4am"
+    venue: "Carnivore Gardens, off Langata Road"
+    area: "Langata"
+    category: music
+    price: "Paid entry"
+    url: https://getaticket.co.ke/event/flyte-1
+    description: >-
+      An outdoor lounge party to see the year in, with DJs and fireworks
+      at midnight, on the Carnivore's lawns off Langata Road. It runs
+      until the early hours of 1 January.
+    source: "https://getaticket.co.ke/event/flyte-1"
+    last_verified: 2026-12-23
+
+  - title: "Bayern Munich v Ajax: Raila Odinga Stadium opening match"
+    starts: 2027-01-05
+    venue: "Raila Odinga International Stadium (Talanta), Ngong Road"
+    area: "Nairobi"
+    category: sport
+    price: "Paid entry"
+    url: https://talantasportscity.com
+    description: >-
+      The friendly that opens Nairobi's new stadium at Talanta Sports
+      City, five months before it hosts AFCON matches. Both clubs have
+      confirmed it. Expect road closures and heavy traffic on Ngong
+      Road, and buy only from the official seller.
+    source: "https://talantasportscity.com"
+    last_verified: 2026-12-23
+
+  - title: "Raila: A Musical"
+    starts: 2027-01-14
+    ends: 2027-01-17
+    venue: "Kenya National Theatre, Harry Thuku Road"
+    area: "City centre"
+    category: culture
+    organiser: "History in Theatre"
+    price: "Paid entry"
+    url: https://madfun.com/events
+    description: >-
+      A new stage musical on the life of Raila Odinga, directed by
+      Gilbert Lukalia with music direction by Chris Adwar. Several
+      performances over four days, evenings and daytime; pick yours when
+      you book.
+    source: "https://www.sinemafocus.com/raila-odinga-musical-coming-to-stage-gilbert-lukalia/"
+    last_verified: 2026-12-23
+
+  - title: "CavyFest Nairobi"
+    starts: 2027-01-24
+    time: "From 3pm"
+    venue: "Nairobi - see the ticket for the venue"
+    area: "Nairobi"
+    category: music
+    price: "Paid entry"
+    url: https://cavyfest.com/
+    description: >-
+      The Nigerian highlife duo The Cavemen. bring their own festival to
+      Nairobi. It was moved to this date from an earlier one. The
+      organiser's site has named more than one venue, so check your
+      ticket before you set out.
+    source: "https://cavyfest.com/"
+    last_verified: 2026-12-23
+
+  - title: "Vladicare Drive 2027"
+    starts: 2027-01-30
+    time: "From 9am"
+    venue: "ASK Jamhuri showground, Ngong Road"
+    area: "Nairobi"
+    category: family
+    price: "Paid entry"
+    url: https://woza.tickets/
+    description: >-
+      A one-day festival at the Jamhuri showground, off Ngong Road. The
+      programme is on the ticket page.
+    source: "https://woza.tickets/"
+    last_verified: 2026-12-23
+
+  - title: "air cargo Africa and transport logistic Africa"
+    starts: 2027-02-02
+    ends: 2027-02-04
+    venue: "Sarit Expo Centre"
+    area: "Westlands"
+    category: business
+    organiser: "Messe München"
+    price: "Register with the organiser"
+    url: https://www.stattimes.com/events/air-cargo-africa-transport-logistic-africa-2027-feb-24-nairobi-1359869
+    description: >-
+      Two trade fairs under one roof for airlines, freight forwarders,
+      ports and logistics companies from across the continent.
+    source: "https://www.stattimes.com/events/air-cargo-africa-transport-logistic-africa-2027-feb-24-nairobi-1359869"
+    last_verified: 2026-12-23
+
+  - title: "Africa Tech Summit Nairobi"
+    starts: 2027-02-10
+    ends: 2027-02-11
+    venue: "Sarit Expo Centre"
+    area: "Westlands"
+    category: tech
+    organiser: "Africa Tech Summit"
+    price: "Paid entry"
+    url: https://www.africatechsummit.com/nairobi/
+    description: >-
+      The ninth edition of the two-day conference for founders,
+      investors and the companies around Nairobi's startup scene. Early
+      passes are cheaper.
+    source: "https://www.africatechsummit.com/nairobi/"
+    last_verified: 2026-12-23
+
+  - title: "Nuit de la Rumba: Héritier Watanabe"
+    starts: 2027-02-13
+    time: "From 3pm"
+    venue: "Carnivore Grounds, off Langata Road"
+    area: "Langata"
+    category: music
+    price: "Paid entry"
+    url: https://nairobievents.com/concerts-and-live-music-in-nairobi/
+    description: >-
+      Congolese rumba and ndombolo, live, on the eve of Valentine's Day.
+      First set for October 2026 and put back to this date, so check the
+      organiser's page before you buy or travel.
+    source: "https://nairobievents.com/concerts-and-live-music-in-nairobi/"
+    last_verified: 2026-12-23
+
+  - title: "Magical Kenya Open"
+    starts: 2027-02-18
+    ends: 2027-02-21
+    venue: "Karen Country Club"
+    area: "Karen"
+    category: sport
+    price: "Tickets to be announced"
+    url: https://citizen.digital/article/magical-kenya-open-dates-announced-n390326
+    description: >-
+      Kenya's professional golf open, on the DP World Tour. Four days of
+      play, Thursday to Sunday, with the biggest crowds and the prize on
+      the last one.
+    source: "https://citizen.digital/article/magical-kenya-open-dates-announced-n390326"
+    last_verified: 2026-12-23
+
+  - title: "Kilele Summit"
+    starts: 2027-02-23
+    ends: 2027-02-27
+    venue: "The Mall, Westlands"
+    area: "Westlands"
+    category: music
+    price: "See the ticket page"
+    url: https://kilelesummit.org/
+    description: >-
+      Adventurous music, workshops, talks and installations across a
+      week, with showcases at night. The fourth edition's theme is
+      Common Grounds.
+    source: "https://kilelesummit.org/"
+    last_verified: 2026-12-23
+
+  - title: "Propak East Africa"
+    starts: 2027-03-02
+    ends: 2027-03-04
+    venue: "Sarit Expo Centre"
+    area: "Westlands"
+    category: business
+    price: "Register with the organiser"
+    url: https://www.propakeastafrica.com/
+    description: >-
+      The region's trade fair for packaging, printing, plastics and food
+      processing, for people in the business.
+    source: "https://www.propakeastafrica.com/"
+    last_verified: 2026-12-23
+
+  - title: "Safari Rally Kenya"
+    starts: 2027-03-18
+    ends: 2027-03-21
+    venue: "Stages around Naivasha"
+    area: "Naivasha"
+    category: sport
+    price: "Free to watch at most stages"
+    url: https://www.wrc.com
+    description: >-
+      Kenya's round of the World Rally Championship. The competitive
+      stages are in the Rift Valley around Naivasha, where spectator
+      zones fill early and rooms sell out; the Nairobi-Naivasha road is
+      slow all weekend.
+    source: "https://www.standardmedia.co.ke/sports/sports/article/2001559743/safari-rally-secures-place-on-2027-wrc-calendar"
+    last_verified: 2026-12-23
+
+  - title: "Kip Keino Classic"
+    starts: 2027-04-30
+    venue: "Nairobi - stadium to be confirmed"
+    area: "Nairobi"
+    category: sport
+    price: "Tickets are usually cheap or free"
+    url: https://www.the-star.co.ke/sports/athletics/2026-09-30-2027-kip-keino-classic-to-serve-as-world-championships-test-event-meet-director-korir-says
+    description: >-
+      A one-day World Athletics Continental Tour Gold meeting named
+      after Kipchoge Keino, and the best chance in the year to see
+      Kenya's track stars at home.
+    source: "https://www.the-star.co.ke/sports/athletics/2026-09-30-2027-kip-keino-classic-to-serve-as-world-championships-test-event-meet-director-korir-says"
+    last_verified: 2026-12-23
+
+  - title: "Medexpo Kenya"
+    starts: 2027-05-12
+    ends: 2027-05-14
+    venue: "Sarit Expo Centre"
+    area: "Westlands"
+    category: business
+    organiser: "Expogroup"
+    price: "Register with the organiser"
+    url: https://www.expogr.com/kenyamed/
+    description: >-
+      Trade fair for medical equipment, pharmaceuticals and healthcare,
+      with laboratory and medical technology shows alongside.
+    source: "https://www.expogr.com/kenyamed/"
+    last_verified: 2026-12-23
+
+  - title: AFCON 2027 - Africa Cup of Nations
+    starts: 2027-06-19
+    ends: 2027-07-17
+    venue: Raila Odinga International Stadium, Kasarani and Nyayo National Stadium
+    area: Nairobi, Kampala, Dar es Salaam and more
+    category: sport
+    price: Tickets through CAF's official channels; prices to be announced
+    url: https://www.cafonline.com
+    source: https://en.wikipedia.org/wiki/2027_Africa_Cup_of_Nations
+    last_verified: 2026-09-28
+    description: >-
+      Africa's biggest football tournament, co-hosted by Kenya, Uganda and
+      Tanzania, with three stadiums in Nairobi. Plan it at /afcon.
+
+  - title: "Big 5 Construct Kenya"
+    starts: 2027-10-13
+    ends: 2027-10-15
+    time: "10am to 5pm daily"
+    venue: "Sarit Expo Centre"
+    area: "Westlands"
+    category: business
+    price: "Free for the trade, with registration"
+    url: https://www.big5constructkenya.com/
+    description: >-
+      The tenth edition of the building trade's big show: materials,
+      machinery and free talks for people who build. For trade and
+      industry professionals.
+    source: "https://www.big5constructkenya.com/"
+    last_verified: 2026-12-23
 
   - title: Nairobi International Trade Fair
     annual: true
@@ -40,46 +300,6 @@ events:
       machinery, county and company stands, and school trips by the busload.
       Traffic on Ngong Road is heavy all week.
     source: Agricultural Society of Kenya
-    last_verified: 2026-09-22
-
-  - title: Safari Rally Kenya
-    annual: true
-    when: Usually March
-    venue: Ceremonial start in Nairobi; stages around Naivasha
-    area: Nairobi and Naivasha
-    category: sport
-    price: Free to watch at most stages
-    description: >-
-      Kenya's round of the World Rally Championship. The cars are shown off in
-      Nairobi before the competitive stages in the Rift Valley, where spectator
-      zones fill up early.
-    source: World Rally Championship calendar
-    last_verified: 2026-09-22
-
-  - title: Magical Kenya Open
-    annual: true
-    when: Usually February or March
-    venue: Held at Nairobi golf clubs in recent years
-    area: Nairobi
-    category: sport
-    price: Paid entry
-    description: >-
-      Kenya's professional golf open, a DP World Tour event. Check the
-      tournament's own site for the year's venue and ticketing.
-    source: DP World Tour calendar
-    last_verified: 2026-09-22
-
-  - title: Kip Keino Classic
-    annual: true
-    when: Usually April or May
-    venue: Nairobi stadiums
-    area: Nairobi
-    category: sport
-    price: Tickets are usually cheap or free
-    description: >-
-      A one-day World Athletics Continental Tour meeting named after Kipchoge
-      Keino. The best chance in the year to see Kenya's track stars at home.
-    source: World Athletics calendar
     last_verified: 2026-09-22
 
   - title: Standard Chartered Nairobi Marathon
@@ -110,18 +330,6 @@ events:
     source: Nairobi City Marathon
     last_verified: 2026-11-14
 
-  - title: Africa Tech Summit Nairobi
-    annual: true
-    when: Usually February
-    area: Nairobi
-    category: tech
-    price: Paid entry
-    description: >-
-      Two-day conference for founders, investors and the tech companies around
-      Nairobi's startup scene.
-    source: Organiser listings
-    last_verified: 2026-09-22
-
   - title: Nairobi Restaurant Week
     annual: true
     when: Usually early in the year
@@ -146,29 +354,14 @@ events:
     source: Organiser listings
     last_verified: 2026-09-22
 
-  - title: "AFCON 2027 qualifier: Kenya v South Africa"
-    starts: 2026-11-11
-    venue: Nairobi (venue to be confirmed)
+  - title: Africa Media Festival
+    annual: true
+    when: Usually late February
     area: Nairobi
-    category: sport
-    price: Tickets through the Football Kenya Federation
-    url: https://www.footballkenya.org
-    source: https://thekenyatimes.com/sports/harambee-stars-full-afcon-2027-qualifying-schedule-as-tough-road-awaits/
-    last_verified: 2026-09-28
+    category: business
+    price: Paid entry
     description: >-
-      Harambee Stars host South Africa in qualifying Group D. Kenya are already
-      at the finals as co-hosts. See the AFCON 2027 hub at /afcon.
-
-  - title: AFCON 2027 - Africa Cup of Nations
-    starts: 2027-06-19
-    ends: 2027-07-17
-    venue: Raila Odinga International Stadium, Kasarani and Nyayo National Stadium
-    area: Nairobi, Kampala, Dar es Salaam and more
-    category: sport
-    price: Tickets through CAF's official channels; prices to be announced
-    url: https://www.cafonline.com
-    source: https://en.wikipedia.org/wiki/2027_Africa_Cup_of_Nations
-    last_verified: 2026-09-28
-    description: >-
-      Africa's biggest football tournament, co-hosted by Kenya, Uganda and
-      Tanzania, with three stadiums in Nairobi. Plan it at /afcon.
+      Two days of talks and workshops for journalists, publishers and
+      storytellers from across the continent, convened by Baraza Media Lab.
+    source: https://hapakenya.com/2026/02/04/africa-media-festival-2026-to-convene-in-nairobi-on-feb-25-26-to-shape-african-storytelling
+    last_verified: 2026-12-23

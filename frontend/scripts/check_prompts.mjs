@@ -38,6 +38,10 @@ check('the location check counts when asked and how it went', same(increments({ 
 check('a check-in is not a card shown', same(increments({ kind: 'pulse', why: 'checkin', asked: true, located: 'ok' }), { 'pulse.checkin': 1, 'pulse.locate.asked': 1, 'pulse.locate.ok': 1 }));
 check('a rating counts the score, clamped to five', same(increments({ kind: 'rating', outcome: 'dismissed', score: 9, contact: true }), { 'rating.shown': 1, 'rating.outcome.scored': 1, 'rating.score.5': 1, 'rating.contact': 1 }));
 check('a rating that claims "scored" with no score was not scored', increments({ kind: 'rating', outcome: 'scored' })['rating.outcome.ignored'] === 1);
+check('a calendar choice counts the action and the device', same(increments({ kind: 'calendar', action: 'google', platform: 'android', inapp: false }), { 'calendar.google.android': 1 }));
+check('a calendar report from inside another app counts that too', same(increments({ kind: 'calendar', action: 'all-apple', platform: 'ios', inapp: true }), { 'calendar.all-apple.ios': 1, 'calendar.inapp.all-apple': 1 }));
+check('only true counts as inside another app', same(increments({ kind: 'calendar', action: 'open', platform: 'toaster', inapp: 'yes' }), { 'calendar.open.other': 1 }));
+check('a calendar report doing something unknown is refused', throws(() => increments({ kind: 'calendar', action: 'calendar.inapp', platform: 'ios' })));
 check('a report of anything else is refused', throws(() => increments({ kind: 'nonsense' })) && throws(() => increments(null)));
 
 // --- the function -----------------------------------------------------------------------------

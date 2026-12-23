@@ -15,6 +15,7 @@
 // already runs, with its hourly limits, its honeypot and its same-origin check.
 
 import { api, chips, element, field, say } from '/js/lostfound/common.mjs';
+import { openImage } from '/js/utils/open-image.mjs';
 
 const root = document.querySelector('[data-event-submit]');
 const aside = document.querySelector('[data-event-submit-aside]');
@@ -49,33 +50,29 @@ const POSTER_PX = 1200;
 const POSTER_BYTES = 420000;
 async function shrinkPoster(file) {
 	if (!/^image\//.test(file.type)) throw new Error('That is not a picture. Choose a JPEG or PNG.');
-	const url = URL.createObjectURL(file);
+	let img;
 	try {
-		const img = await new Promise((resolve, reject) => {
-			const i = new Image();
-			i.onload = () => resolve(i);
-			i.onerror = () => reject(new Error('That picture could not be opened. Try a JPEG or PNG.'));
-			i.src = url;
-		});
-		const scale = Math.min(1, POSTER_PX / Math.max(img.naturalWidth, img.naturalHeight));
-		const canvas = document.createElement('canvas');
-		canvas.width = Math.max(1, Math.round(img.naturalWidth * scale));
-		canvas.height = Math.max(1, Math.round(img.naturalHeight * scale));
-		const ctx = canvas.getContext('2d');
-		ctx.fillStyle = '#ffffff';
-		ctx.fillRect(0, 0, canvas.width, canvas.height);
-		ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-		for (const type of ['image/webp', 'image/jpeg']) {
-			for (const q of [0.82, 0.7, 0.58, 0.46]) {
-				const data = canvas.toDataURL(type, q);
-				if (!data.startsWith(`data:${type}`)) break;
-				if ((data.length - data.indexOf(',') - 1) * 0.75 <= POSTER_BYTES) return data;
-			}
-		}
-		throw new Error('That picture is too detailed to send. Try a smaller one.');
-	} finally {
-		URL.revokeObjectURL(url);
+		img = await openImage(file);
+	} catch {
+		throw new Error('That picture could not be opened. Try a JPEG or PNG.');
 	}
+	const scale = Math.min(1, POSTER_PX / Math.max(img.width, img.height));
+	const canvas = document.createElement('canvas');
+	canvas.width = Math.max(1, Math.round(img.width * scale));
+	canvas.height = Math.max(1, Math.round(img.height * scale));
+	const ctx = canvas.getContext('2d');
+	ctx.fillStyle = '#ffffff';
+	ctx.fillRect(0, 0, canvas.width, canvas.height);
+	ctx.drawImage(img.source, 0, 0, canvas.width, canvas.height);
+	img.source.close?.();
+	for (const type of ['image/webp', 'image/jpeg']) {
+		for (const q of [0.82, 0.7, 0.58, 0.46]) {
+			const data = canvas.toDataURL(type, q);
+			if (!data.startsWith(`data:${type}`)) break;
+			if ((data.length - data.indexOf(',') - 1) * 0.75 <= POSTER_BYTES) return data;
+		}
+	}
+	throw new Error('That picture is too detailed to send. Try a smaller one.');
 }
 
 const legend = (n, text) => element('legend', {}, [element('span', { class: 'event-submit-step', 'aria-hidden': 'true', text: String(n) }), text]);

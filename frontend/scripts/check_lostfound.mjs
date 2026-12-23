@@ -90,6 +90,8 @@ globalThis.fetch = async (url, init = {}) => {
 		] });
 		return json({ rows: [{ keys: [d[0] === 'date' ? '2026-10-01' : 'x'], clicks: 5, impressions: 100, ctr: 0.05, position: 7 }] });
 	}
+	// A token past its date: GitHub answers 401 to everything.
+	if (u.startsWith('https://api.github.com/') && gh.expired) return json({ message: 'Bad credentials' }, 401);
 	if (u.startsWith('https://api.github.com/') && u.includes('/contents/frontend/content/events-calendar.yaml')) {
 		if (!init.headers?.Authorization) return json({}, 401);
 		if ((init.method || 'GET') === 'GET') return json({ content: Buffer.from(gh.text).toString('base64'), sha: gh.sha });
@@ -480,6 +482,10 @@ console.log('\n--- analytics and the events calendar');
 	await apost('submission', { action: 'approve', ref: leftOut.body.ref, event: (await aget('submission', { ref: leftOut.body.ref })).body.event, poster: false });
 	check('a poster the admin leaves out is not committed', gh.commits.length === commitsBefore + 1 && !gh.files[`frontend/templates/staticimages/events/${leftOut.body.ref.toLowerCase()}.jpg`]);
 	check('an edit cannot point a poster outside the events folder', (await apost('event', { action: 'add', sha: gh.sha, event: { title: 'Sneaky Fair', starts: inDays(40), venue: 'Osu', category: 'food', description: 'Food stalls and music for the whole family on Oxford Street.', image: '/js/evil.svg', source: 'Check', last_verified: today } })).status === 400);
+	gh.expired = true;
+	const refused = await aget('events');
+	check('an expired GitHub token is named as expired, not as a permission', refused.body.code === 'github-token' && /expired or been revoked/.test(refused.body.error || ''), JSON.stringify(refused.body).slice(0, 200));
+	gh.expired = false;
 	check('the calendar file still reads back whole', (await aget('events')).body.events.some((e) => e.title === 'Accra Jazz Night at Alliance Francaise' && e.time === '6pm to midnight'));
 	close();
 	await fakeDb.close();

@@ -519,6 +519,9 @@
 }
 
 .home-events-foot {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--s) var(--l);
 	margin: var(--m) 0 0;
 	font-size: var(--f-s);
 

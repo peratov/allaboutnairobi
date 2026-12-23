@@ -31,6 +31,7 @@ const VIEWS = {
 	ratings: ['Ratings', 'Analytics · reader votes'],
 	trends: ['Lost & found', 'Analytics · trends'],
 	prompts: ['Prompts', 'Analytics · Pulse and ratings, asked and answered'],
+	calendar: ['Add to calendar', 'Analytics · events sent to a calendar, and subscriptions'],
 	listings: ['Listings', 'Manage'],
 	places: ['Places', 'Manage'],
 	reports: ['Reports', 'Manage'],
@@ -41,9 +42,9 @@ const VIEWS = {
 	activity: ['Activity', 'Site · every admin action'],
 	site: ['Health', 'Site'],
 };
-const ANALYTICS = ['goals', 'traffic', 'search', 'ratings', 'prompts', 'trends'];
+const ANALYTICS = ['goals', 'traffic', 'search', 'ratings', 'prompts', 'calendar', 'trends'];
 // The phone's tab bar has five places; everything else is under More.
-const TABBAR = { overview: 'overview', goals: 'analytics', traffic: 'analytics', search: 'analytics', ratings: 'analytics', trends: 'analytics', prompts: 'analytics', listings: 'listings', events: 'events' };
+const TABBAR = { overview: 'overview', goals: 'analytics', traffic: 'analytics', search: 'analytics', ratings: 'analytics', trends: 'analytics', prompts: 'analytics', calendar: 'analytics', listings: 'listings', events: 'events' };
 
 const ITEM_STATUS = { open: 'Open', expired: 'Expired', returned: 'Back with owner', closed: 'Closed', hidden: 'Taken down' };
 const PLACE_STATUS = { pending: 'Waiting', active: 'Active', suspended: 'Suspended', rejected: 'Turned down' };
@@ -68,7 +69,7 @@ class AdminError extends Error {
 }
 
 let refreshing = false;
-const FRESHABLE = new Set(['traffic', 'search', 'ratings', 'lostfound', 'live', 'prompts', 'goals']);
+const FRESHABLE = new Set(['traffic', 'search', 'ratings', 'lostfound', 'live', 'prompts', 'calendar', 'goals']);
 
 async function api(route, { params = {}, body } = {}) {
 	if (refreshing && FRESHABLE.has(route)) params = { ...params, fresh: '1' };
@@ -759,6 +760,74 @@ async function showPrompts() {
 	};
 	await draw();
 	return [analyticsNav('prompts'), element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
+}
+
+const PLATFORM_LABELS = { android: 'Android', ios: 'iPhone and iPad', desktop: 'Computer', other: 'Other' };
+const vocabPlatforms = (d) => d.vocab?.platforms || ['android', 'ios', 'desktop', 'other'];
+
+// Add to calendar (calendar-sheet.mjs): how often a card's sheet is opened,
+// which calendar readers choose, and how they subscribe to every event.
+// Counts only, from the same day documents as the prompts. No calendar tells
+// a page whether Save was pressed, so a choice is the furthest it can see.
+const CAL_ONE = [['google', 'Google Calendar'], ['file', 'Calendar file (.ics)'], ['outlook', 'Outlook.com']];
+const CAL_ALL = [['all-google', 'Google Calendar'], ['all-apple', 'iPhone, iPad or Mac (webcal)'], ['all-outlook', 'Outlook'], ['all-copy', 'Copied the address'], ['all-download', 'Downloaded one file']];
+
+async function showCalendar() {
+	const holder = element('div');
+	const draw = async (fresh = false) => {
+		const d = await api('calendar', { params: { days: String(rangeDays), ...(fresh ? { fresh: '1' } : {}) } });
+		const total = (map) => Object.values(map || {}).reduce((a, n) => a + (typeof n === 'number' ? n : 0), 0);
+		const c = d.current.calendar || {};
+		const p = d.previous.calendar || {};
+		const all = d.allTime.calendar || {};
+		const sum = (m, ids) => ids.reduce((a, [id]) => a + total(m[id]), 0);
+		if (!total(all.open) && !total(all['all-open'])) {
+			holder.replaceChildren(section('Nothing counted yet', [
+				element('p', { text: 'Each time a reader opens Add to calendar on an event, or "Every event in your calendar", and each calendar they choose, is counted here. The first counts appear within a minute of the first tap.' }),
+			]));
+			return;
+		}
+		const share = (n, of) => (of ? `${Math.round((n / of) * 100)}% of ${fmt.int(of)}` : '');
+		const opened = total(c.open);
+		const added = sum(c, CAL_ONE);
+		const allOpened = total(c['all-open']);
+		const subs = sum(c, CAL_ALL);
+		const inapp = c.inapp || {};
+		const platforms = vocabPlatforms(d);
+		const byDevice = (ids, opener) => table([
+			{ label: 'Device', value: (r) => PLATFORM_LABELS[r.id] || r.id },
+			{ label: 'Opened', value: (r) => c[opener]?.[r.id] || 0, numeric: true, format: fmt.int },
+			...ids.map(([id, label]) => ({ label, value: (r) => c[id]?.[r.id] || 0, numeric: true, format: fmt.int })),
+		], platforms.map((id) => ({ id })).filter((r) => [opener, ...ids.map(([id]) => id)].some((k) => c[k]?.[r.id])), { filename: `calendar-${opener}-by-device-${d.days}d`, empty: 'Nothing in this period.' });
+		holder.replaceChildren(
+			element('div', { class: 'kpis' }, [
+				kpi('Add to calendar opened', opened, { previous: total(p.open), spark: d.daily.map((x) => x.calendarOpens) }),
+				kpi('Sent to a calendar', added, { previous: sum(p, CAL_ONE), spark: d.daily.map((x) => x.calendarAdds), note: share(added, opened) }),
+				kpi('"Every event" opened', allOpened, { previous: total(p['all-open']) }),
+				kpi('Subscribed', subs, { previous: sum(p, CAL_ALL), spark: d.daily.map((x) => x.calendarSubs), note: share(subs, allOpened) }),
+				kpi('Opened inside another app', (inapp.open || 0) + (inapp['all-open'] || 0), { note: 'Facebook, Instagram and the like, where downloads fail' }),
+				kpi('Sent, all time', sum(all, CAL_ONE), { note: `${fmt.int(sum(all, CAL_ALL))} subscriptions since counting began` }),
+			]),
+			section('Every day', lineChart({
+				dates: d.daily.map((x) => x.date),
+				series: [
+					{ name: 'Sent to a calendar', values: d.daily.map((x) => x.calendarAdds), tone: 'a' },
+					{ name: 'Subscribed', values: d.daily.map((x) => x.calendarSubs), tone: 'b' },
+				],
+				label: 'Add to calendar by day',
+			})),
+			section('One event: which calendar', [
+				barList(CAL_ONE.map(([id, label]) => ({ label, value: total(c[id]), sub: share(total(c[id]), opened) })), { empty: 'None in this period.' }),
+				element('p', { class: 'admin-hint', text: 'Opened and nothing chosen is a reader who closed it. Whether they pressed Save in their calendar, no calendar tells us.' }),
+			]),
+			section('Every event: how readers subscribed', barList(CAL_ALL.map(([id, label]) => ({ label, value: total(c[id]), sub: share(total(c[id]), allOpened) })), { empty: 'None in this period.' })),
+			section('One event, by device', byDevice(CAL_ONE, 'open')),
+			section('Every event, by device', byDevice(CAL_ALL, 'all-open')),
+			element('p', { class: 'admin-hint' }, [`${fmt.day(d.from)} – ${fmt.day(d.to)}, against the ${d.days} days before. Counts only: nothing about who. `, element('button', { type: 'button', class: 'admin-link-button', text: 'Refresh now', onclick: () => draw(true) })]),
+		);
+	};
+	await draw();
+	return [analyticsNav('calendar'), element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
 }
 
 const listingState = { status: '', kind: '', category: '', q: '', page: 0 };
@@ -2499,6 +2568,7 @@ const ROUTES = {
 	ratings: showRatings,
 	trends: showTrends,
 	prompts: showPrompts,
+	calendar: showCalendar,
 	events: showEvents,
 	pulse: showPulse,
 	newsletter: showNewsletter,

@@ -37,7 +37,7 @@ const READS = {
 	me: 'me', overview: 'overview', items: 'items', item: 'item', places: 'places', place: 'place', reports: 'reports', log: 'log', site: 'site',
 	traffic: 'traffic', live: 'live', search: 'search', ratings: 'ratings', lostfound: 'lostfoundStats', settings: 'settings', events: 'events',
 	submissions: 'submissions', submission: 'submission', pulse: 'pulseList', 'pulse-question': 'pulseQuestion',
-	prompts: 'promptStats',
+	prompts: 'promptStats', calendar: 'calendarStats',
 	news: 'newsList', 'news-subscribers': 'newsSubscribers', 'news-subscriber': 'newsSubscriber', 'news-export': 'newsExport', 'news-campaign': 'newsCampaign',
 	goals: 'goals',
 };

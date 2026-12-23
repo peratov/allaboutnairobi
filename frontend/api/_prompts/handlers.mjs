@@ -24,6 +24,15 @@
 // ignored; the score, 1 to 5; and contact, whether the "tell us" link under a
 // low score was followed.
 //
+// A calendar report (kind "calendar", since 2026-12): the Add to calendar
+// sheet on /events and the home page. action - open (a card's sheet opened),
+// google, file or outlook (the calendar chosen for one event), all-open (the
+// "every event" sheet), all-google, all-apple, all-outlook, all-copy or
+// all-download (how a reader took every event); platform -
+// android, ios, desktop or other, the broad family only;
+// and inapp, whether the page was in another app's browser (Facebook,
+// Instagram...), where downloads fail - which is what the reports were about.
+//
 // Every value is checked against these lists and every number clamped, so a
 // report can only ever move the counters it names. The hourly limit is kept
 // in the warm function's memory, as Home Ride's play counts' is, for the same
@@ -37,6 +46,8 @@ export const vocab = {
 	pulseOutcomes: ['answered', 'notnow', 'close', 'never', 'ignored'],
 	located: ['ok', 'outside', 'refused', 'failed'],
 	ratingOutcomes: ['scored', 'dismissed', 'ignored'],
+	platforms: ['android', 'ios', 'desktop', 'other'],
+	calendarActions: ['open', 'google', 'file', 'outlook', 'all-open', 'all-google', 'all-apple', 'all-outlook', 'all-copy', 'all-download'],
 	perHour: 200,
 };
 
@@ -84,6 +95,12 @@ export function increments(body) {
 		bump(`rating.outcome.${outcome}`);
 		if (score) bump(`rating.score.${score}`);
 		if (body.contact === true) bump('rating.contact');
+	} else if (body?.kind === 'calendar') {
+		const action = one(body.action, vocab.calendarActions, null);
+		if (!action) fail('Not a report this counts.', 'kind');
+		const platform = one(body.platform, vocab.platforms, 'other');
+		bump(`calendar.${action}.${platform}`);
+		if (body.inapp === true) bump(`calendar.inapp.${action}`);
 	} else {
 		fail('Not a report this counts.', 'kind');
 	}
@@ -138,6 +155,9 @@ export async function summary(store, days, { fresh = false } = {}) {
 			pulseAnswered: total(r.pulse?.answeredBy),
 			ratingShown: r.rating?.shown || 0,
 			ratingScored: r.rating?.outcome?.scored || 0,
+			calendarOpens: total(r.calendar?.open) + total(r.calendar?.['all-open']),
+			calendarAdds: ['google', 'file', 'outlook'].reduce((a, k) => a + total(r.calendar?.[k]), 0),
+			calendarSubs: ['all-google', 'all-apple', 'all-outlook', 'all-copy', 'all-download'].reduce((a, k) => a + total(r.calendar?.[k]), 0),
 		});
 	}
 	const value = {

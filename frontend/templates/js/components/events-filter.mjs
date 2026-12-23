@@ -13,10 +13,10 @@
  * 2. Filter by category, and hide a month heading once its last card goes.
  *
  * 3. Say how far away each date is - "Tomorrow", "This Sunday", "In 3 weeks" -
- *    against the reader's clock, because a static page cannot, and write a
- *    calendar file for any dated event so it lands in the phone's own calendar.
- *    The file is built here from the card's attributes; nothing is fetched and
- *    nothing is sent anywhere.
+ *    against the reader's clock, because a static page cannot, and reveal
+ *    each card's Add to calendar button. What the button does - the sheet
+ *    asking which calendar, and saying what happened - is calendar-sheet.mjs,
+ *    loaded after the page.
  *
  * Everything here is enhancement. With no JavaScript the page is already
  * correct as at the last build, the filter bar never appears (it ships
@@ -128,11 +128,18 @@ function daysUntil(date) {
 
 /**
  * "Today", "Tomorrow", "This Saturday", "In 9 days", "In 3 weeks", "In 4 months".
- * A multi-day event that has started is "On now".
+ * A multi-day event says where in its run it is - "Starts today", "On now",
+ * "Last day today" - so two of them on the same day never read differently
+ * for the same reason; a one-day event is "Today".
  */
 function relativeLabel(starts, ends) {
 	const days = daysUntil(starts);
-	if (days <= 0) return ends && daysUntil(ends) > 0 ? 'On now' : 'Today';
+	const multi = ends && daysUntil(ends) > days;
+	if (days <= 0 && multi) {
+		if (daysUntil(ends) === 0) return 'Last day today';
+		return days === 0 ? 'Starts today' : 'On now';
+	}
+	if (days <= 0) return 'Today';
 	if (days === 1) return 'Tomorrow';
 	if (days < 7) {
 		return `This ${starts.toLocaleDateString('en-GB', { weekday: 'long' })}`;
@@ -158,83 +165,49 @@ function labelDates() {
 	}
 }
 
-// --- calendar files ---------------------------------------------------------------
+// --- add to calendar ---------------------------------------------------------------
 
-/** Escape a value for an iCalendar text property (RFC 5545 3.3.11). */
-function icsText(value) {
-	return String(value)
-		.replace(/\\/g, '\\\\')
-		.replace(/;/g, '\\;')
-		.replace(/,/g, '\\,')
-		.replace(/\r?\n/g, '\\n');
-}
-
-/**
- * Fold long lines, as the format asks. Its limit is 75 octets, not
- * characters, and a shilling sign is three; 60 characters stays under it.
+/*
+ * The sheet that asks which calendar and says what happened is its own module,
+ * calendar-sheet.mjs, fetched once the page has settled rather than with it:
+ * most readers never press Add. A remembered calendar opens straight from the
+ * tap, which a pop-up blocker allows only while the tap is fresh - so the
+ * module is held once loaded and used without waiting whenever it can be.
  */
-function fold(line) {
-	const parts = [];
-	let rest = line;
-	while (rest.length > 60) {
-		parts.push(rest.slice(0, 60));
-		rest = ' ' + rest.slice(60);
-	}
-	parts.push(rest);
-	return parts.join('\r\n');
-}
-
-const compact = (date) => `${date.getFullYear()}${String(date.getMonth() + 1).padStart(2, '0')}${String(date.getDate()).padStart(2, '0')}`;
-
-function calendarFile(card) {
-	const starts = parseISO(card.dataset.starts);
-	const ends = parseISO(card.dataset.ends || card.dataset.starts);
-	// All-day events end the day after their last day: DTEND is exclusive.
-	const after = new Date(ends.getFullYear(), ends.getMonth(), ends.getDate() + 1);
-	const title = card.dataset.title;
-	const description = card.querySelector('.event-description')?.textContent.trim().replace(/\s+/g, ' ') || '';
-	const slug = title.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-	const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
-
-	const lines = [
-		'BEGIN:VCALENDAR',
-		'VERSION:2.0',
-		'PRODID:-//All About Nairobi//Events//EN',
-		'CALSCALE:GREGORIAN',
-		'BEGIN:VEVENT',
-		`UID:${slug}-${card.dataset.starts}@allaboutnairobi.com`,
-		`DTSTAMP:${stamp}`,
-		`DTSTART;VALUE=DATE:${compact(starts)}`,
-		`DTEND;VALUE=DATE:${compact(after)}`,
-		`SUMMARY:${icsText(title)}`,
-		card.dataset.place ? `LOCATION:${icsText(card.dataset.place)}` : null,
-		`DESCRIPTION:${icsText(`${description}\n\nCheck the organiser's own page before travelling: dates in Nairobi move. ${location.origin}/events`)}`,
-		card.dataset.url ? `URL:${card.dataset.url}` : null,
-		'END:VEVENT',
-		'END:VCALENDAR',
-	].filter(Boolean);
-
-	return { name: `${slug}.ics`, body: lines.map(fold).join('\r\n') + '\r\n' };
-}
+let sheetModule = null;
+let sheetLoading = null;
+const loadSheet = () => (sheetLoading ||= import('/js/components/calendar-sheet.mjs').then((m) => (sheetModule = m)));
 
 function wireCalendar() {
-	for (const button of document.querySelectorAll('[data-event-calendar]')) {
+	const buttons = [...document.querySelectorAll('[data-event-calendar]')];
+	const all = document.querySelector('[data-calendar-all]');
+	if (!buttons.length && !all) return;
+	for (const button of buttons) {
 		const card = button.closest('.event');
 		if (!card?.dataset.starts) continue;
 		button.hidden = false;
 		button.setAttribute('aria-label', `Add ${card.dataset.title} to your calendar`);
+		button.setAttribute('aria-haspopup', 'dialog');
 		button.addEventListener('click', () => {
-			const { name, body } = calendarFile(card);
-			const url = URL.createObjectURL(new Blob([body], { type: 'text/calendar;charset=utf-8' }));
-			const link = document.createElement('a');
-			link.href = url;
-			link.download = name;
-			document.body.append(link);
-			link.click();
-			link.remove();
-			setTimeout(() => URL.revokeObjectURL(url), 10000);
+			if (sheetModule) sheetModule.openEvent(card, button);
+			else loadSheet().then((m) => m.openEvent(card, button));
 		});
 	}
+	if (all) {
+		// A plain link to the feed without scripting; the sheet with it.
+		all.addEventListener('click', (e) => {
+			e.preventDefault();
+			if (sheetModule) sheetModule.openAll(all);
+			else loadSheet().then((m) => m.openAll(all));
+		});
+	}
+	const ready = () => loadSheet().then((m) => {
+		m.markButtons();
+		// /events#calendar, from the home page: open the subscribe sheet.
+		if (all && location.hash === '#calendar') m.openAll(all);
+	});
+	if (document.readyState === 'complete') setTimeout(ready, 0);
+	else addEventListener('load', ready, { once: true });
 }
 
 /** A count on every chip, of what is left after expiry. */
@@ -259,12 +232,19 @@ function countChips() {
  */
 function showNext() {
 	if (!next) return;
+	const list = next.querySelector('[data-event-next-list]');
 	const first = document.querySelector('[data-event-month] .event:not(.event-holiday):not([hidden])');
+	// The build drew its own "Next up"; keep it if it is still the next one.
+	const built = list.querySelector('.event');
+	const same = built && first && first.hasAttribute('data-featured-build');
+	if (!same) built?.remove();
 	if (!first) return;
-	const copy = first.cloneNode(true);
-	copy.classList.add('is-next');
-	copy.removeAttribute('id');
-	next.querySelector('[data-event-next-list]').append(copy);
+	if (!same) {
+		const copy = first.cloneNode(true);
+		copy.classList.add('is-next');
+		copy.removeAttribute('id');
+		list.append(copy);
+	}
 	next.dataset.filled = 'true';
 	next.hidden = false;
 	// Shown at the top, it is not shown twice.
@@ -286,3 +266,5 @@ labelDates();
 countChips();
 wireFilters();
 wireCalendar();
+// Ends the first-paint layout in _events.scss.
+document.documentElement.classList.add('events-ready');

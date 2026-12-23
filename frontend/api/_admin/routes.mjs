@@ -543,6 +543,8 @@ Object.assign(routes, newsRoutes);
 // How often the Pulse card and the rating prompt are shown, and what readers
 // did with them. Counts only - see _prompts/handlers.mjs.
 routes.promptStats = ({ store, query }) => promptSummary(store, rangeOf(query.days), { fresh: query.fresh === '1' });
+// Add to calendar on /events and the home page: the same documents again.
+routes.calendarStats = routes.promptStats;
 
 // The site's goals: baseline, now and target for search, readership and the
 // list, and whether each is on track. See goals.mjs.
