@@ -3,6 +3,7 @@ title: A short history of Nairobi
 short_title: History of Nairobi
 description: How a railway depot by a cool-water stream became East Africa's biggest city - from the Uganda Railway and colonial capital to independence and today.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi is young for a capital: barely 125 years old. It grew from a railway
@@ -60,6 +61,24 @@ Kenya's 47 counties, with its own governor and assembly from 2013. The 2019
 census counted over 4.3 million people, and the wider metropolitan area is
 home to many more. It is a centre for technology, finance, the media and the
 arts - and it keeps growing.
+
+## Walk the history in a morning
+
+All of this is within the city centre or just beside it:
+
+1. **The Railway Museum** - the reason the city is here.
+2. **Kenyatta Avenue** - built wide, it is said, so that a full team of oxen could turn a wagon.
+3. **The Stanley Hotel** - travellers have been leaving each other messages here for over a century.
+4. **Jeevanjee Gardens** - given to the city by the merchant A.M. Jeevanjee in the early 1900s.
+5. **The Khoja Mosque and Biashara Street** - the old Indian bazaar.
+6. **The August 7th Memorial Park** - where the US embassy stood in 1998.
+7. **KICC** - the symbol of the independent city.
+
+Go on a Saturday morning, when it is lively without the office crush, and see [Museums and galleries](/guides/museums-and-galleries-in-nairobi) for opening details.
+
+## Street names tell the story
+
+Many streets were renamed after independence. Delamere Avenue became **Kenyatta Avenue**, and Government Road became **Moi Avenue**. Names such as **Dedan Kimathi**, **Tom Mboya** and **Pio Gama Pinto** remember people who fought for freedom or were killed soon after it. Comparing an old map with a new one is a good way to see what the new country wanted to remember.
 
 ## Next
 

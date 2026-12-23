@@ -3,6 +3,7 @@ title: Mortgages in Kenya - rates, deposits and KMRC home loans
 short_title: Mortgages
 description: How mortgages work in Kenya - bank and SACCO rates, KMRC-backed affordable home loans, deposits, fees, applying, and diaspora mortgages.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Only a small share of Kenyan homes are bought with a mortgage, mainly because
@@ -65,6 +66,26 @@ of residence abroad. See [Kenyans abroad](/guides/kenyans-abroad-managing-things
   [Housing Levy and Boma Yangu](/guides/housing-levy-and-boma-yangu).
 - **Developer payment plans** for off-plan property - check the developer
   carefully.
+
+## What the rate does to the repayment
+
+A loan of KES 6,000,000 over 20 years, repaid in equal monthly instalments:
+
+| Rate | Monthly payment | Total repaid |
+| --- | --- | --- |
+| 9% | About 54,000 | About 13.0 million |
+| 13% | About 70,300 | About 16.9 million |
+| 15% | About 79,000 | About 19.0 million |
+
+At 13%, paying an extra KES 10,000 every month clears the loan in under 13 years instead of 20, and saves about KES 4.5 million. Ask before signing whether the bank lets you overpay without a charge.
+
+## Tax and the first years
+
+Interest on a loan to buy, build or improve the home you live in is deducted from your taxable income, up to KES {{ MORTGAGE_INTEREST_DEDUCTION_MONTHLY|shillings }} a month, if the lender is one the law recognises. Give your employer the bank's interest certificate so that it is applied in payroll. In the early years nearly all of each payment is interest, so expect the balance to fall slowly at first.
+
+Central Bank survey figures put the average mortgage rate at 13.5% in 2025, with loans anywhere from 7.5% to 19.6%. That gap is the reason to get three written offers.
+
+Source: [PwC on Kenyan tax deductions](https://taxsummaries.pwc.com/Kenya/Individual/Deductions)
 
 ## Next
 

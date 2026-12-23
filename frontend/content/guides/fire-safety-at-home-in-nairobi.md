@@ -3,6 +3,7 @@ title: Fire safety at home in Nairobi
 short_title: Fire safety at home
 description: Preventing fires at home in Nairobi - cooking gas cylinders, electrical safety and surges, candles and jikos, extinguishers, escape plans and what to do.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 House fires in Nairobi are often caused by **cooking gas**, **faulty
@@ -65,6 +66,29 @@ See [Emergencies in Nairobi](/guides/emergencies-in-nairobi).
 
 Home contents insurance can cover fire damage. See
 [Home and contents insurance](/guides/home-and-contents-insurance-in-kenya).
+
+## The right thing for each fire
+
+| What is burning | Use | Never use |
+| --- | --- | --- |
+| Paper, wood, cloth | Water, or a foam or powder extinguisher | |
+| Cooking oil | A lid or fire blanket, heat off | Water |
+| Gas | Close the valve if you can reach it, powder | Water on the cylinder flame |
+| Anything plugged in | Switch off at the mains, then powder or CO2 | Water |
+
+To use an extinguisher: **pull** the pin, **aim** at the base, **squeeze**, and **sweep** from side to side. A home-sized one lasts well under a minute. If the fire is bigger than a wastepaper bin, leave.
+
+## Ten minutes this weekend
+
+1. Find your main electricity switch, and show everyone.
+2. Put grille and door keys on a hook that a child can reach.
+3. Test the gas hose joint with soapy water. Bubbles mean a leak. Never test with a match.
+4. Walk your two escape routes in the dark.
+5. Agree where you will all meet outside.
+
+## Burns
+
+Hold the burn under cool running water for 20 minutes, remove rings and loose clothing, and cover it with clean cling film or cloth. Don't use toothpaste, butter, egg or ice. Go to hospital for burns to the face, hands or joints, any burn larger than the person's palm, and any burn on a small child.
 
 ## Next
 

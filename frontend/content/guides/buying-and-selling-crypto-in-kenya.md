@@ -3,6 +3,7 @@ title: Buying and selling crypto in Kenya with M-Pesa
 short_title: Buying crypto
 description: How Kenyans buy and sell crypto - exchanges, P2P trades paid by M-Pesa, wallets and stablecoins - and the risks of frozen accounts and fake payments.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 Most Kenyans buy crypto with **M-Pesa** or a bank transfer, either through an
@@ -58,6 +59,32 @@ hold dollars, get paid by clients abroad, or move money across borders. They
 carry the issuer's risk and the platform's risk, and they are not a bank
 account. For ordinary remittances, compare the cost with the
 [rate checker](/tools/rate-checker) first.
+
+## What a round trip costs
+
+Say you turn KES 20,000 into crypto by P2P and later back again, with no change in the market price:
+
+- buying at 1.5% above the market rate: about KES 300
+- selling at 1.5% below it: about KES 300
+- M-Pesa and network fees: perhaps KES 100
+
+You are down about **KES 700, or 3.5%,** before anything has happened. Small, frequent trades are eaten by this. Compare the **shillings in and coins out** on each platform, because "zero fees" usually means a worse rate.
+
+## A first purchase, carefully
+
+1. Choose a platform and check its licence.
+2. Set up a new email, a long password and an authenticator app **before** you deposit.
+3. Put in an amount you could lose without telling anyone.
+4. Buy, then practise withdrawing: send a tiny amount to your own wallet.
+5. Check the **network** as well as the address. Coins sent on the wrong network are often lost.
+6. Copy and paste the address, then compare the first and last six characters. Some malware swaps it.
+
+## Rules that keep people out of trouble
+
+- Never borrow to buy.
+- Never let anyone "help" by sharing your screen.
+- Decide beforehand at what price you will sell, both up and down.
+- Don't show balances to friends, in person or online.
 
 ## Next
 

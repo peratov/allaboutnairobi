@@ -3,6 +3,7 @@ title: Working remotely from Nairobi
 short_title: Remote work
 description: The Class N digital nomad permit, internet and power backup, coworking spaces, time zones and tax - what remote workers need to know about Nairobi.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi works well as a remote-work base: good fibre in the main areas, a
@@ -62,6 +63,29 @@ normal.
 Where you pay tax depends on your residence and where the work is done. Kenya
 treats someone living here for 183 days or more in a year as resident. Get
 advice from a tax adviser who knows both countries before you arrive.
+
+## A setup that survives a power cut
+
+- **Small UPS** on the router and fibre box: they use little power, so even a cheap one lasts an hour or two.
+- **Laptop with a healthy battery,** always charged before noon.
+- **Second SIM** on another network with a data bundle already loaded.
+- **Phone hotspot tested** with your video app, not only with a web page.
+- **A message ready to send:** "Power is out here, joining by phone in two minutes."
+
+## Overlapping hours
+
+| Client in | Their 9am to 5pm in Nairobi | Works best for |
+| --- | --- | --- |
+| London (winter) | 12 noon to 8pm | Mornings for deep work |
+| Berlin (winter) | 11am to 7pm | An almost normal day |
+| New York (winter) | 5pm to 1am | Two or three shared hours |
+| Dubai | 8am to 4pm | An early start |
+
+In the northern summer, the first three move an hour earlier.
+
+## Not going stir-crazy
+
+Working alone in a flat is the part newcomers find hardest. Book a coworking desk for one or two days a week, join a run or a football group, and keep one lunch a week with someone outside work. See [Coworking spaces](/guides/coworking-spaces-in-nairobi). Cafés are fine for email, but buy something every couple of hours, and don't take calls on the speaker.
 
 ## Next
 

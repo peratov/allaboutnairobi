@@ -3,6 +3,7 @@ title: Vaccinations, yellow fever and malaria in Kenya
 short_title: Vaccinations and malaria
 description: Yellow fever certificate rules for Kenya, malaria risk in Nairobi and beyond, which vaccinations to consider, and where to get vaccinated in Nairobi.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Nairobi is high - about 1,700 metres above sea level - which keeps malaria
@@ -61,6 +62,32 @@ and [Giving birth in Nairobi](/guides/giving-birth-in-nairobi).
 - **Yellow fever** vaccination is given at designated centres, which issue
   the international certificate.
 - **Public health facilities** give routine vaccines.
+
+## Working back from your trip
+
+| Before you travel | Do this |
+| --- | --- |
+| 6 to 8 weeks | See a travel clinic. Some vaccines need several doses |
+| 4 weeks | Hepatitis A, typhoid and any boosters |
+| At least 10 days | Yellow fever, so that the certificate is valid |
+| 1 week | Collect malaria tablets. Some start before travel |
+| During and after | Finish the course. Some tablets go on for four weeks after you leave |
+
+If you are leaving tomorrow, go anyway. Late protection is better than none.
+
+## For Nairobi residents going to the coast or the lake
+
+People who live in Nairobi often believe they are immune because they had malaria as children. That protection fades after a few years in the city. Take precautions like any other visitor, and tell the doctor where you have been if you fall ill on return.
+
+## Who should be most careful
+
+- **Pregnant women.** Malaria can be severe for mother and baby. Ask before you book.
+- **Children under five.** They get ill quickly, and doses go by weight.
+- **People without a spleen, or with sickle cell disease or weak immunity.**
+
+## After a dog, cat or monkey bite
+
+Wash the wound with soap and running water for 15 minutes, then go to a hospital **the same day** for rabies vaccine, even if the animal looks healthy or you were vaccinated before. Rabies is nearly always fatal once symptoms start, and it is preventable until then.
 
 ## Next
 

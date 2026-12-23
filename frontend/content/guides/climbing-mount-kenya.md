@@ -3,6 +3,7 @@ title: Climbing Mount Kenya - routes, guides and kit
 short_title: Climbing Mount Kenya
 description: Planning a Mount Kenya climb to Point Lenana from Nairobi - the Sirimon, Chogoria and Naro Moru routes, guides and porters, park fees, kit and altitude.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 **Mount Kenya**, Africa's second-highest mountain, is a few hours' drive
@@ -72,6 +73,30 @@ Drive or take a shuttle from Nairobi to **Nanyuki**, **Naro Moru** or
 
 Practise on [hikes near Nairobi](/guides/hiking-near-nairobi) - Ngong Hills
 and Mount Longonot are good tests - and walk regularly for weeks before.
+
+## Five days on Sirimon and Chogoria
+
+| Day | From and to | What it is like |
+| --- | --- | --- |
+| 1 | Sirimon Gate to Old Moses | An easy forest road, 3 to 4 hours |
+| 2 | Old Moses to Shipton's Camp | Long moorland valleys, 6 to 7 hours |
+| 3 | A short climb and back to Shipton's | A rest day that prevents sickness |
+| 4 | Lenana for sunrise, down to Chogoria side | Start at about 3am, a hard day |
+| 5 | Down through bamboo to the road end | Tired knees, warm air |
+
+Many cheap trips leave out day 3. It is the day that most improves your chance of getting to the top.
+
+## Comparing operators
+
+Ask each one: how many porters, and what do they carry? What are they paid, and do they have warm clothes and somewhere to sleep? Is there oxygen or a rescue plan? What happens if one person must go down? A very low price nearly always comes out of the porters' pockets.
+
+## Summit night
+
+Eat even if you aren't hungry. Wear everything, and keep water inside your jacket, because bottles freeze. Walk slowly enough to talk. If a headache doesn't ease with rest and a painkiller, or someone starts to stumble, turn back. The mountain will be there next year.
+
+## The week before
+
+Break in your boots, cut your toenails, sleep well, and buy [insurance that covers trekking to 5,000 metres](/guides/travel-insurance-from-kenya). Many ordinary policies stop much lower.
 
 ## Next
 

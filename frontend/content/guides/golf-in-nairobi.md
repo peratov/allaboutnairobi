@@ -3,6 +3,7 @@ title: Golf in Nairobi - clubs, playing as a visitor and learning
 short_title: Golf in Nairobi
 description: Golf in Nairobi - the city's historic clubs, playing as a visitor or guest, membership, learning to play, caddies, and golf trips around Kenya.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Nairobi has some of the oldest golf courses in East Africa, with tree-lined
@@ -57,6 +58,21 @@ start.
 Kenya has courses in the highlands, at the coast and on the shores of Lake
 Victoria, and golf safaris combine the two. The **Kenya Open**, part of
 international professional golf's tour, is held in Nairobi.
+
+## What a round involves
+
+- **Time:** four to five hours for eighteen holes. Start by 8am to beat the heat, and the afternoon storms in April and November.
+- **Money:** budget for the green fee, the caddie, a tip, balls and lunch. Club and cart hire are extra, and not every course has carts.
+- **Clubs:** some pro shops hire sets. Call the day before, as they may have only two or three.
+- **Altitude:** the ball carries noticeably further than at sea level. Visitors often need one club less than usual on approach shots.
+
+## If you have never played
+
+Start with lessons on a driving range and don't buy anything yet. A half set of second-hand clubs is enough for the first year. Most clubs want to see a certificate or a word from the teaching professional before they let a beginner on the course, so ask early what yours requires.
+
+## Manners that matter
+
+Let faster groups play through, rake bunkers, repair marks on the green, and keep phones silent. Many clubhouses have rules on hats, phones and shorts indoors. Ask at reception, because the rules differ from club to club. Playing in a corporate day or charity event is often the easiest way onto a private course.
 
 ## Next
 

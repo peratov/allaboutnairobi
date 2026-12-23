@@ -3,6 +3,7 @@ title: Where to buy furniture in Nairobi
 short_title: Buying furniture
 description: Where to buy furniture in Nairobi - roadside workshops, Gikomba and Kariokor, showrooms and malls, second-hand furniture - and checking quality before you pay.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Furnishing a home in Nairobi can be cheap or very expensive, depending on
@@ -31,7 +32,7 @@ and you can save a lot by going to the makers directly.
 1. **Show a picture** or drawing, and agree exact **measurements** - measure
    your rooms and doors first.
 2. **Agree the materials**: the type of **wood** (hardwood such as mahogany,
-   mvule or cypress, or cheaper softwood and board), the **foam density**
+   mvule or meru oak, or cheaper softwood such as cypress and pine, and board), the **foam density**
    for sofas, the fabric and the finish.
 3. **Agree the price and the delivery date in writing**, including delivery
    to your door.
@@ -55,6 +56,25 @@ and you can save a lot by going to the makers directly.
 Most sellers deliver for a fee by pickup or lorry. Check it fits through
 your doors and up the stairs, and that the movers protect it. See
 [Moving house in Nairobi](/guides/moving-house-in-nairobi).
+
+## Measure before you shop
+
+Write these on your phone and take a tape measure with you:
+
+- the width and height of your front door, and of the bedroom door
+- the lift's inside measurements, or the width of the stairs at the turn
+- the wall where the sofa will go, less 10 cm at each side
+- the mattress size, because a bed made to the wrong size is hard to fix
+
+A three-seater often won't turn on a narrow staircase. Ask the maker for removable legs, or a bed frame that bolts together.
+
+## What to write on the receipt
+
+"Three-seater, 210 cm, cypress frame, high-density foam, grey fabric as sample, KES X, deposit KES Y, ready on the 14th, delivered to the third floor." Keep a snip of the fabric. If it arrives different, you have something to point to.
+
+## Reasonable complaints
+
+Wood moves as it dries, so a drawer that sticks in the first month is normal, and a good maker will plane it. A leg that wobbles, a frame that creaks or a seat that sags within three months is poor work. Agree at the start that they will come back once at no charge, and hold on to the last few thousand shillings until you have sat on it for a day.
 
 ## Next
 

@@ -875,6 +875,17 @@ constants:
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
+  MORTGAGE_INTEREST_DEDUCTION_MONTHLY:
+    value: 30000
+    unit: shillings
+    description: >-
+      Maximum monthly interest on a loan to buy, build or improve an
+      owner-occupied home that is deductible from taxable income (KES 360,000
+      a year). Tax Laws (Amendment) Act 2024.
+    source: https://taxsummaries.pwc.com/Kenya/Individual/Deductions
+    last_verified: 2026-12-23
+    fail_on: 2027-07-01
+
   PRMF_DEDUCTION_MONTHLY:
     value: 15000
     unit: shillings

@@ -3,6 +3,7 @@ title: AFCON 2027 for Nairobi businesses
 short_title: AFCON for businesses
 description: How Nairobi businesses can prepare for AFCON 2027 - rooms, food and drink, transport, merchandise and events - with the licences, tax and brand rules.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 A month of international football brings tens of thousands of visitors and a
@@ -68,6 +69,28 @@ Extra income is taxable in the usual way. Issue eTIMS invoices, and remember
 the turnover tax or VAT that applies to you. See
 [eTIMS explained](/guides/etims-for-small-businesses) and
 [Turnover tax vs income tax](/guides/turnover-tax-vs-income-tax).
+
+## Will the extra trade pay for itself?
+
+Do the sum before you hire a screen or fill the store room. For a small bar showing 15 matches:
+
+- **Extra costs:** big screen hire KES 60,000, two extra staff at KES 1,500 a night for 15 nights KES 45,000, permits and decoration KES 15,000. Total **KES 120,000**.
+- **Extra profit per customer:** say KES 200 after the cost of drinks and food.
+- **Break-even:** 120,000 ÷ 200 is 600 extra customers, or **40 more people a night**.
+
+If you have 30 seats, it doesn't work. Showing only the weekend and Harambee Stars games might.
+
+## Small things visitors notice
+
+- A menu with **prices**, and pictures if you can.
+- Signs in **French, Arabic and Portuguese** as well as English. Many teams come from countries that speak them.
+- A working toilet, and a socket for phones.
+- Staff who can say which matatu or road leads to the stadium.
+- Late food after evening matches, when most kitchens have closed.
+
+## Plan for the quiet days
+
+There are gaps between rounds, and the host city changes as teams advance. Keep stock orders small and frequent, and don't sign staff or rent for longer than the group stage unless the bookings are real. See [Watching AFCON in Nairobi](/guides/watching-afcon-2027-in-nairobi).
 
 ## Next
 

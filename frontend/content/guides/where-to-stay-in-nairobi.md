@@ -3,6 +3,7 @@ title: Where to stay in Nairobi - the best areas for visitors
 short_title: Where to stay
 description: The best areas to stay in Nairobi for visitors - Westlands, Karen, Kilimani, Gigiri, the CBD and near JKIA - and what each suits, from business to safari.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Where you stay in Nairobi matters because of the traffic. A well-chosen area
@@ -65,6 +66,27 @@ departures and layovers. There is little to do nearby. See the
 - **For a safari**, many operators pick up from hotels in all these areas.
 - **For stays of a month or more**, a serviced apartment is usually better
   value.
+
+## Match the bed to the plan
+
+| Your plan | Stay in | Why |
+| --- | --- | --- |
+| One night between flights | Near JKIA | No city traffic at all |
+| National park at dawn, elephants at 11am | Karen or Lang'ata | Both are close by |
+| Meetings in Upper Hill | Kilimani or Upper Hill | Short hop at rush hour |
+| UN conference | Gigiri | You can be there in minutes |
+| Bus or train to the coast | South B, South C or the CBD | Nearer the terminus |
+| Safari flight from Wilson | Lang'ata or Karen | Avoids crossing town |
+
+## Questions to ask before you book
+
+- Is there a **generator**, and does it run the hot water and Wi-Fi?
+- Is the room on the **street side**? Bars and matatus can go on until morning.
+- Does the price include **VAT and service charge**? Some quotes leave them out.
+- Is there **parking**, and a guard at night?
+- What does a late check-out cost? Many flights leave Nairobi close to midnight.
+
+Splitting a stay works well: two nights in Karen for the wildlife, then two in Westlands for food and shopping. It costs one extra taxi and saves several hours in traffic.
 
 ## Next
 

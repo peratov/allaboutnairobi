@@ -3,6 +3,7 @@ title: The cheapest ways to send money to Kenya
 short_title: Sending money to Kenya
 description: How to compare money transfer services for sending money to Kenya - fees, exchange rates, M-Pesa and bank delivery - and the mistakes that cost the most.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Kenyans abroad send billions of dollars home every year, and the cost varies
@@ -65,6 +66,34 @@ today's mid-market rate.
 - **Paying for land or a building** to an individual rather than an
   advocate's client account. See
   [Kenyans abroad](/guides/kenyans-abroad-managing-things-from-afar).
+
+## Two quotes for the same £200
+
+Suppose the mid-market rate is KES 170 to the pound, so £200 is worth KES 34,000.
+
+| | Service A | Service B |
+| --- | --- | --- |
+| Fee | £0 | £1.50 |
+| Rate offered | 163 | 169.5 |
+| Arrives | KES 32,600 | About KES 33,646 |
+| Real cost | KES 1,400 | About KES 354 |
+
+"No fee" was the dearer one. Sent every month for a year, that is a difference of over KES 12,500. The rates here are only an example.
+
+## Money for a purpose
+
+- **School fees:** pay the school's bank account or paybill directly, with the pupil's admission number.
+- **Hospital bills:** pay the hospital's own paybill, and ask for the receipt by email.
+- **Monthly support:** agree one date and one amount. It is easier on both sides than answering each request.
+- **Building:** pay against stages. See [Building from abroad](/guides/building-from-abroad).
+
+## If it hasn't arrived
+
+1. Check the status and the reference in the app.
+2. Check the name and the number, digit by digit.
+3. Ask whether the receiver's M-Pesa has reached its limit.
+4. Contact the service, not the receiver's network.
+5. If you sent it to a wrong number, call the service at once. Before it has been collected it can often be cancelled.
 
 ## Next
 

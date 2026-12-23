@@ -3,6 +3,7 @@ title: Nairobi in 48 hours - a first-timer's itinerary
 short_title: Nairobi in 48 hours
 description: A two-day plan for first-time visitors to Nairobi - a morning game drive, baby elephants and giraffes, the city centre, Karura Forest, food and a night out.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Two days is enough to see why Nairobi is unlike any other capital: wildlife
@@ -70,6 +71,27 @@ driving yourself. See [Getting around Nairobi](/guides/getting-around-nairobi).
 - **Dress in layers** - mornings can be cool. See
   [Weather in Nairobi](/guides/weather-in-nairobi).
 - **Read [Safety in Nairobi](/guides/safety-in-nairobi)** before you go.
+
+## If you only have one day
+
+Choose one side of the city and stay there:
+
+- **Wildlife day (south and west):** national park at 6am, elephants at 11am, giraffes, lunch in Karen.
+- **City day (north and centre):** Karura at 8am, the National Museum, lunch, a guided walk in the CBD, a rooftop at sunset.
+
+Mixing the two means two crossings of town and most of an afternoon in the car.
+
+## If you have six hours between flights
+
+You need permission to enter Kenya, so check your eTA first. With at least six hours on the ground during the day, the national park is the best choice, because its gates are on the airport's side of the city. Allow 45 minutes to clear immigration, three hours for the park and transfers, and be back three hours before departure. With less time than that, stay at the airport.
+
+## If it rains
+
+The park is still good, though some tracks close to saloon cars. Swap the forest for the museum, the Railway Museum or a craft market under a roof. Heavy rain adds an hour to any journey, so drop one stop rather than rushing them all.
+
+## With children or limited mobility
+
+The giraffe platform has steps, and the elephant visit means standing for about an hour. Ask both about seating. A half-day park drive suits almost everyone. See [Nairobi with kids](/guides/nairobi-with-kids).
 
 ## Next
 

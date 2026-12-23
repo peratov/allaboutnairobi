@@ -3,6 +3,7 @@ title: Starting a poultry farm near Nairobi
 short_title: Poultry farming
 description: Keeping chickens for eggs or meat around Nairobi - choosing layers, broilers or improved kienyeji, housing, feed, vaccination, selling, and the costs and risks.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Poultry is one of the most popular side businesses around Nairobi, from a
@@ -62,6 +63,28 @@ worth it before you buy birds.
 - **Market prices** fall when many farmers sell at once.
 
 Start small, learn, and grow from your own numbers.
+
+## Sums for 100 layers
+
+Use your own prices, but this is the shape of it. One hen eats roughly 120 grams of feed a day.
+
+- **Feed:** 100 hens x 120 g is 12 kg a day, or about **360 kg a month**. At KES 60 a kilo that is **KES 21,600**.
+- **Eggs:** at 75% laying, 75 eggs a day, or about **75 trays a month** (30 eggs to a tray).
+- **Sales:** at KES 380 a tray, **KES 28,500**.
+- **Left for everything else:** KES 6,900, before labour, vaccines, water and replacing the birds.
+
+If feed goes up by KES 10 a kilo, KES 3,600 of that disappears. If laying falls to 60%, you sell 15 fewer trays and lose KES 5,700. Small flocks are thin on profit, so most people earn more by selling straight to homes than to a middleman.
+
+## The first ten days decide the batch
+
+- Heat the house **before** the chicks arrive.
+- Watch them. Huddled under the lamp means cold, spread to the walls means hot, and evenly spread means right.
+- Give clean water with glucose first, then feed.
+- Keep the litter dry. Wet litter brings disease and the smell that upsets neighbours.
+
+## If birds start dying
+
+Take out the dead ones at once and don't sell or eat them. Close the farm to visitors, and take one or two fresh birds to a veterinary laboratory. Guessing with antibiotics wastes money and can leave residues in eggs that you then have to throw away.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Working abroad from Kenya without fake agents
 short_title: Working abroad
 description: How Kenyans can find genuine jobs abroad - agencies licensed by the National Employment Authority, contracts, the Gulf, and avoiding fake job offers.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Many Kenyans work abroad - in the Gulf, Europe, North America and
@@ -66,6 +67,31 @@ site for work visa routes.
   [Sending money to Kenya](/guides/sending-money-to-kenya).
 - **Keep your affairs in order at home** - see
   [Kenyans abroad: managing things from afar](/guides/kenyans-abroad-managing-things-from-afar).
+
+## Reading a contract from the Gulf or elsewhere
+
+Look for these ten things, and don't fly until all are in writing:
+
+1. The employer's full name and address
+2. The job, which should match the visa
+3. The basic salary, in the local currency, and the pay date
+4. Hours, overtime and rest day
+5. Food and housing, or an allowance
+6. Who pays for the ticket each way
+7. Medical cover
+8. Leave
+9. How either side can end it
+10. What happens if you fall ill or are injured
+
+If you are given a different contract at the airport or on arrival, call the agency and the embassy before you sign.
+
+## Will it leave you better off?
+
+Take a salary worth KES 45,000 with food and housing. If you borrowed KES 150,000 for fees and send home KES 25,000 a month, the first six months only pay the debt. Count that before you go, and ask the agency for every fee in writing. Some should be paid by the employer, not by you.
+
+## Leave these with your family
+
+Copies of your passport, visa and contract, the employer's and agency's phone numbers, the embassy's number, and an agreed weekly call. Choose a phrase that means "I am not safe". Open a [SACCO](/guides/saccos-in-nairobi) or savings account in your **own** name before you leave, so that money sent home builds something for your return.
 
 ## Next
 

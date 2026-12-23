@@ -3,6 +3,7 @@ title: Running in Nairobi - routes, races, clubs and the altitude
 short_title: Running
 description: Where to run in Nairobi - Karura Forest, Ngong Road Forest, the Arboretum - plus running clubs, road races, training at altitude and staying safe.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 Kenya produces the world's best distance runners, and Nairobi is a good city
@@ -58,6 +59,36 @@ for track athletics.
 - **Tell someone your route** for long runs.
 - Avoid deserted stretches and very early or late hours in the forests -
   stick to opening times.
+
+## Six weeks to your first 5 km
+
+Three runs a week, with a rest day between them. Walk for five minutes first.
+
+| Week | Run | Walk | Repeat |
+| --- | --- | --- | --- |
+| 1 | 1 minute | 2 minutes | 8 times |
+| 2 | 2 minutes | 2 minutes | 7 times |
+| 3 | 4 minutes | 2 minutes | 5 times |
+| 4 | 7 minutes | 2 minutes | 3 times |
+| 5 | 12 minutes | 2 minutes | 2 times |
+| 6 | 25 to 35 minutes | | Once |
+
+Run slowly enough to talk. If a week feels hard, do it again. At this height, breathing usually gives out before your legs do.
+
+## Visiting for a race or a training week
+
+- Allow three or four easy days before any hard session.
+- Expect to be slower, perhaps by several seconds a kilometre or more. Go by effort, not by your watch.
+- Iten, near Eldoret, is the famous training town, and much higher than Nairobi. Spend a few days here first.
+
+## Kit for here
+
+- **Trail or grippy shoes** for Karura after rain. The red mud is like soap.
+- **A cap and sunscreen** from 9am.
+- **Light long sleeves** in July and August, when dawn can be about 11°C.
+- Second-hand shoes at Gikomba or Toi can be a bargain, but press the sole. If it is hard, leave them.
+
+See a doctor before you start if you have heart disease, chest pain, or haven't exercised for years.
 
 ## Next
 

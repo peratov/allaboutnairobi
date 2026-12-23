@@ -3,6 +3,7 @@ title: Land rates in Nairobi - how they work and how to pay
 short_title: Land rates
 description: Nairobi land rates explained - the rate on unimproved site value, the 2019 valuation roll, paying, arrears, and the rates clearance you need to sell.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 If you own land or a house in Nairobi, you owe **land rates** to Nairobi City
@@ -60,6 +61,29 @@ arrears before completion - otherwise they become yours. See
 Leasehold land held from the national government also carries **land rent**,
 paid to the Ministry of Lands, not the county. A transfer needs clearance on
 both.
+
+## Rates, rent and service charge
+
+| Bill | Who sends it | Who pays | For |
+| --- | --- | --- | --- |
+| Land rates | Nairobi City County | The owner | Owning land in the county |
+| Land rent | Ministry of Lands | The leaseholder | Leasing land from the state |
+| Service charge | The management company | Flat owners or tenants | Guards, lifts, cleaning |
+| Rent | The landlord | The tenant | Living there |
+
+People often pay one and think they have paid all. A buyer's advocate checks the first three.
+
+## If the bill looks wrong
+
+1. Check the **plot number** and the size. A digit out of place is the commonest mistake.
+2. Compare the site value with the county's valuation roll.
+3. Look for payments you made that aren't shown, and collect the receipts.
+4. Write to the county's lands or revenue office with copies, and get a stamped acknowledgement.
+5. Pay the part you agree with, so that penalties don't grow while you wait.
+
+## Buying land with old arrears
+
+Ask for a rates statement at the offer stage, not on completion day. If the seller can't pay the arrears first, the agreement can say that your advocate pays the county directly out of the price. That way the clearance certificate is certain, and the seller still gets what is left.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Turnover tax vs income tax in Kenya - which is cheaper?
 short_title: Turnover tax vs income tax
 description: How Kenya's turnover tax compares with ordinary income tax for small businesses and sole traders, with worked examples, and how to switch between them.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Small businesses in Kenya with sales between KES
@@ -69,6 +70,33 @@ Neither system replaces VAT. Businesses with sales over KES
 {{ VAT_REGISTRATION_THRESHOLD|shillings }} a year must register for VAT; check
 with KRA how VAT registration affects your turnover tax position. See the
 [VAT calculator](/tools/vat-calculator).
+
+## Where the line falls
+
+For a sole trader with sales of KES 3,000,000 and no other income, the two taxes come out equal at a yearly profit of about **KES 455,000**, which is a margin of roughly **15%**.
+
+- Margin below 15%: income tax is usually cheaper.
+- Margin above 15%: turnover tax is usually cheaper.
+
+The line moves with the size of the business. At lower sales, personal relief covers more of the profit, so income tax stays cheaper up to a higher margin. Run your own numbers.
+
+## Find your margin in ten minutes
+
+Take last month's figures:
+
+1. Total sales.
+2. Less what the goods cost you.
+3. Less rent, wages, transport, power, licences and packaging.
+4. Divide what is left by the sales.
+
+If KES 250,000 of sales leaves KES 40,000, your margin is 16%. Do it for three months before you decide, because one good month misleads.
+
+## What people get wrong
+
+- **"My sales are small, so KRA doesn't know."** Till and paybill records are easy to compare with a return.
+- **"I made a loss, so I owe nothing."** Under turnover tax, you do.
+- **"I will switch when it suits me."** Choose, notify KRA, and stay consistent for the year.
+- **"Turnover tax covers my rent income."** It doesn't. Residential rent has its own tax. See [Being a landlord](/guides/being-a-landlord-in-kenya).
 
 ## Next
 

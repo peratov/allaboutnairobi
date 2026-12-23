@@ -3,6 +3,7 @@ title: Logbook loans in Kenya and their risks
 short_title: Logbook loans
 description: How logbook loans work in Kenya - borrowing against your car, joint registration with NTSA, the real cost, checking the lender is licensed, and repossession.
 date_created: 2026-11-15
+date_updated: 2026-12-23
 ---
 
 A **logbook loan** lets you borrow against a car you own. The lender holds
@@ -61,6 +62,28 @@ lender on the CBK's list before you sign. See
 - A **bank personal loan** if you are salaried.
 - Avoid stacking mobile loans to cover a logbook loan. See
   [The true cost of mobile loans](/guides/mobile-loans-true-cost).
+
+## Flat rate against reducing balance
+
+You borrow KES 300,000 for 12 months, and the lender says "only 4% a month".
+
+- **Flat:** 4% of the full KES 300,000 every month, or KES 12,000 x 12 = KES 144,000 in interest. You repay KES 37,000 a month and **KES 444,000** in all.
+- **What that really means:** you owe less each month but still pay interest on the whole amount. It is the same as about **6.6% a month** on a reducing balance.
+- **A bank or SACCO at 18% a year, reducing:** you would repay about **KES 330,000** in all.
+
+The difference is about KES 114,000 before tracker, valuation and legal fees.
+
+## Before you hand over the logbook
+
+- Ask for the **full repayment table**, with dates.
+- Read what counts as default. With some lenders it is one missed day.
+- Ask what the tracker is allowed to do. Some can switch the engine off.
+- Ask how much you would pay to clear it in month four.
+- Keep your own copy of everything you sign.
+
+## Selling the car to get out
+
+Often the best way out is to sell the car yourself, with the lender's written agreement. A private buyer pays more than an auction. The buyer pays the lender directly, the lender releases the logbook, and you keep what is left. Do it at the first missed payment, not the third.
 
 ## Next
 

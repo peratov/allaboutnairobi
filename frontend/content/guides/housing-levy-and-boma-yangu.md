@@ -3,6 +3,7 @@ title: Housing Levy and Boma Yangu explained
 short_title: Housing Levy and Boma Yangu
 description: What the Housing Levy on your payslip pays for, and how to register on Boma Yangu, save a deposit and apply for an affordable housing unit in Nairobi.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Every salaried worker in Kenya sees the **[[Housing Levy]]** on their payslip.
@@ -36,7 +37,9 @@ and apply for allocation.
 2. **Save towards a deposit** in your Boma Yangu account, by M-Pesa or bank.
    These are your own savings.
 3. **Choose a project and unit type** when projects open for applications.
-4. **Reach the deposit** required - commonly around 10% of the unit's price.
+4. **Reach the deposit** required - reported as 5%
+   of the price for social housing and 10% for other units. Rules have
+   changed more than once, so check yours on the portal.
    Applicants who have saved the deposit are prioritised.
 5. **Allocation** is by ballot and eligibility. Successful applicants are
    notified by SMS and email.
@@ -65,6 +68,30 @@ and prices on Boma Yangu itself.
 Only Boma Yangu allocates these homes. Nobody can sell you a place in the
 queue or a guaranteed unit. Pay only into your own Boma Yangu account, never
 to an individual or "agent".
+
+{% set g = 60000 %}
+## The levy in shillings
+
+On a gross salary of KES {{ g|shillings }}, you pay KES {{ (g * HOUSING_LEVY_RATE / 100)|shillings }} a month and your employer adds the same. Over a year that is KES {{ (g * HOUSING_LEVY_RATE / 100 * 24)|shillings }} between you. Because it is taken off before PAYE is worked out, someone in the 30% band really gives up about KES {{ (g * HOUSING_LEVY_RATE / 100 * 7 / 10)|shillings }} of take-home pay.
+
+Self-employed people and landlords can owe it on their income too. Check your obligations on iTax.
+
+## Prices changed in October 2026
+
+The State Department for Housing revised the prices of its affordable and market units for new applications from **1 October 2026**. Older price lists are still all over the internet, so use only the figure shown on the portal for your project, and ask whether it is fixed until handover.
+
+## Questions before you accept a unit
+
+- What is the total I will have paid at the end, not just the monthly figure?
+- What is the service charge, and who runs the building?
+- Can I sell or rent it out, and after how many years?
+- What happens if I lose my job and miss three payments?
+- When will I get a title in my own name?
+- What if I turn this offer down? Do I go back in the queue?
+
+If you change your mind, the savings in your account are yours. Ask how long a refund takes.
+
+Sources: [Kenyans.co.ke on the new unit prices](https://kenyans.co.ke/news/127514-state-department-announces-new-affordable-housing-prices-effective-october-1), [The Star on deposits](https://www.the-star.co.ke/news/2025-08-14-ichungwah-affordable-housing-deposits-now-5)
 
 ## Next
 

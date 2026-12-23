@@ -3,6 +3,7 @@ title: Domestic violence in Kenya - help and protection
 short_title: Domestic violence
 description: Help for anyone facing abuse at home in Nairobi - emergency contacts, the GBV helpline 1195, shelters, reporting to police, and court protection orders.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Domestic violence is a crime in Kenya, and the law protects anyone abused by
@@ -73,6 +74,30 @@ You do not need a lawyer to apply, but free help makes it easier. See
 Listen without judging, let them decide, help them plan, and keep the
 helpline number handy. Call **{{ EMERGENCY_NUMBER }}** if they are in
 immediate danger.
+
+## Asking the court for an order
+
+1. Go to the nearest magistrate's court and ask the registry for the **protection order** forms. Say so if you are in danger today.
+2. Write what happened: dates, places, words, injuries. The most recent and the worst incidents matter most.
+3. Attach what you have: the OB number, medical notes, photos, messages. You can apply without them.
+4. Say exactly what you need: that they stay away from the house, your workplace, the children's school, or stop phoning.
+5. Ask for an **interim order** if you can't wait for a hearing.
+6. When you have it, give copies to your local police station, the guard at your gate and the school, and keep a photo on a trusted friend's phone.
+
+If the order is broken, call the police and give them its number. They can arrest someone they reasonably suspect of breaking it.
+
+## Your phone may be watched
+
+- Use a friend's phone, or one at work, to look for help.
+- Change your email and M-Pesa PIN from a safe device.
+- Turn off location sharing, and check which devices are logged in to your accounts.
+- If suddenly locking everything would make things worse, leave it, and use another phone.
+
+## Leaving
+
+The time around leaving can be the most dangerous. Plan it with someone, go when the person is out, take the children and documents if you can do so safely, and don't say where you are going. Clothes and furniture can be collected later, with a police officer if necessary.
+
+Source: [Protection Against Domestic Violence Act, Kenya Law](https://new.kenyalaw.org/akn/ke/act/2015/2/eng@2022-12-31)
 
 ## Next
 

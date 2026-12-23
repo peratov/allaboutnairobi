@@ -3,6 +3,7 @@ title: Caring for elderly parents in Kenya
 short_title: Caring for elderly parents
 description: Looking after ageing parents in Nairobi or upcountry - health cover, home carers and care homes, the Inua Jamii cash transfer, money and planning ahead.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Many Kenyans support ageing parents - often from Nairobi while the parents
@@ -62,6 +63,34 @@ choosing, and ask about staff, medical care, food and fees.
   See [Power of attorney in Kenya](/guides/power-of-attorney-in-kenya).
 - Talk as a family about who does what - visits, money, decisions - before
   a crisis.
+
+## A one-page file for each parent
+
+Keep one copy in their house and one on your phone:
+
+- ID and SHA numbers, blood group, allergies
+- medicines, with doses and times
+- their doctor, the nearest hospital, a driver who will come at night
+- the neighbour with a spare key
+- who in the family decides if they can't
+
+In an emergency, whoever is there can hand it to the ambulance crew.
+
+## Signs that they need more help
+
+Look for these when you visit, because parents rarely say so on the phone:
+
+- food going off, or a gas ring left on
+- unopened medicine, or tablets finished too early
+- new bruises, or holding on to furniture to walk
+- money missing, or new "friends" who ask for it
+- getting lost on a familiar path, or repeating the same question
+
+Sudden confusion over hours or days is different. It can be an infection or a stroke, so see a doctor the same day.
+
+## Sharing it between brothers and sisters
+
+Money, visits and phone calls are all contributions. A simple plan works better than guilt: one person handles hospital matters, one handles money, those abroad pay for the carer, and everyone visits in turn. Put the monthly spending in a shared sheet. Give the main carer a proper week off, twice a year at least.
 
 ## Next
 

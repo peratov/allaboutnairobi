@@ -3,6 +3,7 @@ title: Kenya's Class N digital nomad permit, step by step
 short_title: Digital nomad permit
 description: How to get Kenya's Class N digital nomad permit - who qualifies, the income requirement, documents, fees, applying on eFNS, and what you cannot do on it.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Kenya's **Class N permit** lets foreign remote workers live in Kenya while
@@ -66,6 +67,30 @@ several weeks.
 Living in Kenya for 183 days or more in a year can make you tax resident here.
 Get advice from someone who knows both Kenyan tax and your home country's
 rules before you arrive.
+
+## Is it worth it for your stay?
+
+- **Up to three months, no work:** an eTA is enough. See [the eTA guide](/guides/kenya-eta-step-by-step).
+- **Several months or a year, working for clients abroad:** this is what Class N is for.
+- **A job with a Kenyan employer:** you need a [Class D permit](/guides/class-d-work-permit), and the employer applies.
+- **Married to a Kenyan or to a permit holder:** a [dependant pass](/guides/dependant-passes) may be simpler, but it doesn't let you take a job here.
+
+## Making the income clear
+
+An officer has a few minutes for your file. Help them:
+
+- one page at the front listing each client or employer, the country, and the monthly amount
+- bank statements with those payments highlighted
+- a letter from the employer saying that you may work **from Kenya**, not only "remotely"
+- if you invoice in several currencies, the total in US dollars
+
+## Your first month after approval
+
+1. Have the permit endorsed in your passport.
+2. Register for the [alien card](/guides/alien-card-for-foreigners-in-kenya).
+3. Get a KRA PIN, which banks and landlords ask for.
+4. Open an account and register your SIM in your own name.
+5. Write down every day you are in Kenya. You will need the count for tax.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Fabric shops and tailors in Nairobi
 short_title: Fabric and tailors
 description: Where to buy fabric in Nairobi - kitenge, kikoy, kanga and suiting from Biashara Street and Eastleigh - and how to get clothes made by a tailor or fundi.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Getting clothes made is ordinary in Nairobi: a good tailor can copy a
@@ -63,6 +64,33 @@ market stalls; less so in established shops.
 Hemming, taking in, replacing zips and repairing clothes are quick and cheap
 at any market or estate tailor, often while you wait - and give new life to
 [[mitumba]] finds.
+
+## How much fabric to buy
+
+A starting point for fabric about 115 cm wide. Your tailor has the last word, especially for large prints that must match:
+
+| Garment | Metres |
+| --- | --- |
+| Short-sleeved shirt | 2 |
+| Knee-length dress | 2.5 to 3 |
+| Long dress | 3.5 to 4 |
+| Trousers | 2 to 2.5 |
+| Two-piece suit | 3 to 3.5, in 150 cm suiting |
+
+Kitenge is often sold in fixed pieces of six yards, enough for a dress and a shirt. Wash cotton before it is cut, because it shrinks.
+
+## At the fitting
+
+Sit down, raise your arms, and walk. Look at the shoulders first, since they are the hardest to change. Hems and waists are easy. Bring the shoes and the underwear you will wear with it.
+
+## Keeping a good tailor
+
+- Start with a small job, such as a hem or a skirt, before you hand over wedding cloth.
+- Say you need it three days before you really do.
+- Agree who pays if the cloth is spoiled. A serious tailor will say so without arguing.
+- Pay the balance promptly, and send friends. In December, regulars go first.
+
+For a wedding party, have one outfit made and approved before the other nine are cut.
 
 ## Next
 

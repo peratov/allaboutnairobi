@@ -3,6 +3,7 @@ title: How to do a land search on Ardhisasa in Kenya
 short_title: Land search on Ardhisasa
 description: Step by step - running an official land search on Ardhisasa for Nairobi property, what the result tells you, and the red flags that should stop a sale.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 A **land search** is the first check before you buy land, a house or an
@@ -58,6 +59,27 @@ A clean search is necessary but does not prove everything. Also:
   [County services](/guides/nairobi-county-services#land-rates).
 - **Instruct your own advocate**, who will repeat the search just before
   completion, when the money changes hands.
+
+## What the words on the search mean
+
+| Word | Meaning | What to do |
+| --- | --- | --- |
+| **Charge** | A lender holds the land as security | Get a discharge before you pay in full |
+| **Caution** | Someone claims an interest and has been noted | Find out who, and have it withdrawn |
+| **Restriction** | The registrar has limited dealings | Read the condition. It may need a consent |
+| **Inhibition** | A court has frozen the land | Stop |
+| **Leasehold** | The land is held for a term from the state | Check how many years are left, and the land rent |
+| **Freehold** | No end date | Foreigners can't hold it |
+
+## If the system doesn't find the parcel
+
+- Check the format. An old LR number and a new block number are not interchangeable, and Nairobi's titles have been moving to new numbers.
+- Ask the seller for the conversion notice or the new number.
+- If it still isn't there, the file may not have been digitised. Your advocate can ask at the registry. Don't accept "the system is down" from the seller as the reason to skip the search.
+
+## Timing
+
+A search is a snapshot of one day. Do one before the offer, one before you sign, and one on the morning the money moves. At this price, three searches are the cheapest protection you can buy.
 
 ## Next
 

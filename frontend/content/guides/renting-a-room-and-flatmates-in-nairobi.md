@@ -3,6 +3,7 @@ title: Renting a room and sharing a flat in Nairobi
 short_title: Rooms and flatmates
 description: Sharing a house or renting a room in Nairobi - finding rooms and flatmates, splitting rent and bills, written agreements, house rules, safety and disputes.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Sharing a flat or renting a room is one of the cheapest ways to live in a
@@ -69,6 +70,32 @@ See [Home security in Nairobi](/guides/home-security-in-nairobi).
 - Talk early about late rent or bills.
 - Give proper **notice** before moving out, and settle your share.
 - For disputes with a landlord, see [Tenant rights in Kenya](/guides/tenant-rights-in-kenya).
+
+## Splitting the rent fairly
+
+Take a three-bedroom flat at KES 75,000, with one en-suite room and two smaller rooms. Equal shares are KES 25,000 each, but the rooms are not equal. A fairer split:
+
+- En-suite: **KES 30,000**
+- Middle room: **KES 23,500**
+- Small room: **KES 21,500**
+
+Try this test: would each person swap rooms at these prices? If everyone wants the same one, raise its price until they don't.
+
+For shared bills, a **kitty** works well. Everyone sends a fixed sum on the first of the month to one person, who buys tokens, gas and drinking water and posts the receipts in the group.
+
+## Questions before you say yes
+
+- What time do you get up and go to bed?
+- Do you work from home?
+- How often does your partner stay over?
+- Do you smoke, drink or keep pets?
+- What annoyed you about your last flatmate?
+
+The last one tells you the most.
+
+## Whose name is on the lease?
+
+If only your name is on it, you owe the full rent when a flatmate leaves without notice. Ask each person for a month's deposit, held by you with a signed note. If your name isn't on it, you could be asked to leave when the main tenant goes, so ask to be added.
 
 ## Next
 

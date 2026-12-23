@@ -3,6 +3,7 @@ title: Paying for Netflix, Spotify and online services from Kenya
 short_title: Paying online from Kenya
 description: How to pay for streaming, apps and foreign websites from Kenya - bank cards, M-Pesa GlobalPay, currency charges, VAT and stopping repeat payments.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Streaming services, app stores, cloud storage and shops abroad usually want
@@ -60,6 +61,29 @@ a card. In Kenya, you have a few ways to pay - each with its own costs.
 Goods bought abroad and shipped to Kenya may be charged **import duty and
 VAT** when they arrive. See [Online shopping in Kenya](/guides/online-shopping-in-kenya)
 and the [import duty calculator](/tools/import-duty-calculator).
+
+## What a $10 subscription really costs
+
+Say the mid-market rate is KES 130 to the dollar, and your provider adds 3.5%:
+
+- $10 at the mid-market rate: KES 1,300
+- with the margin: KES 1,346
+- over a year: **KES 16,146**
+
+If the price didn't include VAT, add that as well. Three such services come to about KES 48,000 a year, so it is worth going through your statement twice a year and cancelling what nobody uses.
+
+## When the payment is refused
+
+1. **Is online payment switched on?** Many bank cards have it off by default.
+2. **Is there enough for the test charge?** Services often take a dollar first and give it back.
+3. **Does the billing address match?** Use the one your bank has. For the postcode, Nairobi's GPO is 00100.
+4. **Did the code arrive?** It goes to the number your bank has on file.
+5. **Is the account set to another country?** A US app store account often refuses a Kenyan card.
+6. Try again once, then wait. Several failed attempts can block the card.
+
+## Free trials
+
+Put the end date in your calendar the moment you sign up, two days early. Cancel straight away if the service lets you keep the trial. Virtual cards can be locked between payments, which stops most surprises.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: The true cost of Fuliza and mobile loans in Kenya
 short_title: Mobile loans
 description: How Fuliza, M-Shwari, KCB M-Pesa and digital loan apps work, what they really cost as an annual rate, the effect on your CRB record, and cheaper options.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Kenya has more mobile borrowing than almost anywhere. Loans arrive in seconds
@@ -63,6 +64,29 @@ Office of the Data Protection Commissioner.
 - **A salary advance** from your employer.
 - **An emergency fund** in a money market fund. See
   [Money market funds](/guides/money-market-funds-in-kenya).
+
+## A year of "small" loans
+
+You borrow KES 10,000 on the first of each month at {{ MSHWARI_FEE|percent }}%, and repay it on payday. Each loan costs KES {{ (10000 * MSHWARI_FEE / 100)|shillings }}. After twelve months:
+
+- fees paid: **KES {{ (12 * 10000 * MSHWARI_FEE / 100)|shillings }}**
+- money you still don't have at the end of the month: KES 10,000
+
+You have paid almost the whole amount again and are no further on. Saving KES 1,500 a month for seven months breaks the cycle for good.
+
+## Getting out, step by step
+
+1. **List every loan:** lender, balance, due date, and the fee for being late.
+2. **Stop new borrowing.** Opt out of the overdraft and delete the apps once each is paid.
+3. **Pay the most expensive first,** and the minimum on the others.
+4. **Call the lenders** you can't pay. Ask for a longer term with no new fees, and get it by text or email.
+5. **Replace them with one cheaper loan** from a SACCO or your employer, but only if you have done step 2.
+
+## Before you accept any offer
+
+- What exact amount lands on my phone, and what exact amount goes back?
+- What happens on day 31?
+- What does the app want to read on my phone? A lender doesn't need your contacts or photos.
 
 ## Next
 

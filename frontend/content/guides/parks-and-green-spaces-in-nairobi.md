@@ -3,6 +3,7 @@ title: Parks, forests and green spaces in Nairobi
 short_title: Parks and green spaces
 description: Nairobi's best green spaces - Karura Forest, the Arboretum, City Park, Ngong Road Forest, Oloolua and Uhuru Park - for walks, runs, cycling and picnics.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 For a crowded city, Nairobi has a surprising amount of green - forests with
@@ -68,6 +69,33 @@ behind. See [Nairobi National Park](/guides/nairobi-national-park).
 - Keep valuables to a minimum, and leave nothing visible in the car.
 - **Respect the forest rules**: stay on trails, take your rubbish with you,
   and do not feed monkeys.
+
+## Which one today?
+
+| You have | Go to |
+| --- | --- |
+| An hour at lunchtime in town | Jeevanjee Gardens or Uhuru Park |
+| A toddler and a picnic | The Arboretum |
+| Two hours and running shoes | Karura |
+| A dog on a lead | Karura, in the areas that allow dogs |
+| A mountain bike | Karura or Ngong Road Forest |
+| A visitor who wants animals | Nairobi National Park |
+| A need for silence | Oloolua, on a weekday |
+
+## A good first walk in Karura
+
+Go in from Limuru Road, pick up a map or photograph the board, and follow the numbered junction posts to the **waterfall** and the **caves**. It takes about two hours at an easy pace. Note the number of the last junction you passed. If you get lost or hurt, that number tells the rangers where you are.
+
+## Timing
+
+- **Weekday mornings** are quietest.
+- **Sunday from 11am** is busiest, and the car parks fill up.
+- **After heavy rain,** trails are slippery and the red mud stains. Wait a day.
+- **The rainy months** are also the greenest, with the most birds.
+
+## Picnics and parties
+
+Large groups, tents, music and professional photo shoots usually need a booking and a separate fee. Ask the office a week ahead. Glass, alcohol and fires are often banned. Carry a bag for your rubbish, because bins attract monkeys.
 
 ## Next
 

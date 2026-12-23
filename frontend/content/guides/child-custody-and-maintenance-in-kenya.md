@@ -3,6 +3,7 @@ title: Child custody and maintenance in Kenya
 short_title: Custody and maintenance
 description: How custody, access and child support work in Kenya under the Children Act 2022 - shared parental responsibility, mediation, the Children's Court, enforcement.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 When parents separate - or were never together - Kenyan law expects both to
@@ -68,6 +69,34 @@ Agree in writing before a child travels abroad with one parent; a passport
 for a child needs the parents' consent. See
 [Applying for a Kenyan passport](/guides/applying-for-a-kenyan-passport) and
 [Getting a birth certificate](/guides/getting-a-birth-certificate).
+
+## Working out a fair monthly figure
+
+Write down what the child really costs, then divide it by what each parent can afford. An example for one child:
+
+| Item | A month (KES) |
+| --- | --- |
+| Share of rent and power | 8,000 |
+| Food | 7,000 |
+| School fees, spread over the year | 10,000 |
+| Transport and uniform | 3,000 |
+| Medical cover | 2,000 |
+| **Total** | **30,000** |
+
+If one parent takes home KES 80,000 and the other KES 40,000, a two-to-one split is KES 20,000 and KES 10,000. The parent living with the child pays much of their share through daily care. Courts aren't bound by a formula, but a clear list is far more persuasive than a round number.
+
+## What to put in a written plan
+
+- school days, weekends, holidays, birthdays and religious days
+- pick-up place and time, and what happens when someone is late
+- who decides on school, medical treatment and travel
+- phone or video calls
+- the amount, the date and the number it is sent to
+- when you will look at it again
+
+## Keeping children out of it
+
+Don't send messages through the child, ask them to choose, or refuse visits because money is late. Maintenance and access are separate matters in court. If you are afraid of the other parent, ask for supervised handovers, and see [Domestic violence and protection orders](/guides/domestic-violence-and-protection-orders-in-kenya).
 
 ## Next
 

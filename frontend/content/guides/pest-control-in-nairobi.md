@@ -3,6 +3,7 @@ title: Pest control in Nairobi - bedbugs to rats
 short_title: Pest control
 description: Dealing with pests at home in Nairobi - bedbugs, cockroaches, mosquitoes, rats, termites and safari ants - what to do yourself, and hiring a fumigator.
 date_created: 2026-11-15
+date_updated: 2026-12-23
 ---
 
 Warm weather, rain and close-packed buildings mean most Nairobi homes see
@@ -54,6 +55,30 @@ viewing. See [Tenant rights in Kenya](/guides/tenant-rights-in-kenya) and
 Buy registered products from agrovets and supermarkets, follow the label,
 keep them away from children and food, and never decant poison into drink
 bottles. In an emergency, call **{{ EMERGENCY_NUMBER }}**.
+
+## Is it bedbugs?
+
+Bites alone don't prove it, since mosquitoes and fleas look much the same. Strip the bed and look with a torch along mattress seams, behind the headboard and in screw holes for:
+
+- flat brown insects the size of an apple seed
+- small black dots, like marks from a pen
+- pale empty skins
+
+If you find them, don't move to another room, as they will follow you. Bag the bedding, wash it at 60°C or put it through a hot dryer, and book a treatment. Expect two or three visits about two weeks apart, because eggs survive the first.
+
+## A weekend against cockroaches
+
+1. Pull out the fridge and cooker, and clean behind them.
+2. Seal gaps around pipes with silicone or steel wool.
+3. Put pea-sized dots of gel bait in corners, hinges and under the sink.
+4. **Don't spray near the bait.** The spray keeps them away from it.
+5. Empty the bin every night, and leave the sink dry.
+
+You may see more of them for a few days. That means it is working.
+
+## Before the fumigator arrives
+
+Cover fish tanks and switch off the pump, take pets out, put food, toys and toothbrushes in sealed bags, and tell the neighbours. Afterwards, open the windows for at least the time on the product's label, then wipe the surfaces where you prepare food.
 
 ## Next
 

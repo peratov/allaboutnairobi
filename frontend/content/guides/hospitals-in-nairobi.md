@@ -3,7 +3,7 @@ title: Nairobi's main hospitals - which to use and what to expect
 short_title: Hospitals in Nairobi
 description: A guide to Nairobi's major private and public hospitals - where they are, what they are known for, emergencies, costs and paying with SHA or insurance.
 date_created: 2026-09-28
-date_updated: 2026-12-22
+date_updated: 2026-12-23
 ---
 
 Nairobi has the best-equipped hospitals in East Africa, and people travel
@@ -68,6 +68,35 @@ routine visits.
 - **Specialists.** Ask your GP or paediatrician which hospital they admit to.
 - **Your insurance panel.**
 - **Maternity.** See [Giving birth in Nairobi](/guides/giving-birth-in-nairobi).
+
+## Clinic, casualty or specialist?
+
+| Problem | Start at |
+| --- | --- |
+| Cough, rash, repeat prescription | A clinic or GP |
+| Child with fever who is drinking and alert | A paediatric clinic the same day |
+| Deep cut, suspected fracture | A hospital casualty department |
+| Chest pain, weakness on one side, heavy bleeding, trouble breathing | The nearest emergency department **now** |
+| Long-running problem | A GP, who can refer you to the right specialist |
+
+Going straight to a specialist often means paying for tests that a GP would not have ordered.
+
+## Being admitted
+
+Bring ID, insurance or SHA details, a list of medicines, a charger, slippers, soap and a change of clothes. Ask on the first day:
+
+1. Who is the doctor in charge, and when do they come round?
+2. What is the running bill, and can I have it daily?
+3. What isn't covered?
+4. Who do we call at night?
+
+## Leaving
+
+Don't go without the **discharge summary**, copies of scans and lab results, and written instructions for medicines. If you can't pay the whole bill, ask for the credit office or a social worker early. Hospitals often agree to instalments. Kenyan courts have ruled more than once against holding patients because of unpaid bills.
+
+## A second opinion
+
+For major surgery or a serious diagnosis, asking for one is normal. Take your scans on a disc or as files, not only the report.
 
 ## Next
 

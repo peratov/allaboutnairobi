@@ -3,6 +3,7 @@ title: Culture and etiquette in Kenya
 short_title: Culture and etiquette
 description: Greetings, respect for elders, time, dress, photographs, religion and the everyday courtesies that make life in Nairobi easier - plus the plastic bag ban.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi is cosmopolitan and relaxed, and nobody expects newcomers to know
@@ -66,6 +67,25 @@ and Sunday mornings are for church.
 Kenyans are warm and curious, and talk about family, work, football and
 politics easily. Ethnicity is a sensitive subject, especially around
 elections; follow the other person's lead.
+
+## Visiting someone at home
+
+- Take something small: fruit, bread, sugar, tea leaves or a cake. Arriving with empty hands is noticed, even if nobody says so.
+- Look at the door. If there are shoes outside, take yours off.
+- You will be offered tea or food. Accept at least a little.
+- Before the meal, someone may bring water and a basin to wash your hands. Eat with your right hand.
+- Leaving takes time. Expect to be walked to the gate or the road, which is a sign of respect.
+
+## At work
+
+- Greet everyone in the room before the meeting starts, including the most junior person.
+- "We will see" or "it is a bit difficult" often means no. Ask "what would need to happen?" instead of pressing for a yes.
+- Correct people in private. Public criticism is remembered.
+- Colleagues will collect for weddings, new babies and funerals. A modest contribution is normal, and you can say you are not able to this time.
+
+## When there is a death
+
+Say **"pole"** straight away, and call or visit if you know the family. Work and social plans give way to funerals, which are often held upcountry. See [Funerals in Kenya](/guides/funerals-in-kenya).
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Coffee and tea in Nairobi - cafés and chai
 short_title: Coffee and tea
 description: Kenyan coffee and tea in Nairobi - how Kenyans drink chai, the café scene, buying good Kenyan beans and loose tea, coffee farm visits near Nairobi, and gifts.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenya grows some of the world's most prized coffee and is one of the
@@ -54,6 +55,28 @@ work and meet. See [Working remotely from Nairobi](/guides/working-remotely-from
 coffee is grown, picked, processed and roasted, usually with a tasting. Tea
 estates around **Limuru** also run tours and lunches. Both make good
 day trips. See [Day trips from Nairobi](/guides/day-trips-from-nairobi).
+
+## Making chai the Kenyan way
+
+For two mugs:
+
+1. Put one mug of water and one of milk in a pan. Use more milk for a richer cup.
+2. Add two teaspoons of loose tea leaves, and a little crushed ginger if you like.
+3. Bring it to the boil, and watch it. Milk rises fast.
+4. Lower the heat and simmer for two or three minutes until it is a deep tan.
+5. Strain into mugs, and add sugar.
+
+A teabag in hot water with milk on the side has its own name, "English tea". If you want black tea, ask for **chai ya rangi** or *strungi*.
+
+## Ordering coffee without surprises
+
+- **White coffee** or a "single white" usually means coffee with a lot of hot milk.
+- Ask whether the coffee is **brewed or instant**. Smaller restaurants may bring hot milk and a tin.
+- **House coffee** at a café is usually filter coffee, and the cheapest cup on the menu.
+
+## Reading a bag of beans
+
+Look for the roast date, the county or washing station, and the grade. AA describes the **size** of the bean, not the taste, so a well roasted AB can be better and cheaper. Drink beans within about six weeks of roasting, and keep them in a closed tin away from light, not in the fridge.
 
 ## Next
 

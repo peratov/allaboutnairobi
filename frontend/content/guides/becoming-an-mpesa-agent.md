@@ -3,6 +3,7 @@ title: Becoming an M-Pesa agent - requirements, float and earnings
 short_title: M-Pesa agent business
 description: How to run an M-Pesa agent shop in Nairobi - working under a dealer or applying to Safaricom, documents, float, commissions, security and avoiding fraud.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 The green-and-white [[M-Pesa]] agent kiosk is one of Nairobi's most common
@@ -63,6 +64,30 @@ See [M-Pesa fraud and scams](/guides/mpesa-fraud-and-scams-in-kenya).
 
 Commission is business income. See [Turnover tax vs income tax](/guides/turnover-tax-vs-income-tax)
 and [eTIMS for small businesses](/guides/etims-for-small-businesses).
+
+## How float moves in a day
+
+Suppose you open with KES 100,000: half in cash and half in e-float.
+
+| Customer | Cash | E-float |
+| --- | --- | --- |
+| Start | 50,000 | 50,000 |
+| Deposits 20,000 | 70,000 | 30,000 |
+| Withdraws 35,000 | 35,000 | 65,000 |
+| Deposits 60,000 | 95,000 | 5,000 |
+
+The total is always KES 100,000, but after three customers you can hardly accept another deposit. That customer goes to the next kiosk. Estates near payday tend to drain your cash. Areas with many shops tend to drain your e-float in the evening, when traders deposit their takings.
+
+## Before you sign with a dealer
+
+- What **share of the commission** do you keep, and when is it paid?
+- Who owns the line if you part ways?
+- How fast can they rebalance you, and on Sundays?
+- What are the penalties for low activity or for a missing logbook?
+
+## Balancing at closing time
+
+Count cash plus e-float every evening and compare it with your opening total plus commission. If it is short, find the reason that night while you remember the customers. A small gap ignored for a month is how most agents discover they have been robbed by an employee or a trickster.
 
 ## Next
 

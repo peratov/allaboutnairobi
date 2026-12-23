@@ -3,7 +3,7 @@ title: Staying safe in Nairobi
 short_title: Safety
 description: The real risks in Nairobi and how people who live here manage them - phones and bags, getting around at night, scams, protests, and emergency numbers.
 date_created: 2026-09-22
-date_updated: 2026-12-22
+date_updated: 2026-12-23
 ---
 
 Most of daily life in Nairobi is uneventful. The risks are real, though, and
@@ -70,6 +70,35 @@ from the CBD when a protest is announced.
 
 Check your own government's travel advice, which covers areas of the country
 it advises against visiting, and register with your embassy if it offers that.
+
+## The risk most people underrate
+
+NTSA counted **4,458 deaths** on Kenya's roads in 2025, up to late December. The largest group was people **on foot**: 1,685. To cut your own risk:
+
+- use footbridges, even when others run across the highway
+- wear something light after dark, and walk facing the traffic
+- wear a seatbelt in the back seat and in a matatu that has them
+- get off a vehicle whose driver is racing. The fare isn't worth it
+- avoid long-distance road travel at night
+
+## How a phone is really lost
+
+It is usually over in two seconds: a rider passes close to the kerb, a hand comes through a matatu window at a junction, or someone bumps you at the stage while another lifts it. So:
+
+1. Step into a shop doorway to read a map or answer a call.
+2. In a matatu, sit away from the window, or keep the phone below the glass.
+3. Turn on a screen lock, a **SIM PIN**, and remote wiping.
+4. Keep money apps behind a separate code.
+
+## If someone demands your things
+
+Hand them over slowly, with your hands in view. Don't stare, argue or chase. Things can be replaced. Afterwards go somewhere with people, block the SIM, and report it.
+
+## Judging a new area
+
+Ask three people who live there: a shopkeeper, a guard and a tenant. "Where do you not walk after eight?" gets a better answer than "is it safe?"
+
+Source: [Citizen Digital on NTSA's 2025 figures](https://www.citizen.digital/news/ntsa-reports-spike-in-road-fatalities-as-2025-death-toll-hits-4458-n374206)
 
 ## Next
 

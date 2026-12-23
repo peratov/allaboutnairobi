@@ -3,6 +3,7 @@ title: Managing money and property in Kenya from abroad
 short_title: Kenyans abroad
 description: For Kenyans abroad - sending money home, buying or building safely from a distance, passports through embassies, tax, and planning a return.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Millions of Kenyans live abroad and keep close ties with home: supporting
@@ -66,3 +67,25 @@ SACCOs. See [Saving and investing in Kenya](/guides/saving-and-investing-in-keny
   goods and sometimes a car with duty relief; ask KRA before shipping.
 - **Everything else** - see [Moving to Nairobi](/guides/moving-to-nairobi) and
   [Your first weeks](/guides/your-first-weeks-in-nairobi).
+
+## Your once-a-year checklist
+
+Set one date, such as New Year, and spend an afternoon on it:
+
+- File your KRA return, even a nil one if your PIN has that obligation
+- Do a land search on every plot you own
+- Pay land rates and land rent, and save the receipts
+- Check bank, SACCO and fund balances, and the nominee on each
+- Send a small payment from your Kenyan line, so that it isn't recycled
+- Look at passport and ID expiry dates
+- Update your will, and tell someone where it is
+
+## Choosing the person who acts for you
+
+Trust and ability are different things. For each job, ask who is good at it, not who is closest. A cousin may be perfect for visiting your parents and hopeless with invoices. Pay people for their time. A small monthly fee makes it work rather than a favour, and lets you ask for receipts without offence.
+
+Split the roles: whoever **orders** materials shouldn't be the one who **confirms** they arrived.
+
+## Requests for money
+
+Agree on a budget for family support and on what counts as an emergency. When an urgent message comes, call the person on video before you send anything. For hospital and school bills, ask for the invoice and pay the institution. Saying "I can do half by Friday" is kinder than silence, and easier to keep up than always saying yes.

@@ -3,6 +3,7 @@ title: Reporting a crime and replacing lost documents in Kenya
 short_title: Crime and lost documents
 description: How to report a crime at a Kenyan police station, what an OB number and police abstract are, and how to replace a lost ID, passport, phone or bank card.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Whether it is a stolen phone or a lost ID, the first step is almost always the
@@ -56,6 +57,34 @@ medical records.
 
 If you are asked for money, refused a report, or mistreated, you can complain
 to the **Independent Policing Oversight Authority (IPOA)**.
+
+## What to have ready at the desk
+
+Officers write what you tell them, so a clear account makes a better record:
+
+- your ID, or a photo of it
+- the time and exact place, with a landmark
+- what was taken: make, model, colour, **serial or IMEI number**, value
+- a description of the person, vehicle or number plate
+- names and numbers of anyone who saw it
+
+To find a phone's IMEI, look on the box or the receipt, or dial `*#06#` now and save the number somewhere other than the phone.
+
+## The first hour after a phone theft
+
+1. Block the SIM from someone else's phone.
+2. Call your bank to freeze app access.
+3. Log in to Find My Device or iCloud from another device, lock it, and note the location. Give it to the police, and don't go there yourself.
+4. Change your email password. It opens everything else.
+5. Then go to the station.
+
+## Following up
+
+Ask for the name and number of the **investigating officer**, and call weekly. If nothing happens, see the officer commanding the station (OCS). Cases with an OB number, a serial number and a polite, regular caller move further than those without.
+
+## If you find someone's ID
+
+Hand it in at a police station or Huduma Centre. Posting a photo of it online gives fraudsters the number.
 
 ## Next
 

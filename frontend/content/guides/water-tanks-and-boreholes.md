@@ -3,6 +3,7 @@ title: Water in Nairobi homes - tanks, boreholes and rationing
 short_title: Water tanks and boreholes
 description: Coping with water rationing in Nairobi - storage tanks, pumps, bowsers, boreholes and their permits, safe drinking water, and what to ask before renting.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Mains water in much of Nairobi does not flow every day. The city's water
@@ -68,6 +69,31 @@ Ask:
 
 Houses can collect rainwater from the roof into tanks for gardens, washing and
 toilets - useful in the rainy seasons.
+
+## Sizing a tank
+
+People x litres a day x dry days. For four people using 120 litres each, with water arriving twice a week and gaps of up to four days:
+
+4 x 120 x 4 = **1,920 litres**. A 2,000-litre tank just covers it, and 3,000 gives a margin for laundry and guests.
+
+A full 2,000-litre tank weighs over two tonnes, so it needs a proper slab or stand. Don't put one on a roof without asking an engineer.
+
+## Cleaning it
+
+1. Close the inlet, and use up most of the water.
+2. Scrub the walls and floor with a brush. Don't use detergent.
+3. Rinse and drain it.
+4. Refill, and add household bleach at the dose on the label for tank disinfection. Leave it for several hours, then run every tap until the smell is faint.
+5. Check the lid and the mesh on the overflow. Mosquitoes, lizards and leaves get in here.
+
+Never climb into a closed tank alone. The air can be bad.
+
+## Buying from a bowser
+
+- Ask for the source and the supplier's water permit, and check the size of the truck against what you pay for.
+- Look at a glassful first. Cloudy or smelly water can ruin a clean tank.
+- Buy with neighbours. A full 10,000-litre load is cheaper per litre.
+- Treat all of it as unsafe to drink until it is boiled or filtered.
 
 ## Next
 

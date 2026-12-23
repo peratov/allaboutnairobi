@@ -3,6 +3,7 @@ title: Eating well and healthily in Nairobi
 short_title: Eating well
 description: Eating healthily in Nairobi - markets and the mama mboga, Kenyan dishes that are good for you, washing produce, drinking water and cooking cheaply.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 Nairobi is a good place to eat well cheaply. Vegetables, fruit, beans and
@@ -65,6 +66,33 @@ Buy greens and tomatoes from the mama mboga, beans and grains in bulk,
 and cook a large pot of githeri or ndengu for several days. Use the
 [budget planner](/tools/budget-planner) to see what food really costs you each
 month.
+
+## Building a plate
+
+Divide it in your head: **half** vegetables, **a quarter** protein, **a quarter** ugali, rice, chapati or potatoes. A typical Nairobi lunch does it the other way round, with a hill of ugali and a spoon of greens. Ask the kibanda for *mboga nyingi*, extra greens. It often costs nothing.
+
+## A cheap week of suppers
+
+| Day | Supper |
+| --- | --- |
+| Monday | Ndengu, rice, cabbage |
+| Tuesday | Ugali, sukuma wiki, two eggs |
+| Wednesday | Githeri with carrots and avocado |
+| Thursday | Omena in tomato, ugali, managu |
+| Friday | Beans, chapati, kachumbari |
+| Saturday | Tilapia or chicken, rice, terere |
+| Sunday | Leftovers, with fruit |
+
+Soak beans and maize overnight, and drain the water. They cook in about half the time and use much less gas.
+
+## Easy swaps
+
+- Water or unsweetened tea for soda. A half-litre soda can hold around twelve teaspoons of sugar.
+- Boiled nduma or sweet potato for white bread at breakfast.
+- Roast maize or groundnuts for crisps.
+- One spoon of cooking fat instead of three. Measure it for a week and you will see.
+
+If you have diabetes, high blood pressure or kidney disease, your diet needs its own advice. See [Diabetes and high blood pressure](/guides/diabetes-and-high-blood-pressure-in-nairobi).
 
 ## Next
 

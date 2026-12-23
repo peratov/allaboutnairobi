@@ -3,6 +3,7 @@ title: Crypto and investment scams in Kenya, and how to spot them
 short_title: Investment scams
 description: The crypto, forex and investment-club scams that cost Kenyans billions - pyramid schemes, fake platforms, Telegram signals - and how to check.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 Every few years a scheme promising easy returns sweeps through Kenyan
@@ -58,6 +59,30 @@ pay in.
 4. If you paid by M-Pesa or bank very recently, **call them at once** - a
    transfer can sometimes be stopped.
 5. **Ignore anyone offering recovery for a fee.**
+
+## Do the sum they hope you won't
+
+"Only 3% a day" sounds modest. Put in KES 10,000 and leave the profit in:
+
+- after 30 days: about **KES 24,300**
+- after 90 days: about **KES 143,000**
+- after a year: about **KES 485 million**
+
+If that were possible, nobody would need your KES 10,000. Good Kenyan funds earn around that much in a few months, not a day.
+
+## How it feels from inside
+
+1. A friend you trust shows you a real payout on their phone. It is real. It came from the last person who joined.
+2. You try a small amount, and it pays.
+3. You put in much more, perhaps borrowed.
+4. Withdrawals become slow. There is a "system upgrade" or an "audit".
+5. The group's admin turns off comments, and then it is gone.
+
+The payout at step 2 is the bait, not the proof.
+
+## Talking to someone who is in one
+
+Telling them they are a fool makes them defend it. Ask questions instead: "Could you take out everything today, as a test?" "Who holds the licence?" If they try to withdraw it all and can't, they will see it for themselves. If they brought in friends, encourage them to warn those people quickly. It limits the harm, and it matters if the police ask later.
 
 ## Next
 

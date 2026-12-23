@@ -3,6 +3,7 @@ title: Donating blood in Nairobi - who can give and where
 short_title: Donating blood
 description: Who can give blood in Kenya, where to donate in Nairobi, what happens when you donate, how often you can give, and why Kenya's hospitals need donors.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenyan hospitals regularly run short of blood - for mothers in childbirth,
@@ -63,6 +64,26 @@ will tell you when you can return.
 - **Organise a drive** at your workplace, church or school with KNBTS.
 - If a friend or relative needs blood in hospital, the hospital may ask
   family and friends to **replace** what was used by donating.
+
+## Why some people are turned away
+
+Being sent home on the day is common, and mostly temporary:
+
+- **Low iron.** The most frequent reason, especially for women. Eat beans, green vegetables, meat or omena with fruit for a few weeks and try again. See a doctor if it stays low.
+- **Low or high blood pressure** on the day.
+- **Recent malaria** or malaria treatment, or a recent fever.
+- **Antibiotics** or some other medicines.
+- **Too little sleep,** or no breakfast.
+
+Ask the staff when you may come back, and write the date down.
+
+## Your blood group
+
+You will learn your group, which is worth keeping on your phone. People with **O negative** are few in Kenya, and their red cells can be given to almost anyone in an emergency. If that is you, ask the centre to keep your number.
+
+## When a hospital asks your family for donors
+
+Relatives are often asked to bring donors before or after surgery. Donors don't need the same blood group as the patient, because the units go into the general stock. Blood itself is not sold. The hospital may charge for testing and transfusing it, so ask for that on the bill. Report anyone who offers to sell you a "donor" outside the gate.
 
 ## Next
 

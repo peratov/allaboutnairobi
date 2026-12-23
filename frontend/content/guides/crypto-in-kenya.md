@@ -3,6 +3,7 @@ title: Is crypto legal in Kenya? The law in 2026
 short_title: Crypto and the law
 description: Crypto in Kenya under the VASP Act 2025 - what is legal, who regulates exchanges and wallets, how to check a licence, and how it is taxed.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 Kenya is one of Africa's biggest crypto markets, and for years it had no law
@@ -56,6 +57,30 @@ from 1 July 2025**. Instead, platforms pay **excise duty at
 {{ DIGITAL_ASSET_EXCISE_RATE|percent }}% on the fees** they charge you, which
 usually shows up in the fee. Profits and income from crypto can still be
 taxable - see [Tax on crypto in Kenya](/guides/tax-on-crypto-in-kenya).
+
+## Keeping records from the first purchase
+
+KRA can ask about your trades years later, and exchanges close. For each transaction, note:
+
+- the date, and whether you bought, sold, swapped or sent it
+- the coin and the amount
+- its value in shillings at the time
+- the fee
+- the platform, and the transaction ID or M-Pesa code
+
+Download your exchange history every few months. A spreadsheet is enough.
+
+## If a platform stops paying out
+
+1. Try a small withdrawal, and take screenshots of the error.
+2. Email support, so that there is a dated written complaint.
+3. Don't pay a "release fee", "tax deposit" or "account upgrade". No real exchange works that way.
+4. Check whether the CMA or CBK has issued a notice about the platform.
+5. Complain to the regulator if it is licensed, and to the police if it isn't. See [Crypto and investment scams](/guides/crypto-and-investment-scams-in-kenya).
+
+## Telling your family
+
+If you die, nobody can reset your wallet. Leave a sealed note with your will saying that you own crypto, where, and how a trusted person can find the recovery phrase. Never put the phrase itself in the will, because a will becomes a court document that others can read. See [Making a will](/guides/making-a-will-in-kenya).
 
 ## Next
 

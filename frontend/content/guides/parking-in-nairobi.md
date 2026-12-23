@@ -3,6 +3,7 @@ title: Parking in Nairobi - fees, seasonal tickets, clamping
 short_title: Parking in Nairobi
 description: How street parking works in Nairobi - paying Nairobi County by phone, seasonal parking, weekends, clamping and towing, and parking at malls and offices.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Street parking in the CBD and other busy parts of Nairobi is run by
@@ -67,6 +68,31 @@ crossings, or blocking gates - these can be towed straight away.
 - Watch for people trying to distract you while you park.
 
 See [Safety in Nairobi](/guides/safety-in-nairobi).
+
+## What a daily car really costs in town
+
+Add it up for 21 working days, using your own figures. For example:
+
+- private parking at KES 500 a day: KES 10,500
+- fuel for 20 km a day at 10 km a litre: 42 litres
+- an hour or more in traffic, each day
+
+Set that against a matatu or the commuter train, or parking outside the centre and taking a matatu for the last part. The [commute cost calculator](/tools/commute-cost-calculator) does it for you.
+
+## Clamped: what to do
+
+1. Don't drive off, and don't try to remove it. Damaging a clamp costs more than the fine.
+2. Photograph the car, the bay markings, the sign and the clamp with the time showing.
+3. Check your payment message. **A wrong letter in the number plate** is the commonest reason that people who paid are clamped.
+4. If you paid correctly, show the message and ask for the supervisor.
+5. If you didn't, ask for the official bill and pay through the county's system. Take a receipt.
+
+## Finding a space
+
+- Before 8am there is room almost everywhere. By 9.30 there isn't.
+- Multi-storey car parks in the CBD and Westlands are rarely full on the top floors.
+- Churches, clubs and hotels near busy areas sell day parking. Ask the guard.
+- Take a photo of the pillar number. Malls look the same on every level.
 
 ## Next
 

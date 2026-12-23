@@ -3,6 +3,7 @@ title: Nairobi to Mombasa - SGR train vs flight vs bus vs driving
 short_title: Nairobi to Mombasa
 description: The four ways to get from Nairobi to Mombasa and the coast - the SGR Madaraka Express, flights, buses and driving - with times, fares and booking tips.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Mombasa and the beaches of the Kenyan coast are around 480 kilometres from
@@ -67,6 +68,32 @@ journey. A car is useful for exploring the coast. See
   Dongo Kundu bypass.
 - **Watamu, Kilifi and Malindi** are north, along the coast road.
 - **Malaria** is present at the coast; ask a travel clinic about prevention.
+
+## Door to door
+
+The headline times leave out the ends of the journey. From Kilimani to a hotel in Diani:
+
+| | Train | Flight to Ukunda | Flight to Mombasa |
+| --- | --- | --- | --- |
+| Home to station or airport | 1 to 1.5 hours | 45 minutes | 1 to 1.5 hours |
+| Waiting | 1 hour | 1 hour | 1.5 hours |
+| Travelling | 5 to 6 hours | 1 to 1.5 hours | 1 hour |
+| Onward to Diani | 1.5 to 2.5 hours | 15 minutes | 1.5 to 2.5 hours |
+| **Total** | **9 to 11 hours** | **3 to 3.5 hours** | **5 to 6.5 hours** |
+
+For a two-night weekend, that is the difference between one full day at the beach and two.
+
+## Tips for the train
+
+- **Book as soon as dates open,** and use exactly the name on your ID.
+- Economy seats face each other in sixes. First class is roomier and quieter.
+- Sit on the right going to Mombasa for a chance of seeing Kilimanjaro on a clear morning. Animals can be on either side.
+- Bring food and water. The trolley is limited, and alcohol isn't allowed in.
+- Agree the taxi price at Miritini before you get in, or book a transfer.
+
+## If you drive
+
+Leave by 5am. Stop at Mtito Andei, roughly halfway, for fuel and a break. Watch for lorries overtaking uphill, speed cameras near towns, and animals on the road through Tsavo. Share the driving, and don't try it after a day at work.
 
 ## Next
 

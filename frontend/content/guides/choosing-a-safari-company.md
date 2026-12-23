@@ -3,6 +3,7 @@ title: How to choose a safari company in Kenya
 short_title: Choosing a safari company
 description: How to choose a safari operator in Kenya - licences and memberships to check, comparing quotes, vehicles, what's included, paying safely, and red flags.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Kenya has hundreds of safari companies, from one-vehicle operators to large
@@ -60,6 +61,31 @@ Guides Association.
 - **Touts** approaching you on the street or at the airport.
 - **Vague answers** about accommodation, vehicles or fees.
 - **No licence number** or KATO membership.
+
+## Two quotes, side by side
+
+Three days in the Mara for two people can look like this:
+
+| | Quote A | Quote B |
+| --- | --- | --- |
+| Headline price | Lower | Higher |
+| Vehicle | Shared minivan, up to 7 | Private 4x4 |
+| Camp | Outside the gate | Inside, or on the river |
+| Park fees | "Payable at the gate" | Included |
+| Game drives | 2 | 4, with a packed lunch |
+| Drinking water | No | Yes |
+
+Add the park fees to Quote A for every day and every person, and the gap often shrinks a lot. Always ask for the **total you will have paid by the time you are home**.
+
+## An email to send to three companies
+
+"We are two adults, travelling 12 to 14 August, one of us with a bad back. Please quote for a private 4x4, a mid-range camp by name, all park fees, all meals and water, and pickup from Kilimani. What is your TRA licence number? What happens if we cancel 30 days before?"
+
+Compare how quickly and how fully each one answers. It is a good guide to how they will behave when something goes wrong.
+
+## On the trip
+
+If the driver chases a cheetah, blocks its path or leaves the track for a photo, you can ask them to stop. Drivers often do it because they think guests want it. See [Tipping in Kenya](/guides/tipping-in-kenya) for what to give at the end.
 
 ## Next
 

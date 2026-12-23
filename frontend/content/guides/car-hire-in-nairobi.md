@@ -3,6 +3,7 @@ title: Car hire in Nairobi - self-drive or with a driver
 short_title: Car hire
 description: How to hire a car in Nairobi - self-drive vs a car with driver, what you need, what it costs, insurance and deposits, 4x4s for safaris, and what to check.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Car hire is widely available in Nairobi, from international brands at JKIA
@@ -67,6 +68,33 @@ monthly rate** for long hires.
 Drive defensively, avoid driving at night outside the city, and keep doors
 locked and valuables out of sight in traffic. Park in secure car parks. See
 [Driving in Nairobi](/guides/driving-in-nairobi).
+
+## Working out the real price
+
+For a four-day trip in a small SUV, ask for a quote that shows each line:
+
+| Line | Example (KES) |
+| --- | --- |
+| Car, 4 days at 7,000 | 28,000 |
+| Extra kilometres, 300 at 25 | 7,500 |
+| Delivery to your hotel | 1,500 |
+| Lower excess, 4 days at 1,000 | 4,000 |
+| Fuel, about 900 km | 14,000 |
+| **Total** | **55,000** |
+
+The headline was "7,000 a day". The real cost is nearly double. Many hires include only 100 to 200 km a day, so a trip to the Mara or the coast goes over. Ask for **unlimited kilometres** and compare again.
+
+## Returning it
+
+1. Fill the tank near the return point, and keep the receipt.
+2. Wash off heavy mud so that both of you can see the paint.
+3. Walk round with the agent and film it.
+4. Get "returned in good condition" in writing or by message, with the time.
+5. Ask when the deposit will be released. Card holds can take a week or two.
+
+## If you break down or crash
+
+Move to safety, put out the triangles, and phone the hire company **before** any mechanic or tow truck touches the car. After a crash, take photos and get a police abstract. Without it, the insurance may not pay and you could be charged for everything. See [After a car accident](/guides/after-a-car-accident-in-kenya).
 
 ## Next
 

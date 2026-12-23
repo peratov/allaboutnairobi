@@ -3,6 +3,7 @@ title: Schools in Nairobi
 short_title: Schools
 description: How Kenya's Competency-Based Education system works, public and private schools, the international schools, and how to choose and apply.
 date_created: 2026-09-22
+date_updated: 2026-12-23
 ---
 
 Nairobi has everything from free public primary schools to international
@@ -72,6 +73,37 @@ for the Kenyan system's pathways.
 Nairobi has the University of Nairobi, Kenyatta University, Strathmore
 University, USIU-Africa and Aga Khan University, among others. Most are on the
 [map](/map#landmarks-education).
+
+## What a school really costs
+
+Fees on the website are only the start. Ask for each of these in writing:
+
+| Once | Every term or year |
+| --- | --- |
+| Application and assessment | Tuition |
+| Admission or development fee | Lunch |
+| Refundable deposit | School bus |
+| Uniform and sports kit | Trips, clubs, swimming |
+| Devices | Exam fees in some years |
+
+Extras can add a quarter or more to the tuition. Also ask how much fees have gone up in each of the last three years.
+
+## What to look for on a visit
+
+- Are children talking and moving, or silent?
+- Is work on the walls written by children, or bought from a shop?
+- What are the toilets like?
+- How many children are in the class **today**?
+- How long has the class teacher been there? High turnover shows up in results.
+- Who can collect a child, and how do they check?
+
+## Testing the school run
+
+Drive it, or ride the bus route, at 6.45am on a school day in term time. Ten kilometres can take fifteen minutes on a Sunday and over an hour on a Tuesday. A younger child on a bus from 5.30am is tired by lunch.
+
+## Changing schools or systems
+
+Ask for the leaving certificate, reports and assessment number before you give notice. Moving between CBE and a British or IB school is easiest in the primary years and hardest in the two years before a major exam.
 
 ## Next
 

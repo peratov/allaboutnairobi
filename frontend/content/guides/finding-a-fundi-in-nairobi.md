@@ -3,6 +3,7 @@ title: Finding a good fundi in Nairobi
 short_title: Finding a fundi
 description: How to find and hire a reliable plumber, electrician, mason, carpenter or painter in Nairobi - licences to ask for, agreeing a price, and paying safely.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 In Nairobi, a tradesperson is a **fundi**: the plumber, electrician, mason,
@@ -62,6 +63,34 @@ Ask to see the licence or registration card, and check the name.
   [Home security in Nairobi](/guides/home-security-in-nairobi).
 - **Moving in** - curtains, shelves and appliances. See
   [Setting up your home](/guides/setting-up-your-home).
+
+## Reading a quote
+
+Take a bathroom re-tiling job. A quote that says "bathroom, 45,000" tells you nothing. Ask for this instead:
+
+| Item | Quantity | Cost |
+| --- | --- | --- |
+| Tiles | 14 m², with 10% spare | 16,800 |
+| Adhesive and grout | 6 bags | 5,400 |
+| Waterproofing | 1 bucket | 4,500 |
+| Labour | 4 days, two people | 16,000 |
+| Removing rubble | 1 trip | 2,500 |
+| **Total** | | **45,200** |
+
+Now you can compare quotes, buy the tiles yourself, and see who left out the waterproofing.
+
+## Emergencies you can handle first
+
+- **Burst pipe:** close the gate valve at the meter or under the tank, then open the lowest tap to empty the pipe.
+- **Sparks or a burning smell:** turn off the main switch. Don't touch the socket.
+- **Blocked sink:** clean the trap underneath, with a bucket below it, before you call anyone.
+- **No power in one room only:** look at the breaker board. If a switch trips again at once, unplug everything in that room and try again.
+
+Knowing where the valve and the main switch are can save you a ceiling.
+
+## Keep a list
+
+Save each good fundi's name with the trade and the job: "Kamau plumber, fixed heater, March". Pay fairly and on time, and they will pick up when you phone on a Sunday.
 
 ## Next
 

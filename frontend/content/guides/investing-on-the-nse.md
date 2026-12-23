@@ -3,6 +3,7 @@ title: How to invest on the Nairobi Securities Exchange
 short_title: Investing on the NSE
 description: How to buy shares on the Nairobi Securities Exchange - opening a CDS account with a stockbroker, placing orders, fees, dividends and tax, and the risks.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 The **Nairobi Securities Exchange (NSE)** lists around 60 companies, including
@@ -28,8 +29,9 @@ Many brokers now open accounts online and let you trade through an app.
 3. The broker executes the order on the exchange, and the shares appear in your
    CDS account.
 
-Prices move every trading day. The NSE trades on weekdays, with results
-published daily.
+Prices move every trading day. The NSE trades on weekdays until 3pm, with
+results published daily. Since August 2025 you can buy a single share; the old
+minimum was 100. Trades settle three working days later.
 
 ## Costs
 
@@ -64,6 +66,29 @@ promising quick gains.
 
 If a relative held shares and has died, or you have forgotten old shares,
 check with the CDSC and the Unclaimed Financial Assets Authority.
+
+## What a small trade really costs
+
+Say you buy KES 10,000 of shares and costs come to 2%:
+
+- Buying costs about KES 200.
+- Selling the same amount later costs about another KES 200.
+- The price therefore has to rise by about **4%** before you have made anything.
+
+Some brokers also have a minimum commission, which takes a bigger bite from very small orders. Ask about it before you start buying KES 500 at a time.
+
+## Reading a company before you buy
+
+- **Does it make a profit,** and has it done so for five years?
+- **Does it pay dividends?** Divide the dividend per share by the price to get the yield. A share at KES 20 that pays KES 1 yields 5%, before tax.
+- **How much does it owe?** The annual report on the company's website shows this.
+- **How many shares change hands each day?** If it is a few hundred, selling could take weeks.
+
+## Dates that decide who gets the dividend
+
+A company announces a **book closure date**. You must be on the register by then, and trades take three working days to settle, so buying the day before is too late. The price often drops by about the size of the dividend afterwards, so there is no free money in buying just for the payment.
+
+Source: [Business Daily on single-share trading](https://www.businessdailyafrica.com/bd/markets/capital-markets/nse-drops-minimum-100-shares-trading-rule-6194908)
 
 ## Next
 

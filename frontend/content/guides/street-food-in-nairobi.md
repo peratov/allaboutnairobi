@@ -3,6 +3,7 @@ title: Street food in Nairobi - what to try
 short_title: Street food
 description: Nairobi's best street food - mutura, smokie pasua, mahindi choma, mayai pasua, bhajia, mshikaki and fruit with chilli - where to find it and how to eat safely.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Some of Nairobi's best food costs little and is sold from a roadside grill,
@@ -57,6 +58,30 @@ For sit-down Kenyan food, see [Kenyan food and eating out](/guides/kenyan-food-a
 
 Street food is cheap. Carry **coins and small notes**, though many sellers
 take M-Pesa. Prices are usually fixed for food; you do not need to bargain.
+
+## What to say at the stall
+
+- **"Moja ya kumi"** and similar: "one for ten shillings". Give the price you want and the seller makes it up to that.
+- **"Weka pilipili"** - add chilli. **"Bila pilipili"** - no chilli.
+- **"Kachumbari kidogo"** - a little of the tomato and onion.
+- **"Ya moto?"** - is it hot?
+- **"Nifungie"** - wrap it for me.
+
+## An evening's tasting on foot
+
+Go with a friend, start hungry, and order one of each to share:
+
+1. Roast maize while it is still light.
+2. Bhajia or viazi karai with ukwaju, the sour tamarind sauce.
+3. A smokie or a boiled egg with kachumbari.
+4. Mutura straight off the grill.
+5. Chai from a flask to finish.
+
+You will be full for less than the price of one main course in a mall. Pick a lively stage in an area you know, and go home by ride-hailing if it is late.
+
+## Diets and allergies
+
+Mutura contains blood and offal. Smokies are usually beef or chicken, but ask if you avoid pork. Oil is shared between fish, meat and potatoes, so strict vegetarians should stick to maize, fruit, nuts and chapati. Groundnuts are everywhere, and stalls can't promise their food is free of them. See [Vegetarian food in Nairobi](/guides/vegetarian-food-in-nairobi).
 
 ## Next
 

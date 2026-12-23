@@ -3,6 +3,7 @@ title: Kenyan food and eating out in Nairobi
 short_title: Food and eating out
 description: The Kenyan dishes to try, where Nairobians eat - from a kibanda to a garden restaurant - what to drink, and how tipping and paying work.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi eats well at every price. Kenyan food is filling and straightforward,
@@ -57,6 +58,29 @@ from the coast, and restaurants from everywhere else.
 Busy places with high turnover are the safest bet. Drink bottled or filtered
 water, and be careful with salads and ice in very cheap places if you are new
 to the city.
+
+## How to order nyama choma
+
+It works differently from a normal restaurant:
+
+1. Go to the counter or butchery window and choose the meat. **Mbuzi** is goat, **ng'ombe** is beef, **kuku** is chicken.
+2. Order by weight. Half a kilo is about right for one hungry person with ugali, or two who are sharing sides.
+3. Say how you want it: **choma** (roasted), **wet fry** (in sauce) or **boiled**.
+4. Pick sides: ugali, chips, sukuma wiki, kachumbari.
+5. Wait. It takes 45 minutes to an hour, so order as soon as you arrive, or phone ahead.
+
+It arrives on a wooden board with salt. Wash your hands at the basin and eat with your fingers. See [Nyama choma in Nairobi](/guides/nyama-choma-in-nairobi).
+
+## Eating by the clock
+
+- **Breakfast:** chai with mandazi, chapati, sweet potato or *nduma*.
+- **Ten o'clock tea** is taken seriously in offices.
+- **Lunch, 1 to 2pm,** is when kibandas are freshest. By 3pm the best dishes are gone.
+- **Dinner** at home is often after 8pm.
+
+## Food by region
+
+Coastal dishes use coconut and spice, such as *kuku paka* and *biriani*. Lake Victoria is known for fried tilapia and *omena*. Central Kenya has mukimo and *njahi*. Northern and Somali restaurants, especially in Eastleigh, serve camel meat, rice and *anjera*.
 
 ## Next
 

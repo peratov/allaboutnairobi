@@ -3,6 +3,7 @@ title: Registering an NGO, CBO or self-help group in Kenya
 short_title: Registering an NGO
 description: How to set up a non-profit in Kenya - public benefit organisations under the PBO Act, community-based and self-help groups, societies, trusts and compliance.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 If you want to run a charity, community project or advocacy group, there
@@ -27,10 +28,11 @@ of your work.
 ## The PBO Act
 
 The PBO Act came into force in **May 2024**, replacing the old NGO
-Coordination Act and the NGO Board. Existing NGOs are being moved into the
-new system and must apply to the PBO Authority within a transition period
-that has been extended. If you run an existing NGO, check the Authority's
-latest notices for your deadline.
+Coordination Act and the NGO Board. NGOs registered under the
+old Act move into the new system automatically and don't have to register
+again, but they still have to file updated documents with the PBO Authority.
+The transition period was extended by a year to **mid-May 2027**. Check the
+Authority's latest notices, because the online filing has been late to open.
 
 ## Registering a PBO
 
@@ -65,6 +67,34 @@ office. For saving and lending together, see [Chamas in Kenya](/guides/chamas-in
 The rules are changing as the PBO Act is put in place. An advocate or an
 experienced NGO accountant can help. See
 [Finding a lawyer in Kenya](/guides/finding-a-lawyer-in-kenya).
+
+## Which form fits?
+
+| You want to | Look at |
+| --- | --- |
+| Run a savings or welfare group for 20 neighbours | Self-help group or CBO |
+| Run projects in several counties with donor money | PBO |
+| Set aside family money for bursaries | Trust or foundation |
+| Run a sports or professional club | Society |
+| Have members, a board and a company structure | Company limited by guarantee |
+
+Big donors often ask for a PBO certificate, two or three years of audited accounts, and a board that isn't one family. If you will need them in year three, start keeping proper books in year one.
+
+## What the constitution must settle
+
+Write down the answers before you see a lawyer:
+
+- Who can join, and who can be removed, and how?
+- How many officials must sign to move money? Use at least two.
+- How long do officials serve?
+- What happens to the money if you close?
+- What if an official's relative wants a contract?
+
+## Before you start a new one
+
+Search for groups already doing the same work in the same place. Joining one, or running your project under its registration for a year, costs less and shows you what the paperwork is like.
+
+Source: [Cliffe Dekker Hofmeyr on the extended transition](https://www.cliffedekkerhofmeyr.com/en/news/publications/2026/Kenya/Corporate-Commercial/corporate-commercial-alert-1-july-transition-to-the-pbo-act-framework-and-extension-of-the-transition-period)
 
 ## Next
 

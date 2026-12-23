@@ -3,6 +3,7 @@ title: Sectional titles - owning a flat in Kenya
 short_title: Sectional titles
 description: What a sectional title is, how it differs from the old long lease, converting a block under the 2020 Act, the owners' corporation and service charge.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 Buying a flat in Nairobi used to mean buying a **long lease** - often 99 or
@@ -61,6 +62,27 @@ Your advocate should check all of this before you sign. See
 When you buy [off-plan](/guides/buying-off-plan-in-kenya), you get a title
 only after the building is finished and the sectional plan registered. The
 sale agreement should say when, and who pays for it.
+
+## How shares and service charge work
+
+Each unit has a **participation quota**, usually based on its size. Say a block has twenty flats of 80 m² and ten of 120 m², or 2,800 m² in all, and running costs are KES 560,000 a month:
+
+- that is KES 200 for each square metre
+- an 80 m² flat pays **KES 16,000**
+- a 120 m² flat pays **KES 24,000**
+
+The quota also decides voting power on some questions, and your share if the building is ever sold or destroyed. Ask where the figure is written down.
+
+## Living under an owners' corporation
+
+- Go to the annual meeting. Ten people often decide for a hundred.
+- Ask to see the budget, three quotes for big jobs, and the bank balance.
+- Keep a **sinking fund**. A lift or a roof costs millions, and a sudden levy hurts everyone.
+- Get by-laws in writing before a dispute, not after one.
+
+## When a neighbour doesn't pay
+
+Unpaid charges put the whole building at risk, because the guards and the lift contract still have to be paid. The corporation can charge interest and claim the debt. What it should not do is cut off water or lock someone out without legal advice. When you **buy**, ask for a letter confirming that the seller has paid up to date.
 
 ## Next
 

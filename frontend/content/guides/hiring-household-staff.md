@@ -3,6 +3,7 @@ title: Hiring household staff in Nairobi
 short_title: Household staff
 description: Employing a house manager, nanny, gardener or askari in Nairobi - finding someone, the minimum wage, contracts, deductions, leave and fair notice.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Many Nairobi households employ someone at home: a house manager (often called
@@ -67,6 +68,26 @@ Give the notice in the contract, or at least {{ NOTICE_DAYS_MONTHLY_PAID }}
 days if they are paid monthly, and pay everything owed: salary to the last day
 and any leave not taken. Dismissal needs a fair reason and a chance for them to
 respond. Give a certificate of service.
+
+## A first week that works
+
+- **Day 1:** show them the house, the main switch, the gas valve and the first aid box. Go through your hours, their room and the food.
+- **Day 2:** do the main jobs together once. What is obvious to you may be new to them.
+- **Day 3:** go over emergencies: your numbers, a neighbour, the nearest hospital, and what to do if a child chokes or a stranger is at the gate.
+- **Day 7:** sit down for ten minutes. What is going well? What isn't clear?
+
+If someone will be alone with a baby, pay for a first aid course. It is a small cost for what it gives you.
+
+## Difficult moments
+
+- **An advance on salary.** Common, often for fees or illness. Agree the amount and the monthly deduction in writing.
+- **Something has gone missing.** Look properly first, and never search someone's body or hold on to their ID or wages.
+- **They want to leave.** Ask why. Rest days and respect come up as often as money.
+- **You are moving away.** Tell them early, pay what is due, and write a reference with a number that works.
+
+## Live-in help
+
+Living in doesn't mean being on call all day and night. Write down when the day ends, who gets up for the baby, and who works on Sunday. Give them a lockable room, the same food as the family, and time on the phone with their own children. Don't hire anyone under 18.
 
 ## Next
 

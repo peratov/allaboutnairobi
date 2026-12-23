@@ -7,8 +7,8 @@ did not name any pages. What follows is our own reading, not Google's.
 
 | | Before | After |
 | --- | --- | --- |
-| Live guides, median words of article text | 388 | 467 |
-| Live guides under 350 words | 83, after a first batch of 32 | 7 |
+| Live guides, median words of article text | 388 | 561 |
+| Live guides under 350 words | 83, after a first batch of 32 | 0 |
 | Live guides with no link to an official source | 291 of 311 had no outside link | 244 mapped to official bodies |
 | Subject pages under 300 words | 4 | 0 |
 
@@ -18,7 +18,7 @@ did not name any pages. What follows is our own reading, not Google's.
 
 ## What changed
 
-- 109 live guides have new sections: steps, worked sums, what goes wrong.
+- 210 live guides have new sections: steps, worked sums, what goes wrong.
 - 21 neighbourhood guides have a locator map, distances and 2019 census figures.
 - "Check it at the source" lists official sites on 244 guides.
 - Repeated boxes are shorter, and claims that a person checked each figure are gone.
@@ -37,4 +37,4 @@ did not name any pages. What follows is our own reading, not Google's.
 1. Deploy, then wait for Google to recrawl. Inspect ten changed URLs in Search Console.
 2. Get a few real links and regular visitors first.
 3. Leave the weekly release as it is. Do not publish in a burst.
-4. Next to deepen: the 95 live guides between 350 and 400 words.
+4. No live guide is under 390 words of article text now. 47 are under 450.

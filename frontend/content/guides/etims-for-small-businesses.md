@@ -3,6 +3,7 @@ title: eTIMS in Kenya for small businesses and freelancers
 short_title: eTIMS explained
 description: What KRA's eTIMS electronic invoicing system is, who must use it, the free eTIMS Lite option, and why expenses without eTIMS invoices are now disallowed.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 **eTIMS** (electronic Tax Invoice Management System) is KRA's system for
@@ -67,6 +68,25 @@ eTIMS is how you invoice - it does not change how much tax you pay. See
 [Registering a business](/guides/registering-a-business-in-kenya),
 [Freelancing in Kenya](/guides/freelancing-in-kenya), and the
 [turnover tax calculator](/tools/turnover-tax-calculator).
+
+## What a missing invoice costs your client
+
+A company pays you KES 100,000 and you give only a handwritten receipt. If KRA doesn't allow the expense, the company pays tax at {{ CORPORATE_TAX_RATE|percent }}% as if it had never spent the money: **KES {{ (100000 * CORPORATE_TAX_RATE / 100)|shillings }}** more. That is why the accounts office won't release your payment until the eTIMS invoice arrives. Send it with the work, and you will be paid sooner.
+
+## Mistakes and how to put them right
+
+- **Wrong amount or wrong PIN:** don't just issue a second invoice. Issue a **credit note** against the first, then a new one. Otherwise KRA sees double the sales.
+- **Client never paid:** you still issued it, so it counts as a sale. Ask an accountant how to treat a bad debt.
+- **Deposit first, balance later:** issue an invoice for each payment, and say on each which job it belongs to.
+- **System down:** note the sale, and issue the invoice as soon as it works again.
+
+## A ten-minute habit
+
+Every Friday, compare three lists: eTIMS invoices, M-Pesa and bank receipts, and jobs done. Differences are easy to explain after a week and very hard to explain in April. At the end of the month, the invoice total should be the figure you use for [turnover tax](/tools/turnover-tax-calculator) or VAT.
+
+## Do I need one for small cash sales?
+
+The duty isn't limited to big invoices. Many shops issue a receipt per sale from a till system linked to eTIMS. Ask KRA or your integrator how to handle a day of small sales before you make up your own method.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Freelancing in Kenya
 short_title: Freelancing
 description: Working for yourself in Kenya - registering, invoicing through eTIMS, withholding tax from Kenyan clients, getting paid from abroad, and your own NSSF and SHIF.
 date_created: 2026-09-23
-date_updated: 2026-12-22
+date_updated: 2026-12-23
 ---
 
 Nairobi has a large freelance workforce - designers, developers, writers,
@@ -62,6 +62,29 @@ No employer means no automatic pension or health cover:
 
 Agree scope, price, deadlines and payment terms in writing before you start.
 Ask for a deposit on larger jobs, invoice promptly, and follow up in writing.
+
+## Setting a rate you can live on
+
+Start from what you need, not from what others charge:
+
+1. **Income you want:** KES 100,000 a month, or KES 1,200,000 a year.
+2. **Costs:** internet, laptop, power backup, software, transport. Say KES 240,000 a year.
+3. **Tax, SHA and pension:** set aside about a quarter of what you earn, so aim for roughly KES 1,900,000 in total.
+4. **Days you can bill:** 52 weeks less holidays, sickness, chasing work and admin leaves about 140 days.
+5. **Day rate:** 1,900,000 ÷ 140 is about **KES 13,600**.
+
+If that is above what the market pays, you need better clients, fewer costs or more billable days. It is useful to know which.
+
+## The money habit that saves freelancers
+
+Open a second account. Each time a client pays, move a quarter of it there the same day and forget it exists. When the tax return is due, the money is waiting. What is left over is your holiday.
+
+## Clients who pay late
+
+- Send the invoice the day you finish, with the due date in bold.
+- Remind them three days **before** it is due. Accounts teams like it.
+- At 14 days late, phone. At 30 days, stop work and send a demand letter.
+- For sums up to the court's limit, use the [Small Claims Court](/guides/small-claims-court-in-kenya).
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Applying to university in Kenya through KUCCPS
 short_title: Applying to university
 description: How to get into a Kenyan university - KUCCPS placement, applying directly as a self-sponsored student, checking accreditation, and scholarships, loans and HELB.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 There are two main routes into a Kenyan university: **placement through
@@ -68,6 +69,31 @@ can lead on to degrees later. See
 
 Foreign students apply directly to the university, then need a **student
 pass** from the Department of Immigration. See [Studying in Nairobi](/guides/studying-in-nairobi).
+
+## Ranking your choices well
+
+Students often list the same famous course six times over and end up with nothing. Spread the risk:
+
+1. **One stretch choice** a little above your points.
+2. **Two realistic ones** where last year's cut-off is close to yours.
+3. **Two safe ones** you would really attend.
+
+Look at last year's cut-off for each course **at each university**, because the same degree can differ by many points between a Nairobi campus and a newer one elsewhere.
+
+## Cluster points in plain words
+
+Your mean grade gets you through the door. For a competitive course, KUCCPS uses **cluster points**, which weigh the four subjects that matter for it. Two students with the same mean grade can have different cluster points for engineering. Check your weighted figure on the portal for each course instead of guessing.
+
+## Reporting day
+
+Read the letter twice, and prepare:
+
+- original certificates, ID or birth certificate, and copies
+- passport photos, and the medical form filled in by a doctor
+- proof of the fees paid, to the **university's** account
+- a hostel booking, or somewhere to sleep for the first week
+
+Never pay "admission fees" to someone who phones or texts you. If you can't report on the date, write to the registrar and ask to defer. See [Student accommodation](/guides/student-accommodation-in-nairobi).
 
 ## Next
 

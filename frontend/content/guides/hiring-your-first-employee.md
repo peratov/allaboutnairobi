@@ -3,6 +3,7 @@ title: Hiring your first employee in Kenya
 short_title: Hiring your first employee
 description: What a small business must do to hire its first employee in Kenya - registering as an employer, the contract, payroll deductions, deadlines and insurance.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Taking on your first employee turns a business into an employer, with
@@ -71,6 +72,27 @@ several years. Labour officers and KRA can ask for them.
 
 For one or two employees, a spreadsheet and iTax are enough. As you grow,
 payroll software or an accountant saves time and mistakes.
+
+{% set gross = 50000 %}{% set nssf = gross * NSSF_RATE / 100 %}{% set levy = gross * HOUSING_LEVY_RATE / 100 %}
+## What a KES 50,000 salary costs you
+
+For a gross salary of KES {{ gross|shillings }}:
+
+- NSSF, your share: KES {{ nssf|shillings }}
+- Housing Levy, your share: KES {{ levy|shillings }}
+- **Total each month: KES {{ (gross + nssf + levy)|shillings }},** plus the small training levy and WIBA cover
+
+Then add what people forget: {{ ANNUAL_LEAVE_DAYS }} days of leave and about a dozen public holidays when you pay but nobody works, a desk or tools, airtime, and your own time for training.
+
+## Do you need an employee yet?
+
+Try a fixed project, a part-time contract or an outside service first if the work is less than three days a week, or if you can't yet cover six months of pay from savings. Don't call someone a "consultant" when they keep your hours, use your tools and take your orders every day. A court can decide that they are an employee, and you would owe the back payments. See [Casual and contract workers](/guides/casual-and-contract-workers-in-kenya).
+
+## The first week
+
+1. Signed contract, copies of ID, KRA PIN, NSSF and SHA numbers, bank details and next of kin.
+2. One page saying what a good first month looks like.
+3. A short talk every Friday during probation. Write down problems as they happen, not on the last day.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Understanding a salary offer in Nairobi
 short_title: Salary offers
 description: How to read and compare a job offer in Nairobi - gross vs take-home pay, allowances, medical cover, pension, and the questions to ask before you accept.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Job offers in Kenya are usually quoted as a **gross monthly salary**. What
@@ -67,6 +68,33 @@ See [Finding a job in Nairobi](/guides/finding-a-job-in-nairobi).
 Before you resign from your current job, get a **written contract** stating the
 salary, benefits, start date, probation and notice. See
 [Working in Kenya](/guides/working-in-kenya#the-contract).
+
+{% set ns = namespace(out=[]) %}{% for g in [100000, 110000] %}{% set nssf = [g, NSSF_UPPER_EARNINGS_LIMIT]|min * NSSF_RATE / 100 %}{% set shif = g * SHIF_RATE / 100 %}{% set levy = g * HOUSING_LEVY_RATE / 100 %}{% set tx = g - nssf - shif - levy %}{% set paye = PAYE_BAND_1_LIMIT * PAYE_RATE_1 / 100 + (PAYE_BAND_2_LIMIT - PAYE_BAND_1_LIMIT) * PAYE_RATE_2 / 100 + (tx - PAYE_BAND_2_LIMIT) * PAYE_RATE_3 / 100 - PERSONAL_RELIEF_MONTHLY %}{% set ns.out = ns.out + [g - nssf - shif - levy - paye] %}{% endfor %}
+## What a KES 10,000 rise is worth
+
+On a gross salary of KES 100,000 you take home about KES {{ ns.out[0]|round|int|shillings }}. At KES 110,000 it is about KES {{ ns.out[1]|round|int|shillings }}. A rise of KES 10,000 puts roughly **KES {{ (ns.out[1] - ns.out[0])|round|int|shillings }}** in your pocket.
+
+## Comparing two offers
+
+| | Offer A | Offer B |
+| --- | --- | --- |
+| Gross a month | 120,000 | 105,000 |
+| Employer pension | None | 10%, or 10,500 |
+| Medical cover | You only | You and family |
+| Commute | 2 hours a day | 30 minutes, or home |
+| Contract | One year | Permanent |
+
+On paper A pays KES 15,000 more. The pension alone closes most of that gap, and a family medical policy bought privately could cost more than the rest. Put a price on each line before you choose.
+
+## Asking for more
+
+- Wait for the offer. You are in the strongest position between "we want you" and "I accept".
+- Give one figure and a reason: "Based on the role and my five years in it, I was expecting 130,000."
+- Then stop talking.
+- If the salary is fixed, ask for a review after probation, extra leave, a phone allowance, or a later start date.
+- Get the answer in the letter, not on the phone.
+
+Employers often ask for your current payslip. You can say that you would rather discuss the value of this role.
 
 ## Next
 

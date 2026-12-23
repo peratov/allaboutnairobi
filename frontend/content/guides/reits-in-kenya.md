@@ -3,6 +3,7 @@ title: REITs in Kenya - property investing for less
 short_title: REITs
 description: How real estate investment trusts work in Kenya - income and development REITs, those on the NSE, buying units, the risks, and REITs vs a plot.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 A **real estate investment trust (REIT)** pools investors' money to own or
@@ -60,6 +61,30 @@ managed for you, but you depend on the manager and the market. Many people
 hold both. Compare either with what
 [money market funds](/guides/money-market-funds-in-kenya) and
 [Treasury bonds](/guides/buying-treasury-bills-and-bonds) pay with far less risk.
+
+## Reading a REIT's yield
+
+You buy units at KES 20. Over the year it pays out KES 1.40 a unit:
+
+- **Yield:** 1.40 ÷ 20 = **7%**, before tax and fees
+- The property behind each unit is valued at KES 24, so you bought at a **discount** of about 17%
+- If the price falls to KES 18, you have lost KES 2, more than the year's income
+
+A high yield can mean good rent, or it can mean that the market expects trouble. Find out which.
+
+## Five things to look up in the annual report
+
+1. **Occupancy.** How much of the space is let? Below about 85% needs explaining.
+2. **The biggest tenant.** What happens to the rent if they leave?
+3. **How long the leases run.**
+4. **Debt,** as a share of the property's value.
+5. **Fees** paid to the manager and trustee, compared with what investors received.
+
+Read the trustee's and the auditor's pages too. That is where polite warnings appear.
+
+## Who might it suit?
+
+Someone who has an emergency fund, won't need the money for at least five years, and wants a small share of their savings in property. It suits you less if you may have to sell in a hurry, or if your home and your job already depend on property. Keep it as one part of a mix, and take advice from a [licensed](/guides/checking-a-financial-firm-is-licensed-in-kenya) adviser.
 
 ## Next
 

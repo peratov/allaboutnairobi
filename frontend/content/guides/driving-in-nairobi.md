@@ -3,6 +3,7 @@ title: Driving in Nairobi
 short_title: Driving
 description: Licences for newcomers, insurance, traffic police and the rules of the road, parking, and buying a car in Kenya.
 date_created: 2026-09-22
+date_updated: 2026-12-23
 ---
 
 Kenya drives on the **left**. Nairobi driving is assertive, roundabouts are
@@ -65,6 +66,31 @@ second-hand:
 Keep doors locked and windows up in slow traffic, with bags and phones out of
 sight. Smash-and-grab theft through an open window is the most common crime
 against drivers.
+
+## Roundabouts, honestly
+
+By law, traffic already on the roundabout, coming from your right, goes first. In practice at rush hour a police officer decides, and the lights may be ignored. So:
+
+1. Watch the officer, not the light.
+2. Choose your lane early. Left lane for left or straight on, right lane for right.
+3. Move slowly and steadily. Hesitating invites three cars into the gap.
+4. Expect matatus to come round the outside, and bodas on **both** sides.
+5. Never block the exit.
+
+## Signals that aren't in the book
+
+- A lorry's **right** indicator on an open road often means "don't overtake". The left one means "clear". Never trust it more than your own eyes.
+- **Flashing headlights** usually mean "I am coming through", not "after you".
+- **Branches on the road** mean a breakdown ahead.
+- **Hazard lights** in heavy rain or at a sudden stop warn the cars behind.
+
+## Rain
+
+Heavy rain hides potholes and open drains. Slow down, keep to the crown of the road, and don't drive through moving water. About 30 cm can float a small car. If the road ahead has gone, wait somewhere high. See [Floods and the rainy season](/guides/floods-and-the-rainy-season-in-nairobi).
+
+## Keep in the car
+
+Two triangles, a jack and spare wheel, a first aid kit, a fire extinguisher, a torch, water, a phone charger and your insurer's number. The first few are also what police most often ask to see.
 
 ## Next
 

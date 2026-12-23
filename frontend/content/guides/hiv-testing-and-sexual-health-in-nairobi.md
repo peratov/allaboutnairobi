@@ -3,6 +3,7 @@ title: HIV testing, PrEP and sexual health in Nairobi
 short_title: HIV and sexual health
 description: Where to get confidential HIV testing, PrEP and PEP, STI treatment, contraception and help after sexual violence in Nairobi - much of it free.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Sexual health services in Nairobi are widely available, confidential, and
@@ -68,6 +69,31 @@ facility rather than buying antibiotics over the counter; see
   form supports the case. See [Reporting a crime](/guides/reporting-a-crime-and-lost-documents).
 
 In an emergency, call **{{ EMERGENCY_NUMBER }}**.
+
+## When is a test reliable?
+
+| Test | Finds most infections from |
+| --- | --- |
+| Rapid finger-prick test at a clinic | About 3 months after exposure |
+| Oral or finger-prick self-test | About 3 months after exposure |
+| Laboratory antigen and antibody test | About 6 weeks after exposure |
+
+A negative result a week after a risk doesn't settle it. Ask the counsellor when to come back. If the risk was in the last 72 hours, ask for **PEP today** instead of waiting to test later.
+
+## PrEP or PEP?
+
+- **PrEP** is taken before and during a time of risk, to stop HIV taking hold.
+- **PEP** is taken after a risk, for 28 days. Finish the course.
+
+If you have needed PEP more than once, ask about PrEP.
+
+## What a visit is like
+
+You will be asked about partners and protection. Staff ask everyone, and honest answers get you the right tests. The finger-prick result takes about 15 to 20 minutes. You can go alone, use a clinic away from your own area, and ask for a different member of staff if you feel judged.
+
+## Telling a partner
+
+Clinics can help with this, including testing you together. If telling them could put you in danger, say so to the counsellor first. See [Domestic violence and protection orders](/guides/domestic-violence-and-protection-orders-in-kenya).
 
 ## Next
 

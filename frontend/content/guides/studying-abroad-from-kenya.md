@@ -3,6 +3,7 @@ title: Studying abroad from Kenya - scholarships and visas
 short_title: Studying abroad
 description: How Kenyan students apply to study abroad - choosing a country and course, scholarships, certificates, student visas, proof of funds, and agents.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Every year thousands of Kenyans go abroad to study - for undergraduate
@@ -66,6 +67,31 @@ Many universities work with agents in Nairobi. A good agent can help, but:
   [Sending money abroad](/guides/sending-money-abroad-from-kenya).
 - If you have a **HELB loan**, keep up with it. See
   [HELB loans](/guides/helb-loans-repayment-and-clearance).
+
+## A calendar for a September start
+
+| When | What to do |
+| --- | --- |
+| September to November, the year before | Shortlist courses, sit the English test, ask for references |
+| October to January | Apply, and apply for scholarships, which often close first |
+| February to April | Compare offers, and get certificates certified |
+| April to May | Accept, pay the deposit, start holding the funds in one account |
+| May to July | Apply for the visa, book any medical test |
+| August | Flights, insurance, first month's rent |
+
+## The full cost of year one
+
+Families often plan for tuition and are caught out by the rest. Write down each of these in the foreign currency, then in shillings, and add 10% in case the shilling weakens:
+
+- tuition and the deposit
+- visa fee and any health surcharge
+- flight, plus bedding and winter clothes
+- rent deposit and first month's rent
+- food and transport for twelve months, not nine
+
+## Before you leave Nairobi
+
+Get certified copies of your certificates and birth certificate, renew your passport if it has under two years left, and see a dentist, which is often expensive abroad. Keep your Safaricom line alive on roaming so that bank and eCitizen codes still reach you.
 
 ## Next
 

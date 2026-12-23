@@ -3,6 +3,7 @@ title: Weekend getaways from Nairobi
 short_title: Weekend getaways
 description: The best weekend trips from Nairobi - Lake Naivasha, Nanyuki and Mount Kenya, Amboseli, the coast at Diani and Watamu, and more - with how to get there.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Nairobi is a good base for weekends away: lakes, mountains, wildlife and the
@@ -67,6 +68,29 @@ dhows, and a slow pace. Best for three nights or more.
 - **Residents get lower park and hotel rates** - carry proof of residence.
 - **Malaria** is a risk at the coast and in some lowland parks; ask a travel
   clinic.
+
+## How the hours work out
+
+| Trip | Leave Friday 2pm | Nights | Good for |
+| --- | --- | --- | --- |
+| Limuru or Tigoni | Arrive by 3.30pm | 1 | A quiet reset |
+| Naivasha | Arrive about 4.30pm | 1 or 2 | Families, cycling |
+| Nanyuki | Arrive about 6pm | 2 | Hiking, cool air |
+| Amboseli | Better at 6am Saturday | 2 | Elephants |
+| Diani by air | Dinner by the sea | 2 | Doing nothing |
+
+Leave at 5pm instead and you can add up to two hours for getting out of the city alone.
+
+## Coming home
+
+The Naivasha and Thika roads fill up from about 3pm on Sunday, and on the last day of a long weekend they can be at a standstill. Start back before noon, or have an early dinner and leave late, though driving at night has its own risks. The upper road through Limuru and the lower road past Mai Mahiu both back up, so check a live map before you choose.
+
+## Booking without regret
+
+- Ask for the **resident rate** and what proof they want.
+- "Full board" means three meals. "Half board" means two. In remote places there is nowhere else to eat.
+- Ask about hot water hours and phone signal if you need to work.
+- Pay a deposit by till or card, and get the cancellation terms in writing.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Giving birth in Nairobi - maternity costs
 short_title: Giving birth in Nairobi
 description: Having a baby in Nairobi - antenatal care, maternity packages and what they cost, SHA and insurance, choosing a hospital, and registering the birth.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Many families - Kenyan and expatriate - have babies in Nairobi, and the
@@ -71,6 +72,36 @@ Mothers are entitled to {{ MATERNITY_LEAVE_MONTHS }} months' fully paid
 maternity leave, and fathers to {{ PATERNITY_LEAVE_WEEKS }} weeks' paternity
 leave. See [Working in Kenya](/guides/working-in-kenya#leave) and the
 [leave calculator](/tools/leave-calculator).
+
+## When to do what
+
+| Stage | Do this |
+| --- | --- |
+| First 12 weeks | First visit, blood tests, start folic acid if you haven't |
+| 12 to 20 weeks | Choose doctor and hospital. Check SHA and insurance limits |
+| About 20 weeks | Detailed scan |
+| 28 weeks | Tour two maternity units. Pay the deposit |
+| 32 weeks | Tell your employer in writing. Plan who comes with you |
+| 36 weeks | Pack the bag, and drive the route at rush hour |
+| 38 weeks | Keep the phone charged and the car above half a tank |
+
+## In the bag
+
+ID and SHA or insurance card, antenatal booklet, two nightdresses, sanitary pads, towel, slippers, snacks, a long charging cable, and for the baby: vests, hats, a warm blanket, nappies and a car seat if you have a car. Ask the hospital for its own list, since some give you these and some don't.
+
+## Go to hospital straight away if
+
+- you are bleeding, or your waters break
+- you have a bad headache, blurred vision or a swollen face
+- the baby moves much less than usual
+- you have a fever, fits or severe pain
+- contractions are strong and every five minutes
+
+Don't wait for morning, and don't drive yourself.
+
+## Afterwards
+
+Accept help with food and washing. Feeling tearful for a few days is common. If it lasts more than two weeks, or you have thoughts of harming yourself or the baby, see a doctor now. It is an illness, and it can be treated. See [Therapy and mental health](/guides/therapy-and-mental-health-in-nairobi).
 
 ## Next
 

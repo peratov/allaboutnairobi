@@ -3,6 +3,7 @@ title: Making an insurance claim in Kenya, and complaining
 short_title: Insurance claims
 description: Making an insurance claim in Kenya, what to do when it is refused, complaining to the IRA, and the Policyholders Compensation Fund if an insurer fails.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 Most insurance disputes in Kenya come down to three things: a claim reported
@@ -57,6 +58,26 @@ PCF's notice inviting claims, and file through it.
 - **Read the exclusions and the excess.**
 - Keep **sums insured** up to date.
 - **Pay premiums on time**; a lapsed policy pays nothing.
+
+## Why the cheque is smaller than you expected
+
+Three deductions surprise people:
+
+- **Excess.** The first part of every claim is yours. With an excess of KES 15,000, a KES 60,000 repair pays KES 45,000.
+- **Underinsurance ("average").** If your contents are worth KES 2,000,000 and you insured them for KES 1,000,000, you were half covered. A loss of KES 400,000 may pay only **KES 200,000**.
+- **Wear and tear.** Unless the policy says "new for old", a five-year-old TV is paid at its value today.
+
+## A letter that gets an answer
+
+> Policy [number], claim [number], date of loss [date].
+>
+> I reported this claim on [date] and sent the last document you asked for on [date]. Please tell me in writing by [date, 14 days] whether you accept the claim, the amount, and the date of payment. If you refuse, please quote the clause. I will otherwise refer it to the Insurance Regulatory Authority.
+
+Send it by email to the claims team and the complaints address, and keep one thread.
+
+## Before you sign the discharge form
+
+Signing usually means that you accept the amount in **full and final** settlement. If you disagree, don't sign. Ask how the figure was reached, get your own quote or valuation, and send it. You can also write "accepted without prejudice" and ask for the undisputed part first, though the insurer may refuse.
 
 ## Next
 

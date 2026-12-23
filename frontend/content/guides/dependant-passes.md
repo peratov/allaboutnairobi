@@ -3,6 +3,7 @@ title: Dependant passes for spouses and children in Kenya
 short_title: Dependant passes
 description: How foreign spouses and children get a dependant's pass in Kenya - who qualifies, the fees, the documents, applying on eFNS, and whether dependants can work.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 A **dependant's pass** lets a foreign spouse, child or other dependant live in
@@ -72,6 +73,31 @@ need the right status. See [Volunteering in Nairobi](/guides/volunteering-in-nai
   ask. See [International schools](/guides/international-schools-in-nairobi).
 - **Babies born in Kenya** to foreign parents need their own passport and
   pass. See [Giving birth in Nairobi](/guides/giving-birth-in-nairobi).
+
+## Why applications come back
+
+- The marriage certificate is in another language, with no certified translation.
+- A certificate from abroad isn't certified or apostilled in the way Immigration asked for.
+- Names differ between the passport and the certificate.
+- The main permit has less than six months left. Renew it first.
+- Photos are the wrong size or have a coloured background.
+- The cover letter doesn't say who will support the family.
+
+Check these six before you pay.
+
+## Unmarried partners and older children
+
+Kenyan immigration works from marriage and birth certificates, so an unmarried partner usually needs a status of their own. For a child over 18, expect to show that they are still studying or depend on you. For a parent, show that you pay for their living costs and that nobody else can. Ask the immigration office in writing if your case isn't a simple one.
+
+## If the main permit ends
+
+The passes end with it. When a job finishes, the whole family's status is affected, not only the worker's. Before you resign:
+
+1. Ask the employer for the last date of the permit.
+2. Work out the end of the school term.
+3. Apply for the new status before the old one runs out.
+
+A few weeks without a valid pass can mean a fine and questions at the airport. See [Leaving Kenya](/guides/leaving-kenya).
 
 ## Next
 

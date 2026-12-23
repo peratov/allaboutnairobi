@@ -3,6 +3,7 @@ title: Nairobi National Park - tickets, fees and how to visit
 short_title: Nairobi National Park
 description: How to visit Nairobi National Park - 2026 KWS fees, paying online, gates and opening hours, self-drive or a tour, and what you can see.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Nairobi National Park is the only national park in the world on the edge of a
@@ -67,6 +68,26 @@ orphanage** at the Main Gate, or the **Giraffe Centre** in Karen. See
 - **Don't feed or approach animals**, even monkeys at the picnic sites.
 - **Carry water and snacks**; there is little inside the park.
 - **Ask other drivers** what they have seen - it is how many people find lions.
+
+## A morning drive that works
+
+- **6am:** be at the gate when it opens, with the entry already paid.
+- **6.15 to 8am:** drive slowly along the open plains. Lions and hyenas are still moving, and the light is best.
+- **8am:** the dams and the river, for hippos, crocodiles and birds.
+- **9am:** the forest on the western side, for giraffes, and leopards if you are very lucky.
+- **10am:** a leg stretch at the **Ivory Burning Site**, where Kenya burned tonnes of tusks in 1989 to protest against the trade.
+- **10.30am:** out, in time for the elephant orphanage.
+
+## Finding animals yourself
+
+- Look for what other animals are looking at. A line of zebras all facing one way often means a cat.
+- Check the shade under single trees and the tops of mounds.
+- Turn off the engine for ten minutes at a dam. Things come to you.
+- Scan with binoculars from every rise before you drive on.
+
+## What it is not
+
+This is a real park with wild animals, but it isn't the Mara. Expect distant planes, a railway bridge across the southern part, and mornings when the lions stay hidden. Go for the rhinos, the birds and the sight of giraffes in front of tower blocks. If you see lions as well, it is a very good day. People who have only one free day in Kenya rarely regret it.
 
 ## Next
 

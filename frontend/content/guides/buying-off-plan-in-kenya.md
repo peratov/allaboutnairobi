@@ -3,6 +3,7 @@ title: Buying off-plan in Kenya - protecting your deposit
 short_title: Buying off-plan
 description: How to buy an off-plan apartment in Nairobi safely - checking the developer and approvals, the sale agreement, escrow and staged payments, and delays.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Buying **off-plan** - before or during construction - can be cheaper than
@@ -61,6 +62,33 @@ Use **your own advocate**, not the developer's. The agreement should cover:
 - **No approvals** yet, or the developer will not share documents.
 - **A price well below similar finished flats** nearby.
 - **Construction that has stopped** or slowed for months.
+
+## A payment plan that protects you
+
+An example for a flat priced at KES 8,000,000:
+
+| Stage, certified by an engineer | Share | Amount |
+| --- | --- | --- |
+| Signing, once approvals are checked | 10% | 800,000 |
+| Foundation done | 15% | 1,200,000 |
+| Structure at roof level | 25% | 2,000,000 |
+| Plaster, windows and services in | 20% | 1,600,000 |
+| Practical completion | 20% | 1,600,000 |
+| Title or lease registered in your name | 10% | 800,000 |
+
+Developers often ask for far more at the start. The point to hold on to is the last payment: once you have paid everything, you have little left to bargain with.
+
+## Handover day
+
+Take a friend and a phone charger, and spend an hour:
+
+- Run every tap and shower, flush every toilet, and look under the sinks.
+- Test every socket with the charger.
+- Open and shut every door and window.
+- Look for cracks, hollow tiles and damp patches in the corners.
+- Measure the rooms against the plan in your agreement.
+
+Write a snag list, have both sides sign it, and keep a copy with photos. The defects period runs from handover, so report problems in writing as they appear.
 
 ## Next
 

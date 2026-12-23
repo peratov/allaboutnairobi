@@ -3,6 +3,7 @@ title: Using a property agent in Nairobi
 short_title: Property agents
 description: How estate agents work in Nairobi - checking registration with the EARB, commission, viewing fees, and avoiding fake agents and deposit scams.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 Agents find tenants for landlords, flats for tenants, and buyers for
@@ -59,6 +60,29 @@ it covers, and never pay for viewings you cannot first see listed.
 - **For land, the agent is never your due diligence.** Do your own
   [search](/guides/land-search-on-ardhisasa) and use your own advocate. See
   [Buying land around Nairobi](/guides/buying-land-around-nairobi).
+
+## Giving an agent a brief that works
+
+Agents show you what they have unless you narrow it down. Send one message with:
+
+- the areas you would accept, and those you would not
+- your top rent **including** service charge
+- the number of bedrooms, and the move-in date
+- three things you must have, such as a borehole, a lift or two parking bays
+- the times you can view
+
+Then ask for the building's name, the floor and a video before you travel. If an agent won't name the building, ask why.
+
+## If you are the one selling or letting
+
+- Give the agent a **written mandate** with the price, the commission, how long it lasts, and whether it is exclusive.
+- With a sole mandate, keep it to about three months, so that you can leave if nothing happens.
+- Insist that tenants or buyers pay you or your advocate, not the agent.
+- Ask for a short weekly report: how many enquiries, how many viewings, what people said about the price.
+
+## When something goes wrong
+
+Write to the agency's principal first. If the agent is registered, complain to the Estate Agents Registration Board with your receipts and messages. If money was taken for a flat that did not exist, it is fraud, so [report it to the police](/guides/reporting-a-crime-and-lost-documents) as well.
 
 ## Next
 

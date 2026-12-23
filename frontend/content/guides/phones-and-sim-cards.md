@@ -3,6 +3,7 @@ title: Phones, SIM cards and mobile data in Kenya
 short_title: Phones and SIM cards
 description: Getting a Kenyan SIM, choosing between Safaricom, Airtel and Telkom, data bundles, eSIMs, roaming, and what to do if your phone is stolen.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Your phone number is your identity in Kenya. It is how you pay with
@@ -65,3 +66,31 @@ phone. See [M-Pesa and mobile money](/guides/mpesa-and-mobile-money#scams).
 
 Check that nobody has registered lines with your ID - see
 [Checking SIMs registered in your name](/guides/checking-sim-cards-registered-in-your-name).
+
+## Buying data without waste
+
+Compare the price **per gigabyte** and the time you have to use it:
+
+| Bundle | Price | Per GB | If you use only half |
+| --- | --- | --- | --- |
+| 1 GB for a day | 100 | 100 | 200 |
+| 6 GB for a week | 500 | 83 | 167 |
+| 25 GB for a month | 1,500 | 60 | 120 |
+
+These prices are only an example. The big bundle is the cheapest if you finish it, and poor value if you don't. Look at last month's use in your phone's settings first. See [Saving mobile data](/guides/saving-mobile-data-in-kenya).
+
+## Set these up on day one
+
+1. **Change the SIM PIN** from the default, so that a thief can't put your SIM in another phone.
+2. **Write down the PUK** from the SIM card holder. Three wrong PINs, and you will need it.
+3. **Choose an M-Pesa PIN** that isn't your birthday or your phone code.
+4. **Turn off "data when out of bundles"**, or your airtime will vanish.
+5. **Register a second number** as a contact with your bank and eCitizen where you can.
+
+## Short codes worth saving
+
+`*334#` opens M-Pesa on Safaricom without data, and `*544#` opens its bundles menu. `*#06#` shows your phone's IMEI on any network. Menus change, so if one doesn't work, use the network's app.
+
+## Going away for months?
+
+Ask the network how long a line can stay unused, leave some airtime on it, and make a small paid transaction regularly.

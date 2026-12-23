@@ -3,6 +3,7 @@ title: Affidavits and commissioners for oaths in Kenya
 short_title: Affidavits
 description: What an affidavit is, when you need one in Kenya, how to swear it before a commissioner for oaths, and when a document needs a notary public instead.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 An **affidavit** is a written statement of facts that you swear or affirm is
@@ -64,6 +65,41 @@ commissioned to certify documents for use abroad. The document may then need
 **authentication** by the Ministry of Foreign Affairs, and sometimes by the
 country's embassy. Ask the receiving organisation exactly what it needs
 before you start.
+
+## What a simple one looks like
+
+> **REPUBLIC OF KENYA**
+>
+> **IN THE MATTER OF THE OATHS AND STATUTORY DECLARATIONS ACT (CAP 15)**
+>
+> **AFFIDAVIT**
+>
+> I, JANE WANJIKU OTIENO, of P.O. Box 000-00100 Nairobi, holder of ID No. 00000000, make oath and state as follows:
+>
+> 1. THAT I am an adult of sound mind and competent to swear this affidavit.
+> 2. THAT my name appears as "Jane W. Otieno" on my KCSE certificate and as "Jane Wanjiku Otieno" on my national ID.
+> 3. THAT both names refer to one and the same person, namely myself.
+> 4. THAT what is stated above is true to the best of my knowledge, information and belief.
+>
+> SWORN at Nairobi this .... day of .......... 20....
+>
+> .................... (Deponent)
+>
+> Before me: .................... Commissioner for Oaths
+
+Change paragraphs 2 and 3 for your own facts. Say what happened, when, and what you have done about it, such as reporting to the police.
+
+## Why offices reject them
+
+- No stamp, or no date.
+- A copy, when they want the original. Have **two originals** signed.
+- Attachments that aren't marked. Each should carry the commissioner's stamp and a letter, such as "JWO 1".
+- The name isn't the same as on the ID.
+- It is months old. Some offices want a recent one.
+
+## If you can't read or write English
+
+The commissioner should make sure that it is read over and explained to you in a language you understand, and say so on the document. You can sign with a thumbprint.
 
 ## Next
 

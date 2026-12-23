@@ -3,6 +3,7 @@ title: Finding a job in Nairobi
 short_title: Finding a job
 description: Where Nairobi jobs are advertised, the documents employers ask for, CVs and interviews, salary negotiation, avoiding job scams, and working as a foreigner.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi is East Africa's biggest job market, with regional headquarters, the
@@ -63,6 +64,25 @@ check the split between basic pay and allowances before you accept. See the
 Employers must apply for a **Class D work permit**, and have to show the job
 cannot readily be filled by a Kenyan. Do not start work before it is issued.
 See [Moving to Nairobi](/guides/moving-to-nairobi#if-you-are-coming-to-work).
+
+## A weekly routine that gets interviews
+
+Sending a hundred identical CVs rarely works. A better week looks like this:
+
+- **Five applications,** each with the CV's top third rewritten to match the advert.
+- **Five messages** to people who do the job you want, asking for fifteen minutes of advice, not for a job.
+- **Two follow-ups** to applications from a week or more ago.
+- **One skill:** a short course, a portfolio piece or a volunteer task you can talk about.
+
+Keep a sheet with the company, role, date, contact and result. When someone calls out of the blue, you can look up what you sent.
+
+## Making the first call count
+
+Recruiters often phone rather than email, and they may not call twice. Answer unknown numbers politely, keep your voicemail or call-back message normal, and have your notice period and salary figure ready. If you are on a matatu, say so and offer a time.
+
+## If you have no experience
+
+Look for attachments, internships and graduate trainee programmes, which open at set times of the year. Short contracts, events, election work, surveys and call centres all give you a referee. A referee who answers the phone is often worth more than another certificate. See [Volunteering in Nairobi](/guides/volunteering-in-nairobi).
 
 ## Next
 

@@ -3,6 +3,7 @@ title: The Small Claims Court in Kenya
 short_title: Small Claims Court
 description: How to use Kenya's Small Claims Court for claims up to KES 1 million - what it hears, filing a claim yourself, the 60-day timeline, hearings and getting paid.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 If someone owes you money - a client who will not pay, a landlord keeping
@@ -65,6 +66,38 @@ order - for example by attaching their property or bank account.
 
 Either side can appeal to the **High Court**, but only on points of law, not
 on the facts.
+
+## A demand letter you can copy
+
+> **Date**
+>
+> Dear [full name],
+>
+> On [date] I paid you KES 85,000 by M-Pesa (code [code]) for a sofa set to be delivered by [date]. It has not been delivered.
+>
+> Please refund KES 85,000 to [number] by [date, 14 days from now]. If you do not, I will file a claim in the Small Claims Court, and ask for costs as well.
+>
+> [Name, phone, signature]
+
+Send it by email and WhatsApp, and keep the screenshot showing that it was delivered.
+
+## What it costs
+
+Guides published in 2026 put the filing fee between about KES 200 and KES 1,000, depending on the size of the claim, with small extras for serving papers. If you win, you can ask for these back.
+
+## On the day
+
+- Arrive an hour early, dressed as for an interview.
+- Bring three sets of everything: for the court, the other side and yourself.
+- Tell it in order: what was agreed, what you paid, what happened, what you want.
+- Hold up the document as you mention it.
+- Answer the question you are asked, then stop.
+
+## Think about collecting before you sue
+
+A judgment against someone with no job, no bank account and no address is only paper. Find out where they work, bank or trade before you file. If they offer to pay in instalments, have the court record it, so that you can enforce it if they stop.
+
+Source: [The Kenya Times on how the court works](https://thekenyatimes.com/explainers/how-small-claims-court-works-filing-process-cases-covered-and-step-by-step-guide/)
 
 ## Next
 

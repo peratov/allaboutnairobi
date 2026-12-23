@@ -3,6 +3,7 @@ title: Swahili for daily life in Nairobi
 short_title: Swahili basics
 description: The Swahili and Sheng you will actually use in Nairobi - greetings, matatus, shopping, numbers and a few phrases that make everything friendlier.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 English is an official language and widely spoken in Nairobi, so you can live
@@ -92,6 +93,36 @@ languages, and it changes fast. A few that have lasted:
 Swahili is phonetic and regular, which makes it one of the easier languages to
 start. Language schools in Nairobi offer short courses, and a weekly lesson
 with a tutor plus practice at the market works well.
+
+## Telling the time
+
+Swahili counts hours from sunrise, so **7am is saa moja**, "hour one". To convert, add or take away six:
+
+| Clock | Swahili |
+| --- | --- |
+| 7am | Saa moja asubuhi |
+| 9am | Saa tatu asubuhi |
+| 12 noon | Saa sita mchana |
+| 4pm | Saa kumi jioni |
+| 8pm | Saa mbili usiku |
+
+If someone gives you a time in Swahili, repeat it in English to be sure. Many missed appointments are six hours out.
+
+## Days and dates
+
+Jumatatu (Monday), Jumanne, Jumatano, Alhamisi, Ijumaa (Friday), Jumamosi, Jumapili (Sunday). **Leo** is today, **kesho** is tomorrow, **jana** is yesterday.
+
+## When you need help
+
+| Swahili | Meaning |
+| --- | --- |
+| Naomba msaada | I need help, please |
+| Nimepotea | I am lost |
+| Mimi ni mgonjwa | I am ill |
+| Hospitali iko wapi? | Where is the hospital? |
+| Sielewi | I don't understand |
+| Sema pole pole, tafadhali | Please speak slowly |
+| Wacha! | Stop that! |
 
 ## Next
 

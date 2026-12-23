@@ -3,6 +3,7 @@ title: Dentists and eye care in Nairobi
 short_title: Dentists and eye care
 description: Finding a dentist, optician or eye doctor in Nairobi - checking they are registered, what to expect, what insurance covers, and keeping costs down.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Dental and eye care in Nairobi range from large hospital departments to
@@ -62,6 +63,35 @@ the board may seem to struggle at school. Some schools run screening.
 For severe pain, swelling, a knocked-out tooth or a sudden loss of sight,
 go the same day to a hospital emergency department. See
 [Emergencies in Nairobi](/guides/emergencies-in-nairobi).
+
+## Repair, crown or remove?
+
+When a tooth hurts, you will often hear three options. Ask for the price and the likely life of each:
+
+| Option | When | Think about |
+| --- | --- | --- |
+| Filling | The decay is small | Cheapest, and one visit |
+| Root canal and crown | The nerve is damaged but the tooth is sound | Several visits. A back tooth usually needs the crown to last |
+| Extraction | The tooth can't be saved, or cost rules out the rest | Cheap today. The gap can shift other teeth or need a bridge later |
+
+Ask to see the X-ray and have it explained. A good dentist will point to the problem.
+
+## A knocked-out adult tooth
+
+1. Hold it by the white part, never the root.
+2. Rinse it briefly in milk or clean water. Don't scrub.
+3. Put it back in the socket and bite gently on a cloth. If you can't, keep it in **milk**.
+4. Get to a dentist within an hour.
+
+Don't put a child's milk tooth back.
+
+## Eyes: don't wait for these
+
+Go the same day for sudden loss of sight, flashes and a shower of new floaters, a painful red eye, a chemical splash (rinse for 20 minutes first), or an injury from metal or wood. Never use leftover eye drops, especially steroid ones, without an examination.
+
+## Buying glasses
+
+Ask for your prescription **and** your pupil distance in writing. Then compare the lens alone, the coating and the frame as separate prices.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Clearance certificates for jobs in Kenya
 short_title: Job clearance certificates
 description: The five clearances Kenyan employers and public jobs ask for - what each one is, where to get it and how long it takes, so you are ready for an offer.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Government jobs, county appointments and many private employers ask for a set
@@ -63,6 +64,28 @@ advert or offer letter.
   last six to twelve months.
 - **Private jobs** usually ask for fewer - commonly the good conduct
   certificate and sometimes the TCC.
+
+## The order that saves time
+
+1. **Day 1:** apply for the certificate of good conduct online and book fingerprints. It is the slowest.
+2. **Day 1:** log in to iTax. If returns are missing, file them now, because the tax certificate won't be issued until you do.
+3. **Day 2:** request your credit report. If something is wrong, you will need the extra time.
+4. **Day 3:** apply to HELB.
+5. **Last:** the EACC form, which needs to be signed before a commissioner for oaths.
+
+## What blocks each one
+
+| Certificate | The usual problem | The fix |
+| --- | --- | --- |
+| KRA | Nil returns never filed | File them, and pay or ask for a waiver of the penalties |
+| HELB | A forgotten balance | Agree a repayment plan |
+| CRB | An old mobile loan | Pay, then ask the lender to update the bureau |
+| Good conduct | Fingerprints unclear | Go again with clean, dry hands |
+| All | Name differs from the ID | A sworn [affidavit](/guides/affidavits-and-commissioners-for-oaths-in-kenya) |
+
+## A listing is not the end
+
+A CRB report shows your whole history, not only defaults. An employer can ask why a loan went bad, and a short honest answer with proof of payment usually helps. You can see your own report before anyone else does. See [Checking your CRB status](/guides/checking-your-crb-status).
 
 ## Next
 

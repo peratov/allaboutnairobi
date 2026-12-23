@@ -3,6 +3,7 @@ title: The alien card - registering as a foreign resident in Kenya
 short_title: Alien card
 description: When foreigners living in Kenya must register for the foreigner certificate (alien card), how to apply on the eFNS portal, documents, biometrics and renewals.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Foreign nationals who live in Kenya get a **foreigner certificate** - widely
@@ -66,6 +67,25 @@ The card is valid for as long as the permit or pass it is based on. When you
 Banks, mobile networks, KRA, NSSF, SHA, schools, landlords and employers
 ask for it. Until it arrives, most will accept your passport and permit.
 See [eCitizen, KRA PIN and IDs](/guides/ecitizen-kra-pin-and-ids).
+
+## Avoiding a second trip to Nyayo House
+
+- Fill in the form online slowly. The name must match the passport **letter for letter**, including middle names.
+- Print two copies of everything, and carry the originals.
+- Go early in the week and early in the day. Fridays and the days around public holidays are busiest.
+- Wear something with a collar and plain colours for the photograph.
+- Ask for the name of the counter, and write down the reference number and date.
+
+## While you wait for the card
+
+Keep the application receipt with your passport. It shows that you registered in time. Banks differ: some open an account with the receipt, and some want the card. Ask the branch before you go. If nothing has moved after the time you were given, write to the eFNS help address with the reference number, then visit with a printout.
+
+## Details people forget
+
+- **Change of passport:** have the permit transferred to the new passport first, then update the card.
+- **Change of employer:** a Class D permit is tied to the employer, so a new job means a new permit and a new card.
+- **Children** under 18 don't need the card, but they do need a valid pass.
+- **Carry a photo** of the card, and leave the original at home unless you are going to an office that needs it.
 
 ## Next
 

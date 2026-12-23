@@ -3,6 +3,7 @@ title: Using the Nairobi Expressway - route, tolls and how to pay
 short_title: The Nairobi Expressway
 description: How the Nairobi Expressway works - the route from JKIA to Westlands, entry and exit points, toll charges, paying by cash, card, M-Pesa or tag, and the rules.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 The **Nairobi Expressway** is an elevated toll road that runs above Mombasa
@@ -61,6 +62,30 @@ For the airport, Westlands-to-Mombasa Road trips and rush hour, usually yes.
 Off-peak, the roads below may be nearly as fast. See
 [JKIA airport guide](/guides/jkia-airport-guide) and
 [Driving in Nairobi](/guides/driving-in-nairobi).
+
+## What a saloon car pays
+
+Under rates gazetted in December 2023, which guides published in 2026 still list as current:
+
+- JKIA to Westlands: about **KES 410**
+- One or two exits: from about **KES 120 to 170**
+- Longer trips cost more, up to the full length from Mlolongo
+
+Published lists disagree about some sections, and tax may be added, so check the operator's website or the board at the entrance.
+
+## Is the time worth the toll?
+
+Suppose it saves you 50 minutes at rush hour for KES 410. That is about KES 490 an hour. If you would happily pay that to be home earlier, use it. At 10pm, when it saves ten minutes, the same toll works out at about KES 2,460 an hour.
+
+## Mistakes to avoid
+
+- **Missing the exit.** There is no turning round. Take the next one and come back on the road below.
+- **Arriving with an empty tag.** Top up the evening before a flight.
+- **Getting into the wrong lane.** Tag lanes have no cashier.
+- **Assuming the taxi fare includes it.** Ask the driver before you set off. With ride-hailing, the toll is usually added.
+- **Speeding on the empty stretch.** The cameras don't get tired.
+
+Source: [The Kenya Times on Expressway tolls](https://thekenyatimes.com/business/nairobi-expressway-2026-toll-charges-and-how-to-pay/)
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Dual citizenship for Kenyans - how to declare it
 short_title: Dual citizenship
 description: How Kenyans abroad keep or regain Kenyan citizenship - declaring a second citizenship, the forms and deadline, and getting a Kenyan passport again.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Since the 2010 Constitution, Kenya **allows dual citizenship**. A Kenyan by
@@ -63,6 +64,28 @@ months.
   give up the other citizenship.
 - Use only official immigration sites and Kenyan missions. Agents charging
   to "fast-track" citizenship are not needed.
+
+## Which case are you?
+
+| Your situation | What to do |
+| --- | --- |
+| Born Kenyan, naturalised abroad after August 2010 | Declare the other citizenship |
+| Born Kenyan, naturalised abroad before that | Regain citizenship, then declare |
+| Born abroad to a Kenyan parent | Register, then apply for documents |
+| Married to a Kenyan, not Kenyan by birth | A different route, by registration. See [Permanent residence and citizenship](/guides/permanent-residence-and-citizenship) |
+| Kenyan about to naturalise elsewhere | Check that country's rule first, then declare after the ceremony |
+
+## Papers that take the longest
+
+Start with these, since the form itself is quick:
+
+- your **old Kenyan ID or passport**, or a copy. If both are lost, a birth certificate and a parent's ID help.
+- proof of **any change of name**, such as a marriage certificate
+- a certified copy of the **naturalisation certificate**. Some countries don't let you photocopy it freely, so ask how to get an official copy.
+
+## Travelling with two passports
+
+Leave and enter each country on that country's own passport. Show the airline whichever one lets you into the place you are flying **to**. Use the same name on the ticket and the passports, or carry the document that explains the difference. In Kenya you are treated as a Kenyan, so your other embassy may be limited in how much it can help you here.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Solar and backup power for Nairobi homes
 short_title: Solar and backup power
 description: Keeping the lights on in Nairobi - generators, inverters and batteries, and home solar systems, with 2026 costs and how to choose an installer.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Power cuts in Nairobi usually last minutes or a few hours, but they can
@@ -57,6 +58,29 @@ Smaller systems that cover lights, Wi-Fi and the TV cost far less.
 
 Run generators **outdoors**, away from windows, and never in a closed garage -
 exhaust fumes can kill. Store fuel safely.
+
+## Working out the size you need
+
+Add up what must stay on, in watts, and multiply by the hours:
+
+| Item | Typical watts | Hours | Energy |
+| --- | --- | --- | --- |
+| Router | 12 | 5 | 60 Wh |
+| Laptop | 60 | 5 | 300 Wh |
+| Five LED bulbs | 45 | 5 | 225 Wh |
+| TV | 100 | 3 | 300 Wh |
+| Fridge (runs part of the time) | 60 average | 5 | 300 Wh |
+| **Total** | | | **About 1,200 Wh** |
+
+A battery shouldn't be emptied completely and the inverter loses some energy, so about 1.5 kWh of lithium storage covers this list for an evening. A kettle, iron or instant shower would empty it in under an hour, so leave those off.
+
+## Mistakes people regret
+
+- Buying **car batteries** for home backup. They are built for short bursts and die quickly when drained every day.
+- Judging a system by its panels. The battery and inverter decide what happens at 8pm.
+- Forgetting shade. A tree or a new tower next door can halve the output.
+- Not asking the landlord or management company before putting panels on a shared roof.
+- Losing the warranty because nobody kept the installer's invoice and certificate.
 
 ## Next
 

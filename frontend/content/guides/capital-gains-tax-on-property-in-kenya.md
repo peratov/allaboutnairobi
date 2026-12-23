@@ -3,6 +3,7 @@ title: Capital gains tax on selling property in Kenya
 short_title: Capital gains tax
 description: Capital gains tax when you sell land or a house in Kenya - the rate, working out the gain, deductions, exemptions, and paying on iTax before transfer.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 When you sell land, a house or a flat in Kenya, the **seller** owes
@@ -65,6 +66,30 @@ paying it from the purchase money.
 
 Selling shares in a company that owns land is also caught, so this is not a
 way around the tax.
+
+## What a missing receipt costs
+
+You bought a plot for KES 2,000,000, built a house for KES 5,000,000 and sell for KES 9,000,000.
+
+| | With receipts | Without the building receipts |
+| --- | --- | --- |
+| Sale price | 9,000,000 | 9,000,000 |
+| Allowed cost | 7,000,000 | 2,000,000 |
+| Gain | 2,000,000 | 7,000,000 |
+
+At {{ CAPITAL_GAINS_TAX_RATE|percent }}%, the tax is KES {{ (2000000 * CAPITAL_GAINS_TAX_RATE / 100)|shillings }} in the first case and KES {{ (7000000 * CAPITAL_GAINS_TAX_RATE / 100)|shillings }} in the second. Scan every receipt while the ink is readable. Thermal paper fades within a year or two.
+
+## A folder to start on the day you buy
+
+- sale agreement, transfer and stamp duty receipt
+- your advocate's fee note and the valuation
+- approved building plans, and the county and NCA fees
+- contractor agreements, invoices and bank payments
+- photos with dates, before and after each improvement
+
+## Who pays, and when it bites
+
+The seller owes it, even if the agreement says the buyer will "sort out the taxes". If you agree a price "net of taxes", put the figure in writing. KRA can compare the price you declare with its own or the land office's valuation, so writing a low price on the agreement is an offence and may not save anything. Buyers pay [stamp duty](/tools/stamp-duty-calculator), which is separate.
 
 ## Next
 

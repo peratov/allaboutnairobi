@@ -3,6 +3,7 @@ title: Visiting Kenya's national parks - fees and rules
 short_title: Visiting national parks
 description: How visiting a Kenya Wildlife Service park works - citizen and resident rates, paying cashless online or by M-Pesa, booking, park rules, and saving money.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenya's national parks and reserves - from **Nairobi National Park** on the
@@ -63,6 +64,29 @@ or a permit for residents - as rangers check.
 - [Lake Nakuru](/guides/lake-nakuru-from-nairobi)
 - Hell's Gate and Mount Longonot - see [Day trips from Nairobi](/guides/day-trips-from-nairobi)
 - [Climbing Mount Kenya](/guides/climbing-mount-kenya)
+
+## Which park for which trip
+
+| You want | Go to | Allow |
+| --- | --- | --- |
+| Wildlife in half a day | Nairobi National Park | A morning |
+| To walk or cycle | Hell's Gate | A day |
+| Rhinos and flamingos | Lake Nakuru | A long day, or overnight |
+| Elephants and Kilimanjaro | Amboseli | Two nights |
+| Big landscapes, fewer cars | Tsavo East or West | Two or three nights |
+| Big cats | The Maasai Mara | Two or three nights |
+
+## Packing the car
+
+- Drinking water, food and a full tank. Most parks have no fuel inside.
+- A paper or offline map. The signal drops within minutes of many gates.
+- A spare wheel you have checked, a jack and a tow rope.
+- Binoculars, a light jacket for dawn, sunscreen and a hat.
+- Cash is no use at the gate, so top up M-Pesa before you leave town.
+
+## If the car breaks down
+
+Stay inside, even if you can see a lodge. Call the number on your gate receipt, or ask the next vehicle to tell the rangers. People are hurt when they get out to push or to take a better photo.
 
 ## Next
 

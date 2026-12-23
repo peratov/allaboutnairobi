@@ -3,6 +3,7 @@ title: Laundry and dry cleaning in Nairobi
 short_title: Laundry and dry cleaning
 description: How Nairobi gets its washing done - mama fua by the day, washing machines, laundromats, pick-up laundry apps, dry cleaners, drying in the rains, and ironing.
 date_created: 2026-11-15
+date_updated: 2026-12-23
 ---
 
 Most Nairobi homes don't have a tumble dryer, and many don't have a washing
@@ -64,6 +65,33 @@ use a laundry service with dryers. See
 Ironing clothes dried outside is common practice in Kenya - it also kills
 the eggs of insects that can lay on wet laundry. Iron everything that has
 been dried outdoors, especially underwear and baby clothes.
+
+## What the machine costs to run
+
+A cold or 30°C wash uses roughly 0.3 to 0.6 units of electricity. At 60°C the same load can use around 1 to 1.5, because heating the water takes most of the power. Most everyday clothes come clean in a cold wash with a longer soak. Front loaders use less water, often 50 litres against 100 or more for a top loader, which matters when you live from a tank.
+
+## Stains Nairobi gives you
+
+| Stain | Do this first |
+| --- | --- |
+| Red soil | Let it dry, brush it off, then soak |
+| Chai or coffee | Cold water at once, then soap |
+| Avocado | Scrape, dish soap, warm water |
+| Curry or turmeric | Dish soap, then dry in the sun, which fades it |
+| Grass | Rub with soap or surgical spirit |
+| Blood | Cold water only. Hot water sets it |
+
+Test on a hidden spot first. Don't iron over a stain.
+
+## Handing clothes to someone else
+
+- Count the pieces, and send a photo of the pile.
+- Empty the pockets.
+- Say which things are new and may run.
+- Point out what must **not** be tumble-dried: wool, anything stretchy, printed T-shirts.
+- Check everything the day it comes back. Shops usually refuse claims after a day or two.
+
+Bleach (*Jik*) turns coloured clothes patchy and yellows some white synthetics. Tell a new mama fua where you want it used.
 
 ## Next
 

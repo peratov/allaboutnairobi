@@ -3,6 +3,7 @@ title: Cycling in Nairobi - routes, bikes and safety
 short_title: Cycling in Nairobi
 description: Cycling in Nairobi - forest trails, weekend road and gravel routes, group rides, commuting by bike, buying and hiring bikes, and staying safe in traffic.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Nairobi is not built for bicycles, but cycling is growing - on forest
@@ -58,6 +59,21 @@ matatus, buses and bodas. If you commute:
 - Watch for potholes, open drains and speed bumps.
 - Nairobi's mornings are cool and the sun is strong by midday - take a light
   layer and sunscreen.
+
+## Your first month on a bike here
+
+- **Week one:** one lap in Karura on a weekday morning, to get used to the altitude and the gears.
+- **Week two:** try your commute on a Sunday, when the roads are nearly empty. Look for the junctions that worry you and find a way round them.
+- **Week three:** join a beginners' group ride.
+- **Week four:** ride the commute once on a weekday, and leave the office before 4pm.
+
+## Keeping the bike
+
+Nairobi's bike thieves mostly take bikes left "for a minute". Use a D-lock through the frame and rear wheel, and lock it to something that can't be lifted. At home, keep it indoors or chained in sight of the guard. Photograph the bike and its serial number, which is usually under the pedals. You will need both to report a theft.
+
+## Looking after it
+
+Red dust and rain wear out chains fast. Wipe and oil the chain weekly, check the tyre pressure before every ride, and carry a pump, two tyre levers and a spare tube. Estate bike fundis can true a wheel or fix a puncture cheaply while you wait. Take disc brakes and gears with electronics to a proper shop.
 
 ## Next
 
