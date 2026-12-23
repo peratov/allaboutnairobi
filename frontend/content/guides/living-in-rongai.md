@@ -3,6 +3,7 @@ title: Living in Rongai - rents and the commute
 short_title: Living in Rongai
 description: What it is like to live in Ongata Rongai - affordable rents and houses south of Nairobi, the Magadi Road commute, water, and who it suits.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 **Ongata Rongai** - usually just "Rongai" - is a fast-growing town just
@@ -58,6 +59,37 @@ choosing.
 - **Shopping:** Maasai Mall and supermarkets in town, with Galleria and the
   Karen malls further in.
 - **Outdoors:** close to Nairobi National Park and the Ngong Hills.
+
+## Paying for a cheaper house with your time
+
+The saving is real, and so is the cost. Do the sum before you move:
+
+1. Take the rent you would pay in, say, South C or Lang'ata, and the Rongai rent
+   for the same number of rooms.
+2. Add two fares a day, or fuel and parking, for the days you go to town.
+3. Add the hours. Ninety extra minutes a day is more than thirty hours a month.
+
+Rongai usually wins for people who work nearby, work from home, or travel
+outside the rush. It often loses for a couple who both have to be in Westlands
+by eight. Leaving before 6am is how many residents cope, and schools in Rongai
+rather than town make more difference than any road.
+
+## You are in Kajiado, not Nairobi
+
+- **Permits, land rates and bursaries** are Kajiado County's, at its Rongai and
+  Ngong offices. A Nairobi business permit does not cover a shop here.
+- **Voting:** you vote in Kajiado North or East if you register here.
+- **Land:** plots are the reason many people come. Some have been sold twice, or
+  carved from group ranches without proper titles. Do an official
+  [land search](/guides/land-search-on-ardhisasa) and read
+  [Buying land around Nairobi](/guides/buying-land-around-nairobi) first.
+
+## Living beside the park
+
+Tuala and parts of Rimpa are close to Nairobi National Park's open southern
+side. Baboons raid kitchens, and lions and leopards have taken livestock and
+dogs. Keep dogs in at night, close bins, and call the Kenya Wildlife Service
+rather than going to look.
 
 ## Next
 

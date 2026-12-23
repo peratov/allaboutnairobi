@@ -3,6 +3,7 @@ title: How to apply for a Kenya eTA
 short_title: Applying for an eTA
 description: Step by step - who needs a Kenya eTA, the fee, the documents, how long approval takes, and how to avoid unofficial eTA websites.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Kenya replaced visas with an [[eTA]] (Electronic Travel Authorisation) in
@@ -62,6 +63,26 @@ if you come from a country with yellow fever risk.
 An eTA is for visits. Work needs a permit. See
 [Moving to Nairobi](/guides/moving-to-nairobi#if-you-are-coming-to-work) and
 [Working remotely from Nairobi](/guides/working-remotely-from-nairobi).
+
+## Why applications are held up
+
+- **The photo.** Glasses, shadow, a crop of an old picture. Take a new one by a window, against a white wall.
+- **The names.** Type them as in the lines at the bottom of the passport, with middle names.
+- **O and 0.** Check the passport number twice. A mistake there means a new application.
+- **The booking.** "Hotel in Nairobi" isn't enough. Use the name and address, and attach the confirmation or your host's invitation letter with a copy of their ID.
+- **The date.** Give the day you **land**, which may be the day after you leave.
+
+## If nothing comes
+
+Look in the spam folder, then check the status on the site with your reference. If you fly in two days and have no answer, write to the support address on the official site with your reference and flight, and call your airline. Don't pay for a second application unless the site tells you to. You'll need the approval **to board**, not only to land.
+
+## Questions people ask
+
+- **Children?** Each needs their own, babies included.
+- **One trip to Uganda or Tanzania and back?** Ask about re-entry before you go. A standard eTA is for one entry, with exceptions in the region.
+- **Staying longer?** Apply to extend before the days run out. Overstaying brings a fine.
+- **A Kenyan with a foreign passport?** Travel with your Kenyan passport if you have one, and you don't need an eTA.
+- **Changing flights?** Small changes are usually fine. Carry the new ticket.
 
 ## Next
 

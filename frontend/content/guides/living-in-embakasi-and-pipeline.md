@@ -21,6 +21,10 @@ door.
 | Avenue Park, Greenfield | Smaller, quieter estates of houses |
 | Embakasi Village | Older centre, with the commuter railway station |
 
+## On the map
+
+{% with guide_slug="living-in-embakasi-and-pipeline" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Rents
 
 In 2026, single rooms, bedsitters and small one-bedrooms in the cheaper parts were listed at roughly **KES
@@ -74,6 +78,10 @@ If you want more space for the same money and can take a longer trip, look at
 
 Rent source: [The Kenya Times, 2026](https://thekenyatimes.com/lifestyle/cheapest-places-to-live-in-nairobi-in-2026/).
 Check live listings, since figures for Embakasi vary widely.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-embakasi-and-pipeline" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

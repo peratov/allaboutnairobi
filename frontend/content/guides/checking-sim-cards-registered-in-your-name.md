@@ -3,6 +3,7 @@ title: Checking the SIM cards registered in your name in Kenya
 short_title: SIMs in your name
 description: How to see which phone numbers are registered to your ID on Safaricom, Airtel and Telkom, remove lines you don't recognise, and protect yourself from SIM fraud.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Every SIM card in Kenya must be registered to an ID. Fraudsters sometimes
@@ -48,6 +49,41 @@ See [M-Pesa fraud and scams](/guides/mpesa-fraud-and-scams-in-kenya).
 
 To register a new line, take your **ID** (or passport, for foreigners) to
 a network shop or agent. See [Phones and SIM cards](/guides/phones-and-sim-cards).
+
+## Make it a habit
+
+Check twice a year, and always after:
+
+- losing your ID or phone
+- giving a copy of your ID to a lender, a gate, a hotel or an "agent"
+- a message about an account or loan you don't know
+
+It costs nothing. Take a screenshot of the list, with the date.
+
+## What to say at the shop
+
+*"These numbers are registered to my ID, and they are not mine. Please remove them and give me
+a reference number."* Take the original ID. Go to an **official shop**, not a street agent. Then
+dial `*106#` again after a few days to see that they have gone.
+
+## If the police call you about a line
+
+It happens: a number in your name was used to cheat someone. Don't ignore it. Take your list, the
+shop's reference and the OB number if you reported it. Say when you found out. If you are asked to
+sign a statement, you may have an advocate with you. See
+[Free legal aid](/guides/free-legal-aid-in-kenya).
+
+## Family lines
+
+Many people hold a line for a parent, a child or an employee. It's normal, but **you** answer for
+what is done with it, and only you can replace it if it's lost. Move adults to their own ID, and
+stop a line when a worker leaves.
+
+## Who else can see this?
+
+Nobody should be able to look up your lines from your ID number. If someone claims to, they are
+selling data unlawfully or lying. You can complain to the Data Protection Commissioner. See
+[Your data protection rights](/guides/your-data-protection-rights-in-kenya).
 
 ## Next
 

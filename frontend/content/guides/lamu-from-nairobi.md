@@ -3,6 +3,7 @@ title: Lamu from Nairobi - getting there and staying
 short_title: Lamu
 description: Planning a trip to Lamu from Nairobi - flying to Manda, Lamu Old Town's Swahili architecture, Shela beach, dhow trips, the cultural festival, dress and safety.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 **Lamu** is a slow, car-free island on Kenya's northern coast, with one of
@@ -59,6 +60,29 @@ See [Culture and etiquette in Kenya](/guides/culture-and-etiquette-in-kenya).
 - **Safety** - Lamu island is generally calm for visitors. Check your
   government's travel advice for parts of Lamu County near the Somali
   border.
+
+## Three days in Lamu
+
+**Day 1.** Land by late morning, cross by boat, drop your bags. Walk the old town once the heat eases, with a guide for the first hour. Sit on the seafront at dusk.
+
+**Day 2.** A dhow at eight: snorkelling near Manda Toto, lunch on the sand, back with the tide. Ask what time **low tide** is, as it decides the day.
+
+**Day 3.** Walk the shore to Shela, about 45 minutes, early. Swim, climb the dunes, have lunch, and take a boat back. The Donkey Sanctuary and the fort fill the last hour.
+
+## Shela or Lamu town?
+
+- **Lamu town:** cheaper, noisier, full of life, with the call to prayer before dawn from several mosques. Stay here for the history.
+- **Shela:** quiet, a beach outside, more expensive, more visitors. Stay here to rest.
+
+You can walk or take a short boat between them.
+
+## Agreeing on a dhow
+
+Settle all of this on land: the price for the **boat** and not each person, how many hours, lunch, water, masks, and what happens if there's no wind. Check there's a life jacket for everybody. Pay half before, half when you're back. Your guest house will suggest a captain; those who approach you on the seafront, called *beach boys*, vary.
+
+## What to pack
+
+A scarf or *kikoi* to cover up, sandals you can take off easily, a torch for dark lanes, mosquito repellent and any malaria tablets, sun cream that won't harm coral, and cash. There are few ATMs, and they run out. Keep to the wall when you hear "**Punda!**": there's a donkey behind you.
 
 ## Next
 

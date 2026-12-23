@@ -3,6 +3,7 @@ title: Living in Ngara and Pangani, Nairobi
 short_title: Living in Ngara and Pangani
 description: What it is like to live in Ngara and Pangani, just north of Nairobi's CBD - rents, new apartment blocks, walking to town, safety, markets and daily life.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 **Ngara** and **Pangani** sit just north of the CBD, between the city centre,
@@ -16,6 +17,10 @@ than Westlands or Kilimani.
   fabric and hardware shops, old flats and many new apartment towers.
 - **Pangani** - a little further north-east, with older estates, new
   government and private housing developments, and quieter streets.
+
+## On the map
+
+{% with guide_slug="living-in-ngara-and-pangani" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
 
 ## Who it suits
 
@@ -65,6 +70,39 @@ See the [move-in cost calculator](/tools/move-in-cost-calculator) and the
 - **Food** - local restaurants and street food; more choice in the CBD and
   Parklands.
 - **Health** - hospitals in Parklands and the CBD are close.
+
+## The new towers
+
+Ngara and Pangani are where Nairobi is replacing its old council housing. Some
+blocks are public affordable housing, sold through
+[Boma Yangu](/guides/housing-levy-and-boma-yangu), and some are private.
+
+- Some buyers in the public schemes let their flats. Ask for proof that the
+  person renting to you owns the unit, and what the scheme says about letting.
+- **Very tall blocks stand very close together.** Look at the light in the
+  kitchen and bedroom at midday, not only the lounge.
+- Lifts matter. Ask what happens to the twentieth floor in a blackout.
+
+## A day in Ngara
+
+It starts early, with fresh food at the market, traders opening on Ngara Road,
+and people walking to town past the Globe roundabout. By evening the pavements
+are full of second-hand clothes, shoes and phone covers. It is one of the
+cheapest places to dress and furnish a flat. It is also loud, and the pavement
+is not a place to use your phone.
+
+After the shops close, the main roads empty fast. If you work late, choose a
+building close to a lit road, and take a ride to the gate.
+
+## Pangani for families
+
+Pangani is calmer, with old schools, a mosque, churches and streets of low
+houses between the new blocks. Juja Road and the Thika Road interchange are both
+close, so check the noise and the exhaust on the side that faces them.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-ngara-and-pangani" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

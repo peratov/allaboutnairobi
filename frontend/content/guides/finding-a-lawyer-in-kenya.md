@@ -3,6 +3,7 @@ title: Finding a lawyer in Kenya and checking they're real
 short_title: Finding a lawyer
 description: How to find and check an advocate in Kenya - the LSK practising certificate search, choosing a lawyer, fees and engagement letters, client money, complaints.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 For land deals, contracts, court cases, wills and many official papers you
@@ -65,6 +66,37 @@ everything.
 
 For affidavits and certifying documents, see
 [Affidavits and commissioners for oaths](/guides/affidavits-and-commissioners-for-oaths-in-kenya).
+
+## The first meeting
+
+Many advocates charge for it, so prepare. Bring one page with dates in order, the documents and one question: "What are my options, and what would each cost?" Ask also:
+
+- Have you done this kind of case in the last year?
+- What's the weakest part of my side?
+- How long, honestly?
+- Who will be in court with me: you, or a junior?
+- What do I pay if I stop halfway?
+
+A good one tells you something you don't want to hear. Leave if you're promised a win, or told that "the magistrate is a friend".
+
+## Do you need one?
+
+| Matter | Advocate? |
+| --- | --- |
+| Buying land or a house | Yes |
+| Will with property or two families | Yes |
+| Arrested | Yes, before you make a statement |
+| Unpaid money within the small claims limit | You can go alone |
+| Deposit dispute with a landlord | Tribunal, usually alone |
+| Uncontested correction of a name | Often just an affidavit |
+
+## One lawyer for both sides?
+
+In a sale, the seller's advocate may offer to "act for both and save money". Don't. If something is wrong with the title, they can't tell you without harming their other client.
+
+## Keeping control
+
+Ask for a copy of everything filed. Look up your case number on the Judiciary's e-filing system yourself. Get a message after every court date. If there's silence for two months, write; if you change advocates, you're entitled to your file once fees are settled.
 
 ## Next
 

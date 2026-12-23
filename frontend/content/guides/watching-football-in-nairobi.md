@@ -3,6 +3,7 @@ title: Watching football in Nairobi
 short_title: Watching football
 description: Watching football in Nairobi - Kenyan Premier League clubs and stadiums, the Mashemeji derby, tickets, Harambee Stars, and pubs showing European games.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Football is Kenya's most popular sport. Nairobi has the country's biggest
@@ -65,6 +66,29 @@ watching at home, see [TV and streaming in Kenya](/guides/tv-and-streaming-in-ke
 
 Five-a-side pitches and amateur leagues are everywhere. See
 [Sport and fitness in Nairobi](/guides/sport-and-fitness-in-nairobi).
+
+## Your first derby
+
+The Mashemeji derby is the match to see at least once. Gor Mahia fans wear **green**, AFC Leopards fans **blue and white**. If you don't support either, wear neither, and buy a seat in the main stand.
+
+1. Buy the ticket before the day.
+2. Arrive two hours ahead, by ride or matatu, and get down some way from the gate.
+3. Expect to be searched. Bottles, lighters and umbrellas may be taken.
+4. Stay until the crowd thins. Most trouble, when there is any, is outside and just after the whistle.
+
+Drums, brass and songs in Dholuo and Luhya go on all afternoon, and are half the reason to come.
+
+## Going with children
+
+Pick an ordinary league match in the afternoon, sit in the main stand near an exit, and write your phone number on the child's arm. Bring water in a soft bottle and ear protection for little ones.
+
+## Women's and youth football
+
+The women's league and school tournaments draw smaller crowds, are cheap or free, and have produced national team players. Clubs announce matches on their own pages.
+
+## Choosing a bar for a big match
+
+Ask three questions by phone: is there a table charge, is the sound on, and what happens if two matches clash? For a late Champions League night, arrange the ride home before kick-off, as prices jump at full time.
 
 ## Next
 

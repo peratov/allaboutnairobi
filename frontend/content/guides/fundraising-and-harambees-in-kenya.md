@@ -3,6 +3,7 @@ title: Harambees and fundraising in Kenya
 short_title: Fundraising and harambees
 description: How Kenyans raise money together - harambees for medical bills, fees and funerals, online fundraising, running a transparent appeal, and fake appeals.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 **[[Harambee]]** - "let's all pull together" - is how Kenyans raise money
@@ -60,6 +61,28 @@ Health insurance, life cover and savings reduce the need for appeals. See
 [Health insurance in Kenya](/guides/health-insurance-in-kenya),
 [Life insurance in Kenya](/guides/life-insurance-in-kenya) and
 [Chamas in Kenya](/guides/chamas-in-kenya).
+
+## A message that works
+
+People give when they understand. A good one fits on a phone screen:
+
+> *Our brother Peter Otieno, 34, needs surgery at Kenyatta National Hospital on 12 March. The bill is KES 480,000, SHA pays 200,000, and the family has raised 90,000. We need 190,000. Paybill 000000, account PETER. Treasurer: Mary, 07xx. We'll post the total each evening.*
+
+It has a name, a reason, a figure, what's already covered, one way to pay, and someone to ask. Leave out photographs of a sick person's face unless they agreed.
+
+## Which way to collect?
+
+- **A personal number** is quickest, but it has daily limits and people trust it less.
+- **A bank or M-Pesa paybill** takes some days, and leaves a statement.
+- **An online platform** reaches family abroad and shows the total. Ask what share it keeps, and when it pays out.
+
+## If there's money left, or not enough
+
+Decide before you begin, and say so: "Anything over goes to his recovery and the children's fees". If you fall short, tell people and ask the hospital's social work office about paying in parts. A family that is silent after a harambee finds it hard to hold another.
+
+## When you can't give
+
+It's fine to give little, or to give time: drive someone, cook, sit at the hospital. If you're asked every week, set a monthly sum for it and stop there.
 
 ## Next
 

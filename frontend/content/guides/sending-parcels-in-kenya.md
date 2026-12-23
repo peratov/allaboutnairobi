@@ -3,6 +3,7 @@ title: Sending parcels in Kenya - couriers and buses
 short_title: Sending parcels
 description: How to send a parcel or documents within Kenya and abroad from Nairobi - couriers, Posta, bus and matatu parcel services, boda deliveries, and tips.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Sending something [[upcountry]], across Nairobi or abroad is easy once you
@@ -54,6 +55,40 @@ know the options. Price, speed and security differ a lot between them.
 Many Kenyan homes don't have a street address that couriers can use. A
 **P.O. box** at Posta is still common for businesses and official mail;
 otherwise give a clear landmark and a phone number.
+
+## Which one for what?
+
+| You are sending | Use |
+| --- | --- |
+| Keys or a document across town | A rider booked in an app |
+| Clothes or a phone to Kisumu | A bus parcel office |
+| A title deed or certificate | A courier, with a signature on delivery |
+| A sofa or a fridge | A lorry from your fundi's or mover's contacts |
+| A small gift to Europe | Posta, tracked |
+| An urgent contract abroad | An international courier |
+
+## Sending by bus, step by step
+
+1. Find which company goes there. Most offices are around River Road, Accra Road and Afya
+   Centre in the CBD.
+2. Go before noon, so that it leaves the same evening.
+3. Write the **receiver's name, phone and town** on the parcel, and your own.
+4. Say what's inside and what it's worth. The price goes by size, weight and value.
+5. Photograph the parcel and the receipt. Send both to the receiver.
+6. They collect with an **ID and the code**. Fees for late collection start after a few days.
+
+## Using a rider safely
+
+Book in an app so there is a name and a record. Pay **on delivery** when a stranger is selling
+to you, and open the parcel first. If you are the seller, take payment before the rider leaves:
+fake M-Pesa messages are common, so check your balance.
+
+## If it's lost
+
+Complain in writing the same week, with the receipt and proof of value. Companies often limit
+what they pay, unless you declared more. Licensed couriers answer to the Communications Authority,
+which takes complaints. For a real loss, the [Small Claims Court](/guides/small-claims-court-in-kenya)
+is quick.
 
 ## Next
 

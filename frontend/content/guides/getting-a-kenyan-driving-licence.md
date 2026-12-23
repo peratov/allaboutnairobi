@@ -3,6 +3,7 @@ title: Getting a Kenyan driving licence
 short_title: Driving licence
 description: Learning to drive and getting a smart driving licence through NTSA, and how foreigners convert a licence from home - the steps, documents and timing.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Driving licences in Kenya are issued by [[NTSA]] (the National Transport and
@@ -47,6 +48,35 @@ up to date, and renew before the expiry date on the card.
 
 Licences are issued by class - motorcycles, light vehicles, heavier vehicles
 and so on. A standard car licence does not cover a motorbike or a matatu.
+
+## What the fees are made of
+
+You pay in pieces, not once: the **provisional licence**, the **driving school**,
+the **test booking**, and the **card**. The school is by far the largest. eCitizen
+shows the government part before you pay, so use that and not an old price list.
+The normal card lasts **three years**.
+
+## Choosing a school
+
+- Check that it is **licensed by NTSA**, and that the instructor has a badge.
+- Ask how many hours you **drive**, not sit. Learners often share a car.
+- Ask if lessons use the car type you will drive. If you learn on an automatic,
+  you may be limited to one.
+- Do not take a "licence without lessons" deal. It can be cancelled, and an
+  insurer can refuse a claim.
+
+## If you are converting
+
+Two things cause most delays. The first is the **letter confirming your licence**:
+start with the authority at home, since some take weeks. The second is an
+expired or provisional foreign licence, which cannot be converted. The usual
+route covers cars and motorcycles; for lorries and buses expect a Kenyan test.
+
+## On the road
+
+Carry the licence whenever you drive. If a police officer asks, show it but keep
+hold of it if you can. See [Traffic offences](/guides/traffic-offences-and-fines-in-kenya)
+and [Driving in Nairobi](/guides/driving-in-nairobi).
 
 ## Next
 

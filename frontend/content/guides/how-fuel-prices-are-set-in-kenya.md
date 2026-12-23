@@ -3,6 +3,7 @@ title: How fuel prices are set in Kenya by EPRA
 short_title: How fuel prices are set
 description: Why petrol, diesel and kerosene prices in Kenya change on the 15th of each month - EPRA's review, the taxes and levies in a litre, and what moves the price.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenya does not leave fuel prices entirely to the market. The **Energy and
@@ -57,6 +58,40 @@ fuel feeds into household budgets.
 Selling above the EPRA cap is an offence. Note the station, date, time and
 price - keep your receipt - and report it to EPRA. See
 [Consumer rights in Kenya](/guides/consumer-rights-in-kenya).
+
+## Follow one litre
+
+An invented but typical example, to show the weights:
+
+| Part | Share of the price |
+| --- | --- |
+| The fuel, landed at Mombasa | About half |
+| Pipeline, storage, lorry | A few per cent |
+| Oil companies' and stations' margin | Under a tenth |
+| Taxes and levies | A third or more |
+
+So when the world price falls by 20%, the pump price falls by only about 10%, since the taxes in shillings mostly stay. It's also why petrol in Kenya can cost more than in neighbouring countries that buy from the same ships.
+
+## Why it's always a month behind
+
+EPRA works from cargoes that landed in the weeks before. If oil jumps today, you feel it on the 15th of next month, or the one after. If the news is bad on the 20th, you have some weeks.
+
+## Spend less on it
+
+- Tyres at the right pressure, checked monthly, save about 3%.
+- Remove the roof rack and the things in the boot.
+- Leave at 6.15 instead of 7. Idling in a jam burns up to a litre an hour.
+- Switch off at long stops.
+- Don't drive across town for a shilling less a litre. On 40 litres that's KES 40.
+
+## At the pump
+
+1. See the display at **zero** before they start.
+2. Ask by amount or litres, and stay out of the car or watch the screen.
+3. Take a receipt with litres on it.
+4. If your 45-litre tank takes 50, the pump is wrong. Tell EPRA.
+
+Fuel mixed with kerosene is rarer since the taxes were made similar, but a sudden knock or smoke after filling is worth reporting. Keep a sample.
 
 ## Next
 

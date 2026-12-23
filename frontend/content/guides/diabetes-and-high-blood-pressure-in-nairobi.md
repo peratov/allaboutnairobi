@@ -3,6 +3,7 @@ title: Diabetes and high blood pressure care in Nairobi
 short_title: Diabetes and blood pressure
 description: Getting checked for diabetes and high blood pressure in Nairobi, where to get treatment and medicines, what SHA covers, and living well with them.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Diabetes and high blood pressure (hypertension) are increasingly common in
@@ -61,6 +62,28 @@ See [Health checks and screening](/guides/health-checks-and-screening-in-nairobi
 - **Check at home** with a blood pressure monitor or glucose meter, sold at
   pharmacies.
 - **Keep appointments** for eye and foot checks.
+
+## Taking your own blood pressure
+
+1. No coffee, cigarette or rushing for 30 minutes. Empty your bladder.
+2. Sit with your back supported, feet flat, arm on a table at the height of your heart.
+3. Put the cuff on bare skin, above the elbow. Wrist monitors are less reliable.
+4. Rest five minutes, without talking.
+5. Take two readings a minute apart. Write both, with the time.
+
+Do it morning and evening for a week before a clinic visit. That page helps the doctor more than one reading in a noisy corridor.
+
+## A Kenyan plate for diabetes
+
+Fill **half** with *sukuma*, cabbage, *managu* or spinach. A quarter is protein: beans, fish, egg, chicken. The last quarter is *ugali*, rice, chapati or potatoes, about the size of your fist. You can still eat *ugali*, just not a mountain of it. Then look at drinks. Three cups of tea with two spoons of sugar each is six spoons a day. Sodas and packet juice do the most harm for the least pleasure.
+
+## Low sugar is an emergency too
+
+If someone on insulin or tablets becomes shaky, sweaty, confused or strangely angry, give **sugar now**: half a glass of soda or juice, or three spoons in water. Again after fifteen minutes if there's no change, then food. If they can't swallow, put nothing in the mouth, and go to a hospital.
+
+## Tablets cost money every month
+
+Tell the doctor what you can pay. Most first-line medicines have a cheap generic, and a public clinic may have them. Halving the dose to make them last is how strokes happen. If you feel dizzy or cough, ask to change; don't stop.
 
 ## Next
 

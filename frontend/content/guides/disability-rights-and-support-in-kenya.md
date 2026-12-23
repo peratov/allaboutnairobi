@@ -3,6 +3,7 @@ title: Disability rights in Kenya - NCPWD and tax relief
 short_title: Disability rights and support
 description: Registering with the National Council for Persons with Disabilities, the income tax exemption, cash transfers, work rights, education and getting around.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenya's Constitution protects the rights of persons with disabilities to
@@ -68,6 +69,32 @@ Access is improving but uneven. Newer malls, hotels and offices usually have
 ramps and lifts; older buildings, pavements and matatus often don't.
 Ride-hailing can be easier than public transport - see
 [Ride-hailing and delivery apps](/guides/ride-hailing-and-delivery-apps-in-nairobi).
+
+## Making the assessment go well
+
+- Ask the county hospital **which day** the assessment team sits. In many it's one morning a week.
+- Take old reports, X-rays, prescriptions, your ID, photographs and someone who knows your day.
+- Describe an ordinary bad day, not your best. "I can climb stairs, but then can't work for two hours" is useful.
+- Check the form before you leave: signatures, the stamp and the kind of disability. Missing stamps are the usual reason it comes back.
+
+## Asking for a change at work
+
+Put it simply, and in writing:
+
+> *I have low vision. With a larger monitor and a seat near the window I can do the whole job. The monitor costs about KES 25,000. May we meet this week?*
+
+Name the barrier, the change and the cost. Most changes are small: a ground-floor desk, a different hour to avoid the crush in matatus, a written summary of meetings. If the answer's no, ask for the reason in writing.
+
+## Getting about
+
+- Ask a mall, clinic or office by phone: is there a **step** at the door, does the lift work, is there a toilet I can turn in?
+- For a wheelchair, book a larger car and say so in the message to the driver.
+- At the airport, request help from the **airline** at least 48 hours before.
+- Sign language interpreters should be available in courts and public hospitals. Ask in advance.
+
+## If you're a parent
+
+Early help matters most. If your child isn't sitting by nine months, walking by eighteen or using words by two, ask for an assessment now and not "when they start school". Parents' groups for autism, cerebral palsy, Down's syndrome and deafness in Nairobi know which clinics and schools are good, and will tell you frankly.
 
 ## Next
 

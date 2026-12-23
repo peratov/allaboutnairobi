@@ -18,6 +18,10 @@ Road, and how far down it you live decides your day.
 - **Sunton** - denser and cheaper
 - **Mwiki** - at the far end, cheapest, with plots still being built on
 
+## On the map
+
+{% with guide_slug="living-in-kasarani-and-mwiki" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Rents
 
 Listings and guides in 2026 disagree more than usual. One-bedrooms were quoted from about **KES 14,000** in ordinary
@@ -68,6 +72,10 @@ on the superhighway.
 
 Rent sources: [BuyRentKenya, 2026](https://www.buyrentkenya.com/discover/how-much-rent-can-you-afford-in-nairobi-in-2026)
 and [Nairobi Leo](https://nairobileo.co.ke/features/article/24908/6-affordable-estates-to-live-around-nairobi-in-2026).
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-kasarani-and-mwiki" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

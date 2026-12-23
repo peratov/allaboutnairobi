@@ -17,6 +17,15 @@
 
 .sidebar-card p { font-size: var(--f-s); margin-bottom: var(--s); }
 
+.official-sources {
+	margin-top: var(--xl);
+	font-size: var(--f-s);
+
+	h2 { font-size: var(--f-m, 1.1rem); margin: 0 0 var(--s); }
+	ul { margin: 0; padding-left: var(--l, 1.5rem); }
+	li { overflow-wrap: anywhere; }
+}
+
 .verified-notice {
 	font-size: var(--f-xs);
 	color: var(--c-text-light);

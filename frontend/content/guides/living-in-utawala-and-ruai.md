@@ -18,6 +18,10 @@ schools and flats to rent, and matatus day and night.
 city's main **sewage treatment works** is out here too, and on some days you can smell it. Visit in the evening
 with the wind blowing before you decide.
 
+## On the map
+
+{% with guide_slug="living-in-utawala-and-ruai" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Renting here
 
 You can rent a whole **two- or three-bedroom house** for the price of a small flat west of town. Rents are among
@@ -67,6 +71,10 @@ at isolated plots. If you are building, pay for a guard, and do not leave cement
 
 Families building in stages, people who work near the airport, and those happy to swap an hour in traffic for a
 yard. If you do not own a car, test the last matatu home first.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-utawala-and-ruai" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

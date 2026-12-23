@@ -3,6 +3,7 @@ title: Breastfeeding at work in Kenya - your rights
 short_title: Breastfeeding at work
 description: Your rights as a breastfeeding mother at work in Kenya - lactation stations, paid nursing breaks under the Health Act, returning to work, storing milk.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Going back to work doesn't have to mean stopping breastfeeding. Kenya's
@@ -59,6 +60,34 @@ keeps.
 - Speak to your **union** if you have one.
 - Get advice - see [Free legal aid in Kenya](/guides/free-legal-aid-in-kenya)
   and [Working in Kenya](/guides/working-in-kenya).
+
+## Plan for the last month of leave
+
+| Weeks before | Do |
+| --- | --- |
+| 4 | Write to HR about where and when |
+| 3 | Pump once a day, after the morning feed. Freeze small amounts |
+| 2 | Someone **else** gives the cup or bottle, with you out of the room |
+| 1 | A trial day with the carer, and your real journey |
+| 0 | Go back on a Wednesday or Thursday, for a short first week |
+
+## A message to send
+
+> *I return on 4 March and am still breastfeeding. I'll need a private room with a lock and a socket, and the use of a fridge, for about 25 minutes at 10.30 and 3. I'm happy to discuss times that suit the team.*
+
+It's friendly, specific and dated. That matters if you ever need to show that you asked.
+
+## How long does milk keep?
+
+Common guidance for healthy babies: about **4 hours** at room temperature, up to **4 days** at the back of a fridge, and around **6 months** in a proper freezer. In a cool bag with frozen packs, up to a day. Warm it in a cup of hot water, never a microwave, and throw away what's left after a feed. On a hot day or if your baby was premature, use less time, and ask your nurse.
+
+## If you do shift or domestic work
+
+No fridge? A flask of ice and clean jars work for a day. Expressing by hand is free, and quick with practice: ask at the clinic to be shown. If you can't express at all, feed fully before work, as soon as you're home, and at night. Many babies take most of their milk then, and your supply follows.
+
+## Sore or blocked
+
+A hard, painful, red patch with fever may be mastitis. Keep feeding or pumping on that side, and see a clinician within a day.
 
 ## Next
 

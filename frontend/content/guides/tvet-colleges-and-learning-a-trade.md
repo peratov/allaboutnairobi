@@ -3,6 +3,7 @@ title: TVET colleges and learning a trade in Kenya
 short_title: TVET and trades
 description: Technical and vocational training in Kenya - TVET colleges and polytechnics, KUCCPS placement, certificates, NITA trade tests, funding and attachments.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Not every good career starts at university. Electricians, plumbers,
@@ -72,6 +73,33 @@ learn.
 - Many tradespeople start their own business. See
   [Small business ideas in Nairobi](/guides/small-business-ideas-in-nairobi)
   and [Registering a business](/guides/registering-a-business-in-kenya).
+
+## Pick by the work, not the name
+
+Spend a day with someone who does it. Ask an electrician, a chef or a welder if you may carry tools for free. You'll learn more than from a prospectus: how the body feels at four in the afternoon, how they find customers, and when they're paid.
+
+Then ask yourself:
+
+- **Will people always need it?** Plumbing, fridges, solar, motor electrics, care for the old, cooking.
+- **Can I start with few tools?** Hair, tiling, painting: yes. A machine shop: no.
+- **Is it licensed?** Electrical work is, which keeps prices up for those who have it.
+
+## Looking round a college
+
+1. Go into the **workshop**. Is there one machine between five, or fifty?
+2. Is there dust on the tools?
+3. Ask who finds the **attachment**: you or them?
+4. Ask last year's class where they are now. Get two phone numbers.
+5. See the TVETA certificate, and which *body* gives the exam. The course needs approval as well as the college.
+6. Get all the fees on one sheet: tuition, exam, materials, overalls, caution money.
+
+## From attachment to job
+
+Come early, sweep, ask one good question a day and keep a notebook with photographs of each job. About the third week, someone will be ill, and you'll be asked to do the real thing. Many people are hired where they did their attachment. Before you leave, ask for a letter that lists what you can do.
+
+## Already good at it?
+
+If you've worked for years without a paper, look into **recognition of prior learning** as well as NITA's trade tests. You're assessed on what you can do, without going back to a classroom.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Your first weeks in Nairobi
 short_title: First weeks
 description: Where to stay while you look for a flat - hotels, serviced apartments and short lets - and a day-by-day plan for your first fortnight in Nairobi.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Do not sign a lease from abroad. Stay somewhere temporary for the first few
@@ -50,6 +51,38 @@ can view flats at different times of day.
 - Learn a few words - see [Swahili for daily life](/guides/swahili-for-daily-life).
 - Meet people through work, sports clubs, running groups, places of worship
   and community groups - see [Sport and fitness](/guides/sport-and-fitness-in-nairobi).
+
+## What to sort before you fly
+
+- An [[eTA]] or your permit approval, printed.
+- **Two weeks** of accommodation near work, with backup power.
+- A bank card that works abroad, and a second one kept apart.
+- Certified copies of degree, birth and marriage certificates. They are slow to get
+  from here.
+- Prescriptions, with the drugs' generic names.
+
+## Things that surprise people
+
+- **It gets cold.** Nairobi is high. From June to August you want a jumper indoors,
+  since homes have no heating.
+- **It gets dark at about 6.45pm all year.** Plan viewings and walks before that.
+- **Everything runs on a phone number.** Until you have M-Pesa you are a guest.
+- **"I'm on the way"** can mean "I'm about to leave". Add an hour.
+- **Prices start high** where nothing is marked. Ask a colleague what they pay.
+
+## Mistakes that cost the most
+
+1. Paying a deposit to hold a flat you have only seen in pictures. See
+   [Rental scams](/guides/rental-scams-in-nairobi).
+2. Choosing a home at the weekend, when there is no traffic.
+3. Buying a car in the first month. Use rides first, and learn the roads.
+4. Working before the permit is issued. A pending application is not a permit.
+
+## Who can help
+
+Your employer's HR, your embassy's registration page, and neighbours. Say hello to
+the guard and the caretaker by name on the first day. They know which plumber
+comes, when the water does, and who is asking about you.
 
 ## Next
 

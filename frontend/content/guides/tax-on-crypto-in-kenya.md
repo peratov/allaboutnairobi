@@ -3,7 +3,7 @@ title: Tax on crypto in Kenya
 short_title: Crypto tax
 description: How crypto is taxed in Kenya since the Digital Asset Tax was repealed - excise on platform fees, income tax on trading and crypto pay, records to keep.
 date_created: 2026-11-10
-date_updated: 2026-12-22
+date_updated: 2026-12-23
 ---
 
 Kenya's crypto tax rules changed in 2025. The headline tax most people heard
@@ -53,6 +53,26 @@ closes - save them yearly.
 Declare crypto income in your annual return on iTax by {{ TAX_RETURN_DEADLINE }}, with your
 other income. See [Filing your KRA return](/guides/filing-your-kra-return-with-a-p9)
 and, if crypto is your business, [Turnover tax vs income tax](/guides/turnover-tax-vs-income-tax).
+
+## Three people, three answers
+
+- **Akinyi** is a designer paid 500 USDT by a client abroad. It's income on the day she's paid: she writes down the shilling value that day and declares it. If she keeps the coins and they rise, what happens to that later gain is the less settled part.
+- **Brian** buys and sells every day, with borrowed money and a spreadsheet. That's a **business**. His profit for the year, after fees, goes in his return.
+- **Chebet** put KES 20,000 into Bitcoin in 2022 and hasn't sold. There's nothing to declare yet, but she keeps the receipt.
+
+If you're somewhere between Brian and Chebet, ask a tax adviser which you are before you file, not after.
+
+## Can KRA see it?
+
+Assume so. Licensed platforms have to identify customers, M-Pesa and banks keep records, and Kenya has been working on rules under which platforms report to tax authorities and countries exchange the data. "It was on a foreign exchange" isn't a plan.
+
+## Losses
+
+If you trade as a business, your losing trades come off your winning ones, provided that you have the records. Coins lost to a scam or a forgotten password are much harder to claim. Keep the police report.
+
+## A simple record
+
+One sheet, one line for each deal: date, what, how many, value in shillings, fee, platform, reason. Take the shilling value from the platform on that day and keep a screenshot. Ten minutes a month saves days when the return is due.
 
 ## Next
 

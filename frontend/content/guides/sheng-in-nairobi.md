@@ -3,6 +3,7 @@ title: Sheng - a beginner's guide to Nairobi slang
 short_title: Sheng
 description: What Sheng is and how it's used in Nairobi - common greetings, money, transport and everyday words - and when to stick to Swahili or English instead.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 [[Sheng]] is Nairobi's street language - a fast-changing mix of **Swahili**
@@ -67,6 +68,43 @@ fare, the **dere** (driver) drives, and **"shuka"** means get off. See
 Kenyan music, comedy and radio are the best teachers. For everyday Swahili,
 see [Swahili for daily life](/guides/swahili-for-daily-life) and the
 [glossary](/glossary).
+
+## Numbers and money
+
+You will hear these most, at the stage and the kiosk:
+
+| Sheng | Amount |
+| --- | --- |
+| Mbao / blue | KES 20 |
+| Finje / chuani | KES 50 |
+| Soo / kioo | KES 100 |
+| Rwabe | KES 200 |
+| Jirongo / punch | KES 500 |
+| Thao / ngiri / K | KES 1,000 |
+
+So *"ni soo mbili"* at the stage means the fare is 200. Words differ by estate, so
+if you aren't sure, say the number in Swahili or show it on your phone.
+
+## Turning words around
+
+Part of the fun is swapping syllables or cutting the end off. *Gari* (car) may
+become *rigari*, and a place loses half its name: Rongai is *Ronga*, Buruburu is
+*Buru*, Eastleigh is *Isich*, Githurai is *Githu*. English verbs take Swahili
+grammar: *nime-park*, "I have parked".
+
+## A short talk at the stage
+
+> **Niaje bro, mat za tao?** - Hi, are these the matatus to town?
+> **Ndio, ingia. Ni soo.** - Yes, get in. It's a hundred.
+> **Poa. Nishukishie Globe.** - Fine. Drop me at Globe.
+
+## Be a little careful
+
+- **Kanjo** and **karao** (police) are said about people, not to them.
+- Some words for women are rude. *Manzi* is mild. If you only heard it in a song,
+  don't use it.
+- Nobody expects a visitor to speak Sheng, and older people may reply in English on
+  purpose. Take the hint.
 
 ## Next
 

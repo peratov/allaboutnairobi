@@ -3,6 +3,7 @@ title: Nairobi's markets, from Marikiti to Toi
 short_title: Markets in Nairobi
 description: Nairobi's main markets - Wakulima for fresh produce, Gikomba and Toi for mitumba, City Market, Kariokor, Eastleigh and the Maasai Market - with tips.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Supermarkets are everywhere, but much of Nairobi still shops in its markets,
@@ -53,6 +54,43 @@ its speciality.
   of you. See [Safety in Nairobi](/guides/safety-in-nairobi).
 - **Wear closed shoes** - markets can be muddy in the rains.
 - **Wash produce** well at home.
+
+## What day, what hour
+
+| Market | Best time |
+| --- | --- |
+| Marikiti (Wakulima) | 4 to 7am, not Sunday |
+| Gikomba | 6 to 9am, Tuesday to Friday |
+| Toi | Weekday mornings |
+| City Market | Before noon, for fish and flowers |
+| Kariokor | Any weekday |
+| Eastleigh | Mornings, not Friday at midday |
+| Maasai Market | From 10am, on the day it's at that place |
+
+## Bargaining without a fight
+
+1. Greet first. "Habari ya asubuhi?" is worth 10%.
+2. Ask the price, look surprised, smile.
+3. For crafts, offer about **half** and meet near two-thirds. For clothes, take off a quarter. For vegetables, don't argue; ask for *nyongeza*, a little extra in the bag.
+4. Buy two or three from the same person.
+5. Say thank you and walk slowly. If they call you, it's your price.
+6. Once you name a price and they agree, you **buy**.
+
+## Words for the stall
+
+- *Bei gani?* - how much?
+- *Punguza kidogo* - bring it down a little
+- *Ya mwisho?* - your last price?
+- *Naangalia tu* - I'm just looking
+- *Nipatie ya mia* - give me a hundred shillings' worth
+
+## With a mama mboga
+
+Find one near your gate and stay with her. She'll chop your *sukuma*, keep the good avocados, tell you which day the tomatoes come, and let you pay tomorrow. It's worth more than saving ten shillings elsewhere.
+
+## Fires
+
+Gikomba and Toi have burned many times. Notice the way out, and don't leave stock you can't afford to lose overnight.
 
 ## Next
 

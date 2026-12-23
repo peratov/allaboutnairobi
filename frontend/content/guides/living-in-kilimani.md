@@ -18,6 +18,10 @@ cafés, hospitals, gyms and offices in Upper Hill and Westlands. It is on the
 - **Less so** families wanting a garden and quiet, who often look at
   Lavington, Kileleshwa or further out.
 
+## On the map
+
+{% with guide_slug="living-in-kilimani" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Rents
 
 Rough asking rents for unfurnished flats in 2026 listings:
@@ -84,6 +88,10 @@ rationed. Ask whether the building has a **borehole** or storage tanks, and a
 - Ask about **water, power backup and parking**.
 - Check noise from bars and construction nearby.
 - Read [Finding housing](/guides/finding-housing) for deposits and scams.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-kilimani" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Compare
 

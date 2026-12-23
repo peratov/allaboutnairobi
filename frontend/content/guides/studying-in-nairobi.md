@@ -3,6 +3,7 @@ title: Studying in Nairobi
 short_title: Studying
 description: Universities and colleges in Nairobi, KUCCPS placement and funding for Kenyan students, checking accreditation, and the student pass for foreigners.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi has Kenya's largest concentration of universities and colleges, public
@@ -54,6 +55,44 @@ through it. A student pass does not allow you to work.
   shuttle buses.
 - **Money.** See the [budget planner](/tools/budget-planner) and
   [Cost of living in Nairobi](/guides/cost-of-living-in-nairobi).
+
+## Comparing two offers
+
+A letter with your name on it is not yet a good course. For each one, write down:
+
+- **The whole cost to graduate**, with exam, library, attachment and graduation
+  fees. Ask for the fee structure, not the first term.
+- **Professional recognition.** Law, medicine, nursing, engineering, accounting and
+  teaching need the approval of the professional body as well as the CUE.
+- **Where the classes are.** A "Nairobi campus" can be a floor in a CBD building,
+  with the labs an hour away.
+- **How long it really takes.** Ask a third-year student about missing marks and
+  strikes.
+
+## A calendar for new students
+
+| When | What |
+| --- | --- |
+| After KCSE results | KUCCPS opens course choices |
+| Before you report | Apply for the government loan and scholarship |
+| Reporting week | Registration, student ID, medical form |
+| First month | Join SHA or show other cover |
+
+Most universities begin the main intake in August or September. Private ones also
+take students in January and May.
+
+## If you come from abroad
+
+Apply for the pass **before term**, since it can take weeks. Have your
+certificates equated if the university asks, and carry medical cover. Renew the
+pass before it ends: staying on without one brings a fine. Check a foreign
+qualification will be accepted at home before you pay for it here.
+
+## Getting through the first month
+
+Buy a second-hand laptop and mattress from students who are leaving. Notices go up
+at the gates in July and December. Don't carry a laptop openly on a CBD street at
+dusk.
 
 ## Next
 

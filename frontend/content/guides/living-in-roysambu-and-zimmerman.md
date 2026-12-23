@@ -16,6 +16,10 @@ large mall sits at the roundabout, and there are more small flats to let here th
 - **Zimmerman**, across towards Kamiti Road: dense, older and cheaper
 - **USIU Road** and Safari Park side: students, and some gated homes
 
+## On the map
+
+{% with guide_slug="living-in-roysambu-and-zimmerman" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Rents in 2026
 
 | | Roysambu, per month |
@@ -70,6 +74,10 @@ Students, first jobs, remote workers who like noise, and couples saving. Familie
 
 Rent sources: [Nairobi Leo, affordable estates in 2026](https://nairobileo.co.ke/features/article/24908/6-affordable-estates-to-live-around-nairobi-in-2026);
 [The Kenya Times](https://thekenyatimes.com/lifestyle/cheapest-places-to-live-in-nairobi-in-2026/).
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-roysambu-and-zimmerman" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

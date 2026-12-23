@@ -3,6 +3,7 @@ title: Attending a Kenyan wedding - what to give and wear
 short_title: Attending a wedding
 description: A guest's guide to weddings in Kenya - committee meetings and contributions, ruracio and other ceremonies, what to wear, gifts, timing and the reception.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenyan weddings are big, joyful and often long - and guests are part of
@@ -55,6 +56,33 @@ friend, knowing what to expect helps you join in.
   family and friends.
 - **Photos** - ask before posting the couple's photos online.
 - **Leave after** the couple or the main programme ends, if you can.
+
+## How much to give?
+
+There's no fixed sum. It depends on how close you are, what you earn, and whether you've already given to the committee. A useful rule is to cover at least your own plate, and more for close family. A colleague may join a group gift at work. If money is short, give something small and come anyway, since being there counts. Write your name on the envelope or in the M-Pesa message.
+
+## The words you'll hear
+
+- **Ruracio** (Kikuyu), **ayie** or **nyombo** (Luo), **ntheo** (Kamba): visits and gifts between the two families
+- **Bibi harusi / bwana harusi:** bride and groom
+- **Shangwe / vigelegele:** the high joyful cry. Join in.
+- **Kamati:** the committee, which will want your pledge
+- **Mwalimu wa sherehe (MC):** the person you obey all day
+
+## A day, roughly
+
+| Invitation says | What happens |
+| --- | --- |
+| 10am | Guests drift in, and the choir begins |
+| 11am | The bride arrives, dancing slowly |
+| 1pm | Photographs. Find shade and a snack |
+| 2pm | Lunch, table by table |
+| 3pm | Speeches from both families, gifts, cake |
+| 5pm | Thanks, prayer, and the evening party for some |
+
+## If you're a foreigner
+
+You may be pulled up to dance, put at the front or asked to say a few words. Say "Asanteni sana, hongera kwa maharusi" (thank you, congratulations to the couple), and sit down to applause. Let elders be served before you, eat what's on your plate, and don't wear white.
 
 ## Next
 

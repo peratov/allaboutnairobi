@@ -3,6 +3,7 @@ title: Therapy and mental health support in Nairobi
 short_title: Therapy and mental health
 description: Finding mental health support in Nairobi - counsellors, psychologists and psychiatrists, costs, insurance and SHA, online options, and help in a crisis.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Mental health support in Nairobi has grown quickly, with private counsellors,
@@ -62,6 +63,33 @@ If you or someone else is in immediate danger, call **{{ EMERGENCY_NUMBER }}**
 or go to the nearest emergency department. The **Kenya Red Cross** runs a
 toll-free line on **{{ RED_CROSS_EMERGENCY }}** that can connect you with
 support.
+
+## Counsellor, psychologist or psychiatrist?
+
+- You're grieving, stuck or fighting at home, but you can still work and sleep: **counsellor**.
+- You've been low or anxious for weeks, or something terrible happened: **psychologist**.
+- You can't sleep, eat or work, you hear or believe things others don't, or you think of ending your life: **psychiatrist**, or a hospital today.
+
+You can begin at any door. A good practitioner sends you to the right one.
+
+## Your first session
+
+It's mostly questions: what brought you, your family, your health, what you've tried. You don't have to tell everything. Ask at the end:
+
+- What do you think is going on?
+- How many sessions, how often, and at what cost?
+- What do you write down, and who can see it?
+- What do I do if it gets bad between sessions?
+
+After three or four, you should feel understood, if not yet better. If you don't, it's all right to change.
+
+## When money is short
+
+Ask for a trainee supervised by a qualified therapist, a group, or a shorter session. University clinics, churches and mosques with trained counsellors, and public hospitals all cost less than a private room in Westlands.
+
+## Helping someone else
+
+Say what you've seen: "You haven't been out for two weeks, and I'm worried". Listen more than you advise. Ask directly about suicide; asking doesn't plant the idea. If the answer is yes, stay with them, move medicines and pesticides out of reach, and go to a hospital together. Attempting suicide is an illness to treat: in 2025 the High Court found the law that punished it unconstitutional.
 
 ## Next
 

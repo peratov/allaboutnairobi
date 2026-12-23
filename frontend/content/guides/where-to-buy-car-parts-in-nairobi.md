@@ -3,6 +3,7 @@ title: Where to buy car parts in Nairobi
 short_title: Car parts
 description: Buying spare parts in Nairobi - Kirinyaga Road and Grogan, Industrial Area dealers, genuine and ex-Japan parts, and avoiding fakes and overcharging.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Most cars in Nairobi are Japanese imports, and the city has a huge trade in
@@ -51,6 +52,37 @@ ask saves a lot of money.
 Many people buy the part themselves and pay a [[fundi]] to fit it - so you
 know what went in. Ask friends for a trusted mechanic, and keep your old
 parts until the job is done. See [Finding a fundi](/guides/finding-a-fundi-in-nairobi).
+
+## Know your car before you go
+
+Japanese cars were sold under many names, and the same model can have different brakes. Take:
+
+- the **chassis number and model code** from the plate (such as *NZE141*)
+- the engine code
+- the part, or a picture with a ruler beside it
+
+"Brake pads for a Fielder" gets you a guess. "NZE141, front" gets you the right box.
+
+## Spotting a copy
+
+- Spelling mistakes, blurred printing, or a hologram that doesn't change
+- A box much newer or older than the part
+- The part number missing from the part itself
+- A bearing that feels rough when you turn it by hand
+- A price a third of everybody else's
+
+Many brands let you check a code on the box by phone. Do it at the counter.
+
+## Buying a used engine or gearbox
+
+1. Ask to **hear it run**, or see the compression tested.
+2. Compare the engine number with the paper they give you. You'll need it for the logbook if you change the engine.
+3. Get a written **start-up warranty**, often a week or two, and what they do if it fails.
+4. Have your mechanic there, and let them say no.
+
+## Is it stolen?
+
+Side mirrors, lights and control units are stolen to order. If someone offers to "find" one like yours by tomorrow, it may be from a car parked nearby, and you could be in trouble for having it. Engrave your own number plate on mirrors and glass.
 
 ## Next
 

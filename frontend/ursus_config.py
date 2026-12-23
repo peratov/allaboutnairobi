@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 import yaml
 from ursus.config import config
 
+from extensions.context_processors.area_facts import build_area_facts
 from extensions.context_processors.compare import build_compare
 from extensions.release import is_released
 from extensions.ad_breaks import ad_breaks
@@ -350,6 +351,22 @@ ctx["CENSUS_2019"] = load_yaml("geo/census-2019.yaml", {"meta": {}, "county": {}
 # The neighbourhood comparer: every neighbourhood joined to its constituency,
 # its census sub-county and its distances. See the module.
 ctx["COMPARE"] = build_compare(config.templates_path, config.content_path, is_released)
+def _official_sources() -> dict:
+    """Guide slug -> the official bodies to confirm it with, for the foot of the page."""
+    data = load_yaml("geo/official-sources.yaml", {"sources": {}, "guides": {}})
+    out = {}
+    for guide, keys in data["guides"].items():
+        assert (config.content_path / "guides" / f"{guide}.md").exists(), f"official-sources.yaml: no guide {guide}"
+        for key in keys:
+            assert key in data["sources"], f"official-sources.yaml: {guide} names unknown source {key}"
+        out[f"guides/{guide}"] = [data["sources"][key] for key in keys]
+    return out
+
+
+ctx["OFFICIAL_SOURCES"] = _official_sources()
+
+# The map and figures on each neighbourhood guide, from the same join.
+ctx["AREA_FACTS"] = build_area_facts(config.templates_path, ctx["COMPARE"], ctx["CENSUS_2019"])
 ctx["COMPARE_JSON"] = json.dumps(ctx["COMPARE"], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 def _phrasebook():
     """The Swahili phrasebook (/tools/phrasebook), checked as it loads."""

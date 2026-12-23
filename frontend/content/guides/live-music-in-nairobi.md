@@ -3,6 +3,7 @@ title: Live music in Nairobi - genres, venues and festivals
 short_title: Live music
 description: Where to hear live music in Nairobi - benga, rhumba and ohangla to gengetone, afrobeats, jazz and gospel - plus venues, festivals and theatres.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Nairobi is one of East Africa's music capitals. On any weekend you can find
@@ -54,6 +55,29 @@ online, often payable by M-Pesa. See the [events calendar](/events).
 - **Plan your ride home** with ride-hailing. See
   [Ride-hailing and delivery apps](/guides/ride-hailing-and-delivery-apps-in-nairobi).
 - Outdoor festivals can be cold after dark: bring a jacket.
+
+## Songs to start with
+
+Listen to these before you go, and you'll know the chorus:
+
+- **Benga:** D.O. Misiani and Shirati Jazz; Daniel Owino's guitars
+- **Taarab and coast:** Malika, in Fadhili William's or any other version
+- **Zilizopendwa ("the loved ones"):** Fadhili William, Daudi Kabaka, Les Wanyika's *Sina Makosa*
+- **Afro-fusion:** Eric Wainaina, Suzanna Owiyo, Ayub Ogada
+- **Pop and rap:** Sauti Sol, Nameless, E-Sir, Nyashinski
+- **Newer street sound:** Ethic's *Lamba Lolo*, which gave gengetone its first big hit
+
+## A night with a band
+
+A rhumba or *zilizopendwa* night starts around eight. The band plays long sets, couples dance slowly, and people of sixty share the floor with people of twenty-five. Stand up when someone asks you to dance: it's polite, and nobody minds your steps. It is usual to tip the musicians by placing a note near them or by the till number on the stage.
+
+## Hearing traditional music
+
+**Bomas of Kenya** has shown dances from many communities in one afternoon, and has been under redevelopment, so ask before you go. At a *ruracio* or a wedding you hear the real thing. Universities and schools compete each year in the **Kenya Music Festival**, and its rounds are open to the public.
+
+## If you play
+
+Bring your instrument to an open mic, often midweek in Kilimani, Westlands or at a cultural centre. Players are generous, and most bands need a bass player.
 
 ## Next
 

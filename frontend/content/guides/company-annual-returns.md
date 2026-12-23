@@ -3,6 +3,7 @@ title: Company annual returns in Kenya
 short_title: Company annual returns
 description: How to file a Kenyan company's annual return (CR29) on eCitizen, what else a company must file every year, and how to avoid being struck off the register.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Every limited company in Kenya must file an **annual return** with the
@@ -53,6 +54,35 @@ A company that is not trading must still file annual returns and tax returns.
 If you no longer need it, apply to **deregister** it properly rather than
 letting it lapse - a struck-off company's assets can pass to the state, and
 directors can face penalties.
+
+## A year on one page
+
+| When | What | Where |
+| --- | --- | --- |
+| Every month | PAYE, NSSF, SHA and housing levy if you have staff; VAT if registered | iTax and each fund |
+| Within six months of year end | Company income tax return | iTax |
+| After the incorporation anniversary | Annual return | eCitizen, BRS |
+| When the permit runs out | Business permit | Your county |
+| When someone joins or leaves | Directors, shares, beneficial owners | eCitizen, BRS |
+
+Put the incorporation anniversary in your phone with two reminders. It is on the
+certificate, and it is the date people forget, since nobody sends a bill.
+
+## If you are years behind
+
+1. Get a **CR12** from the registry to see what the register says
+   today.
+2. Correct directors and addresses first, or the returns will carry the mistake.
+3. File the oldest year first, then the next.
+4. Do the same on iTax, where a missing nil return blocks a
+   [tax compliance certificate](/guides/kra-tax-compliance-certificate).
+
+## Why it matters even for a small company
+
+Banks, tender boards and buyers check the register. An out-of-date CR12 can hold
+up a loan or a contract for weeks. If the company has been struck off, its bank
+account can be frozen, and bringing it back means an application and possibly a
+court.
 
 ## Next
 

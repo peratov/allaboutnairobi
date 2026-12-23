@@ -1,0 +1,29 @@
+{#
+	On a neighbourhood guide: a map drawn from our own map data, how far the
+	place is from things, and how people live there at the last census. See
+	extensions/context_processors/area_facts.py.
+#}
+{% set area = AREA_FACTS[guide_slug] %}
+{% set s = area.svg %}
+<figure class="area-map">
+	<svg viewBox="{{ s.box }}" role="img" aria-label="Map showing where {{ area.names }} {{ 'are' if area.rows|length > 1 else 'is' }} in Nairobi">
+		{% for c in s.shapes %}<path d="{{ c.path }}" class="{{ 'is-own' if c.own else '' }}" stroke-width="{{ (s.width / 420)|round(1) }}"/>{% endfor %}
+		{% for d in s.dots %}<circle cx="{{ d.x }}" cy="{{ d.y }}" r="{{ (s.width / (110 if d.main else 220))|round(1) }}" class="{{ 'is-own' if d.main else '' }}"/><text x="{{ (d.x - s.width * 0.012 if d.left else d.x + s.width * 0.012)|round(1) }}" y="{{ (d.ty + d.size * 0.35)|round(1) }}" font-size="{{ d.size }}" stroke-width="{{ (d.size / 5)|round(1) }}"{% if d.left %} text-anchor="end"{% endif %} class="{{ 'is-own' if d.main else '' }}">{{ d.name }}</text>{% endfor %}
+		<path class="scale" d="M{{ s.scale.x }},{{ s.scale.y }}h{{ s.scale.w }}" stroke-width="{{ (s.width / 260)|round(1) }}"/><text x="{{ s.scale.x }}" y="{{ (s.scale.y - s.scale.size * 0.6)|round(1) }}" font-size="{{ s.scale.size }}" stroke-width="{{ (s.scale.size / 5)|round(1) }}">2 km</text>
+	</svg>
+	<figcaption>{{ area.names }}, with the {{ 'constituency they fall in' if area.rows|length > 1 and area.rows|map(attribute='constituency.id')|unique|list|length == 1 else ('constituencies they fall in' if area.rows|length > 1 else 'constituency it falls in') }} shaded. Explore it on the <a href="{{ SITE_URL }}/map">full map</a>.</figcaption>
+</figure>
+
+<div class="table-wrapper"><table>
+	<thead><tr><th>Straight-line distance</th>{% for r in area.rows %}<th>{{ r.name }}</th>{% endfor %}</tr></thead>
+	<tbody>
+		<tr><td>To the CBD (KICC)</td>{% for r in area.rows %}<td>{{ r.km.cbd }} km</td>{% endfor %}</tr>
+		<tr><td>To Westlands (Sarit)</td>{% for r in area.rows %}<td>{{ r.km.westlands }} km</td>{% endfor %}</tr>
+		<tr><td>To JKIA</td>{% for r in area.rows %}<td>{{ r.km.jkia }} km</td>{% endfor %}</tr>
+		{% for key, label in area.nearest.items() %}
+		<tr><td>{{ label }}</td>{% for r in area.rows %}<td>{{ r.near[key].name }}, {{ r.near[key].km }} km</td>{% endfor %}</tr>
+		{% endfor %}
+		<tr><td>Constituency</td>{% for r in area.rows %}<td><a href="{{ SITE_URL }}/map#constituency/{{ r.constituency.id }}">{{ r.constituency.name }}</a></td>{% endfor %}</tr>
+	</tbody>
+</table></div>
+<p class="area-note">Measured from our own <a href="{{ SITE_URL }}/map">map</a>, in a straight line: the road is always longer. The hospital, mall, green space and university are the nearest of the big ones on the map, not of every one in the city.</p>

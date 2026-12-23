@@ -3,12 +3,13 @@ title: Living in South B and South C, Nairobi - rents and commutes
 short_title: South B and South C
 description: What it is like to live in South B, South C, Nairobi West and Madaraka - good-value rents, estates, commutes to the CBD and JKIA, and daily life.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 South of the city centre, **South B**, **South C**, **Nairobi West** and
 **Madaraka** are long-established middle-class estates. They offer good value,
 a central location, and easy access to Mombasa Road and the airport. South B
-is in [Makadara](/map#constituency/makadara) and South C in
+is in [Starehe](/map#constituency/starehe) constituency and South C in
 [Lang'ata](/map#constituency/langata) on the map.
 
 ## The areas
@@ -19,6 +20,10 @@ is in [Makadara](/map#constituency/makadara) and South C in
   apartments.
 - **Nairobi West and Madaraka** - near Strathmore University and Nyayo
   Stadium, popular with students and young professionals.
+
+## On the map
+
+{% with guide_slug="living-in-south-b-and-south-c" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
 
 ## Rents
 
@@ -56,6 +61,34 @@ and take care with phones on the main roads. See
   supermarkets and markets in the estates.
 - **Health:** Mater Hospital in South B, and Nairobi West Hospital.
 - **Eating out:** plenty of local restaurants and [[nyama choma]] spots.
+
+## South B or South C?
+
+People treat them as one place, but they feel different once you live there.
+
+- **Pick South B** if you use matatus, work in the Industrial Area or want
+  shops at the gate. It has more people on the street, more noise, and flats
+  that go quickly because of it.
+- **Pick South C** if you have a car or children. The older courts of
+  maisonettes have shared yards behind one gate. There is a large Muslim
+  community, so mosques, halal butchers and Swahili and Somali food are close.
+- **Pick Nairobi West or Madaraka** if you study at Strathmore or want
+  somewhere to eat at midnight. Nairobi West's bars also mean noise, so ask for
+  a flat at the back.
+
+## Questions to ask at a viewing
+
+- **Which days does county water come?** Ask a tenant, not the agent, and look
+  at the tank.
+- **What happens on Mombasa Road at 7am?** Do the trip once before you sign.
+- **Is the flight path a problem?** South C is beside Wilson Airport, and small
+  planes start early.
+- **What is being built next door?** Old bungalows are being replaced by tall
+  blocks, which brings dust, noise and a lost view.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-south-b-and-south-c" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

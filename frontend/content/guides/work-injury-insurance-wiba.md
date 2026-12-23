@@ -3,6 +3,7 @@ title: Work injury insurance (WIBA) for employers in Kenya
 short_title: WIBA cover
 description: The Work Injury Benefits Act requires every Kenyan employer to insure staff, including house managers, guards and drivers. What WIBA covers and costs.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 The **Work Injury Benefits Act, 2007** (WIBA) makes every employer in Kenya
@@ -55,6 +56,40 @@ insurers price WIBA on your **annual wage bill**.
 
 Not insuring does not end the duty: an uninsured employer must pay the
 compensation personally, and failing to insure is an offence.
+
+## What to do after an accident
+
+**If you are hurt**
+
+1. Get treated, and tell the hospital it happened **at work**.
+2. Tell your supervisor the same day, in writing or by message.
+3. Take names and numbers of people who saw it, and photographs.
+4. Keep every record: treatment notes, receipts, sick sheets, payslips.
+5. Ask for a copy of the **accident report** the employer files.
+
+**If you are the employer**
+
+Report it to the Directorate of Occupational Safety and Health Services (**DOSHS**), at
+the county labour office. A death must be reported within **24 hours**, and other injuries
+within **seven days**, on its accident form. Tell the insurer at the same time.
+
+## How the money is decided
+
+A doctor gives a **percentage of disability**. The Director uses it with your earnings to
+work out the award, and the employer or insurer has to pay. If you disagree with the
+Director's decision, object in time: the days are counted from when you were told, so ask
+for the letter and its date. After that, the Employment and Labour Relations Court hears
+appeals.
+
+Don't sign a "full and final settlement" on a hospital bed. Have the labour office or a
+lawyer read it. See [Free legal aid](/guides/free-legal-aid-in-kenya).
+
+## Common excuses
+
+- *"You're casual."* Casual workers are covered.
+- *"You were careless."* That alone doesn't cancel compensation.
+- *"We have no insurance."* Then the employer owes it directly.
+- *"It's been months."* Claim anyway, and quickly. The usual limit is a year.
 
 ## Next
 

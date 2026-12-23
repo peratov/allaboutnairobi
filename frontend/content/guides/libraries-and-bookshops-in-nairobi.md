@@ -3,6 +3,7 @@ title: Libraries and bookshops in Nairobi
 short_title: Libraries and bookshops
 description: Where to read and buy books in Nairobi - public libraries, the McMillan restoration, cultural centre libraries, bookshops, second-hand books and Kenyan writers.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Nairobi has a lively book culture: public libraries being restored, busy
@@ -59,6 +60,27 @@ to newer names.
 
 Look for book launches, readings and literary festivals at the libraries,
 cultural centres and bookshops - they are usually free or cheap.
+
+## Joining a library
+
+Take your ID, one passport photo and a small fee, and ask for a child's card too, which needs a parent to sign. Reading in the building usually costs little or nothing. Borrowing needs membership and sometimes a deposit, which you get back when you leave. The KNLS headquarters in **Upper Hill** is the main public library building in the city. In exam season, from September to November, students fill it by nine, so come early or choose a branch.
+
+## Six books about this city
+
+- *A Grain of Wheat*, Ngũgĩ wa Thiong'o: independence, and what it cost
+- *The River and the Source*, Margaret Ogola: four generations of women
+- *Going Down River Road*, Meja Mwangi: building sites and bars in the 1970s
+- *Dust*, Yvonne Adhiambo Owuor: a shooting in Nairobi, and a family's silence
+- *One Day I Will Write About This Place*, Binyavanga Wainaina: growing up, very funny
+- *Nairobi Heat*, Mũkoma wa Ngũgĩ: a detective story
+
+## Buying on the pavement
+
+Look at the last page before you pay: some copies have pages missing or are pirated photocopies. Prices fall if you take three. Sellers will hunt for a title if you leave your number. Schoolbooks change with the curriculum, so check the **grade and edition** on the school's list.
+
+## Give books away
+
+Kaloleni and Makadara libraries, children's homes and estate libraries want children's books in good condition. Ask first what they need. Old encyclopaedias are nobody's gift.
 
 ## Next
 

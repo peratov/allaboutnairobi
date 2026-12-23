@@ -18,6 +18,10 @@ character, open late, and a good home if you like living in the middle of things
 
 New apartment towers have gone up fast. Many are large, with three or four bedrooms, built for extended families.
 
+## On the map
+
+{% with guide_slug="living-in-eastleigh" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Rents
 
 Eastleigh costs more than people expect. Demand from families and traders keeps **big flats** dear, often closer to [South C](/guides/living-in-south-b-and-south-c) than to Umoja. Small units are
@@ -65,6 +69,10 @@ pharmacies.
 - People who sleep well with noise
 
 If you want the shops without the noise, [Pangani and Ngara](/guides/living-in-ngara-and-pangani) are within walking distance.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-eastleigh" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

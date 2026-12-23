@@ -18,6 +18,10 @@ Built in the 1970s as public housing, Madaraka has low blocks of **two- and thre
 
 Ask who really owns the flat. Some units are let on by people who are tenants themselves. See [Rental scams](/guides/rental-scams-in-nairobi).
 
+## On the map
+
+{% with guide_slug="living-in-nairobi-west-and-madaraka" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Nairobi West
 
 On the other side, towards Wilson Airport, there are older **maisonettes and bungalows**, newer flats, a private hospital, and a shopping centre that turns into a street of bars and grills by evening. Residents
@@ -63,6 +67,10 @@ Both are considered fairly safe for areas so close to town. The usual trouble is
 ## Who it suits
 
 Strathmore students, health workers, young professionals in town and Upper Hill, and anyone who likes to eat out. Parents of small children often prefer South C, one junction further on.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-nairobi-west-and-madaraka" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

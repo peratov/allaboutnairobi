@@ -3,6 +3,7 @@ title: Starting a food business in Nairobi - permits
 short_title: Starting a food business
 description: The licences and checks a food business in Nairobi needs - business permit, food hygiene licence, food handlers' medical certificates, fire, KEBS and KRA.
 date_created: 2026-11-15
+date_updated: 2026-12-23
 ---
 
 Food is one of the most popular small businesses in Nairobi - a kibanda, a
@@ -59,6 +60,44 @@ listing you. See [Ride-hailing and delivery apps](/guides/ride-hailing-and-deliv
   [M-Pesa and mobile money](/guides/mpesa-and-mobile-money).
 - **Buy wholesale** - see [Buying wholesale in Nairobi](/guides/buying-wholesale-in-nairobi)
   and [Markets in Nairobi](/guides/markets-in-nairobi).
+
+## Price a plate
+
+Example: rice, beans and *sukuma* for 40 people.
+
+| | KES |
+| --- | --- |
+| Food | 2,400 |
+| Gas, water, packaging | 500 |
+| Helper for the day | 700 |
+| Share of rent and permits | 600 |
+| Waste, about 10% | 250 |
+| **Total** | **4,450**, or 111 a plate |
+
+At KES 150 you make about 39 on each, **if all forty sell**. Sell thirty, and you make almost nothing. So cook thirty until you've run out by 1.30 three days in a row. "It's finished" is good advertising.
+
+A common rule: ingredients should be about a **third** of the price.
+
+## In what order?
+
+1. Cook for a week for neighbours, and take orders.
+2. Find the place. Check water, drainage and who's nearby at lunchtime.
+3. Ask a **public health officer** to look *before* you build. Moving a sink later costs more.
+4. Food handlers' tests for everyone.
+5. Permit, hygiene licence, fire.
+6. Then paint the sign.
+
+## Delivery apps
+
+They bring customers and take a large commission, often a quarter or more. Work out if you still earn on a KES 300 order after commission and packaging. Many kitchens use them to be found, and put a card with their own number in the bag.
+
+## One bad day
+
+Food poisoning can end you. Keep hot food really hot and cold food cold, don't reheat rice twice, wash hands between money and food, and send home anyone with diarrhoea. If a customer calls to say they're ill, apologise, ask what they ate, throw out that batch and tell the others. Arguing on social media never helped anyone.
+
+## Suppliers
+
+Find two for each main thing. Tomatoes can triple in price in a wet month: change the menu, not the size of the plate.
 
 ## Next
 

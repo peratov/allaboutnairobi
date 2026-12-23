@@ -3,6 +3,7 @@ title: Commuter trains in Nairobi - routes, tickets and tips
 short_title: Commuter trains
 description: Using Nairobi's commuter rail - lines to Ruiru, Embakasi, Syokimau, Kikuyu and Limuru, tickets, timetables, the SGR link, and when the train beats the road.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenya Railways runs **commuter trains** from **Nairobi Central Station** to
@@ -35,7 +36,7 @@ timetable on its official channels before you rely on a train.
 
 ## Tickets
 
-- Fares are **low**, set by distance, and among the cheapest ways to travel.
+- Fares are **low** and set by distance. From Nairobi Central, Kenya Railways lists KES {{ TRAIN_FARE_KIKUYU }} to Kikuyu, KES {{ TRAIN_FARE_EMBAKASI }} to Embakasi and KES {{ TRAIN_FARE_SYOKIMAU }} to Syokimau or Ruiru.
 - Buy tickets at the station or with cashless payment where offered. Keep
   your ticket for inspection.
 - Fares are reviewed from time to time; check at the station.
@@ -56,6 +57,28 @@ timetable on its official channels before you rely on a train.
   at Syokimau. See [Nairobi to Mombasa](/guides/nairobi-to-mombasa).
 - Kenya Railways also runs some **longer-distance services** on the old
   metre-gauge line, such as to Nyahururu.
+
+## Is it worth it for you?
+
+The train beats the matatu when three things are true: you live within a **15-minute walk** of a station, you work near the CBD, and your hours are normal. A return trip each working day at KES {{ TRAIN_FARE_SYOKIMAU }} each way comes to KES {{ (TRAIN_FARE_SYOKIMAU * 44)|shillings }} a month. The matatu is often twice that in rush hour, and in the rain more.
+
+It doesn't suit you if you finish late, work in Westlands or Upper Hill, or need to be sure of arriving to the minute.
+
+## Your first morning
+
+1. Go the evening before to find the station and ask the time of the train. Some stations are hard to see from the road.
+2. Arrive 15 minutes early, with small money or M-Pesa ready.
+3. Stand towards the **middle** of the platform. The ends are the fullest.
+4. Keep off the footboard, however many people stand on it.
+5. At Nairobi Central, the crowd moves along Haile Selassie Avenue. Keep your phone away until you're out of it.
+
+Have a matatu route in mind for the evening when the train doesn't come.
+
+## Days without trains
+
+Kenya Railways stops the service at holidays, for repairs and during unrest. Over Christmas 2026 it suspended the Limuru, Lukenya, Ruiru, Syokimau and Embakasi trains **from 21 December to 4 January 2027**. It announces this on its social media, often a few days before. Look on Sunday evening for the week ahead.
+
+Sources: [Kenya Railways on commuter fares](https://krc.co.ke/ncr-passenger-train/), [Kenyans.co.ke on the holiday suspension](https://kenyans.co.ke/news/130437-kenya-railways-suspends-train-services-limuru-ruiru-and-3-other-stations)
 
 ## Next
 

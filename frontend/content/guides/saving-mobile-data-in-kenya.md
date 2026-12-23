@@ -3,6 +3,7 @@ title: Saving mobile data in Kenya - bundles, settings and Wi-Fi
 short_title: Saving mobile data
 description: How to make mobile data last longer in Kenya - choosing bundles, stopping out-of-bundle charges, phone and app settings, Wi-Fi, and when home fibre is cheaper.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Mobile data is the main way most Kenyans get online, and it can eat a
@@ -51,6 +52,44 @@ budget quickly. A few habits and settings make a bundle last much longer.
 
 For short visits, a local SIM or eSIM with a data bundle is usually
 cheapest. See [eSIMs and SIM cards for visitors](/guides/esims-and-sim-cards-for-visitors).
+
+## Where it goes
+
+Rough amounts, to show what matters:
+
+| Use | About an hour |
+| --- | --- |
+| Music | 50 to 150 MB |
+| Voice call by app | 30 to 60 MB |
+| Video call | 500 MB to 1.5 GB |
+| Video, low quality | 300 to 700 MB |
+| Video, high definition | 1.5 to 3 GB |
+| Short-video apps | 1 GB or more |
+
+So one evening of short videos uses more than a month of messages. Change **one**
+thing, the video quality, before you worry about the rest.
+
+## Five minutes that save the most
+
+1. In YouTube, TikTok, Instagram and Facebook, find **data saver** and turn it on.
+2. In WhatsApp, open Settings, then Storage and data. Set photos, audio, video and
+   documents to **Wi-Fi only**.
+3. In your app store, set updates to **Wi-Fi only**.
+4. In the phone's settings, sort apps by data used this month. Stop background data
+   for the top three you don't need.
+5. Set a **data warning** a little under your bundle.
+
+## If data disappears
+
+- Look for an app that updated or backed up overnight.
+- Check whether the bundle had an **expiry** or was split into day and night data.
+- See if someone is on your hotspot. Change its password.
+- Cancel paid content services you didn't ask for. Ask customer care for the list
+  and have them all stopped.
+
+If you still think you were charged wrongly, complain to the network and keep the
+reference number. The Communications Authority takes complaints that the network
+hasn't solved.
 
 ## Next
 

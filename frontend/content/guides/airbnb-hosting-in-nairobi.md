@@ -3,6 +3,7 @@ title: Airbnb and short-term rentals in Nairobi
 short_title: Airbnb in Nairobi
 description: Staying in or running a short-term rental in Nairobi - what guests should check, and hosts' rules on registration, the tourism levy, tax and building consent.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Nairobi has thousands of short-term rentals, from studios in Kilimani to
@@ -61,6 +62,33 @@ for VAT.
 
 Compare the numbers with a long-term let using the
 [rental yield calculator](/tools/rental-yield-calculator).
+
+## Is it worth it? A sum to try
+
+Suppose a one-bedroom would let for KES 60,000 a month on a normal lease, or for KES 5,000 a night.
+
+| | A month |
+| --- | --- |
+| 15 nights booked | 75,000 |
+| Platform fee, say 10% | - 7,500 |
+| Cleaning, 6 stays at 1,000 | - 6,000 |
+| Power, water, Wi-Fi, gas, soap | - 9,000 |
+| Repairs and lost items | - 4,000 |
+| **Left, before tax** | **48,500** |
+
+So half-full earns **less** than a tenant would. It takes about 18 nights to match the lease, and you've also bought furniture. Put in your own figures before you buy a flat for this.
+
+## What Nairobi guests complain about
+
+1. The hot shower doesn't work. Label the switch and say how long to wait.
+2. No water. Fill a tank, and send a message if the county supply is off.
+3. The guard didn't know they were coming. Send the name before noon.
+4. Noise from a building site that the listing didn't mention. Say it.
+5. The pin is in the wrong place. Give a landmark and a picture of the gate.
+
+## Problems with guests
+
+Take the platform's payment and a copy of the ID your building asks for. State the number of guests and that parties aren't allowed. Don't install **cameras inside**: it breaks platform rules and the law on privacy. An outside camera must be declared. If you fear for someone in the flat, call the police, not the group chat.
 
 ## Next
 

@@ -48,6 +48,7 @@
 {% if 'guide-index' in styles %}@import "css/components/guide-index";{% endif %}
 {% if 'flight-map' in styles %}@import "css/components/flight-map";{% endif %}
 {% if 'radio' in styles %}@import "css/components/radio";{% endif %}
+{% if 'area' in styles %}@import "css/components/area";{% endif %}
 {% if 'compare' in styles %}@import "css/components/compare";{% endif %}
 {% if 'phrasebook' in styles %}@import "css/components/phrasebook";{% endif %}
 {% if 'mmf' in styles %}@import "css/components/mmf";{% endif %}

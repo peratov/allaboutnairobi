@@ -3,6 +3,7 @@ title: The Hustler Fund - how the government loans work
 short_title: Hustler Fund
 description: How Kenya's Hustler Fund works - personal, bridge and group loans on your phone, the interest rate, the automatic savings, raising your limit, and the risks.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 The **Hustler Fund** (the Financial Inclusion Fund) is a government lending
@@ -59,6 +60,28 @@ services, but SACCOs and [chamas](/guides/chamas-in-kenya) can
 offer bigger loans for business. See
 [The true cost of mobile loans](/guides/mobile-loans-true-cost) and
 [SACCOs in Nairobi](/guides/saccos-in-nairobi).
+
+## What a loan costs, worked out
+
+Borrow KES 1,000 for the full {{ HUSTLER_FUND_TERM_DAYS }} days at {{ HUSTLER_FUND_INTEREST_RATE|percent }}% a year, and the interest is about **KES 3**. The savings part is held back from what you receive, so you get less in your hand than you owe. That is still far less than a typical loan app, which may charge many times that for the same period.
+
+So the cost isn't the danger. The danger is a small loan that you forget, that goes late, and that spoils your record for a bigger one.
+
+## Good and bad uses
+
+- **Good:** buying stock that you'll sell this week, or bridging three days to payday.
+- **Bad:** airtime for betting, school fees that need months to repay, or another loan.
+
+## When something isn't right
+
+- **You repaid but it still shows.** Keep the M-Pesa message. Check on `*254#` the next day, then contact the Fund with the code.
+- **Your limit fell.** Usually a late payment. Two or three small loans paid early bring it up again.
+- **You changed your number.** Update it before you borrow, or repayments can go astray.
+- **You never borrowed.** Someone has used your line or ID. See [Checking SIM cards registered in your name](/guides/checking-sim-cards-registered-in-your-name).
+
+## Your savings
+
+The short-term part is meant to be available to you on the Fund's terms, and the long-term part is for retirement. Look at the balance in the menu: many borrowers don't know that they have one.
 
 ## Next
 

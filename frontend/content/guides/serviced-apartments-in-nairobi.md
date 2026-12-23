@@ -3,6 +3,7 @@ title: Serviced apartments in Nairobi and their cost
 short_title: Serviced apartments
 description: Serviced apartments in Nairobi for a first month or a long stay - the best areas, what they cost compared with hotels and flats, and what to check.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 A **serviced apartment** is a furnished flat with hotel-like services:
@@ -60,6 +61,35 @@ Fake listings are common. Never pay a deposit for a property you have not seen
 or through someone you cannot verify; book through a platform with payment
 protection, or pay the operator's business account after a viewing. See
 [Finding housing](/guides/finding-housing#scams).
+
+## Comparing with a normal flat
+
+A serviced flat at KES 130,000 a month looks dear beside an empty one at KES 70,000. For a **three-month stay** add what the empty one needs:
+
+| | Serviced | Empty flat |
+| --- | --- | --- |
+| Rent, 3 months | 390,000 | 210,000 |
+| Power, water, Wi-Fi, cleaning | Included | 60,000 |
+| Furniture and kitchen, after resale | - | 120,000 |
+| Deposit tied up | Often one week | 70,000 or more |
+| **Spent** | **390,000** | **390,000** |
+
+These are example figures, so use your own. The usual result: serviced wins under three months, about even near three, and an empty flat wins after six.
+
+## Getting a better price
+
+- Ask for the monthly rate **in shillings**, and tell them your exact dates.
+- August, December and conference weeks are dear. February to May has empty flats.
+- Offer to pay monthly by bank, not the whole stay ahead.
+- Ask them to match the platform's price without its fee, after you've seen the flat.
+
+## Test it on the first evening
+
+Hot water in the shower, water pressure at seven, Wi-Fi in the **bedroom**, noise with the window open, a working safe and stove, and a call to reception at ten to see who answers. Report faults in writing that night. If you're staying a month, ask to pay for a week first.
+
+## For a company booking
+
+Get a proper eTIMS invoice in the company's name, and settle who pays for guests, laundry and an early departure.
 
 ## Next
 

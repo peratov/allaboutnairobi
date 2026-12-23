@@ -3,6 +3,7 @@ title: Credit cards in Kenya - how they work and alternatives
 short_title: Credit cards
 description: How credit cards work in Kenya - who issues them, interest and fees, paying online and abroad, virtual cards linked to M-Pesa, and building a credit record.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Credit cards are much less common in Kenya than in many countries - M-Pesa and
@@ -51,6 +52,40 @@ who already bank with them. You typically need:
 
 Using a credit card and paying on time builds a positive record with credit
 reference bureaus, which helps with loans and mortgages later.
+
+## How the interest-free days work
+
+Suppose your statement closes on the 25th and payment is due on the 15th.
+
+- You buy a fridge on **26 March**. It is on the statement of 25 April, due 15 May:
+  about **50 days** free.
+- You buy it on **24 March**. It is due 15 April: about **22 days**.
+- You pay only the minimum. Now interest usually runs on the **whole** purchase from the
+  day you bought it, and on new ones too.
+
+So put large purchases just after the closing date, and set a standing order for the full
+balance.
+
+## What the minimum payment does
+
+Paying the minimum keeps you out of default and in debt. On a balance of KES 50,000 at 3%
+a month, interest alone is **KES 1,500 a month**. If the minimum is 10%, only KES 3,500
+of your KES 5,000 comes off the debt. If you can't clear it in two or three months, ask the
+bank to move it to a loan, which is normally cheaper.
+
+## Before you accept a card
+
+- Interest **per month**, and what it is charged on
+- Yearly fee, and whether the "free" first year ends quietly
+- Fee for going over the limit or paying late
+- The mark-up on foreign payments
+- Whether insurance has been added
+
+## If something goes wrong
+
+Block the card in the app first, and then call. Report a charge you don't recognise in
+writing at once, since there is a time limit to dispute it. Ask for the **chargeback** form.
+If the bank won't help, see [Complaining about a bank](/guides/complaining-about-a-bank-in-kenya).
 
 ## Next
 

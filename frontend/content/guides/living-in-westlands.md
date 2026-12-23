@@ -17,6 +17,10 @@ paying for it. It is on the [map](/map#constituency/westlands).
 - **Those who want city life** - restaurants, bars and malls on the doorstep.
 - **Less so** anyone who values quiet evenings, or families wanting space.
 
+## On the map
+
+{% with guide_slug="living-in-westlands" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Rents
 
 Rough asking rents for unfurnished flats in 2026 listings:
@@ -76,6 +80,10 @@ controlled access. See [Safety in Nairobi](/guides/safety-in-nairobi).
 - **Parking and traffic** getting in and out of the building at rush hour.
 - **Water and backup power.**
 - Read [Finding housing](/guides/finding-housing) for deposits and scams.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-westlands" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Compare
 

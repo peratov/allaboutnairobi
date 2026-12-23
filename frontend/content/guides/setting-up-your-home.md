@@ -3,6 +3,7 @@ title: Setting up your home in Nairobi
 short_title: Setting up home
 description: Furnishing an unfurnished Nairobi flat - furniture made to order, second-hand, appliances, water, gas, security and the first-week shopping list.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Most Nairobi rentals come unfurnished, often without a fridge or cooker. This
@@ -60,6 +61,27 @@ appliances from power fluctuations.
 ## If you employ help at home
 
 See [Hiring household staff](/guides/hiring-household-staff).
+
+## What to buy first when money is tight
+
+Buy in the order you will miss things, and live with gaps for a month:
+
+1. **Night one:** mattress, bedding, curtain, bucket, lamp, padlock.
+2. **Week one:** gas and a two-burner cooker, two pans, plates, a table that can do two jobs.
+3. **Month one:** fridge. Before that, shop daily at the kiosk.
+4. **Later:** sofa, washing machine, television. A *mama fua* who washes by hand costs little by the day.
+
+## Ordering furniture without regret
+
+- Take a **photograph and measurements**, including the lift, stairs and front door.
+- Ask to press the foam and to see the frame **before** it is covered.
+- Name the wood in the receipt. "Hardwood" can be cypress with dark varnish.
+- Pay half at most, and give a date a week earlier than you need it.
+- Sit on it before you pay the balance.
+
+## Before you plug it all in
+
+Test every socket with a phone charger, run the shower, flush the toilet and photograph marks on the walls on the day you get the keys. Send the pictures to the landlord. It takes twenty minutes, and it is what gets your deposit back.
 
 ## Next
 

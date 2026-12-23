@@ -3,6 +3,7 @@ title: How to register to vote in Kenya
 short_title: Registering to vote
 description: How to register as a voter in Kenya before the 2027 election - who qualifies, what to bring, IEBC offices and Huduma Centres, checking details, transfers.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 To vote in Kenya's **general election on 10 August 2027**, you must be on
@@ -61,6 +62,36 @@ usually at embassies, and only for the presidential vote. See
 
 The register is closed some time before the election so it can be
 checked. **Register early** rather than waiting for the last weeks.
+
+## Six ballots, so the place matters
+
+In August 2027 you will mark **six** papers: president, governor, senator, woman representative, MP
+and ward representative. Only the first is the same everywhere. If you are registered upcountry and
+live in Nairobi, you choose leaders for a place you visit at Christmas, and must travel to do it.
+
+- **Register where you live** if you care about its roads, water and schools.
+- **Register at home** if your family and land are there and you're sure you'll travel. Fares rise
+  in election week.
+
+You can only be registered once. Registering twice is an offence.
+
+## If the machine won't take your fingers
+
+Worn or wet fingertips are common for people who work with their hands. Wash and dry them and try
+others. The clerk can record the problem, and on voting day there is a procedure for people the kit
+can't identify. Don't leave until you have your slip.
+
+## Check yourself before the day
+
+Open the register or send the SMS a few weeks after you register and again when it is published for
+**inspection**. Look at your name, ID number and **polling station**. Mistakes can be corrected in
+that window, and not on voting day.
+
+## Helping someone else
+
+You may take a parent or a person with a disability, but they must come in person. Nobody may hold,
+buy or photograph your ID "for registration". It's an offence, and it's how names get misused. See
+[Kenya's 2027 general election](/guides/kenyas-2027-general-election).
 
 ## Next
 

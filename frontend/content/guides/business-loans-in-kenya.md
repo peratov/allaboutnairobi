@@ -3,6 +3,7 @@ title: Business loans in Kenya - where small businesses can borrow
 short_title: Business loans
 description: Where a small business in Kenya can borrow - bank SME loans, SACCOs, government funds, the Hustler Fund and asset finance - and what lenders ask for.
 date_created: 2026-11-15
+date_updated: 2026-12-23
 ---
 
 Most small businesses in Nairobi start on savings, family money and the
@@ -52,6 +53,36 @@ its own cost, paperwork and risk.
 - **Check the lender is licensed** - see
   [Checking a financial firm is licensed](/guides/checking-a-financial-firm-is-licensed-in-kenya).
 - **Borrow less than you are offered** if the repayments squeeze your cash.
+
+## Flat rate or reducing balance?
+
+Two lenders offer KES 200,000 for a year "at 15%".
+
+- **Reducing balance:** interest is on what you still owe. You pay about **KES 16,600** in interest.
+- **Flat:** interest is on the full 200,000 all year: **KES 30,000**. That's really near 27% a year.
+
+Then fees. A 3% processing fee and insurance taken at the start may mean only KES 192,000 reaches you. Ask one question: *"If I take this today, how many shillings do I pay back in total, and on what dates?"* Compare those figures.
+
+## Can the business carry it?
+
+Take your worst month in the last twelve, not the average. After stock, rent and wages, what was left? The instalment should be **less than half** of that. If it isn't, borrow less or for longer.
+
+## Improve your chances in three months
+
+1. Put **every** sale through one till or account.
+2. Pay a small loan or supplier on time, so there's something good on your record.
+3. File your returns, even small ones.
+4. Write one page: what you'll buy, what it earns, how you'll repay if sales fall by a third.
+5. Ask the branch's SME officer what gets applications refused there.
+
+## Before you sign
+
+- Who's the **guarantor**, and do they know they may have to pay?
+- What can the lender take, and after how many missed payments?
+- Is there a charge for paying early?
+- Is your **home** on the paper? Think hard. A business can be started again.
+
+If you can't pay, go to the lender *before* the date. Most will reschedule for someone who comes early.
 
 ## Next
 

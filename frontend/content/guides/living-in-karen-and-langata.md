@@ -3,6 +3,7 @@ title: Living in Karen and Lang'ata, Nairobi
 short_title: Karen and Lang'ata
 description: What it is like to live in Karen and Lang'ata - houses with big gardens, rents, schools, wildlife on the doorstep, commutes and who each area suits.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Karen and Lang'ata lie on Nairobi's south-western edge, beside Nairobi
@@ -17,6 +18,10 @@ the [map](/map#constituency/langata).
   with families and people who want space.
 - **Lang'ata** - middle-class estates, townhouses and apartment blocks, closer
   to the city and Wilson Airport, and more affordable.
+
+## On the map
+
+{% with guide_slug="living-in-karen-and-langata" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
 
 ## Rents
 
@@ -65,6 +70,37 @@ and share security news. See [Safety in Nairobi](/guides/safety-in-nairobi).
 Many Karen homes rely on **boreholes** and large tanks, and outages can last
 longer on the edges of the grid. Ask about backup power and water. See
 [Utilities in Nairobi](/guides/utilities-in-nairobi).
+
+## The real cost of a big garden
+
+A house in Karen at KES 200,000 isn't a KES 200,000 house. Ask the present tenant about each of these:
+
+- a gardener, and often a guard by night as well as the alarm company
+- borehole power, or water lorries in a dry month
+- generator fuel, or batteries
+- a second car, since school, shops and work lie in different directions
+- tree cutting, fence repair, termites
+
+It isn't unusual for them to add **a third** to the rent. A townhouse in a gated court shares most of it.
+
+## Which part?
+
+- **Karen, near the Hub and Crossroads:** shops close by, more traffic.
+- **Hardy and Langata Road side:** nearer the park, the bypass and Wilson.
+- **Miotoni and Bogani roads:** big plots, quiet, dark at night.
+- **Lang'ata estates** (Otiende, Onyonka, Southlands, Ngei): maisonettes and flats around shared yards, walkable, with matatus to town.
+
+## Nature comes inside
+
+Close to the park and forest, you may meet monkeys in the kitchen, hyenas at the bins, snakes near woodpiles and, rarely, a leopard after dogs. Keep grass short, dogs in at night and bins shut. For a snake or a big cat, call the **Kenya Wildlife Service**, and don't try to be brave.
+
+## Before you sign
+
+Drive to work at 6.45am on a school day. Karen's roads are narrow, with several big schools, and the difference between term and holiday is half an hour. Then check whether the network works inside the house. Large stone houses under trees often have none.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-karen-and-langata" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

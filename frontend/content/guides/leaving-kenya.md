@@ -3,6 +3,7 @@ title: Leaving Kenya - a checklist
 short_title: Leaving Kenya
 description: What to sort out before you move away from Nairobi - notice and deposit, bills, tax, NSSF, bank accounts and M-Pesa, your car, permits and pets.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Leaving is easier with a month's head start. Work through this in roughly this
@@ -54,3 +55,24 @@ order.
 - [ ] Photograph the empty flat, meters and keys at handover.
 - [ ] Keep copies of your lease, receipts, payslips and tax records.
 - [ ] Say goodbye properly. Nairobi has a way of pulling people back.
+
+## Selling a household
+
+Post one list with prices and pictures, eight weeks ahead, and give the date you'll be gone. Sell in this order: car, big furniture, appliances (ask buyers to collect them in your last week), then kitchen things in boxes. Give the last of it to the people who worked for you. Take money by M-Pesa before anything leaves the gate, and check your balance and not the message.
+
+## Who to pay, and what they're owed
+
+For a house worker or driver, work out: salary to the last day, notice, untaken leave, and service pay if you haven't been paying NSSF. Tell them **early**, not in the last week. Write a reference with dates, duties and your new email address, and pass their number to the family that comes after you.
+
+## What catches people out
+
+- **Final salary held for tax.** An employer may keep it until they have clearance for someone leaving. Ask HR two months ahead.
+- **Loans and cards.** Pay and get a **clearance letter**. A small balance grows for years.
+- **Subscriptions** on a Kenyan card or paybill, from TV to security.
+- **M-Pesa** needs the SIM to be active. Move the money while you still have signal.
+- **Documents.** School reports, vaccination booklets, medical scans and police clearance are all ten times harder to get from abroad.
+- **Skins, shells, ivory and coral** can't go in your bag. Buy a receipt-backed carving instead.
+
+## If you own something here
+
+Give a trusted person or advocate a **limited** power of attorney, for named tasks only. See [Managing things from afar](/guides/kenyans-abroad-managing-things-from-afar).

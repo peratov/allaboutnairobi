@@ -3,6 +3,7 @@ title: Motor vehicle inspection in Kenya
 short_title: Vehicle inspection
 description: Which vehicles need NTSA inspection in Kenya - matatus, commercial vehicles and imports - the suspended rules for private cars, what is checked, preparing.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 The **National Transport and Safety Authority** ([[NTSA]]) inspects vehicles
@@ -61,6 +62,28 @@ including:
   [Transferring a car logbook](/guides/transferring-a-car-logbook).
 - Use only official NTSA centres and channels. Don't pay anyone to "get a
   pass" - it's illegal and dangerous.
+
+## A ten-minute check at home
+
+Do this the weekend before:
+
+1. **Lights.** Ask someone to stand behind while you press the brake, reverse and use each indicator.
+2. **Tyres.** Put a coin in the tread, look for cracks and bulges, and check the spare.
+3. **Brakes.** At walking pace in an empty yard: does it pull to one side, grind or sink?
+4. **Steering.** With the engine on, is there a dead patch before the wheels move?
+5. **Glass and wipers.** No crack in front of the driver. Wipers clear in one pass.
+6. **Under the car.** Fresh oil on the ground is a likely fail.
+7. **Belts, horn, triangle and extinguisher.**
+
+Replacing bulbs and wiper blades yourself is cheaper than a second visit.
+
+## If you fail
+
+You get a list of faults. Take the list to your mechanic and not a story about it, fix those things, and keep receipts. Go back inside the time given for a re-test. If you think the result is wrong, ask the officer in charge to look again while the car is still there.
+
+## Buying a matatu, van or taxi
+
+Ask for the current inspection certificate, and check that its chassis number matches the car. A sticker can be moved from one windscreen to another. Without a valid certificate you may not be able to insure it for hire or renew its licence.
 
 ## Next
 

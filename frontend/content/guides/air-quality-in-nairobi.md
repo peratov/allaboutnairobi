@@ -3,6 +3,7 @@ title: Air pollution in Nairobi and how to cut your exposure
 short_title: Air quality
 description: Nairobi's air pollution explained - traffic, dust, burning rubbish and cooking fuels, the worst places and times, live readings, and protecting your family.
 date_created: 2026-11-15
+date_updated: 2026-12-23
 ---
 
 Nairobi's air looks clear on most days, but monitoring shows fine-particle
@@ -52,6 +53,30 @@ look at the station nearest you rather than a city average.
 If air quality matters to you, look at homes away from main roads, the
 Dandora area and Industrial Area. See
 [Neighbourhoods of Nairobi](/guides/neighbourhoods-of-nairobi).
+
+## What the numbers mean
+
+PM2.5 is dust so fine that it passes from the lungs into the blood. It's measured in micrograms in a cubic metre of air (µg/m³), averaged over a year:
+
+| Limit | A year's average |
+| --- | --- |
+| World Health Organization guideline | 5 |
+| Kenya's own standard | 35 |
+
+A 2025 climate report by Kenya's Meteorological Department and researchers found Nairobi **inside Kenya's limit but well over the WHO's**. The highest readings were in crowded estates, at Dandora Phase 4, Kariobangi and Nyayo Estate Gate B in Embakasi. So a "legal" day isn't always a healthy one.
+
+## Reading an app
+
+Most apps turn the figure into a coloured index. Look at **PM2.5 now** and at the last 24 hours. One cheap sensor beside somebody's *jiko* can read very high, so compare two. Green or yellow: carry on. Orange: children, older people and anyone with asthma should run or play elsewhere or later. Red: stay in with the windows shut.
+
+## At home and at school
+
+- Air the house at midday, not during the evening traffic or while a neighbour burns rubbish.
+- A *jiko* indoors is both the biggest source for many families and a carbon monoxide danger. Never sleep in a room with one lit.
+- Ask your child's school if lorries idle at the gate at pick-up time. It costs nothing to stop.
+- Report open burning to the county or NEMA, with the place and time.
+
+Source: [SEI and Kenya Met on Nairobi's PM2.5](https://www.sei.org/?p=218336)
 
 ## Next
 

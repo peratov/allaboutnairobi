@@ -23,6 +23,10 @@ west, and community life is strong.
 - **Utawala** and **Ruai** - further out along the Eastern Bypass, newer and
   more spacious, popular with families building or buying their first home.
 
+## On the map
+
+{% with guide_slug="living-in-eastlands" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Who it suits
 
 - **People on a budget** who want to live inside Nairobi.
@@ -81,6 +85,10 @@ compare areas in the [neighbourhood comparer](/tools/neighbourhood-comparer).
   ones in Buruburu.
 - **Health** - hospitals and clinics along Jogoo Road, Outering Road and in
   Embakasi. See [Hospitals in Nairobi](/guides/hospitals-in-nairobi).
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-eastlands" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

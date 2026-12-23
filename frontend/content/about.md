@@ -49,7 +49,7 @@ So the figures are not typed into the guides. They live in one file,
 
 - **where it came from** &mdash; the Act, the regulation or the agency that
   publishes it
-- **when a person last checked it** against that source
+- **when it was last checked** against that source
 - **when it should be checked again**
 
 The guides pull their numbers from that file, so the PAYE bands in the tax

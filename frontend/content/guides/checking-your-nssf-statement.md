@@ -3,6 +3,7 @@ title: How to check your NSSF statement in Kenya and claim benefits
 short_title: NSSF statement and benefits
 description: How to check your NSSF contributions online, fix missing months, pay as a self-employed member, and claim retirement and other NSSF benefits.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 The [[NSSF]] (National Social Security Fund) is Kenya's national pension
@@ -60,6 +61,34 @@ the confirmation messages.
    offers it.
 
 Use only official NSSF channels. Nobody needs to be paid to "process" a claim.
+
+## Reading the statement
+
+Look at three things, in this order:
+
+1. **Months.** Count them. Twelve for each full year you worked.
+2. **Two amounts a month.** Yours and the employer's, which should match.
+3. **Interest.** NSSF adds a yearly return on the balance. It's declared after the year ends, so the latest line may be missing.
+
+One contribution can appear a month late, as employers pay by the 9th of the next month. Three missing in a row is a problem.
+
+## A letter that gets an answer
+
+> *Dear HR, my NSSF statement of 3 December shows no contributions for May to September, but my payslips show deductions totalling KES 10,800. Please send me the payment receipts, or tell me by 20 December when these will be paid.*
+
+Attach both. Send it by email so there's a date. Colleagues probably have the same gap, and a letter from five people moves faster.
+
+## Two numbers, or a wrong name
+
+Many people were registered twice by different employers. Take your ID and all the numbers to a branch, and ask to have them **merged**. Fix spelling and date of birth now. When you're sixty, or a widow at the counter, it takes far longer.
+
+## Your beneficiaries
+
+Update who gets the money when you marry, divorce or have a child. It's the part that families fight over. Tell one person where the number is written down.
+
+## Tier I and Tier II
+
+Contributions are in two parts. Your employer may send the second to an approved private pension instead. If your NSSF figure looks too small, ask HR about this first.
 
 ## Next
 

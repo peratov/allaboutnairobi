@@ -3,6 +3,7 @@ title: Festivals and annual events in Nairobi - a year in the city
 short_title: Festivals and events
 description: Nairobi's year of events - marathons, the Safari Rally, the Nairobi International Trade Fair, music and food festivals, holidays - and how to find what's on.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Nairobi's calendar is busy year-round, with sport, trade shows, music,
@@ -56,6 +57,27 @@ and [Museums and galleries](/guides/museums-and-galleries-in-nairobi).
   where to meet. See [Safety in Nairobi](/guides/safety-in-nairobi).
 - **Bring sun cover and rain gear** for outdoor events. See
   [Weather in Nairobi](/guides/weather-in-nairobi).
+
+## What a ticket really buys
+
+- **"Early bird"** is the same ticket, cheaper and first to sell out.
+- **"Advance"** and **"gate"** prices can differ by half. Decide a week before.
+- **"VIP"** often means a shorter bar queue and a chair, not a better view. Ask.
+- **Children** may be free under a certain age, or not allowed after dark.
+
+Check that the ticket has a code, the name of the seller and a refund rule if it rains or the headline act cancels. If the only way to pay is a personal phone number, don't.
+
+## A first-timer's plan for an outdoor day
+
+1. Go early. The headliner is late, but parking and shade go first.
+2. Wear closed shoes: grass turns to mud by five.
+3. Take a jumper, sunscreen, a power bank and a little cash for when the network is slow.
+4. Agree a meeting point that isn't "the stage".
+5. Leave fifteen minutes before the end, or stay an hour after it.
+
+## Free things
+
+Gallery openings, university concerts, church choirs, park runs and cultural-centre film nights cost nothing or nearly so, and are where many residents make their first friends.
 
 ## Next
 

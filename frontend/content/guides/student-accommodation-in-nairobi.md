@@ -3,6 +3,7 @@ title: Student accommodation in Nairobi
 short_title: Student accommodation
 description: Where university and college students live in Nairobi - campus halls, private hostels, student housing and shared rooms - with costs, checks and safety.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Finding a place to live is one of the first challenges for students coming
@@ -59,6 +60,29 @@ Never pay deposits to people you can't verify. See
 - Save emergency numbers - call **{{ EMERGENCY_NUMBER }}** in an emergency.
 
 See [Safety in Nairobi](/guides/safety-in-nairobi).
+
+## Hall, hostel or bedsitter?
+
+| | Good | Hard |
+| --- | --- | --- |
+| University hall | Cheapest, on campus | Shared, crowded, not guaranteed |
+| Private hostel | Bills and guard included | Rules, small rooms, rent by semester |
+| Shared bedsitter | Freedom, can cook | You carry the deposit and bills |
+| With family | Free or nearly | Hours in traffic |
+
+Compare the **whole semester**, with fares and food. A hostel at a higher rent can be cheaper than a far-off room and two matatus a day.
+
+## Sharing without falling out
+
+Write it down on one page before you move in: who pays which part, who holds the deposit, what happens if one person leaves in the middle of a semester, when guests may stay, and who buys the gas. Both of you sign. Friends stay friends that way.
+
+## If you have to leave in the long holiday
+
+Ask in the first week if you must pay for the holiday to keep your room, and if you may leave a locked box. Some hostels clear rooms in May and December. Don't leave a laptop, documents or a mattress with "a guy".
+
+## For parents paying from home
+
+Pay the hostel itself, not your child's agent. Ask for the caretaker's number and visit once in term time without notice. If your child is new to the city, being ten minutes from campus on a lit road is worth more than a gym.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Places of worship in Nairobi
 short_title: Places of worship
 description: Finding a place of worship in Nairobi - churches, mosques, Hindu and Sikh temples and a synagogue - with landmark buildings and visiting etiquette.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Faith is central to life for most Kenyans, and Nairobi has places of worship
@@ -59,6 +60,34 @@ ten is **Muslim**. Smaller communities follow **Hinduism**, **Sikhism**,
   [Funerals in Kenya](/guides/funerals-in-kenya).
 - Overnight services and amplified preaching can be loud; see
   [Noise and neighbours](/guides/noise-and-neighbours-in-nairobi).
+
+## Finding a new spiritual home
+
+Give yourself six weeks rather than one Sunday:
+
+1. List three places within half an hour of home. You won't keep going to one across town.
+2. Visit each twice, and stay for tea.
+3. Go to one midweek group. That's where you'll get to know people.
+4. Ask how the money is used, and who leaders answer to. Good ones publish accounts.
+
+## Be careful of
+
+A few preachers use faith to take money or do harm, and Kenyans learned it painfully at Shakahola in 2023, where hundreds died. Leave if you're told to:
+
+- stop medicines, food or school
+- cut off your family
+- "plant a seed" of money for a cure, a visa or a husband
+- keep something secret
+
+Report danger to the police or a chief.
+
+## If you're the visitor
+
+You may be asked to stand and say your name. A smile and "Good morning, I'm visiting from..." is enough. Sit at the back if you must leave early, as services can run three hours. In a mosque or temple, ask at the office first: many are glad to show you round outside prayer times. In a gurdwara you'll be offered *langar*, a free meal. Take a little and finish it.
+
+## Practical things
+
+Friday around 1pm the streets by Jamia Mosque fill, so plan around it. On Sunday mornings parking near big churches is full from eight. Christmas, Easter, Eid and Diwali are the best days to be invited by a neighbour, and to accept.
 
 ## Next
 

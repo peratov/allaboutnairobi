@@ -3,6 +3,7 @@ title: Sport and fitness in Nairobi
 short_title: Sport and fitness
 description: Running, cycling, gyms, golf, rugby, football and swimming in Nairobi - where to go, how the altitude affects you, and staying safe outdoors.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Kenya's athletes are famous for a reason, and Nairobi has an active sporting
@@ -61,6 +62,35 @@ memberships.
 - Use the forests' own paths and gates, and follow their opening hours.
 
 See [Staying safe in Nairobi](/guides/safety-in-nairobi).
+
+## Starting from nothing
+
+A month that has worked for many beginners at this altitude:
+
+| Week | Three times a week |
+| --- | --- |
+| 1 | Walk 30 minutes in Karura or the Arboretum |
+| 2 | Walk 4 minutes, jog 1, six times |
+| 3 | Walk 3, jog 2, six times |
+| 4 | Walk 2, jog 3, six times |
+
+If you can't talk while jogging, you're going too fast. That's truer here than at sea level.
+
+## Joining a gym without wasting money
+
+- Go at the hour you'd really train, and count the people waiting for machines.
+- Buy **one month**, not a year. Most people stop in the sixth week.
+- Ask if the price covers classes, a towel and the pool, and if you can freeze it when you travel.
+- Read how to cancel. Some debit your card until you write.
+- A set of dumb-bells and a skipping rope cost about what one month at a mall gym does.
+
+## Playing with other people
+
+Ask in your estate's group for football on Sunday morning. For tennis, squash, swimming and hockey, public pitches are few, and clubs hold most of them. Ask about "temporary" membership for people on contract. *Parkrun-style* and club runs are free. If you like being taught, look at the martial arts and boxing halls in Eastlands, which have trained Olympians on very little money.
+
+## When to stop
+
+Chest pain, fainting, or breath that doesn't return after five minutes of rest needs a doctor the same day. If you're over 40, or have high blood pressure or diabetes, get a check first. See [Health checks](/guides/health-checks-and-screening-in-nairobi).
 
 ## More
 

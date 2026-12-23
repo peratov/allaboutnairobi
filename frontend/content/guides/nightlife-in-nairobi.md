@@ -3,6 +3,7 @@ title: Nightlife in Nairobi
 short_title: Nightlife
 description: Where Nairobi goes out, how a night out works, the rules on drinking and driving, and how to stay safe getting home.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi goes out a lot, and late. Weekends start on Thursday for many people,
@@ -49,6 +50,39 @@ bars at weekends, and there are regular concerts and festivals. See
 - **Agree on the bill** in unfamiliar places before ordering rounds.
 
 See [Staying safe in Nairobi](/guides/safety-in-nairobi#at-night).
+
+## How a night runs
+
+- **6pm to 9pm:** drinks and food after work. Happy hours are early.
+- **9pm to 11pm:** bands, comedy and football.
+- **After 11pm:** the clubs. Few people arrive before.
+- **3am onwards:** a plate of chips, *smokies* or *mutura* from the man outside.
+
+Thursday is popular and less crowded than Friday. On Sunday afternoon, families
+and friends go for *nyama choma* outdoors, with a live *Benga* or *Mugithi* band.
+
+## What you will pay
+
+Many bars are free. Clubs charge at the door for a known DJ or at weekends, and
+tables near the front come with a **minimum spend** or a bottle. Ask three things
+before you sit: is there a cover charge, is there a minimum, and does the price
+include service? Pay by M-Pesa **till** and read the name on the screen before
+you type your PIN.
+
+## Going out alone, or as a woman
+
+- Choose places with tables and a kitchen, not only a dance floor.
+- Tell someone where you are and share the ride's live trip.
+- If someone will not leave you alone, tell the bouncer or the bar staff early.
+  Good places deal with it.
+- If you feel suddenly drunk after little alcohol, tell staff or a friend at once
+  and don't leave with anyone new. Go to a hospital.
+
+## Gay and lesbian visitors
+
+Sex between men is a crime in Kenya, and public affection can bring trouble.
+There are friendly places, but they don't advertise. Ask people you trust, and be
+careful with dating apps: thieves and blackmailers use them.
 
 ## Next
 

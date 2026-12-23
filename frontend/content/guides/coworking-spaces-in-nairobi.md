@@ -3,6 +3,7 @@ title: Coworking spaces in Nairobi and what they cost
 short_title: Coworking spaces
 description: Coworking in Nairobi - where the spaces are, day passes vs dedicated desks vs private offices, what's included, and what to check for reliable work.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Nairobi has a large coworking scene, driven by startups, remote workers and
@@ -48,6 +49,40 @@ A good home setup with fibre and a UPS is cheaper. Many remote workers do both:
 home most days, and a day pass when the power or internet is out. See
 [Home internet](/guides/home-internet-in-nairobi) and
 [Solar and backup power](/guides/solar-and-backup-power).
+
+## Test it like you mean it
+
+A tour at 10am tells you nothing. On your trial day:
+
+- Run a **speed test** at 11am and 3pm, when it is full, and note the **upload**.
+  Video calls need upload.
+- Take one real call at a desk and listen to what the other person hears.
+- Ask staff to show you the **backup line** and say when it was last used.
+- Ask what stays on when the power goes: only the Wi-Fi, or the sockets too?
+
+## Read the agreement
+
+- **Notice.** Some ask for a full month or a quarter.
+- **Deposit**, and how many days until it comes back.
+- **VAT.** Prices are often quoted without it.
+- **Meeting-room hours** that vanish at the end of the month.
+- **An eTIMS invoice.** You need one to count the cost against your tax. See
+  [eTIMS](/guides/etims-for-small-businesses).
+
+## Cheaper places to work
+
+- **Cafés** in Westlands, Kilimani and Karen accept laptops outside lunch. Buy
+  something every couple of hours.
+- **Libraries.** The Kenya National Library in Upper Hill and the restored
+  McMillan branches have desks and quiet. See
+  [Libraries and bookshops](/guides/libraries-and-bookshops-in-nairobi).
+- **Hotel lobbies** near the CBD for a meeting between appointments.
+
+## If you are on a foreign contract
+
+A desk in Nairobi does not give you the right to work here. See
+[Class N permit](/guides/class-n-digital-nomad-permit) and
+[Working remotely](/guides/working-remotely-from-nairobi).
 
 ## Next
 

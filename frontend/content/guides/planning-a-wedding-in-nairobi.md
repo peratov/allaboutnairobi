@@ -3,6 +3,7 @@ title: Planning a wedding in Nairobi - venues, costs and traditions
 short_title: Planning a wedding
 description: Planning a wedding in Nairobi - venues, the main costs, wedding committees and contributions, traditional ceremonies, vendors, and making it legal.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Weddings in Nairobi range from small civil ceremonies to celebrations with
@@ -62,6 +63,36 @@ and out, and thank contributors.
   schedule.
 - **Pay deposits to business accounts**, with receipts.
 - **Confirm a week before** the day.
+
+## Counting it by the guest
+
+Example: 200 guests at KES 1,500 a plate is KES 300,000 for food. Chairs, tables, tents, plates, cake, drinks and a favour add perhaps KES 1,000 each: another 200,000. So each guest costs **about KES 2,500** before the hall, band or dress. Cut 50 names and you've saved 125,000, which is more than any haggling will bring.
+
+Then add **20%** to the number who said yes. In Kenya people bring people.
+
+## A calendar
+
+| Before the day | Do |
+| --- | --- |
+| 9 to 12 months | Agree the budget with both families. Book the venue |
+| 6 to 8 | Dowry visits. Book photographer, caterer, MC |
+| 4 to 5 | Committee starts. Outfits. Pre-marriage classes, if your church asks |
+| 2 to 3 | Notice of marriage. Invitations. Tasting |
+| 1 | Final numbers. Rain plan. Transport |
+| 1 week | Confirm everyone by phone. Pay what's due by till |
+| The day | Hand your phone to someone else |
+
+## Where couples overspend
+
+The second outfit, a convoy of cars, printed programmes nobody keeps, and video from three cameras. Where they're glad they spent: food, shade, enough toilets, a sound system that works, and a sober MC.
+
+## The committee, without the quarrel
+
+Tell people the total and what you're paying yourselves. Let one person hold the money and another write it down. Don't plan on pledges: about half arrive on time. If the budget only works with them all, it's too big. Starting a marriage with a loan for one Saturday is the choice most couples say they regret.
+
+## A small one is fine
+
+Twenty people, the registrar and a good lunch is a legal, happy wedding. See [Getting married in Kenya](/guides/getting-married-in-kenya).
 
 ## Next
 

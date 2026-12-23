@@ -22,6 +22,10 @@ and a university. They do not share much else.
 The county matters. Your water company, business permit and land rates in Sukari and Wendani are **Kiambu's**, not
 Nairobi's.
 
+## On the map
+
+{% with guide_slug="living-in-kahawa" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Kahawa Sukari
 
 This is a planned estate of standalone houses, begun by a sugar workers' society, hence the name. A residents'
@@ -67,6 +71,10 @@ Garden City and Roysambu.
 
 Sukari suits people who would like Runda but have a teacher's salary. Wendani suits people who want to pay as little as
 possible. West suits everyone in the middle.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-kahawa" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

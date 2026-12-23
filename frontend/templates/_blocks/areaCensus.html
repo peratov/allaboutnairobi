@@ -1,0 +1,11 @@
+{# The census half of the panel (areaFacts.html), under a heading of its own. #}
+{% set area = AREA_FACTS[guide_slug] %}
+<div class="table-wrapper"><table>
+	<thead><tr><th>2019 census</th>{% for s in area.subcounties %}<th>{{ s.name }} sub-county</th>{% endfor %}<th>All Nairobi</th></tr></thead>
+	<tbody>
+		{% for f in area.figures %}
+		<tr><td>{{ f.label }}</td>{% for v in f['values'] %}<td>{% if f.percent %}{{ v }}%{% else %}{{ '{:,}'.format(v|round|int) if v > 50 else v }}{% endif %}</td>{% endfor %}<td>{% if f.percent %}{{ f.county }}%{% else %}{{ '{:,}'.format(f.county|round|int) if f.county > 50 else f.county }}{% endif %}</td></tr>
+		{% endfor %}
+	</tbody>
+</table></div>
+<p class="area-note">These are for the whole <strong>census sub-county</strong>, which takes in richer and poorer estates than the one you are looking at, and the next census will change them. Source: Kenya National Bureau of Statistics, 2019 census, through <a href="https://census.ke" rel="noopener" target="_blank">census.ke</a>. See every area in the <a href="{{ SITE_URL }}/tools/neighbourhood-comparer">neighbourhood comparer</a>.</p>

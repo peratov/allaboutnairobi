@@ -675,6 +675,38 @@ constants:
     last_verified: 2026-12-22
     fail_on: 2027-12-31
 
+  SACCO_LICENSED_2026:
+    value: 176
+    unit: count
+    description: SACCOs licensed to take deposits in 2026.
+    source: "https://kenyanwallstreet.com/176-saccos-cleared-by-sasra-for-deposit-taking-in-2026"
+    last_verified: 2026-12-23
+    fail_on: 2027-03-01
+
+  TRAIN_FARE_EMBAKASI:
+    value: 50
+    unit: shillings
+    description: Commuter train fare Nairobi Central to Embakasi Village.
+    source: "https://krc.co.ke/ncr-passenger-train/"
+    last_verified: 2026-12-23
+    fail_on: 2027-12-31
+
+  TRAIN_FARE_SYOKIMAU:
+    value: 60
+    unit: shillings
+    description: Commuter train fare Nairobi Central to Syokimau or Ruiru.
+    source: "https://krc.co.ke/ncr-passenger-train/"
+    last_verified: 2026-12-23
+    fail_on: 2027-12-31
+
+  TRAIN_FARE_KIKUYU:
+    value: 40
+    unit: shillings
+    description: Commuter train fare Nairobi Central to Kikuyu.
+    source: "https://krc.co.ke/ncr-passenger-train/"
+    last_verified: 2026-12-23
+    fail_on: 2027-12-31
+
   NNP_FEE_CITIZEN:
     value: 1000
     unit: shillings

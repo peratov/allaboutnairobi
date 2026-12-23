@@ -3,6 +3,7 @@ title: Floods and the rainy season in Nairobi - staying safe
 short_title: Floods and rainy season
 description: Staying safe in Nairobi's rains - when the rainy seasons come, flood warnings, driving and walking in floods, protecting your home, and health risks.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Nairobi has two rainy seasons, and heavy downpours can flood roads, estates
@@ -72,6 +73,33 @@ Insurance can cover flood damage in some policies - see
 
 Call **{{ EMERGENCY_NUMBER }}**. The **Kenya Red Cross** helps in floods.
 See [Emergencies in Nairobi](/guides/emergencies-in-nairobi).
+
+## Is this house safe from floods?
+
+Ask and look before you sign, best of all in April or November:
+
+- How far is the nearest stream, and how much **lower** is it than the door?
+- Are there water lines on walls, or new paint only on the bottom metre?
+- Are sockets set unusually high? Someone learned.
+- Is the drain outside clean, or full of bottles?
+- Is the house on **riparian land**, the strip beside a river? In 2024, after floods that killed many people, the government demolished homes in such places.
+
+Then ask a kiosk owner, not the agent: "Maji huingia hapa mvua ikinyesha?" (Does water come in here when it rains?)
+
+## A small bag by the door
+
+IDs and certificates in a sealed bag, a torch, a power bank, medicines for a week, some cash, a change of clothes for children. In a riverside estate, agree with neighbours who knocks on whose door at night. Most deaths come when water rises while people sleep.
+
+## When water comes in
+
+1. Switch off power **at the main**, if you can reach it dry.
+2. Leave early, on foot, uphill. Don't go back for things.
+3. If trapped, go up, not into a closed ceiling. Shout and shine a light.
+4. In a stalled car, open a window and get out while the doors still open.
+
+## Afterwards
+
+Photograph damage before you clean. Wear boots and gloves, throw away food that got wet, and scrub with bleach. Have an electrician look before you switch on. Boil water until the county says otherwise.
 
 ## Next
 

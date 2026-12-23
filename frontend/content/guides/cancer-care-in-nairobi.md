@@ -3,6 +3,7 @@ title: Cancer screening and treatment in Nairobi
 short_title: Cancer care
 description: Facing cancer in Nairobi - screening and early signs, where to get diagnosis and treatment, what SHA's cancer package covers, help with costs, and support.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Cancer is one of the leading causes of death in Kenya, and many cases are
@@ -64,6 +65,37 @@ checking early matters.
   [Therapy and mental health](/guides/therapy-and-mental-health-in-nairobi).
 - **Blood** - cancer patients often need transfusions. See
   [Donating blood in Nairobi](/guides/donating-blood-in-nairobi).
+
+## The first two weeks after a diagnosis
+
+It's a blur. Do these, and leave the rest:
+
+1. Get **copies**: the pathology report, scans on a disc, blood results. They're yours.
+2. Ask, "What kind, what stage, and what's the aim: to cure, or to control?"
+3. Ask if you can see a **team** (surgeon, oncologist, radiotherapist) before the first operation. The order of treatment matters.
+4. Go to the hospital's **SHA desk** with your ID.
+5. Take someone who writes things down.
+
+A second opinion takes days, not months, and no good doctor is offended. For most cancers a week or two to be sure does no harm. Ask if yours is one of those.
+
+## Questions about money
+
+- What's the whole course likely to cost, not just the first session?
+- How much of it does SHA pay, and **what happens when the limit runs out**?
+- Is there a generic or older drug that works nearly as well?
+- Can radiotherapy be done at a public centre while I keep my doctor?
+
+## Coming from outside Nairobi
+
+Radiotherapy is usually five days a week for several weeks. Ask the social worker about hostels for patients, and about newer regional centres nearer home, such as those in Nakuru, Mombasa and Garissa.
+
+## Be careful of cures
+
+Herbs, "detox", prayer camps and clinics abroad that promise 100% take the most money from people with the least time. Pray, eat well, and tell your doctor about every herb, since some stop chemotherapy from working. But don't delay treatment that works.
+
+## For the family
+
+Give jobs, not advice: one person drives, one cooks on Tuesdays, one answers calls. Ask what *they* want to know, and don't hide the diagnosis from the person who has it.
 
 ## Next
 

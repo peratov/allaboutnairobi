@@ -3,6 +3,7 @@ title: Nairobi County services - parking, permits and rates
 short_title: County services
 description: What Nairobi City County is responsible for and how to deal with it - parking, the Unified Business Permit, land rates, rubbish, markets and making a complaint.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi City County runs many of the services that shape daily life. Most can
@@ -61,6 +62,41 @@ Company**, owned by the county. See
 - Your **ward's MCA** can raise local problems with the county.
 - For service failures, public-sector complaints can also go to the
   **Commission on Administrative Justice (the Ombudsman)**.
+
+## Who does what
+
+Much time is lost at the wrong counter. The county and the national government split the
+work:
+
+| County | National |
+| --- | --- |
+| Business permits, food hygiene | Company registration, taxes |
+| Rubbish, street lights, estate roads | Highways |
+| Health centres, Mama Lucy and Mbagathi | Kenyatta National Hospital |
+| Nursery classes and childcare | Primary and secondary schools |
+| Building approval, land rates | Titles and land searches |
+| Parking, markets, cemeteries | Police, IDs, passports |
+
+Water and sewers belong to the Nairobi water company, which the county owns.
+
+## Paying safely
+
+- Start on the county's own portal and get a **bill or invoice number**.
+- Pay only with the paybill printed on that bill. Read the name before you type your
+  PIN.
+- Never pay an officer in cash or to a personal number. Ask for the receipt.
+- Keep receipts for years. Old "unpaid" bills come back.
+
+## Complaining so that something happens
+
+1. Report it to the **ward office** or online, and write down the date and number.
+2. Send a photo and the exact place. "Blocked drain, Ole Odume Road, opposite..." works
+   better than "bad drains".
+3. After two weeks, write to the sub-county administrator.
+4. Tell your **ward representative (MCA)**. Small roads, lights and bursaries go through
+   them.
+5. For maladministration, the Commission on Administrative Justice, called the
+   Ombudsman, takes complaints free.
 
 ## Next
 

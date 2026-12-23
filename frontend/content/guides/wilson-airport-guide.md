@@ -3,6 +3,7 @@ title: Wilson Airport guide - safari and domestic flights
 short_title: Wilson Airport
 description: Flying from Nairobi's Wilson Airport - safari and domestic flights to the Mara, Lamu and beyond, the 15 kg soft-bag rule, getting there, and check-in.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 **Wilson Airport**, off Langata Road about five kilometres from the CBD, is
@@ -59,6 +60,29 @@ Check which one your flight leaves from.
 - **Weather** can delay flights in the rainy season.
 - Book **park fees and lodges** to match your flight. See
   [Visiting Kenya's national parks](/guides/visiting-kenyas-national-parks).
+
+## Packing for fifteen kilos
+
+Weigh the bag at home **with your camera and hand luggage in it**, as they count it all. What people manage with for four days on safari:
+
+- three tops, two pairs of trousers, a fleece, a light rain jacket
+- one pair of closed shoes on your feet, and sandals
+- hat, sunscreen, medicines, a head torch
+- binoculars and a charger
+
+Lodges usually wash clothes, so you don't need more. Wear the heaviest things on the plane.
+
+## Joining from an international flight
+
+Your big flight lands at JKIA and the small one leaves from Wilson, across the city. Allow at least **four hours** between them in the day, and more in rush hour or rain. If you land in the evening, sleep in Nairobi: small planes to the bush fly in daylight only. Book both with one agent if you can, so someone is responsible when the first is late.
+
+## On the plane
+
+You may sit beside the pilot. Seats aren't always numbered, and staff may move people to balance the weight. There's no toilet and it can be bumpy in the afternoon, so take the **morning flight** and any travel-sickness tablet half an hour before. On the way, the pilot may land on two other airstrips. Ask "Is this mine?" before you get off.
+
+## Coming back
+
+Airstrips have no departure hall. Your camp drives you there and waits. Tell the airline if you have a JKIA flight the same day, and leave a wide gap.
 
 ## Next
 

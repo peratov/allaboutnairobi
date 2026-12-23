@@ -3,6 +3,7 @@ title: Kenya's plastic bag ban and the fines
 short_title: Plastic bag ban
 description: Kenya's plastic bag ban explained - which bags are banned, plastics in parks and on beaches, the fines, packing for your trip, and what to use instead.
 date_created: 2026-11-15
+date_updated: 2026-12-23
 ---
 
 Since **August 2017** Kenya has banned plastic carrier bags - one of the
@@ -52,6 +53,20 @@ is not risk-free.
 
 The ban cut plastic bag use sharply, but some smuggled bags are still sold
 in markets, and NEMA runs periodic crackdowns. Report illegal bags to NEMA.
+
+## If you run a shop or stall
+
+- Stock paper, cloth or **woven** bags. Buy from a supplier who gives a receipt with a name, so that you can show where they came from.
+- **Thin "non-woven" bags** have been in dispute too. If a bag tears after one use, ask NEMA before you order a thousand.
+- Don't keep old plastic bags "for later" under the counter. An inspector counts what is on the premises.
+- Bread, milk and other goods packed in the factory are a different matter, and you may sell them as they come.
+
+## Everyday questions
+
+- **Bin liners?** They have been treated differently from carrier bags, with conditions such as the maker's name on them. Buy labelled ones from a supermarket.
+- **A plastic bag already in my suitcase?** Empty it out before you land. Staff at the airport mostly just take bags away.
+- **Meat and fish?** Butchers wrap in paper. Bring a container with a lid if you walk home.
+- **Rubbish?** Most collectors give or sell the bags for it. See [Waste and recycling](/guides/waste-and-recycling-in-nairobi).
 
 ## Next
 

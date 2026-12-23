@@ -3,6 +3,7 @@ title: Nairobi with kids
 short_title: With kids
 description: Family life in Nairobi - wildlife and outdoor places children love, childcare and nannies, health, and practical tips for getting around with children.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi is an easy city to raise children in, if you plan around the traffic.
@@ -57,6 +58,38 @@ have space for children to run around.
   activities near home - see [Nairobi's neighbourhoods](/guides/neighbourhoods-of-nairobi).
 - **Pavements** are uneven in many areas, so a sturdy pushchair or a carrier
   works better than a light stroller.
+
+## By age
+
+| Age | What works |
+| --- | --- |
+| Under 3 | Arboretum, Karura's short loops, a mall soft-play in the rain |
+| 3 to 6 | Giraffe Centre, Sheldrick, animal orphanage |
+| 7 to 11 | Cycling in Karura, Railway Museum, Snake Park, a morning in the park |
+| 12 and up | Hell's Gate by bike, Longonot, climbing walls, go-karts |
+
+## A weekend that works
+
+Do **one thing, before 11am**, and be home for lunch. On Saturday book the
+elephants, which open to the public for one hour, and have the Giraffe Centre
+before or after, since both are on the Lang'ata and Karen side. On Sunday morning
+take a picnic to Karura. Leave malls for rainy afternoons.
+
+- **Book and pay ahead.** Many places take no cash.
+- **Children's rates need proof** of age or school at some gates.
+- Take water, hats, wipes, a jumper and a change of clothes.
+
+## Rain, power cuts and school holidays
+
+April, August and December are the long school holidays. Holiday camps in sport,
+coding, art and swimming fill up a few weeks before. For a wet day, try a library's
+children's hour, a cooking session at home, or the museum.
+
+## Birthdays
+
+People often hire a garden, a tent and a bouncy castle, and invite the whole
+class with their parents. A small picnic in the Arboretum or Karura is just as
+welcome. Ask about the charge for groups first.
 
 ## Next
 

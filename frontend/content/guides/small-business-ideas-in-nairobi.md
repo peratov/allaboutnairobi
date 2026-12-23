@@ -3,6 +3,7 @@ title: Small business ideas in Nairobi
 short_title: Small business ideas
 description: Common small businesses in Nairobi - food, retail, services and online - with the licences each needs, questions to answer first, and costs people forget.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Nairobi is full of small businesses, from market stalls to online shops. The
@@ -66,6 +67,37 @@ often on land outside the city.
 - **Stock you cannot sell** - start with small quantities.
 - **Permits renewed every year.**
 - **Your own pay** - the business must cover your living costs eventually.
+
+## Test it in two weekends
+
+Before you sign a lease or buy a machine:
+
+1. Make **twenty**. Cakes, bags, whatever it is.
+2. Sell them to strangers at the price you'd need, not to your sister.
+3. Write down who bought, who asked and left, and why.
+4. Do it again with one change.
+
+If strangers come back in the second week, you have something. If only friends bought, you've learned it for a few thousand shillings and not your savings.
+
+## What must I sell each day?
+
+Suppose a smoothie sells at KES 150, and fruit, cup and gas cost 70. You keep 80. Rent, a helper, power, permit and Wi-Fi are KES 40,000 a month.
+
+> 40,000 ÷ 80 = 500 smoothies a month, about **19 a day** for 26 days. That pays the bills, and you nothing.
+> To pay yourself 30,000 as well: 875 a month, **34 a day**.
+
+Now stand by the place you want to rent, and count who walks past with a drink in their hand.
+
+## Often better than the fashionable idea
+
+- **Fix things:** phones, fridges, gas cookers, shoes. Few do it well.
+- **Do one dull thing for businesses:** cleaning, bookkeeping, eTIMS filing, uniforms.
+- **Serve one estate** so well that its WhatsApp group sells for you.
+- **Rent, don't sell:** tents, chairs, baby things, tools.
+
+## Why they close
+
+Not usually a bad product. Rent that was too high, money mixed with the household's, credit to customers who don't pay, and a second branch in the first year. Decide on the day you open what loss would make you stop, and tell someone the figure.
 
 ## Next
 

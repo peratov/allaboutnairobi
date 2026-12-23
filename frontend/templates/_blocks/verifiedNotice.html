@@ -3,6 +3,16 @@
 	checked against and when, and a way to say something is wrong. The sidebar
 	card that says so is hidden below 1100px, where most readers are.
 #}
+{% set official = OFFICIAL_SOURCES.get(entry.rating_slug) %}
+{% if official %}
+<aside class="official-sources" aria-labelledby="official-sources-title">
+	<h2 id="official-sources-title" class="no-toc">Check it at the source</h2>
+	<ul>
+		{% for source in official %}<li><a href="{{ source.url }}" rel="noopener" target="_blank">{{ source.name }}</a> - {{ source.for }}</li>
+		{% endfor %}
+	</ul>
+</aside>
+{% endif %}
 {% set figures = entry.body|figure_sources(CONSTANT_SOURCES) %}
 <div class="verified-notice no-print" data-nosnippet>
 	{% if figures.sources %}

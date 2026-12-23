@@ -3,6 +3,7 @@ title: How to register for VAT in Kenya
 short_title: Registering for VAT
 description: When a Kenyan business must register for VAT, voluntary registration, how to register on iTax, charging VAT with eTIMS, and monthly VAT returns.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 **VAT** (value added tax) is charged at {{ VAT_RATE|percent }}% on most goods
@@ -59,6 +60,31 @@ bring penalties.
 
 Check with KRA how VAT registration affects a turnover tax obligation. See
 [Turnover tax vs income tax](/guides/turnover-tax-vs-income-tax).
+
+## A month in numbers
+
+You sell goods for KES 600,000 before VAT, and buy stock for KES 350,000 before VAT, all with eTIMS invoices. At {{ VAT_RATE|percent }}%:
+
+- VAT you charged: 96,000
+- VAT you paid: 56,000
+- **You pay KRA: 40,000**
+
+If KES 100,000 of that stock had no eTIMS invoice, you couldn't claim its 16,000, and would pay 56,000. This is why traders ask suppliers for the invoice before they pay.
+
+## VAT is not your money
+
+It sits in your account for weeks and looks like profit. Move it to another account on the day of each sale. Most VAT debts begin with a business that spent it on rent.
+
+## Zero-rated or exempt?
+
+They look the same on the shelf, at no VAT, but they differ for you:
+
+- **Zero-rated** sales, such as exports, let you claim back the VAT on what you bought.
+- **Exempt** sales don't, so the VAT on your purchases becomes a cost.
+
+## Before you volunteer
+
+Say no if your customers are ordinary people and your competitors aren't registered: your price goes up by the whole tax. Say yes if you supply companies, which can claim it back and often won't buy from anyone unregistered.
 
 ## Next
 

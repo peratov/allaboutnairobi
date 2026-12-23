@@ -3,6 +3,7 @@ title: Travel insurance from Kenya
 short_title: Travel insurance
 description: Buying travel insurance in Kenya - what visas demand, Schengen's minimum cover, what policies pay for, and cover for visitors coming to Nairobi.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 Kenyan insurers and banks sell travel insurance for trips abroad, and for some
@@ -46,6 +47,42 @@ Visitors are not covered by SHA. Buy travel insurance at home that covers
 Kenya, including **air evacuation** - if you go on safari, an evacuation
 membership such as AMREF Flying Doctors is also common. See
 [Healthcare in Nairobi](/guides/healthcare-in-nairobi).
+
+## Reading a quote
+
+Two policies at different prices are rarely the same. Put them side by side:
+
+| Line | Why it matters |
+| --- | --- |
+| Medical limit | The figure the embassy looks at |
+| **Excess** | What you pay first on each claim |
+| Evacuation | Should be its own line, not inside "medical" |
+| Baggage, per item | A laptop is often above it |
+| Cancellation | Only for the reasons listed |
+| Countries | "Worldwide" may leave out the US and Canada |
+
+## If the visa is refused
+
+Ask before you buy. Many insurers cancel and refund, less a fee, if you send the
+refusal letter **before the start date**. Get that in writing.
+
+## Making a claim from abroad
+
+1. Call the emergency number **before** treatment if you can. Many policies
+   reduce or refuse a claim if you didn't.
+2. Ask the hospital to deal with the insurer directly.
+3. Keep every receipt, the medical report and your boarding passes.
+4. For theft, get a **police report within 24 hours**. For bags, get the airline's
+   form before you leave the airport.
+
+If an insurer won't pay, there is a free way to complain. See
+[Insurance claims and complaints](/guides/insurance-claims-and-complaints-in-kenya).
+
+## Is the card cover enough?
+
+Some bank cards include travel cover, but only if you **bought the ticket with that
+card**. Ask the bank for a certificate that names you and the dates. An embassy
+will not accept a leaflet.
 
 ## Next
 

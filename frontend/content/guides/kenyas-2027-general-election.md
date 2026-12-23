@@ -3,6 +3,7 @@ title: Kenya's 2027 general election explained
 short_title: The 2027 election
 description: A plain guide to Kenya's general election on 10 August 2027 - the six elective posts, voting day, results, and living in Nairobi during the election.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenya holds its next **general election on Tuesday 10 August 2027**. The
@@ -61,6 +62,34 @@ Not registered? See [Registering to vote](/guides/registering-to-vote-in-kenya).
 - Foreign residents and visitors should check their embassy's advice. See
   [Safety in Nairobi](/guides/safety-in-nairobi) and
   [Protests and demonstrations](/guides/protests-and-demonstrations-in-nairobi).
+
+## Between now and August
+
+| When | What to do |
+| --- | --- |
+| Now | Check that you're registered, and **where** |
+| Early 2027 | Transfer your vote if you've moved. The IEBC announces when it closes |
+| Spring | Party primaries choose most candidates. In many wards that's the real contest |
+| Before polling | Inspect the register for your name and ID number |
+| 10 August | Vote |
+| By 17 August | Presidential result declared |
+
+If nobody wins in the first round, there's a second within 30 days. A petition to the Supreme Court must be filed within seven days, and decided within fourteen.
+
+## Inside the polling station
+
+You show your ID, a machine checks your fingerprint, and you get six papers of different colours. Mark **one** box on each, clearly. If you spoil one, ask for another before you put it in the box. Photographing your marked ballot is an offence. If you can't see or can't write, bring somebody you trust, or ask the presiding officer to help with witnesses present. Older people, pregnant women and people with disabilities go to the front.
+
+## Choosing for the ward and county
+
+Most of what you see each day, the drains, lights, clinics and rubbish, is decided by the **governor and MCA**, on whom people spend the least thought. Ask candidates one local question and note the answer: "What will you do about water on our road, and with what money?"
+
+## Rumours
+
+- Results come from **polling station forms** (34A for president), which the IEBC has published online. Anyone can add them up.
+- A screenshot of a result isn't a result.
+- Before you forward something, ask who'd gain from your anger.
+- Hate speech is a crime, in a private group too.
 
 ## Next
 

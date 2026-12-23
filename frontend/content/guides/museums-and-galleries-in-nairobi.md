@@ -3,6 +3,7 @@ title: Museums and art galleries in Nairobi
 short_title: Museums and galleries
 description: Nairobi's museums and galleries - the National Museum, Nairobi Gallery, Karen Blixen, the Railway Museum, the Archives, Bomas and contemporary art.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Nairobi's museums tell the story of Kenya - from the earliest humans to
@@ -54,6 +55,30 @@ galleries on social media for dates.
   Museum with the Giraffe Centre and the Sheldrick elephant orphanage.
 - Many museums have **school and children's** programmes. See
   [Nairobi with kids](/guides/nairobi-with-kids).
+
+## Two half-day routes
+
+**In town, on foot (about four hours):** start at the National Archives at opening time for Joseph Murumbi's collection of art and stamps. Walk along Kenyatta Avenue to the Nairobi Gallery, then take a short ride to the Railway Museum. Eat before two, and be out of the CBD by four.
+
+**Museum Hill (about three hours):** the National Museum first, for the skulls and the *Turkana Boy* skeleton in the human origins rooms. Then the birds, the Joy Adamson portraits, and the snake park when children get restless.
+
+## Get more from it
+
+- Go on a weekday after eleven, when most school groups have moved on.
+- Hire a museum guide for an hour if there's one. Agree the fee, and ask what most people miss.
+- Labels can be short, so read a little about Kenya's early humans the evening before.
+- Large bags may have to be left at the desk. Photographs are usually allowed without flash; ask about video.
+
+## Buying art from a Kenyan artist
+
+You don't need to be rich: prints and small works by young artists cost about as much as a dinner out.
+
+1. Ask who made it, when, and what it's called.
+2. Get a **receipt and a signed certificate** with the title and size.
+3. Ask for it to be rolled or boxed for travel.
+4. Anything old or sacred, such as grave posts (*vigango*), shouldn't be bought or taken out of the country at all.
+
+Paintings copied for tourists are sold as "original" at some markets. They're fine as souvenirs, at a souvenir's price.
 
 ## Next
 

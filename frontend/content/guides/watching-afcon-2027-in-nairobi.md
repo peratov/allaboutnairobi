@@ -3,6 +3,7 @@ title: Watching AFCON 2027 in Nairobi - fan zones, bars and TV
 short_title: Watching AFCON in Nairobi
 description: Where to watch AFCON 2027 in Nairobi without a stadium ticket - fan zones, sports bars, TV and streaming - plus how to stay safe in the crowds and celebrations.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Most of Nairobi will follow AFCON 2027 on a screen. When the Harambee Stars
@@ -57,6 +58,33 @@ Many workplaces relax for big Kenya matches. If you manage a team, agree a plan
 - **Watch the weather** - June and July evenings are cold for outdoor screens.
 
 See [Safety in Nairobi](/guides/safety-in-nairobi).
+
+## Hosting at home
+
+It's what most people will do, and the cheapest. Work out these before the opening match:
+
+- **Signal.** Test the channel and the app a week early. A live stream runs up to a minute behind the television, so your neighbours will shout first.
+- **Power.** A small inverter or power station keeps a television and a router going for a match. A generator needs to be outside, away from windows.
+- **Food.** Order meat the day before a Kenya game. Butchers run out.
+- **Neighbours.** Invite them, and nobody complains about the noise.
+
+## A match-day timetable
+
+| Before kick-off | Do |
+| --- | --- |
+| A week | Book the table, and pay the deposit to a till |
+| Four hours | Leave work or finish shopping |
+| Two hours | Be there for a Kenya match |
+| One hour | Agree who drives and doesn't drink |
+| Full time | Wait thirty minutes for the ride price to fall |
+
+## With children
+
+Choose afternoon matches and a restaurant with a garden, not a bar. For a fan zone, dress them in a bright colour, take a picture that morning, and show them the police or first-aid tent when you arrive.
+
+## If you don't like football
+
+Do your shopping, swim or drive across town during a Kenya match. The roads are as empty as on Christmas Day. Be home before the end.
 
 ## Next
 

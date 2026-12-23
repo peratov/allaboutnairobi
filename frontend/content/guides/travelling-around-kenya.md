@@ -3,6 +3,7 @@ title: Travelling around Kenya from Nairobi
 short_title: Travelling around Kenya
 description: Getting from Nairobi to the coast, the parks and the rest of Kenya - domestic flights, the SGR train, long-distance buses and driving - and what to book ahead.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi is the hub for travel around Kenya. Almost every trip starts here, by
@@ -61,6 +62,35 @@ lowlands, unlike in Nairobi. See a travel clinic before you go. See
 - **Amboseli** - elephants beneath Kilimanjaro
 - **Lake Naivasha and Hell's Gate** - see [Day trips](/guides/day-trips-from-nairobi)
 - **Mount Kenya and Nanyuki** - hiking, and conservancies such as Ol Pejeta
+
+## How long, really?
+
+| From Nairobi to | Road | Air |
+| --- | --- | --- |
+| Naivasha | 1.5 to 2 hours | - |
+| Nakuru | 3 hours | - |
+| Nanyuki | 3.5 to 4 hours | 45 minutes |
+| Amboseli | 4 to 5 hours | 45 minutes |
+| Maasai Mara | 5 to 6 hours | 45 to 60 minutes |
+| Kisumu | 6 to 7 hours | 1 hour |
+| Mombasa | 8 to 10 hours | 1 hour |
+
+Maps are optimistic. Add an hour for leaving Nairobi on a Friday, and two at Christmas and Easter.
+
+## Choosing how to go
+
+- **Two of you, short on time:** fly one way, travel by land the other.
+- **A family of four:** a car with a driver often costs less than four seats, and stops when a child needs to.
+- **Alone on a budget:** a daytime coach or the train, then local shuttles.
+- **Nervous about roads:** the SGR to the coast, planes to the parks.
+
+## Buses, sensibly
+
+Choose a company with seat belts that you can use. Sit in the middle, not in front or at the back. Travel **by day**, since the worst crashes happen at night. Keep your bag at your feet, not above. Don't take food or drink from a stranger, as people have been drugged and robbed.
+
+## A first ten days
+
+Nairobi (1), Amboseli (2), back through Nairobi to Naivasha and Hell's Gate (2), the Mara (2), then fly to Diani or Watamu (3). Leave out one stop if you have children. Everyone who tries to fit in Samburu too spends the holiday looking out of a window.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Nyama choma in Nairobi - how to order it
 short_title: Nyama choma
 description: A guide to nyama choma in Nairobi - goat or beef, ordering by the kilo, kachumbari and ugali, local joints and famous names, and eating it the Kenyan way.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 [[Nyama choma]] - "roasted meat" in Swahili - is Nairobi's favourite way to
@@ -52,6 +53,35 @@ Wash your hands first - most places bring a jug and basin to the table.
 - **Weekends** are busiest; Sunday afternoons especially.
 - **Leave time** - a choma lunch can easily last the afternoon.
 - If you don't eat meat, see [Vegetarian food in Nairobi](/guides/vegetarian-food-in-nairobi).
+
+## Ordering like you've done it before
+
+1. Go to the counter, not a table. Look at the meat.
+2. Ask, "Kilo ya mbuzi ni how much?"
+3. Point: **ribs** (*mbavu*) for flavour, **leg** (*mguu*) for lean, and avoid neck unless you want it stewed.
+4. Watch it go on the scale. The bone counts.
+5. Say **"kavu"** for dry and crisp or **"laini"** for soft, and "chumvi kidogo" if you want little salt.
+6. Give your name, find a table, and order drinks, ugali and kachumbari.
+
+It takes 45 minutes to an hour and a half. If it arrives in ten, it was cooked for somebody else.
+
+## How much for how many?
+
+| People | Meat | Sides |
+| --- | --- | --- |
+| 2 | 1 kg | 1 ugali, 1 kachumbari |
+| 4 | 1.5 to 2 kg | 2 ugali, greens, kachumbari |
+| 10 | 4 to 5 kg, or half a goat | Ask for a price for the lot |
+
+For a big group, call in the morning. Many joints will do a whole goat with soup from the head and feet, and *mutura* from the rest.
+
+## Is it safe?
+
+Meat inspected by the county has a **stamp** on it, so look. Choose a busy place where it's cut in front of you, and have it cooked through. Raw *kachumbari* and ice upset visitors' stomachs more often than the meat does.
+
+## Manners
+
+Wash hands first. Eat with the right hand, share from the board, leave the good ribs for your guests, and let the person who invited you pay once without a fight. You can return it next time.
 
 ## Next
 

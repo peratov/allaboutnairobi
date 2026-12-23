@@ -3,6 +3,7 @@ title: How to get Nairobi's Unified Business Permit
 short_title: Nairobi business permit
 description: Step by step - applying for or renewing Nairobi's Unified Business Permit online, what it costs, the start-up waiver, and what happens without one.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Every business trading from premises in Nairobi needs the county's **Unified
@@ -60,6 +61,36 @@ businesses without a valid permit can be fined or closed.
 - **Pay only through official county channels.** Ask officers for
   identification, and never pay cash on the spot without an official
   receipt.
+
+## Getting the category right
+
+The fee depends on what the officer writes down, so prepare it:
+
+- **Main activity.** A shop that sells bread isn't a bakery. Name what brings in most of the money.
+- **Size.** Measure the floor you use, without the shared corridor.
+- **Staff.** Count people who work there, not on the payroll of another branch.
+- **Place.** Rates differ by zone, so give the correct plot number and street.
+
+Look at the schedule in the county's **Finance Act** and find your line before you apply. If the invoice doesn't match, ask for a correction **before** you pay. Afterwards it takes months.
+
+## When officers come
+
+1. Ask for the staff card, and write down the name.
+2. Show the permit, the receipt and the fire and health certificates. Keep them in one folder at the counter.
+3. If something's missing, ask for a **written notice** with the days you have.
+4. Don't hand over originals or cash. A real penalty has an invoice number.
+5. If goods are taken, get a signed list, and ask where and by when you can collect them.
+
+## Changes in the year
+
+- **You move:** the permit doesn't go with you. Apply for the new place.
+- **You add food or drink:** more certificates, possibly a different fee.
+- **You close:** tell the county **in writing**. Otherwise next January's fee may be charged to you.
+- **You buy a business:** ask to see that its permits are paid. Debts sit with the premises more often than people think.
+
+## New in January
+
+Do it in the first week. By March, queues, slow systems and penalties arrive together.
 
 ## Next
 

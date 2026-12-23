@@ -3,6 +3,7 @@ title: Starting a mitumba business in Nairobi
 short_title: Mitumba business
 description: How to start selling second-hand clothes in Nairobi - buying bales at Gikomba, grading, where and how to sell (stalls, online, door to door), costs and risks.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 [[Mitumba]] - second-hand clothes and shoes, mostly imported in bales - is
@@ -55,6 +56,35 @@ traders buy them to sell piece by piece. See
 - **Competition** - many sellers in popular categories.
 - **Policy changes** - import duties and rules on second-hand clothes have
   changed before and can affect prices.
+
+## The sum on one bale
+
+Example figures, to show the method. A bale of 45 kg of ladies' tops costs KES 15,000 and holds about 250 pieces.
+
+| Pile | Pieces | Price | Sales |
+| --- | --- | --- | --- |
+| Best | 40 | 250 | 10,000 |
+| Good | 100 | 120 | 12,000 |
+| Fair | 70 | 50 | 3,500 |
+| Unsellable | 40 | 0 | 0 |
+| **Total** | 250 | | **25,500** |
+
+Take off the bale, KES 1,000 for transport, 1,500 for the stall and 500 for soap and bags: **KES 7,500**. If it took you two weeks, that's your wage. If the best pile is only 20, you make almost nothing. That is why the **grade and the seller** matter more than the price of the bale.
+
+## Start without a bale
+
+Take KES 3,000 to Gikomba at six in the morning, and pick thirty pieces by hand from a freshly opened bale. You pay more for each, but there's no waste and you learn what your customers want. Do it five times before you buy your first bale.
+
+## Selling online
+
+- Photograph in daylight on a hanger, with a tape measure. "Fits size 12" causes returns.
+- Show any mark. Honesty brings customers back.
+- Post on the same two evenings each week.
+- Take payment before the rider leaves, or on delivery only inside Nairobi.
+
+## Mistakes in the first year
+
+Lending stock to friends, mixing sales money with food money, keeping what doesn't sell for months instead of clearing it at KES 50, and buying five kinds of clothes at once.
 
 ## Next
 

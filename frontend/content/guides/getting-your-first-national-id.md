@@ -3,6 +3,7 @@ title: Getting your first national ID (Maisha Card) at 18
 short_title: First national ID
 description: How young Kenyans get their first ID - now the Maisha Card - at 18 - documents, the chief's letter, the registration office, fingerprints and collection.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 At **18**, every Kenyan citizen should register for a national ID. First-time
@@ -53,6 +54,40 @@ still be several weeks.
 - **Join SHA** - see [Registering for SHA](/guides/registering-for-sha).
 - **Keep it safe** - never leave it as security with anyone, and report a
   lost ID at once. See [Reporting a crime and lost documents](/guides/reporting-a-crime-and-lost-documents).
+
+## If your papers don't match
+
+This is what sends most people home. Fix it **before** you go:
+
+- **Names differ** between the birth certificate and school papers. Choose which is right
+  and swear an [affidavit](/guides/affidavits-and-commissioners-for-oaths-in-kenya), or
+  correct the birth certificate.
+- **No birth certificate.** Apply for late registration first. See
+  [Getting a birth certificate](/guides/getting-a-birth-certificate).
+- **A parent isn't listed, or has died.** Take a death certificate, or a relative's ID with
+  the chief's letter.
+- **You live far from "home".** You can apply where you live. Ask the chief there for the
+  letter.
+
+## Vetting in some areas
+
+Applicants from border counties and some communities, among them Somali, Nubian and Coastal
+Arab Kenyans, were for decades called before a vetting committee. The government ordered an
+end to that in 2025. If you are still sent to a committee, or asked for papers other people
+aren't, ask for the reason in writing. The Kenya National Commission on Human Rights and
+paralegal groups such as Haki na Sheria and the Nubian Rights Forum help, free.
+
+## At the counter
+
+Check the form **letter by letter** before you sign: names, date and place of birth, sex. A
+mistake here follows you to your bank, your degree and your passport, and correcting it costs
+money. Photograph the waiting card.
+
+## While you wait
+
+The waiting card is not an ID for a bank or M-Pesa. If you need to travel or sit an exam, use
+your birth certificate and school ID. If nothing comes after two months, go back with the slip
+and ask them to trace it.
 
 ## Next
 

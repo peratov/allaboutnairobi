@@ -3,6 +3,7 @@ title: Volunteering and giving in Nairobi
 short_title: Volunteering and giving
 description: How to volunteer and give well in Nairobi - finding reputable organisations, avoiding voluntourism and scams, and giving through local groups.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Many people want to give something back while living in Nairobi. The best
@@ -52,6 +53,41 @@ not let visitors drop in.
 
 Unpaid work still needs the right immigration status. Check with the
 organisation that your permit or pass covers what you will be doing.
+
+## An offer they can say yes to
+
+Small organisations get many vague messages. A useful one says:
+
+- what you can **do**: "I can clean up your accounts in QuickBooks"
+- **when**: "Tuesday afternoons until June"
+- what you **need**: a desk, someone to answer questions
+- how it will go on after you **leave**: "I'll train one person"
+
+Then listen. If they would rather have help with a leaking roof or a grant form,
+that is the job.
+
+## Questions for an organisation
+
+1. May I see your registration certificate and last year's report?
+2. Who leads it, and are they from the area it serves?
+3. What happens to people after your programme?
+4. Do volunteers pay, and where does the money go?
+5. What is your policy on protecting children, and on photographs?
+
+A good one answers without being offended. Walk away if you are asked to pay a
+personal M-Pesa number.
+
+## Paid placements
+
+Companies abroad sell "volunteer trips", and most of the fee may stay there. If you
+want to spend that much, ask what it would do as a salary for a Kenyan teacher or
+nurse. It is often a better gift.
+
+## Close to home
+
+Your estate's residents' association, a school's parents' group, a place of worship
+or a football team for local children need steady people more than any charity does.
+You will know your neighbours by the end, too.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Daycare and preschool in Nairobi - costs and choosing
 short_title: Daycare and preschool
 description: Childcare in Nairobi for babies and young children - daycares, playgroups, preschools and nannies, what they cost, and what to check when choosing.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Working parents in Nairobi use a mix of **nannies**, **daycares** and
@@ -55,6 +56,39 @@ Compare the total with a nanny's pay and statutory deductions using the
 - **Settle children in gradually** over the first week or two.
 - **Keep emergency contacts** and your child's health details up to date with
   the provider.
+
+## The visit: look, don't just listen
+
+Go at about 11am, when staff are tired and lunch is coming.
+
+- Count the **babies per adult**. Three or four is good. Eight is not safe.
+- Watch how staff speak when a child cries.
+- Look at the **sleeping room**: does someone stay in it?
+- Smell the nappy corner, and find the hand basin.
+- See how the gate works. Could a child, or a stranger, walk through?
+- Ask what they did the last time a child was hurt.
+
+## Questions to settle in writing
+
+- Who may collect the child, and how do they check?
+- What time is late, and what does it cost?
+- What happens with fever, medicine and allergies?
+- Do you pay when your child is ill, or in December?
+- May they post photographs?
+
+## The first two weeks
+
+Start with an hour, then a morning, then a nap. Say goodbye clearly and go. Crying at
+the door usually stops within minutes, so ask for a message or picture after half an
+hour. If your child is still distressed after three weeks, has marks nobody can
+explain, or is suddenly afraid of one person, stop and find out why.
+
+## Cheaper choices that can be safe
+
+In the estates, a trusted neighbour often minds four or five children. It can be loving
+and good. Check the same things: water, a safe cooking place away from children, one
+adult who never leaves, and few enough babies. Some community centres are supported by
+NGOs and trained by the county. Ask at your health centre.
 
 ## Next
 

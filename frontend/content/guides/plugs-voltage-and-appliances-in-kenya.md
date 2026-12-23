@@ -3,6 +3,7 @@ title: Plugs, voltage and appliances in Kenya
 short_title: Plugs and voltage
 description: Kenya uses UK-style three-pin plugs at 240 volts - what that means for your devices, adapters and converters, power surges, and buying appliances in Nairobi.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenya uses the same plugs and voltage as the UK. If you are visiting or
@@ -63,6 +64,35 @@ as an electric shower or cooker) installed by a licensed electrician. See
 ## Paying for electricity
 
 Most homes use prepaid tokens. See [Kenya Power tokens](/guides/kenya-power-tokens).
+
+## What to bring and what to leave
+
+| Item | From the UK | From the EU | From the US |
+| --- | --- | --- | --- |
+| Phone and laptop charger | Works | Adapter | Adapter |
+| Hair dryer | Works | Adapter | Leave it |
+| Kettle, toaster | Works | Adapter | Leave it |
+| Electric toothbrush | Check label | Check label | Check label |
+| Television | Usually works | Adapter | Check voltage and tuner |
+| Clock, some motors | Works | Works | May run slow |
+
+Bring two adapters, and a multi-way strip from home: you then need one adapter for all of it.
+
+## Working out a converter
+
+Watts matter. A small travel converter may take 50 W, while a hair dryer needs 1,500 or more. A transformer that size weighs several kilos and costs more than a new dryer here.
+
+## Two-pin plugs in a Kenyan socket
+
+You'll see people push a two-pin plug in with a pen in the top hole. Don't. It gives no earth and a poor grip, and the plug heats up. An adapter costs less than a coffee.
+
+## After a power cut
+
+1. Switch off the fridge, television and computer at the wall when the power goes.
+2. Leave one lamp on, so you know when it's back.
+3. Wait **five minutes**, then switch on one at a time.
+
+The surge comes in the first seconds. If lights glow very bright or dim for more than a moment, switch off the main and report it to Kenya Power on 97771.
 
 ## Next
 

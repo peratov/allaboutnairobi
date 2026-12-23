@@ -3,6 +3,7 @@ title: IVF and fertility treatment in Nairobi
 short_title: Fertility and IVF
 description: Trying for a baby in Nairobi - when to seek help, fertility tests for both partners, treatments from medication to IVF, choosing a clinic, insurance and costs.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Difficulty conceiving is common and affects men and women alike. Nairobi
@@ -60,6 +61,32 @@ Assisted Reproductive Technology Bill has been before Parliament.
 
 Fertility treatment can be draining. Counselling and support groups help -
 see [Therapy and mental health](/guides/therapy-and-mental-health-in-nairobi).
+
+## An IVF cycle, week by week
+
+1. **Before:** tests for both of you, a scan, and a plan with a written price.
+2. **Days 2 to 12 of the cycle:** daily injections, and a scan every few days. You can work, but you'll be at the clinic often.
+3. **About day 14:** eggs are collected under sedation. Take the day off, and have someone drive you.
+4. **Next 3 to 5 days:** the laboratory calls with the number of embryos.
+5. **Transfer:** a few minutes, much like a smear test. Extra embryos may be frozen.
+6. **Two weeks later:** a blood test. These are the hardest two weeks.
+
+Go to hospital quickly if you have a swollen, painful belly, trouble breathing or very little urine after egg collection.
+
+## Reading a success rate
+
+Ask: is that for **each cycle started**, or each transfer? Is it a positive test, or a **baby born**? For women of **my age**? A clinic that says "70%" without answering is advertising.
+
+## Making the money last
+
+- Do both partners' basic tests first. Some couples need a small operation or a tablet, not IVF.
+- Ask what's **not** in the quote: medicines are often a third of the bill.
+- Ask the price of a second, frozen transfer.
+- Be wary of loans until you have a second opinion.
+
+## At home
+
+Much of the pressure comes from relatives, and falls on the woman even when tests say otherwise. Decide together who knows, and one sentence to end the questions. Agree, too, how many cycles you'd try before you stop or look at adoption.
 
 ## Next
 

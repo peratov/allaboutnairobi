@@ -3,6 +3,7 @@ title: Changing your name in Kenya by deed poll
 short_title: Changing your name
 description: How to change your name legally in Kenya - the deed poll, registration and the Kenya Gazette, updating your ID, passport, KRA and bank accounts.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 People change their names for many reasons: marriage, divorce, religion, or
@@ -52,6 +53,36 @@ Update your ID first: most other institutions will ask to see it.
 Registration and gazettement typically take weeks to a few months. Updating
 every document takes longer - keep copies of the deed poll and Gazette notice
 handy.
+
+## Correction, addition or change?
+
+| Your case | What it needs |
+| --- | --- |
+| Clerk typed "Wanjriu" | Correction with your birth certificate |
+| Names in a different order | Often an affidavit is enough |
+| ID has a name the certificate doesn't | Affidavit, then correct one of them |
+| Taking your spouse's name | Marriage certificate |
+| Dropping an ex-spouse's name | Divorce decree |
+| A new name altogether | Deed poll and Gazette |
+
+Start with the lightest one that will do. People pay for a deed poll when a correction would have worked.
+
+## Before you do it
+
+Think about certificates that **won't** change: your KCSE and degree will keep the old name for life. For every job abroad, you'll show the deed poll with them. If you work in a licensed profession or have published, ask your board first.
+
+## An order that works
+
+1. Get **six certified copies** of the deed poll and Gazette page.
+2. ID.
+3. KRA PIN and phone line, since other systems check them.
+4. Bank, SHA, NSSF.
+5. Passport, but not within a month of a trip: the ticket must match the passport you carry.
+6. Titles, logbook, will, insurance, chama and SACCO.
+
+## For a child
+
+Both parents should agree. If one is absent or refuses, a court decides by what's best for the child, not the parent's feelings. Adding a father's name to a birth certificate is a different process, with its own form and his consent or a court order.
 
 ## Next
 

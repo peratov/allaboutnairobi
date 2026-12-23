@@ -1,0 +1,313 @@
+# The official bodies a guide sends readers to, shown at the foot of the page as
+# "Check it at the source" (templates/_blocks/verifiedNotice.html).
+#
+# These are where to confirm something. They are not a claim that every line of
+# the guide was taken from them: figures carry their own source and date in
+# constants.yaml. `for` says what the body is the authority on. ursus_config.py
+# stops the build on an unknown key or a guide that does not exist.
+# Addresses tried on 23 December 2026. Several .go.ke sites answer very slowly from
+# abroad. KEBS and the TVET Authority are left out: a bad certificate and no address.
+sources:
+  ardhi: {name: "Ardhisasa", url: "https://ardhisasa.lands.go.ke/", for: "land searches, rent and transfers"}
+  boma: {name: "Boma Yangu", url: "https://bomayangu.go.ke/", for: "affordable housing applications"}
+  brs: {name: "Business Registration Service", url: "https://brs.go.ke/", for: "companies, business names and marks over goods"}
+  ca: {name: "Communications Authority of Kenya", url: "https://www.ca.go.ke/", for: "phone, internet, SIM and courier rules and complaints"}
+  cbk: {name: "Central Bank of Kenya", url: "https://www.centralbank.go.ke/", for: "exchange rates and the lists of licensed banks, forex bureaus and digital lenders"}
+  cma: {name: "Capital Markets Authority", url: "https://www.cma.or.ke/", for: "licensed fund managers, brokers and public warnings"}
+  ecitizen: {name: "eCitizen", url: "https://www.ecitizen.go.ke/", for: "applying and paying for government services"}
+  education: {name: "Ministry of Education", url: "https://www.education.go.ke/", for: "schools, fees and term dates"}
+  epra: {name: "Energy and Petroleum Regulatory Authority", url: "https://www.epra.go.ke/", for: "fuel prices, power tariffs and licensed electricians and gas sellers"}
+  eta: {name: "Kenya eTA", url: "https://www.etakenya.go.ke/", for: "the travel authorisation, its fee and who is exempt"}
+  helb: {name: "Higher Education Loans Board", url: "https://www.helb.co.ke/", for: "student loans, repayment and clearance"}
+  huduma: {name: "Huduma Kenya", url: "https://www.hudumakenya.go.ke/", for: "Huduma Centre locations and services"}
+  iebc: {name: "Independent Electoral and Boundaries Commission", url: "https://www.iebc.or.ke/", for: "voter registration, polling and election dates"}
+  immigration: {name: "Directorate of Immigration Services", url: "https://immigration.go.ke/", for: "passports, passes, permits and citizenship"}
+  ira: {name: "Insurance Regulatory Authority", url: "https://www.ira.go.ke/", for: "licensed insurers and agents, and complaints"}
+  judiciary: {name: "The Judiciary", url: "https://judiciary.go.ke/", for: "courts, forms and filing"}
+  kaa: {name: "Kenya Airports Authority", url: "https://www.kaa.go.ke/", for: "airport terminals, flights and passenger notices"}
+  kcaa: {name: "Kenya Civil Aviation Authority", url: "https://www.kcaa.or.ke/", for: "drone registration and flying rules"}
+  kenyalaw: {name: "Kenya Law", url: "https://new.kenyalaw.org/", for: "the full text of Kenyan Acts and court rulings"}
+  kfs: {name: "Kenya Forest Service", url: "https://www.kenyaforestservice.org/", for: "forest entry, fees and permits"}
+  kipi: {name: "Kenya Industrial Property Institute", url: "https://www.kipi.go.ke/", for: "trademarks, patents and their fees"}
+  kmpdc: {name: "Kenya Medical Practitioners and Dentists Council", url: "https://kmpdc.go.ke/", for: "licensed doctors, dentists and hospitals"}
+  knbs: {name: "Kenya National Bureau of Statistics", url: "https://www.knbs.or.ke/", for: "prices, population and pay statistics"}
+  knec: {name: "Kenya National Examinations Council", url: "https://www.knec.ac.ke/", for: "exam results and certificates"}
+  kplc: {name: "Kenya Power", url: "https://www.kplc.co.ke/", for: "outages, tokens and connections"}
+  kra: {name: "Kenya Revenue Authority", url: "https://www.kra.go.ke/", for: "tax rates, returns, PINs and customs"}
+  krc: {name: "Kenya Railways", url: "https://krc.co.ke/", for: "train times, fares and booking"}
+  kuccps: {name: "KUCCPS", url: "https://kuccps.ac.ke/", for: "university and college placement"}
+  kws: {name: "Kenya Wildlife Service", url: "https://kws.go.ke/", for: "park fees, opening and safety notices"}
+  labour: {name: "Ministry of Labour", url: "https://www.labour.go.ke/", for: "wage orders, contracts and labour offices"}
+  lands: {name: "Ministry of Lands", url: "https://lands.go.ke/", for: "titles, searches and land offices"}
+  lsk: {name: "Law Society of Kenya", url: "https://lsk.or.ke/", for: "checking that an advocate may practise"}
+  meteo: {name: "Kenya Meteorological Department", url: "https://meteo.go.ke/", for: "forecasts, and flood and rain warnings"}
+  mfa: {name: "Ministry of Foreign Affairs", url: "https://mfa.go.ke/", for: "embassies, authentication of documents and travel advice"}
+  museums: {name: "National Museums of Kenya", url: "https://museums.or.ke/", for: "museum fees and hours"}
+  nairobi: {name: "Nairobi City County", url: "https://nairobi.go.ke/", for: "permits, rates, by-laws and county offices"}
+  nca: {name: "National Construction Authority", url: "https://nca.go.ke/", for: "registered contractors and construction sites"}
+  ncpwd: {name: "National Council for Persons with Disabilities", url: "https://ncpwd.go.ke/", for: "registration and support"}
+  nema: {name: "National Environment Management Authority", url: "https://www.nema.go.ke/", for: "waste, noise and plastic rules"}
+  nita: {name: "National Industrial Training Authority", url: "https://www.nita.go.ke/", for: "trade tests and industrial training"}
+  nse: {name: "Nairobi Securities Exchange", url: "https://www.nse.co.ke/", for: "listed shares, REITs and brokers"}
+  nssf: {name: "National Social Security Fund", url: "https://www.nssf.or.ke/", for: "contributions, statements and benefits"}
+  ntsa: {name: "National Transport and Safety Authority", url: "https://www.ntsa.go.ke/", for: "licences, vehicle records and inspection"}
+  odpc: {name: "Office of the Data Protection Commissioner", url: "https://www.odpc.go.ke/", for: "data complaints and registration"}
+  pbora: {name: "Public Benefit Organizations Regulatory Authority", url: "https://pbora.go.ke/", for: "registering and checking charities and NGOs"}
+  police: {name: "National Police Service", url: "https://nationalpolice.go.ke/", for: "reports and police services"}
+  posta: {name: "Posta Kenya", url: "https://posta.co.ke/", for: "post offices, parcels and boxes"}
+  psc: {name: "Public Service Commission", url: "https://www.publicservice.go.ke/", for: "government vacancies and how to apply"}
+  rba: {name: "Retirement Benefits Authority", url: "https://www.rba.go.ke/", for: "registered pension schemes"}
+  redcross: {name: "Kenya Red Cross", url: "https://www.redcross.or.ke/", for: "emergencies, first aid and disaster updates"}
+  sasra: {name: "SACCO Societies Regulatory Authority", url: "https://www.sasra.go.ke/", for: "the list of licensed SACCOs"}
+  sha: {name: "Social Health Authority", url: "https://sha.go.ke/", for: "registration, contributions and what is covered"}
+  tourism: {name: "Magical Kenya", url: "https://magicalkenya.com/", for: "the tourism board's own visitor information"}
+  ufaa: {name: "Unclaimed Financial Assets Authority", url: "https://www.ufaa.go.ke/", for: "searching for and claiming money"}
+  water: {name: "Nairobi City Water and Sewerage Company", url: "https://www.nairobiwater.co.ke/", for: "supply, rationing and bills"}
+  who: {name: "World Health Organization, Kenya", url: "https://www.who.int/countries/ken", for: "disease and vaccine information"}
+  cdc: {name: "US CDC, travellers to Kenya", url: "https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya", for: "vaccine and malaria advice for travellers"}
+  health: {name: "Ministry of Health", url: "https://www.health.go.ke/", for: "public health notices and programmes"}
+guides:
+  adoption-in-kenya: [kenyalaw, judiciary]
+  affidavits-and-commissioners-for-oaths-in-kenya: [lsk, kenyalaw]
+  after-a-car-accident-in-kenya: [ntsa, ira, police]
+  air-quality-in-nairobi: [nairobi, nema]
+  alcohol-laws-in-kenya: [kenyalaw]
+  alien-card-for-foreigners-in-kenya: [immigration, ecitizen]
+  applying-for-a-kenyan-passport: [immigration, ecitizen]
+  applying-for-visas-from-nairobi: [mfa]
+  applying-to-university-in-kenya: [kuccps, helb]
+  baby-vaccinations-in-kenya: [health, who]
+  becoming-an-mpesa-agent: [cbk]
+  being-a-landlord-in-kenya: [kenyalaw, judiciary]
+  betting-and-gambling-in-kenya: [kenyalaw]
+  boda-bodas-in-nairobi: [ntsa]
+  breastfeeding-at-work-in-kenya: [labour, kenyalaw]
+  building-a-house-in-kenya: [nca, nairobi]
+  building-from-abroad: [nca, nairobi]
+  business-insurance-in-kenya: [ira]
+  business-loans-in-kenya: [cbk]
+  buying-a-phone-or-laptop-in-nairobi: [ca]
+  buying-a-used-car-in-kenya: [ntsa]
+  buying-and-selling-crypto-in-kenya: [kra, cma, cbk]
+  buying-land-around-nairobi: [lands, ardhi]
+  buying-off-plan-in-kenya: [lands, ardhi]
+  buying-property-in-kenya: [lands, ardhi]
+  buying-treasury-bills-and-bonds: [cbk]
+  buying-wholesale-in-nairobi: [nairobi]
+  cancer-care-in-nairobi: [sha, health]
+  capital-gains-tax-on-property-in-kenya: [kra]
+  car-hire-in-nairobi: [ntsa]
+  car-insurance-in-kenya: [ntsa, ira, police]
+  casual-and-contract-workers-in-kenya: [labour, nssf, sha]
+  certificate-of-good-conduct: [ecitizen]
+  chamas-in-kenya: [kenyalaw]
+  changing-money-in-nairobi: [cbk]
+  changing-your-name-in-kenya: [ecitizen, huduma, immigration]
+  checking-a-financial-firm-is-licensed-in-kenya: [cbk, cma, ira, sasra]
+  checking-sim-cards-registered-in-your-name: [ca]
+  checking-your-crb-status: [cbk]
+  checking-your-nssf-statement: [nssf, rba]
+  child-custody-and-maintenance-in-kenya: [kenyalaw, judiciary]
+  choosing-a-safari-company: [kws]
+  class-d-work-permit: [immigration, ecitizen]
+  class-n-digital-nomad-permit: [immigration, ecitizen]
+  clearance-certificates-for-jobs: [kra, helb]
+  climbing-mount-kenya: [kws]
+  commuter-trains-in-nairobi: [krc]
+  company-annual-returns: [brs, kra]
+  complaining-about-a-bank-in-kenya: [cbk]
+  consumer-rights-in-kenya: [kenyalaw]
+  cost-of-living-in-nairobi: [knbs]
+  credit-cards-in-kenya: [cbk]
+  crypto-and-investment-scams-in-kenya: [kra, cma, cbk]
+  crypto-in-kenya: [kra, cma, cbk]
+  cycling-in-nairobi: [kfs]
+  day-trips-from-nairobi: [kws, kfs]
+  daycare-and-preschool-in-nairobi: [nairobi]
+  death-and-succession-in-kenya: [ecitizen]
+  dentists-and-eye-care-in-nairobi: [sha, kmpdc]
+  dependant-passes: [immigration, ecitizen]
+  diabetes-and-high-blood-pressure-in-nairobi: [sha, health]
+  disability-rights-and-support-in-kenya: [ncpwd]
+  dismissal-and-redundancy-in-kenya: [labour, kenyalaw]
+  divorce-in-kenya: [ecitizen]
+  dollar-money-market-funds-in-kenya: [cma]
+  domestic-violence-and-protection-orders-in-kenya: [kenyalaw, judiciary]
+  donating-blood-in-nairobi: [health]
+  dowry-and-customary-marriage-in-kenya: [ecitizen]
+  driving-in-nairobi: [ntsa]
+  dual-citizenship-for-kenyans: [immigration, ecitizen]
+  eating-well-in-nairobi: [health]
+  ecitizen-kra-pin-and-ids: [ecitizen, huduma, immigration]
+  emergencies-in-nairobi: [redcross, police]
+  esims-and-sim-cards-for-visitors: [ca]
+  etims-for-small-businesses: [kra]
+  fertility-and-ivf-in-nairobi: [sha, kmpdc]
+  filing-a-kra-nil-return: [kra]
+  filing-your-kra-return-with-a-p9: [kra]
+  finding-a-fundi-in-nairobi: [nca, nairobi]
+  finding-a-lawyer-in-kenya: [lsk, kenyalaw]
+  finding-housing: [kplc, water]
+  fire-safety-at-home-in-nairobi: [redcross, nairobi]
+  floods-and-the-rainy-season-in-nairobi: [meteo, redcross]
+  flying-drones-in-kenya: [kcaa]
+  free-legal-aid-in-kenya: [lsk, kenyalaw]
+  freelancing-in-kenya: [kra]
+  fundraising-and-harambees-in-kenya: [pbora]
+  funerals-in-kenya: [kenyalaw]
+  getting-a-birth-certificate: [ecitizen]
+  getting-a-cr12-in-kenya: [brs, kra]
+  getting-a-kenyan-driving-licence: [ntsa]
+  getting-around-nairobi: [krc]
+  getting-married-in-kenya: [ecitizen]
+  getting-your-first-national-id: [ecitizen, huduma, immigration]
+  giving-birth-in-nairobi: [sha, health]
+  government-jobs-in-kenya: [psc]
+  health-checks-and-screening-in-nairobi: [sha, health]
+  health-insurance-in-kenya: [sha, ira]
+  healthcare-in-nairobi: [sha, kmpdc]
+  helb-loans-repayment-and-clearance: [helb]
+  hiking-near-nairobi: [kws, kfs]
+  hiring-household-staff: [labour, nssf, sha]
+  hiring-your-first-employee: [kra, nssf, sha]
+  history-of-nairobi: [museums]
+  hiv-testing-and-sexual-health-in-nairobi: [health, who]
+  home-and-contents-insurance-in-kenya: [ira]
+  home-internet-in-nairobi: [ca]
+  home-security-in-nairobi: [police]
+  homeschooling-in-kenya: [education, knec]
+  hospitals-in-nairobi: [sha, kmpdc]
+  housing-levy-and-boma-yangu: [boma, kra]
+  how-fuel-prices-are-set-in-kenya: [epra]
+  how-kenya-is-governed: [kenyalaw, iebc]
+  how-money-market-fund-interest-works: [cma]
+  importing-a-car-to-kenya: [kra, ntsa]
+  importing-goods-into-kenya: [kra]
+  insurance-claims-and-complaints-in-kenya: [ira]
+  international-schools-in-nairobi: [education]
+  investing-on-the-nse: [cma, nse]
+  is-nairobi-safe-for-tourists: [police]
+  jkia-airport-guide: [kaa]
+  kcse-results-and-certificates: [knec]
+  kenya-eta-step-by-step: [eta, immigration]
+  kenya-power-tokens: [kplc, epra]
+  kenyan-national-honours: [kenyalaw]
+  kenyan-police-services-explained: [police]
+  kenyans-abroad-managing-things-from-afar: [ecitizen, huduma, immigration]
+  kenyas-2027-general-election: [iebc]
+  kenyas-47-counties: [kenyalaw, iebc]
+  kisumu-from-nairobi: [tourism]
+  kra-tax-compliance-certificate: [kra]
+  lake-nakuru-from-nairobi: [kws]
+  lamu-from-nairobi: [museums]
+  land-rates-in-nairobi: [nairobi]
+  land-search-on-ardhisasa: [lands, ardhi]
+  leave-entitlements-in-kenya: [labour, kenyalaw]
+  leaving-kenya: [eta, immigration, kra]
+  life-insurance-in-kenya: [ira]
+  logbook-loans-in-kenya: [cbk]
+  maasai-mara-from-nairobi: [tourism]
+  making-a-will-in-kenya: [kenyalaw, judiciary]
+  markets-in-nairobi: [nairobi]
+  matatus-in-nairobi: [ntsa]
+  minimum-wage-in-kenya: [labour, kenyalaw]
+  mmf-vs-sacco-vs-treasury-bills-vs-fixed-deposit: [cma]
+  mobile-loans-true-cost: [cbk]
+  money-market-funds-in-kenya: [cma]
+  mortgages-in-kenya: [cbk]
+  motor-vehicle-inspection-in-kenya: [ntsa]
+  moving-to-nairobi: [eta, immigration, kra]
+  mpesa-and-mobile-money: [cbk]
+  mpesa-fraud-and-scams-in-kenya: [ca, police]
+  museums-and-galleries-in-nairobi: [museums]
+  nairobi-business-permit: [nairobi]
+  nairobi-county-services: [nairobi]
+  nairobi-in-48-hours: [eta, tourism, kaa]
+  nairobi-national-park: [kws]
+  nairobi-to-mombasa: [krc]
+  nairobi-with-kids: [kws, kfs]
+  noise-and-neighbours-in-nairobi: [nairobi, nema]
+  online-shopping-in-kenya: [kra]
+  opening-a-bank-account: [cbk]
+  parking-in-nairobi: [nairobi]
+  parks-and-green-spaces-in-nairobi: [kws, kfs]
+  paye-and-taxes: [kra, nssf, sha]
+  paying-for-online-services-from-kenya: [cbk]
+  pensions-in-kenya: [nssf, rba]
+  permanent-residence-and-citizenship: [immigration, ecitizen]
+  pest-control-in-nairobi: [nairobi]
+  pets-in-nairobi: [nairobi]
+  pharmacies-and-medicines-in-nairobi: [health, who]
+  phones-and-sim-cards: [ca]
+  plastic-bag-ban-in-kenya: [nema]
+  plugs-voltage-and-appliances-in-kenya: [kplc, epra]
+  power-of-attorney-in-kenya: [lsk, kenyalaw]
+  protests-and-demonstrations-in-nairobi: [police]
+  public-holidays-in-kenya: [kenyalaw]
+  receiving-paypal-payoneer-and-wise-payments: [kra]
+  registering-a-business-in-kenya: [brs, kra]
+  registering-a-limited-company: [brs, kra]
+  registering-an-ngo-in-kenya: [pbora]
+  registering-for-sha: [sha, health]
+  registering-for-vat: [kra]
+  registering-to-vote-in-kenya: [iebc]
+  reits-in-kenya: [cma, nse]
+  rental-scams-in-nairobi: [police]
+  reporting-a-crime-and-lost-documents: [police]
+  ride-hailing-and-delivery-apps-in-nairobi: [ntsa]
+  running-in-nairobi: [kfs]
+  saccos-in-nairobi: [sasra]
+  safety-in-nairobi: [police]
+  saving-and-investing-in-kenya: [cma]
+  saving-mobile-data-in-kenya: [ca]
+  schools-in-nairobi: [education, knec]
+  sectional-titles-for-apartments-in-kenya: [lands, ardhi]
+  sending-money-abroad-from-kenya: [cbk]
+  sending-money-to-kenya: [cbk]
+  sending-parcels-in-kenya: [posta, ca]
+  senior-school-and-grade-10-placement: [education, knec]
+  setting-up-your-home: [kplc, water]
+  sexual-harassment-at-work-in-kenya: [labour, kenyalaw]
+  shipping-belongings-to-kenya: [kra]
+  small-business-ideas-in-nairobi: [nairobi]
+  small-claims-court-in-kenya: [kenyalaw, judiciary]
+  solar-and-backup-power: [kplc, epra]
+  special-funds-and-fixed-income-funds-in-kenya: [cma]
+  standing-for-office-in-kenya-2027: [iebc]
+  starting-a-food-business-in-nairobi: [nairobi]
+  student-accommodation-in-nairobi: [kuccps, helb]
+  studying-abroad-from-kenya: [mfa]
+  studying-in-nairobi: [kuccps, helb]
+  tax-on-crypto-in-kenya: [kra, cma, cbk]
+  tenancy-agreements-in-kenya: [kenyalaw, judiciary]
+  tenant-rights-in-kenya: [kenyalaw, judiciary]
+  therapy-and-mental-health-in-nairobi: [sha, kmpdc]
+  things-to-do-in-nairobi: [eta, tourism, kaa]
+  trademarks-and-copyright-in-kenya: [kipi]
+  transferring-a-car-logbook: [ntsa]
+  travel-insurance-from-kenya: [ira]
+  travelling-around-kenya: [krc, kws]
+  turnover-tax-vs-income-tax: [kra]
+  tv-and-streaming-in-kenya: [ca]
+  tvet-colleges-and-learning-a-trade: [nita, education]
+  un-and-ngo-jobs-in-nairobi: [pbora]
+  unclaimed-money-in-kenya: [ufaa]
+  understanding-a-salary-offer: [kra, nssf, sha]
+  utilities-in-nairobi: [kplc, water]
+  vaccinations-and-malaria-in-kenya: [cdc, who]
+  visiting-kenyas-national-parks: [kws]
+  visiting-nairobi-for-afcon-2027: [eta, tourism, kaa]
+  volunteering-in-nairobi: [pbora]
+  waste-and-recycling-in-nairobi: [nairobi, nema]
+  water-tanks-and-boreholes: [kplc, water]
+  weather-in-nairobi: [meteo, redcross]
+  weekend-getaways-from-nairobi: [kws, kfs]
+  where-to-buy-building-materials-in-nairobi: [nca, nairobi]
+  where-to-buy-car-parts-in-nairobi: [ntsa]
+  where-to-stay-in-nairobi: [eta, tourism, kaa]
+  wilson-airport-guide: [kaa]
+  work-injury-insurance-wiba: [labour, kenyalaw]
+  working-abroad-from-kenya: [labour, mfa]
+  working-in-kenya: [labour, nssf, sha]
+  working-remotely-from-nairobi: [immigration, ecitizen]
+  your-data-protection-rights-in-kenya: [odpc]

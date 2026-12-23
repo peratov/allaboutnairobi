@@ -8,7 +8,7 @@
 {% set guide_count = tally(entry.entries)|trim|length %}
 {% set metatitle = entry.title ~ ": " ~ guide_count ~ " free guides" %}
 {# A short description leaves most of a result's two lines empty: say what is under it. #}
-{% set metadescription = entry.description if entry.description|length >= 100 else entry.description ~ " " ~ guide_count ~ " free guides, each sourced and dated." %}
+{% set metadescription = entry.description if entry.description|length >= 100 else entry.description ~ " " ~ guide_count ~ " free guides in plain English, with prices, steps and offices." %}
 {% set guide_urls = flatten(entry.entries)|trim|trim('|') %}
 
 {% block postFooter %}
@@ -40,6 +40,8 @@
 				<h1>{{ entry.title }}</h1>
 			</div>
 			<p class="page-intro">{{ entry.description }}</p>
+			{% for paragraph in entry.intro|default([]) %}<p>{{ paragraph }}</p>
+			{% endfor %}
 			{% with collections=[entry], detailed=true %}
 				{% include "_blocks/collections.html" %}
 			{% endwith %}

@@ -3,6 +3,7 @@ title: Buying wholesale in Nairobi - Nyamakima to Eastleigh
 short_title: Buying wholesale
 description: Where to buy in bulk in Nairobi - cereals at Nyamakima, clothes and household goods in Eastleigh, mitumba at Gikomba, stationery downtown - and how.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Whether you are stocking a shop, feeding a big family or buying for a
@@ -53,6 +54,33 @@ If you are buying to resell, register your business and keep records - see
 [Registering a business](/guides/registering-a-business-in-kenya),
 [Nairobi business permit](/guides/nairobi-business-permit) and
 [Small business ideas in Nairobi](/guides/small-business-ideas-in-nairobi).
+
+## Is wholesale really cheaper?
+
+Do the sum on **each unit you will actually use**, with transport:
+
+> Sugar in the supermarket: 1 kg at KES 160.
+> A 50 kg bag in Nyamakima at KES 7,000 is 140 a kilo. Add 300 for a boda and cart: **146 a kilo**.
+> You save KES 700 on the bag, if it stays dry.
+
+Good for rice, beans, sugar, soap, tissue and cooking oil. Poor for flour, which gets weevils, and anything you'd eat more of because it's there. Two or three families sharing a bag get the price without the store.
+
+## Your first trip
+
+1. Go on a Tuesday or Wednesday, by nine. Mondays and month ends are packed.
+2. Walk the whole street once, asking the price and buying nothing.
+3. Go back to the best two, and ask, "Bei ya jumla ni ngapi?" (what's the wholesale price?).
+4. Watch the bag weighed or opened. Look at the stitching: a resewn bag may be short.
+5. Take the shop's card, and pay the till with the **shop's** name.
+6. Write your name on each load before the *mkokoteni* leaves, and walk with it.
+
+## Credit
+
+After a few months of steady buying, a wholesaler may give you goods on a week's credit. It's the cheapest loan in Nairobi, and it's lost with one late payment. Never sign for more than a week's sales.
+
+## In Eastleigh
+
+Shops may show one sample and keep the stock elsewhere. Pay when the goods are in front of you and counted. On Friday around midday many close for prayers.
 
 ## Next
 

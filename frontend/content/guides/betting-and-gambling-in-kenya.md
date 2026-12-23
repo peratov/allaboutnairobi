@@ -3,6 +3,7 @@ title: Betting in Kenya - the law, the tax and the risks
 short_title: Betting and gambling
 description: Sports betting in Kenya - age and licensing rules, taxes on stakes and winnings, the real odds, warning signs of problem gambling, and where to get help.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Sports betting is hugely popular in Kenya, especially among young people,
@@ -24,7 +25,7 @@ The government taxes betting in two ways:
 
 - **Excise duty** on the amount you stake or move into your betting
   account.
-- **Withholding tax** on winnings, deducted before you are paid.
+- **Withholding tax**, taken before the money reaches you. In 2025 the law moved this from winnings to money you **withdraw**. The Finance Act 2026 changed the meaning of a withdrawal and brought back a tax on winnings as well.
 
 The rates have changed several times recently in the annual Finance Acts.
 The effect is that you get back less than the advertised odds suggest.
@@ -67,6 +68,32 @@ The effect is that you get back less than the advertised odds suggest.
 The same money saved regularly grows. See
 [Saving and investing in Kenya](/guides/saving-and-investing-in-kenya) and
 [Money market funds](/guides/money-market-funds-in-kenya).
+
+## What the bookmaker keeps
+
+Take a match with two equal sides. Fair odds would be 2.00 each. The bookmaker offers 1.85. Bet KES 100 on it a hundred times:
+
+- You stake **10,000**.
+- You win about fifty: 50 × 185 = **9,250**.
+- You're down **750**, before any tax.
+
+A multibet makes it worse, as the bookmaker's cut is multiplied with every match. Ten matches at 1.85 look like a life-changing win. The chance is about **one in a thousand**, and the payout is only about 470 times your stake.
+
+## Add up the last three months
+
+Ask M-Pesa for a statement and mark everything that went to a betting paybill and everything that came back. Most people guess half the true figure. Then divide it by your rent.
+
+## Stopping
+
+1. Tell one person the real number.
+2. Ask each site, in writing, to **close and exclude** your account.
+3. Delete the apps, leave the tipster groups, and block their texts.
+4. Let someone you trust hold the savings for a while.
+5. Plan Saturday afternoon. An empty one is when people go back.
+
+If you slip, begin again the same day. If you've thought of ending your life over debt, call {{ RED_CROSS_EMERGENCY }} or go to a hospital: the debt can be dealt with.
+
+Sources: [EY on the Finance Act 2026](https://globaltaxnews.ey.com/news/2026-1445), [EY on the Finance Act 2025](https://globaltaxnews.ey.com/news/2025-1498)
 
 ## Next
 

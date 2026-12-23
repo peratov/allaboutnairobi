@@ -3,6 +3,7 @@ title: Getting married in Kenya
 short_title: Getting married
 description: The five kinds of marriage under Kenyan law, how a civil marriage works on eCitizen, the documents foreigners need, and registering a customary marriage.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Kenyan law recognises five kinds of marriage under the Marriage Act 2014:
@@ -57,6 +58,36 @@ skip it.
   apply for a spouse's dependant pass, and to change a surname on an ID or
   passport.
 - Foreign couples may need the certificate **authenticated** for use abroad.
+
+## Which kind is right for you?
+
+| Marriage | More than one wife? | Who performs it |
+| --- | --- | --- |
+| Civil | No | Registrar |
+| Christian | No | Licensed minister |
+| Hindu | No | Licensed priest |
+| Islamic | Allowed by the faith | Kadhi, sheikh or imam |
+| Customary | Allowed | Families, then registered |
+
+It matters. Someone in a customary marriage with another wife can't have a civil or church one at the same time. Before you give notice, ask your partner directly, and check. A search at the registrar's office can show if a registered marriage exists.
+
+## Money and property
+
+- Each person keeps what they **owned before**, unless they agree otherwise.
+- What you build together belongs to you by **contribution**. Looking after the home and children counts, but courts look for evidence, so keep records.
+- You may sign an **agreement before marriage** about property. Use an advocate each.
+- The family home can't be sold or charged without the other spouse's consent.
+
+## Mistakes that delay the day
+
+- Names that don't match between the ID and birth certificate.
+- A foreign divorce paper that isn't certified or translated.
+- Booking the hall before the notice period has passed.
+- Witnesses without their original IDs.
+
+## "Come we stay"
+
+Living together for years doesn't make you married by itself. A court can sometimes **presume** a marriage from long life together, but it's slow, uncertain and often argued at a funeral. If you regard each other as married, register it.
 
 ## Next
 

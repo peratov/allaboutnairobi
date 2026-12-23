@@ -1,0 +1,31 @@
+// The map and tables on a neighbourhood guide (_blocks/areaFacts.html).
+.area-map {
+	margin: var(--l) 0;
+
+	svg {
+		display: block;
+		width: 100%;
+		height: auto;
+		background: var(--c-map-void);
+		border: 1px solid var(--c-border);
+		border-radius: var(--b-radius);
+	}
+
+	path { fill: var(--c-bg-page); stroke: var(--c-border); }
+	path.is-own { fill: color-mix(in srgb, var(--c-laterite) 18%, var(--c-bg-page)); }
+	path.scale { fill: none; stroke: var(--c-text-heading); }
+	circle { fill: var(--c-text-light); }
+	circle.is-own { fill: var(--c-laterite); }
+
+	text {
+		fill: var(--c-text-light);
+		paint-order: stroke;
+		stroke: var(--c-bg-page);
+		stroke-linejoin: round;
+	}
+
+	text.is-own { fill: var(--c-text-heading); font-weight: 700; }
+	figcaption { margin-top: var(--s); font-size: var(--f-xs); color: var(--c-text-light); }
+}
+
+.area-note { font-size: var(--f-xs); color: var(--c-text-light); }

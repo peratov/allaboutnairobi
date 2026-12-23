@@ -3,6 +3,7 @@ title: Alcohol laws in Kenya - drinking age and bar hours
 short_title: Alcohol laws
 description: Kenya's alcohol rules in plain English - the drinking age, when bars may sell, drinking in public, drink-driving checks, and fake or illicit drinks.
 date_created: 2026-11-15
+date_updated: 2026-12-23
 ---
 
 Kenya's **Alcoholic Drinks Control Act 2010** - often called the "Mututho
@@ -56,6 +57,28 @@ The National Authority for the Campaign Against Alcohol and Drug Abuse
 (**NACADA**) runs a free helpline, **1192**, for anyone worried about their
 own or someone else's drinking. See
 [Therapy and mental health in Nairobi](/guides/therapy-and-mental-health-in-nairobi).
+
+## If you're stopped at an alcoblow
+
+1. Pull over, lights on, hands visible. Be polite.
+2. You'll be asked to blow into a tube. Ask for a **new, sealed mouthpiece**.
+3. If you're under the limit, you go. If you're over, you're taken to a station and to court, usually the next morning.
+4. Ask for the reading and the officer's name. Call someone to collect the car.
+5. Don't offer money. It's a second and worse offence.
+
+One or two drinks can put a small person near the limit, and coffee, water or a nap don't fix it quickly. The body clears roughly one drink an hour. After a long night you can **still be over at 7am**.
+
+## Hosting a party
+
+At home you may serve adults without a licence. You may not **sell** drinks, even at a "contribution" bar, or serve anyone under age. For a public event you need a temporary licence from the county. Loud music has its own rules: see [Noise and neighbours](/guides/noise-and-neighbours-in-nairobi).
+
+## Opening a bar or wine shop
+
+Licences come from the **sub-county liquor committee**, and neighbours can object. Before you pay rent, ask how far the nearest school is, whether the building is zoned for it, and if the area has too many already. A licence belongs to a person **and** a place, so you can't take one over with the furniture.
+
+## Changes to watch
+
+A national policy in 2025 proposed raising the drinking age to 21 and limiting sales in supermarkets and by delivery. A policy isn't law. Check whether Parliament has acted before you rely on it.
 
 ## Next
 

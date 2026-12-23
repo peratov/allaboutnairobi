@@ -3,6 +3,7 @@ title: "Kilimani vs Westlands vs Lavington - which suits you?"
 short_title: Kilimani, Westlands or Lavington
 description: A side-by-side comparison of three of Nairobi's most popular areas - rents, space, noise, commutes and who each suits - to help you shortlist.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Most people moving to Nairobi with a mid-to-high budget end up choosing
@@ -21,6 +22,10 @@ between these three. They are close together, but feel very different.
 
 Rents are rough 2026 asking rents for unfurnished flats. See
 [Finding housing](/guides/finding-housing#rough-asking-rents).
+
+## On the map
+
+{% with guide_slug="kilimani-vs-westlands-vs-lavington" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
 
 ## Choose Kilimani if...
 
@@ -46,6 +51,35 @@ See [Living in Westlands](/guides/living-in-westlands).
 
 Lavington's James Gichuru Road links it to Waiyaki Way and the Expressway, but
 its own roads, such as Gitanga and Othaya, jam at school-run times.
+
+## The same budget in each
+
+Say you have the rent for an ordinary two-bedroom flat in Kilimani.
+
+- **In Kilimani** it buys two bedrooms in a block a few years old, with a pool
+  you will use twice, ten minutes from everything.
+- **In Westlands** it buys the lower end: an older two-bedroom in Parklands or
+  Rhapta Road, or a good one-bedroom in a new tower.
+- **In Lavington** it buys an older flat in a small block with trees, and you
+  will need the car.
+
+## What people regret
+
+- **In Kilimani:** the building site next door. Choose a street where the plots
+  are already built on.
+- **In Westlands:** the music. Clubs carry for several streets on Friday and
+  Saturday. Visit at midnight.
+- **In Lavington:** the school run, and ordering a ride for everything.
+
+## Try before you choose
+
+Take a furnished flat for two weeks in your first choice. Do the trip to work at
+the real hour, the supermarket on foot, and one Friday night. See
+[Your first weeks in Nairobi](/guides/your-first-weeks-in-nairobi).
+
+## How people live here, by the census
+
+{% with guide_slug="kilimani-vs-westlands-vs-lavington" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Also consider
 

@@ -3,6 +3,7 @@ title: Insurance for small businesses in Kenya
 short_title: Business insurance
 description: The insurance a Nairobi small business needs - WIBA, fire and burglary, public liability, goods in transit, vehicles - and which covers are compulsory.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 A shop, salon, restaurant or small office in Nairobi faces the same risks as
@@ -50,6 +51,36 @@ better price than buying each alone.
   help here.
 - **Check the security conditions**. Burglary cover often requires grilles,
   locks or a night guard; break them and the claim fails.
+
+## Under-insurance, with numbers
+
+Your stock is worth KES 2 million, and to save on the premium you insure it for 1 million. A fire destroys **KES 600,000** of it. You might expect all of that. Under the *average* rule you were insured for half the value, so the insurer pays half: **KES 300,000**, less the excess.
+
+So raise the figure before December or back-to-school, when you hold more stock.
+
+## Which covers first?
+
+| Business | Start with |
+| --- | --- |
+| Shop or duka | Fire, burglary, WIBA |
+| Restaurant | Fire, public liability, WIBA |
+| Salon | Public liability, burglary, WIBA |
+| Consultant | Professional indemnity, laptop cover |
+| Deliveries | Motor (commercial), goods in transit |
+| Workshop | WIBA, fire, liability for customers' cars |
+
+If you can afford only one that the law doesn't require, take the one for the loss that would close you.
+
+## The day something happens
+
+1. Make people safe, and call the police or fire service.
+2. Photograph everything **before** you clean up.
+3. Tell the broker the same day, by phone and in writing.
+4. Get the police abstract for theft or fire.
+5. Don't throw away damaged stock until the assessor has seen it.
+6. List each item with its cost and invoice.
+
+Late notice and missing records are the usual reasons for a refusal. If you're refused, see [Insurance claims and complaints](/guides/insurance-claims-and-complaints-in-kenya).
 
 ## Next
 

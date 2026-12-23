@@ -3,6 +3,7 @@ title: Learning to code in Nairobi - bootcamps and free courses
 short_title: Learning to code
 description: Ways to learn software development or data skills in Nairobi - paid bootcamps, free programmes, university and TVET courses, communities, and choosing well.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Nairobi is one of Africa's biggest tech hubs, and there are many ways to
@@ -58,6 +59,29 @@ cheap, and the best way to meet people who hire.
   [freelancing](/guides/freelancing-in-kenya).
 - See [Working in tech in Nairobi](/guides/working-in-tech-in-nairobi) for
   the job market.
+
+## Try it for a month, free
+
+Before you pay a six-figure fee, find out if you like it:
+
+- **Week 1:** a free beginner course in HTML and CSS. Make a page about your estate.
+- **Week 2:** the first lessons in JavaScript or Python, an hour every day.
+- **Week 3:** build something small and useful: a sum for splitting rent, a list for a chama.
+- **Week 4:** put it online, show it to two people and fix what confuses them.
+
+If you did it on most days, and lost track of time at least once, go on. If you dreaded it, that knowledge was free.
+
+## Phone or old laptop?
+
+You can begin on a phone, but not get far. A refurbished business laptop with 8 GB of memory and an SSD is enough for web work. See [Buying a phone or laptop](/guides/buying-a-phone-or-laptop-in-nairobi). If you can't buy one, ask the hubs, libraries and programmes about desks.
+
+## The honest market
+
+Junior jobs are fewer than graduates. The ones who get in tend to have three finished projects, not ten certificates; to know a field such as M-Pesa payments, farming or health; and to have met their employer at a meet-up. Testing, support, data and design are also ways into a tech company.
+
+## Before you sign with a bootcamp
+
+Ask what you owe if you drop out in week three, whether a lender is involved, and what "placement" means. A three-month unpaid internship shouldn't count as a job.
 
 ## Next
 

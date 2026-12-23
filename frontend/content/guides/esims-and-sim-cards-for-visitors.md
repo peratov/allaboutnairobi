@@ -3,6 +3,7 @@ title: eSIMs and SIM cards for visitors to Kenya
 short_title: eSIMs for visitors
 description: The options for getting online in Kenya as a visitor - a local SIM, a local eSIM, a travel eSIM or roaming - with the pros and cons of each.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 You will want mobile data from the moment you land: for ride-hailing, maps and
@@ -45,6 +46,35 @@ rates first.
 - **Check your phone is unlocked** and supports eSIM if you want one.
 - **Download offline maps** for parks and remote areas.
 - **Keep your passport handy**; you need it to register a local SIM.
+
+## Buying a SIM at the airport
+
+1. Come through arrivals. The network shops are in the public hall.
+2. Hand over your **passport**. The agent takes a photo of it and of you.
+   Registration is the law, and only the real networks' agents may do it.
+3. Ask for a **30-day data bundle** and for M-Pesa to be switched on. You choose
+   a PIN yourself: do not let the agent choose or see it.
+4. Before you walk away, turn off Wi-Fi, open a web page, and make one call.
+
+If there is a queue, use airport Wi-Fi to order a ride and buy the SIM in a mall
+shop the next day. The bundles are the same.
+
+## Topping up
+
+Dial **`*544#`** on Safaricom or use its app for bundles. Buy "no expiry" data if you
+are here for a while. You can add airtime with M-Pesa, or with scratch cards from
+any [[duka]].
+
+## A few traps
+
+- **Data on the travel eSIM and calls on the home SIM:** turn off data roaming on
+  the home SIM, or your phone may quietly use it.
+- **Bank codes:** keep the home SIM active so that you can receive texts from your
+  bank.
+- **M-Pesa closes when you stop using the line.** Spend or withdraw the balance
+  before you fly.
+- **Phones bought on contract** abroad are often locked. Test another SIM in it at
+  home.
 
 ## Next
 

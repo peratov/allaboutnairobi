@@ -3,6 +3,7 @@ title: Pets in Nairobi - bringing, keeping and adopting
 short_title: Pets
 description: Bringing a dog or cat into Kenya, finding a vet, vaccinations, adopting from a rescue, and the practicalities of keeping pets in Nairobi.
 date_created: 2026-09-23
+date_updated: 2026-12-23
 ---
 
 Nairobi is a good city for dogs and cats, with plenty of vets, green space in
@@ -59,3 +60,26 @@ includes vaccination and a home check.
 
 You will need an export health certificate and whatever your destination
 requires. See [Leaving Kenya](/guides/leaving-kenya).
+
+## What a dog costs here
+
+Not the price of the puppy. Make a list for a year: food each month, one full vaccination visit, tick and worm treatment every month or so, a sterilisation in the first year, a kennel or sitter when you go to the coast, and something for an emergency. For a big dog it's often more than a child's shoes and books. If that's too much, a cat costs perhaps a third, and also keeps rats away.
+
+## The illnesses to know
+
+- **Tick fever.** Off food, pale gums, dark urine, tired. It kills in days and is cured cheaply if you go **early**. Don't wait until Monday.
+- **Parvovirus** in puppies: vomiting and bloody diarrhoea. Vaccinate, and keep a puppy off public grass until the course is done.
+- **Poisoning.** Baits left by thieves or for rats. Go straight to a vet, with the packet or vomit.
+- **Rabies.** If any animal bites or scratches a person, wash the wound with soap and running water for **fifteen minutes** and go to a hospital the same day for the vaccine. Once symptoms start, nobody can help.
+
+## In a flat
+
+Walk before 7am and after 6pm. Carry a bag. Tell the neighbours your number, so they call you and not the caretaker about barking. If you're out for ten hours a day, get two cats, or none.
+
+## Buying a puppy
+
+Avoid roadside sellers: the puppies are often sick and too young. Visit the mother, ask for the vaccination card with a **vet's stamp**, and don't pay a deposit for a picture. Better still, ask the KSPCA. Local mixed dogs are clever, healthy and used to the ticks.
+
+## When you travel
+
+Book kennels for December by October. Leave the vet's number, a signed note that lets them treat, and a limit of cost.

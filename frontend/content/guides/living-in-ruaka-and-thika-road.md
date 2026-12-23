@@ -3,6 +3,7 @@ title: Living in Ruaka and on Thika Road
 short_title: Ruaka and Thika Road
 description: What it is like to live in Ruaka, Kasarani, Roysambu, Ruiru and other Thika Road towns - lower rents, new apartments, commutes and trade-offs.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 North of the city, **Ruaka** and the towns along the **Thika Superhighway**
@@ -17,6 +18,10 @@ the commute.
   City, Kasarani stadium and USIU. See the [map](/map#constituency/kasarani).
 - **Kahawa, Githurai, Ruiru and Juja** - further out, cheaper, popular with
   students and young families near Kenyatta University and JKUAT.
+
+## On the map
+
+{% with guide_slug="living-in-ruaka-and-thika-road" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
 
 ## Rents
 
@@ -61,6 +66,43 @@ See [Getting around Nairobi](/guides/getting-around-nairobi).
   others along Thika Road.
 - **Health:** clinics and hospitals along Thika Road, and larger hospitals in
   the city.
+
+## Ruaka or Thika Road?
+
+They are in the same guide because they compete for the same tenants. They suit
+different jobs.
+
+| If you... | Look at |
+| --- | --- |
+| Work in Gigiri, Runda or Village Market | Ruaka, Ndenderu |
+| Work in the CBD | Roysambu, Kasarani |
+| Study at USIU | Roysambu, Mirema |
+| Study at Kenyatta University | Kahawa Wendani, Kahawa Sukari |
+| Study at JKUAT | Juja |
+| Want the lowest rent | Githurai, Ruiru, Juja |
+
+## The Ruaka problem
+
+Ruaka grew faster than its roads, sewers and water. Blocks stand wall to wall,
+so a flat with light today may face a new wall next year. Ask what is planned on
+the plot beside you, and prefer a top floor or a corner. Residents complain most
+about the junction with Limuru Road, sewage smells after rain, and dry taps.
+
+## Crossing Thika Road
+
+The highway has up to eight lanes of fast traffic. **Use the footbridges**, even
+if it means walking back. People are killed crossing below them. At night, cross
+with others, since muggings happen on the quieter bridges.
+
+## Two counties again
+
+Roysambu and Kasarani are in Nairobi. Ruaka, Ruiru and Juja are in **Kiambu
+County**, with their own rates and permits. Water comes from different companies
+too, so what a friend tells you about one side may not hold for the other.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-ruaka-and-thika-road" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

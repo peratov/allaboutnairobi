@@ -8,6 +8,9 @@
   short_title: AFCON 2027
   symbol: football
   description: The Africa Cup of Nations comes to Nairobi in June 2027 - stadiums, tickets, travel and the Harambee Stars.
+  intro:
+    - "Start with the overview if you only want to know what is happening and when. If you mean to go to a match, read the ticket and Fan ID guide next, because you will need both before you book anything else. Coming from abroad? Read the visitor guide, then the one on moving between the host cities in Kenya, Uganda and Tanzania."
+    - "Staying in Nairobi without a ticket is no disadvantage: the guide to watching covers bars, screens at home and the ride back. If you run a shop, bar or guest house, the last guide is for you. Fan zones, broadcasters and some fixtures are still to be announced, and each guide says what is not yet known."
   entries:
     - uri: guides/afcon-2027-in-nairobi.md
     - uri: guides/afcon-2027-stadiums-in-nairobi.md
@@ -442,6 +445,9 @@
   short_title: Learning
   symbol: education
   description: Schools, exams, HELB, colleges, professional courses and languages - how education works in Kenya and how to pay for it.
+  intro:
+    - "Parents usually start with two questions: whether to choose a public, private or international school, and what the whole year costs once transport, lunch and uniform are added to the fees. Read the schools guide first, then the one on international schools, before you visit anywhere."
+    - "School leavers should look at university and TVET side by side, since a trade can be quicker, cheaper and better paid than a degree nobody asked for. Adults who want to change work can start with the guide to learning to code, which lists free courses as well as paid ones. Kenya's education laws changed in 2026, so check dates and rules with the Ministry before you act on them."
   entries:
     - uri: guides/schools-in-nairobi.md
     - uri: guides/international-schools-in-nairobi.md
@@ -530,6 +536,9 @@
   short_title: Documents and law
   symbol: identity
   description: Lost IDs, certificates, title deeds, courts and complaints - which office in Kenya does what, and what to bring.
+  intro:
+    - "Most errands here depend on another one. A passport needs a national ID, an ID needs a birth certificate, and a name spelled two ways stops all three. If you have several to do, begin with the oldest document and work forward."
+    - "Government fees are paid on eCitizen, and the price is shown before you pay. Nobody at a counter should ask you for cash without a receipt. The legal guides explain how the law works in general. When a home, a child or your liberty is at stake, speak to an advocate, and see the guide to free legal aid if you cannot pay."
   entries:
     - uri: guides/finding-a-lawyer-in-kenya.md
     - uri: guides/free-legal-aid-in-kenya.md
@@ -567,6 +576,9 @@
   short_title: Trips
   symbol: environment
   description: Weekends and day trips from Nairobi - lakes, parks, mountains and the coast, with how to get there, what it costs and when to go.
+  intro:
+    - "The first question is how long you have. With one day, stay within two hours of Nairobi: Naivasha, Ngong, Ol Pejeta at a push. With a weekend, Lake Nakuru, Nanyuki or Amboseli are comfortable by road. The Maasai Mara, Lamu and the coast need two nights or more, or a flight."
+    - "Then ask when. The dry months, January to February and June to October, are easiest for wildlife and for dirt roads. Park fees are paid online and differ for citizens, residents and visitors, so carry the ID that proves which you are."
   entries:
     - uri: guides/weekend-getaways-from-nairobi.md
     - uri: guides/day-trips-from-nairobi.md

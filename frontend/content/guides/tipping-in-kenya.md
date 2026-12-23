@@ -3,6 +3,7 @@ title: Tipping in Kenya - restaurants, taxis, safaris and at home
 short_title: Tipping
 description: When and how much to tip in Kenya - restaurants and bars, hotels, ride-hailing, salons, safari guides and drivers, and gifts for household staff.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Tipping in Kenya is appreciated rather than expected, and amounts are
@@ -66,6 +67,15 @@ and pay for extra hours. See [Hiring household staff](/guides/hiring-household-s
 - **Officials** - police, immigration or council staff. Offering money to
   an official can be treated as a bribe.
 - **Anyone who demands it** before doing their job.
+
+## Awkward moments
+
+- **You have no small notes.** Ask for their number and send it by M-Pesa. It's normal, and safer for them.
+- **Service is already on the bill.** You owe nothing more. If someone was kind, give it to them by hand, since a "service charge" doesn't always reach staff.
+- **A driver asks for a tip.** You may smile and say "next time". You've agreed the fare.
+- **Someone 'helps' you park.** KES 50 when you leave, not when you arrive, if the car's as you left it.
+- **A police officer or clerk hints.** That isn't a tip. Don't.
+- **On safari with a group.** Agree on one amount together, put it in an envelope, and let one person hand it over.
 
 ## Next
 

@@ -18,6 +18,10 @@ gas refill within a hundred metres of any door.
 - **Kayole** lies further out, on Spine Road and towards Kangundo Road, and is cheaper again.
 - **Komarock**, between the two, has gated phases of small houses and suits families.
 
+## On the map
+
+{% with guide_slug="living-in-umoja-and-kayole" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## What your money gets
 
 A **single room** shares a toilet with others on the floor. A **[[bedsitter]]** has its own toilet
@@ -66,6 +70,10 @@ or work in Westlands or Karen. The next step up is often [Buruburu](/guides/livi
 newer flat along [Thika Road](/guides/living-in-roysambu-and-zimmerman).
 
 Rent source: [The Kenya Times, cheapest places to live, 2026](https://thekenyatimes.com/lifestyle/cheapest-places-to-live-in-nairobi-in-2026/).
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-umoja-and-kayole" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Kisumu from Nairobi - a trip to Lake Victoria
 short_title: Kisumu from Nairobi
 description: A trip to Kisumu from Nairobi - by plane, bus, car or the overnight train - then Lake Victoria, fish on Dunga beach, Kit Mikayi and the Impala Sanctuary.
 date_created: 2026-11-15
+date_updated: 2026-12-23
 ---
 
 **Kisumu** is Kenya's third city, on the shore of **Lake Victoria** in the
@@ -50,6 +51,32 @@ through the Rift Valley.
 - **Don't swim in the lake** - bilharzia is a risk, and so are hippos.
 - **Learn a few words of Dholuo**, the local language - a greeting goes a
   long way.
+
+## A weekend
+
+**Friday:** the late flight or the overnight train.
+
+**Saturday:** the Impala Sanctuary when it opens and it's cool. Fish at the lakeside for lunch. In the afternoon, a boat from Dunga to look for hippos and birds, ending with the sunset.
+
+**Sunday:** Kibuye market early, Kit Mikayi before the heat (about 45 minutes by road), then the airport.
+
+With a third day, add **Kakamega Forest**, Kenya's only real rainforest and about an hour and a half north, or **Rusinga and Mfangano** islands.
+
+## Ordering fish
+
+You choose it raw. Look for clear eyes and red gills, ask the price **before** it goes in the pan, and say *fry*, *wet fry* (with tomato and onion) or *boiled*. A medium tilapia feeds one hungry person. *Ngege* is the local tilapia, *mbuta* is Nile perch, and *omena* are the tiny silver ones. It comes whole, with *ugali*, and you eat with your right hand. It takes forty minutes, so order a drink.
+
+## A few words of Dholuo
+
+- *Misawa* / *Amosi*: hello
+- *Idhi nade?*: how are you? *Adhi maber*: I'm fine
+- *Erokamano*: thank you
+- *Adi?*: how much?
+- *Oriti*: goodbye
+
+## Getting about, and staying safe
+
+*Tuk-tuks* and *boda bodas* go everywhere for little. The centre is easy on foot by day. On boats, insist on a **life jacket** that closes, and go out in the morning when the lake is calm, as storms come fast in the afternoon. On the water, rafts of hyacinth can block the way back.
 
 ## Next
 

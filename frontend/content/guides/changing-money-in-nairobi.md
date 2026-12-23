@@ -3,6 +3,7 @@ title: Changing money in Nairobi - forex bureaus, ATMs and rates
 short_title: Changing money
 description: The best ways to get Kenyan shillings in Nairobi - ATMs, licensed forex bureaus, banks and apps - comparing rates, notes that are refused, and scams.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 The Kenyan shilling (KES) is the only currency used for everyday payments in
@@ -51,6 +52,34 @@ outside East Africa. Bureaus at JKIA will do it, at a poorer rate.
 - **Never change money on the street** - it is illegal and a common scam.
 - **Count your money** at the counter before you leave.
 - **Use licensed bureaus**, and don't flash cash in public.
+
+## Do the sum in ten seconds
+
+Suppose the real rate is KES 130 to the dollar.
+
+| Offer for $200 | You get | You lose |
+| --- | --- | --- |
+| Bureau at 128.50 | 25,700 | 300 |
+| Bureau at 126, "no commission" | 25,200 | 800 |
+| Airport at 122 | 24,400 | 1,600 |
+| ATM at 129.50, plus KES 500 in fees | 25,400 | 600 |
+
+"No commission" says nothing: the cost is in the rate. ATM fees are the same for a small or large amount, so take out more, less often.
+
+## At the ATM
+
+- If it asks, "**Convert to your currency?**" say **no**. The machine's rate is worse than your bank's.
+- Use one inside a bank in opening hours. If it keeps the card, someone can help.
+- Cover the keys. Refuse help from strangers.
+- Tell your bank that you're travelling, or it'll block the card.
+
+## How much cash do you need?
+
+Less than you think. Once you have a local line and [M-Pesa](/guides/mpesa-and-mobile-money), you can pay almost everywhere with it, and keep a few hundred shillings for tips and small stalls. Bring dollars for some visas, lodges and border crossings, in new notes.
+
+## Large amounts
+
+Carrying **US$ 10,000 or more** in or out must be declared at customs. Bureaus and banks ask for ID and, above certain sums, where the money came from. For a house deposit or a car, a bank transfer with a rate agreed beforehand is safer and usually better. Ask for the "corporate" or "negotiated" rate. They have one.
 
 ## Next
 

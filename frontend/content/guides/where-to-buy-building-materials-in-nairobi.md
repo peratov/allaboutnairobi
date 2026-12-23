@@ -3,6 +3,7 @@ title: Where to buy building materials in Nairobi
 short_title: Building materials
 description: Buying cement, steel, blocks, sand and roofing in Nairobi - hardware shops, Industrial Area suppliers, buying direct, delivery and short measures.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Building or renovating in or around Nairobi means buying a lot of materials,
@@ -54,6 +55,29 @@ margin for increases on long projects.
 
 See [Building a house in Kenya](/guides/building-a-house-in-kenya) and
 [Finding a fundi](/guides/finding-a-fundi-in-nairobi).
+
+## Know what you're counting
+
+- **Cement** comes in 50 kg bags. Look for the KEBS mark, the strength (32.5 for plaster and blockwork, 42.5 for slabs and columns) and the date it was packed. Lumps mean it's old or wet.
+- **Steel** is sold by the bar, usually 12 metres, by diameter: D8, D10, D12, D16. Take a **vernier caliper**. A bar sold as D12 may measure 11, and the slab was designed for 12.
+- **Sand and ballast** are sold by the tonne or by lorry. River sand should squeeze without staining your hand. If it does, there's too much soil in it.
+- **Roofing sheets** go by gauge. The *higher* the number, the *thinner* the sheet: 30 is thinner than 28.
+- **Blocks:** drop one from your waist. A good one doesn't shatter.
+- **Timber** should be treated and dry. Ask for a receipt that says so.
+
+## How deliveries go missing
+
+A 20-tonne lorry arrives with 16. Cement is unloaded as "fifty bags" and is forty-six. Do this:
+
+1. Be there, or send someone who isn't the fundi.
+2. Ask for the **weighbridge ticket** for sand, ballast and steel.
+3. Count aloud with the driver before you sign.
+4. Write each delivery in a book, with what's used each day.
+5. Pay after counting, by bank or till.
+
+## When to buy
+
+Order cement a week's work at a time. Buy steel and roofing together when the price is right, since they keep if they're raised off the ground and covered. Sand is dearer and harder to deliver in the rains, so stock up in February and September.
 
 ## Next
 

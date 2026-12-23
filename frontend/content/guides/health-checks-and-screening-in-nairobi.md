@@ -3,6 +3,7 @@ title: Health checks and screening in Nairobi
 short_title: Health checks
 description: Where to get a check-up in Nairobi, the screening tests adults should consider - blood pressure, diabetes, cancer - and what SHA and insurance cover.
 date_created: 2026-11-10
+date_updated: 2026-12-23
 ---
 
 High blood pressure and diabetes are rising fast in Kenya, and many people
@@ -53,6 +54,32 @@ outpatient plans do. See [Health insurance](/guides/health-insurance-in-kenya).
 
 Vaccinations, malaria advice for trips out of Nairobi, and yellow fever
 certificates are in [Healthcare in Nairobi](/guides/healthcare-in-nairobi).
+
+## By age, a starting point
+
+| Age | Ask about |
+| --- | --- |
+| 18 to 29 | Blood pressure, HIV, contraception, teeth |
+| 30 to 39 | The same, plus blood sugar, weight; cervical screening for women |
+| 40 to 49 | Add cholesterol, kidney function, eyes for glaucoma; a talk about breast checks |
+| 50 and over | Add bowel and, for men, prostate; hearing, and falls |
+
+Begin earlier if a parent or sibling had a stroke, diabetes, cancer or glaucoma young.
+
+## Don't buy the biggest package
+
+A long list of blood tests on a healthy person often finds small oddities that lead to more tests and worry. "Full-body scans" and tumour-marker panels are rarely useful without symptoms. Ask the doctor: *what would we do differently if this is positive?* If the answer is "nothing", skip it.
+
+## Getting ready
+
+- Fast for eight hours if they'll measure fasting sugar or fats. Water is fine.
+- Take your medicines unless told not to, and bring them.
+- Don't smoke, drink coffee or rush in the half-hour before a blood pressure check. Sit five minutes first.
+- One high reading isn't a diagnosis. Repeat it on two other days.
+
+## Your numbers, in general
+
+Blood pressure under **120/80** is ideal, and 140/90 or more on several days needs a doctor. Fasting sugar under about **5.6 mmol/L** is normal, and 7.0 or more on two tests suggests diabetes. Write results in one notebook with dates. The trend tells a doctor more than any single test.
 
 ## Next
 

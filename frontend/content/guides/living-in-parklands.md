@@ -20,6 +20,10 @@ Ojijo Road and Forest Road. People also use these names:
 - **City Park** side, by the forest and Limuru Road: greener and dearer
 - **Lower Parklands**, towards Ngara: older flats, livelier and cheaper
 
+## On the map
+
+{% with guide_slug="living-in-parklands" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## Rents
 
 Two-bedroom flats in 2026 listings ran from about **KES 50,000** to well over KES 200,000,
@@ -74,6 +78,10 @@ at [Ngara and Pangani](/guides/living-in-ngara-and-pangani) next door.
 
 Rent source: [Kenya Property Centre's average prices](https://kenyapropertycentre.com/market-trends/average-prices/for-rent/flats-apartments/nairobi?bedrooms=2),
 2026, with BuyRentKenya listings.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-parklands" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

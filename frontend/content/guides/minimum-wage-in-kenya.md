@@ -3,6 +3,7 @@ title: Minimum wage in Kenya - the 2026 rates for Nairobi
 short_title: Minimum wage
 description: Kenya's 2026 minimum wages for Nairobi by job, the housing allowance on top, who the rates cover, and what to do if you are paid less.
 date_created: 2026-09-28
+date_updated: 2026-12-23
 ---
 
 Kenya sets minimum wages by **occupation** and by **area**. Nairobi falls in
@@ -62,6 +63,31 @@ workers paid the old rate from May are owed the difference.
 
 Paying below the minimum wage is an offence, and underpayments can be
 claimed back.
+
+## Check your own pay
+
+1. Find your job in the list, by what you **do** and not your title.
+2. Compare the **basic** pay on your payslip, not the total.
+3. If you don't live in, add {{ HOUSING_ALLOWANCE_RATE|percent }}% for housing.
+4. Paid by the day? The order gives daily and hourly rates too. They aren't the monthly figure divided by 30.
+
+For a house worker in Nairobi: basic KES {{ NAIROBI_MIN_WAGE_GENERAL_LABOURER|shillings }}, plus housing of KES {{ (NAIROBI_MIN_WAGE_GENERAL_LABOURER * HOUSING_ALLOWANCE_RATE / 100)|shillings }}, makes **KES {{ (NAIROBI_MIN_WAGE_GENERAL_LABOURER * (1 + HOUSING_ALLOWANCE_RATE / 100))|shillings }}** a month before deductions.
+
+## "But I give food and a room"
+
+A room can take the place of the housing allowance. Food, tea and old clothes don't take the place of wages. If you deduct for meals, it has to be agreed and fair, and what's left mustn't fall under the minimum.
+
+## Hours
+
+The usual week is up to 52 hours over six days, with one full day of rest. Work beyond it is overtime, normally at one and a half times the hourly rate, and double on rest days and public holidays. Someone who "lives in" and answers the gate at midnight is working.
+
+## Claiming what's owed
+
+Write down the months and the difference: *May to December, 8 months × KES 1,900 = KES 15,200*. Take that with payslips or M-Pesa messages to the labour office. It's free, you don't need a lawyer, and most cases end there with a phone call. Don't wait: the law limits how far back you can claim, generally **three years**. You can't be dismissed for asking.
+
+## For employers
+
+Raise pay in the month the order takes effect, and pay the difference for months missed. A one-line letter with the new rate, signed by both, prevents most quarrels.
 
 ## Next
 

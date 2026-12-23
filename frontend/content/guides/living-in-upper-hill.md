@@ -3,6 +3,7 @@ title: Living in Upper Hill, Nairobi
 short_title: Living in Upper Hill
 description: What it is like to live in Upper Hill, Nairobi's office and hospital district - rents, serviced flats, walking to work, safety, quiet weekends and who it suits.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 **Upper Hill** sits on the ridge south-west of the CBD. It is mainly a
@@ -18,6 +19,10 @@ blocks for people who want to live close to work.
 - **Short-stay professionals** in serviced and furnished apartments.
 - **Less so** families wanting gardens, or anyone wanting lively streets
   in the evening.
+
+## On the map
+
+{% with guide_slug="living-in-upper-hill" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
 
 ## Rents
 
@@ -64,6 +69,39 @@ and serviced flats are common and cost much more. See
 - **Water and backup power** - most new blocks have both; ask.
 - **Weekend life** - if you want restaurants and nightlife on your doorstep,
   Kilimani or Westlands may suit better.
+
+## The walk to work, honestly
+
+Being able to walk is the reason to pay these rents, so test it. The ridge is
+steep, pavements stop without warning, and building sites push you into the
+road. The streets around Hospital Road and Ngong Road are busy until about 7pm
+and thin after that. Many residents walk in the morning and take a ride home.
+
+## A place that empties
+
+On Friday evening the offices close and so do many of the cafés. Some people love
+it: Saturday is as quiet as a suburb, and town is ten minutes away. Others find
+it lonely after a month. Spend a Sunday there before you sign for a year.
+
+## Good for hospital stays
+
+If you are in Nairobi for treatment, or to be with someone who is, Upper Hill
+saves hours. Kenyatta National, The Nairobi Hospital and several specialist
+centres are within a few minutes of each other.
+
+- Ask for a **weekly** rate at serviced flats, and say it is for a hospital stay.
+- Check there is a **lift** and a kitchen for special diets.
+- Ask the hospital's social work office if it knows cheaper rooms nearby. Some
+  hostels and church guest houses take patients' families.
+
+## What to ask about building sites
+
+New towers go up all the time, often day and night. Ask the caretaker what has
+approval on each side, and when it finishes.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-upper-hill" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 

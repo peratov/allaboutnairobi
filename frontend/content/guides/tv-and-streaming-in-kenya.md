@@ -3,6 +3,7 @@ title: TV and streaming in Kenya
 short_title: TV and streaming
 description: Watching TV in Nairobi - free-to-air digital channels, satellite and terrestrial pay TV, streaming services, live sport, paying by M-Pesa, and data use.
 date_created: 2026-11-14
+date_updated: 2026-12-23
 ---
 
 Kenyans watch TV in three main ways: **free-to-air** channels through an
@@ -58,6 +59,33 @@ change. Otherwise, sports bars show big matches; see
 - **Pause rather than cancel** - many pay TV services let you pay only for
   the months you watch.
 - **Avoid pirate boxes and apps** - they are illegal and often stop working.
+
+## Which suits your house?
+
+| You mainly watch | Cheapest sensible choice |
+| --- | --- |
+| News and local shows | Aerial and free channels |
+| Local films and a little sport | Digital terrestrial decoder |
+| European football every week | Satellite, only in the season |
+| Series and films | One streaming service, shared at home |
+| Children's shows | Free video with parental controls |
+
+Count what you'd pay **in a year**, not a month. Two streaming services and a middle satellite package together can cost more than the home internet that carries one of them.
+
+## No signal?
+
+- **Free channels missing:** scan again from the menu, then point the aerial the way your neighbours' aerials point.
+- **Pay TV shows an error code:** note the code before you call. Codes for "not paid" and "no dish signal" are different.
+- **You've paid but are still blocked:** leave the decoder on for fifteen minutes, then use the provider's reset menu. Don't pay twice.
+- **Signal lost in rain:** normal for satellite. If it happens in light rain, the dish has moved.
+
+## Before you buy a second-hand decoder
+
+Ask to see the account closed in the old owner's name. A decoder with a debt, or reported stolen, is a paperweight.
+
+## Children
+
+Set a PIN on the decoder and on each streaming profile. Free video apps are the hardest to control, so keep them in the living room.
 
 ## Next
 

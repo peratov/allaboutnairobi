@@ -16,6 +16,10 @@ The estate was built in **five phases**, and addresses use them: "Phase 2, court
 Mumias South Road and Rabai Road, between Jogoo Road and Outering Road. Phases near the **shopping
 centre** are the busiest. Those further in are quieter.
 
+## On the map
+
+{% with guide_slug="living-in-buruburu" %}{% include "_blocks/areaFacts.html" %}{% endwith %}
+
 ## The houses
 
 Most homes began as **three-bedroom maisonettes** with a small front and back yard. Many owners have
@@ -69,6 +73,10 @@ in the last year. See [Safety in Nairobi](/guides/safety-in-nairobi).
 
 Families who want a house rather than a flat, people working in town or the Industrial Area, and
 anyone who likes a neighbourhood where people know your name.
+
+## How people live here, by the census
+
+{% with guide_slug="living-in-buruburu" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
 ## Next
 
