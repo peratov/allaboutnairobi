@@ -2,8 +2,8 @@
 title: "Sent M-Pesa to the wrong number? How to reverse it"
 short_title: "M-Pesa reversals"
 description: "How to reverse a wrong M-Pesa payment - what to do in the first minutes, when the recipient must agree, paybill and till mistakes, and fake reversals."
-date_created: 2027-01-30
-publish_on: 2027-01-30
+date_created: 2027-01-02
+publish_on: 2027-01-02
 ---
 
 Speed decides whether you get the money back. Until the other person spends or

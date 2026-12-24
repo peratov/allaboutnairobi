@@ -1,9 +1,9 @@
 ---
-title: Where to stay in Nairobi - the best areas for visitors
+title: "Where to stay in Nairobi: hotels, areas and budgets"
 short_title: Where to stay
-description: The best areas to stay in Nairobi for visitors - Westlands, Karen, Kilimani, Gigiri, the CBD and near JKIA - and what each suits, from business to safari.
+description: "Where to stay in Nairobi: Westlands, Karen, Kilimani, Gigiri, the CBD or near JKIA, what each suits, and how to find a cheap hotel that is still a good one."
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Where you stay in Nairobi matters because of the traffic. A well-chosen area
@@ -57,6 +57,33 @@ after dark. See [Is Nairobi safe for tourists?](/guides/is-nairobi-safe-for-tour
 Hotels near the airport, including some with direct access, suit early
 departures and layovers. There is little to do nearby. See the
 [JKIA airport guide](/guides/jkia-airport-guide).
+
+## By budget
+
+| Budget | What you get | Where to look |
+| --- | --- | --- |
+| Lowest | A hostel dorm or a plain room, often a shared bathroom | Kilimani, Westlands, Lang'ata |
+| Low | A small hotel: own bathroom, fan or none, breakfast of tea and eggs | CBD, Ngara, South B and South C, Nairobi West |
+| Middle | A business hotel or a one-bedroom apartment | Westlands, Kilimani, Upper Hill |
+| High | Pool, gardens, airport cars, several restaurants | Westlands, Gigiri, Upper Hill, Karen |
+
+Prices rise for big conferences and at Christmas, and fall at weekends in the
+business districts. Hotels in Upper Hill and Westlands can be good value on a
+Saturday night for that reason.
+
+## Finding a cheap hotel that is a good one
+
+- **Read the newest ten reviews**, not the score. Search them for "water",
+  "noise" and "hot shower".
+- **Phone the hotel.** The direct price, paid by M-Pesa on arrival, is often
+  lower than on the booking site.
+- **See the room before you pay**, including the lock, the tap and the window.
+- **In the city centre**, choose a hotel on a main street with a guard at the
+  door, and take a car to it after dark.
+- **Know the word.** On a Kenyan sign, "hotel" can mean a small restaurant with
+  no beds at all. "Lodging" or "boarding and lodging" has rooms.
+- **Never send a deposit** to a personal number for a place you found on social
+  media. See [Rental scams](/guides/rental-scams-in-nairobi).
 
 ## Tips
 

@@ -3,7 +3,7 @@ title: Kenyan food and eating out in Nairobi
 short_title: Food and eating out
 description: The Kenyan dishes to try, where Nairobians eat - from a kibanda to a garden restaurant - what to drink, and how tipping and paying work.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Nairobi eats well at every price. Kenyan food is filling and straightforward,
@@ -84,6 +84,9 @@ Coastal dishes use coconut and spice, such as *kuku paka* and *biriani*. Lake Vi
 
 ## Next
 
+<!-- release: guides/restaurants-in-nairobi-by-area.md -->
+- [Restaurants in Nairobi by area](/guides/restaurants-in-nairobi-by-area)
+<!-- /release -->
 - [What's in season in Nairobi](/seasons) - mangoes, potatoes, greens, meat and fish, month by month
 - [Shopping and eating in Nairobi](/guides/shopping-in-nairobi)
 - [Swahili for daily life](/guides/swahili-for-daily-life)

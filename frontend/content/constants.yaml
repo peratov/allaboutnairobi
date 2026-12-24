@@ -1384,3 +1384,43 @@ constants:
     source: Central Bank of Kenya
     last_verified: 2026-11-23
     fail_on: 2027-07-01
+
+  WATER_TARIFF_1_6:
+    value: 68
+    unit: shillings
+    description: Nairobi Water domestic price per cubic metre, 1 to 6 units a month. Gazetted 27 February 2026, for 2025/26 to 2028/29, indexed yearly.
+    source: "https://www.nairobiwater.co.ke/water-tariffs/"
+    last_verified: 2026-12-24
+    fail_on: 2027-08-01
+
+  WATER_TARIFF_7_20:
+    value: 85
+    unit: shillings
+    description: Nairobi Water domestic price per cubic metre, 7 to 20 units a month. Gazetted 27 February 2026, for 2025/26 to 2028/29, indexed yearly.
+    source: "https://www.nairobiwater.co.ke/water-tariffs/"
+    last_verified: 2026-12-24
+    fail_on: 2027-08-01
+
+  WATER_TARIFF_21_50:
+    value: 91
+    unit: shillings
+    description: Nairobi Water domestic price per cubic metre, 21 to 50 units a month. Gazetted 27 February 2026, for 2025/26 to 2028/29, indexed yearly.
+    source: "https://www.nairobiwater.co.ke/water-tariffs/"
+    last_verified: 2026-12-24
+    fail_on: 2027-08-01
+
+  WATER_TARIFF_51_100:
+    value: 101
+    unit: shillings
+    description: Nairobi Water domestic price per cubic metre, 51 to 100 units a month. Gazetted 27 February 2026, for 2025/26 to 2028/29, indexed yearly.
+    source: "https://www.nairobiwater.co.ke/water-tariffs/"
+    last_verified: 2026-12-24
+    fail_on: 2027-08-01
+
+  WATER_SEWER_SHARE:
+    value: 75
+    unit: percent
+    description: Share of metered water use on which Nairobi Water charges sewerage. Gazetted 27 February 2026.
+    source: "https://www.nairobiwater.co.ke/water-tariffs/"
+    last_verified: 2026-12-24
+    fail_on: 2027-08-01

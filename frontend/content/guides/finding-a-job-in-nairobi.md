@@ -1,9 +1,9 @@
 ---
-title: Finding a job in Nairobi
+title: "Jobs in Nairobi: where vacancies are, and how to get one"
 short_title: Finding a job
 description: Where Nairobi jobs are advertised, the documents employers ask for, CVs and interviews, salary negotiation, avoiding job scams, and working as a foreigner.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Nairobi is East Africa's biggest job market, with regional headquarters, the
@@ -21,6 +21,34 @@ many jobs are filled through contacts before they are advertised.
   public service boards.
 - **Your network.** Tell people you are looking. Referrals carry a lot of
   weight.
+
+### Match the channel to the job
+
+| You want | Look here first |
+| --- | --- |
+| Office and professional work | LinkedIn, BrighterMonday, Fuzu, company career pages |
+| A state agency such as KRA, SHA or Kenya Power | The careers page on **its own** website |
+| Ministries | The Public Service Commission |
+| Nairobi City County | The county public service board |
+| Hotels, restaurants, shops | Walk in with a CV mid-morning, Tuesday to Thursday |
+| Factories and warehouses | Industrial Area and Mombasa Road gates, early |
+| Building sites | Ask the foreman, before 7am |
+| Customer service and online work | Call-centre and outsourcing firms' own pages |
+| Security, cleaning | Licensed firms' offices, never a broker |
+| House and childcare work | Referrals and registered bureaus |
+
+Adverts for state jobs spread on WhatsApp, often old or invented. Open the
+agency's own site and look for the same advert. If it isn't there, it isn't real.
+Applying is **free**.
+
+### Part-time and short work
+
+Kenya has few advertised part-time jobs. What exists is **shift, daily and
+seasonal** work: events and catering at weekends, shops in November and December,
+tutoring in the holidays, surveys, deliveries, and online freelancing. Agree the
+daily rate and the payday before you begin, and get it by message. See
+[Casual and contract workers](/guides/casual-and-contract-workers-in-kenya) and
+[Freelancing in Kenya](/guides/freelancing-in-kenya).
 
 ## The documents employers ask for
 

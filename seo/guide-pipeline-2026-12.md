@@ -138,3 +138,30 @@ Recheck in January 2027, before these guides come out:
 - YouTube thresholds on 1 February 2027
 - Turkana Boy's move to Uhuru Gardens; Gikomba redevelopment
 - Yearly inspection for private cars
+
+## The evergreen briefs, applied to Nairobi (24 December 2026)
+
+Two Google Trends briefs for all nine sites, five years to December 2026. What
+they say about Nairobi, and the page that answers it:
+
+| Topic (Trends verdict) | Page | Done |
+| --- | --- | --- |
+| Nairobi airport (core) | jkia-airport-guide | Terminals, times to each area, fares, late landing |
+| Nairobi hotels (core) | where-to-stay-in-nairobi | Budgets, finding a cheap hotel |
+| Things to do (core) | things-to-do-in-nairobi | Day plans, free, rain, by weekday |
+| Nairobi restaurants (core) | restaurants-in-nairobi-by-area | New, 26 December |
+| Nairobi National Park (core) | nairobi-national-park | Already deep; left alone |
+| M-Pesa (core) | mpesa-and-mobile-money | First payment, paybills, visitors, failures |
+| Nairobi Water (core) | water-bills-and-connections-in-nairobi | Moved from April to 26 December; 2026 tariff |
+| Weather, best time (#2 query in Kenya) | weather-in-nairobi | Twelve-month table from the WMO |
+| Jobs (#1 in Kenya) | finding-a-job-in-nairobi | Where each kind of vacancy is |
+| Rent (#3) | finding-housing | Cheapest bedsitters, timeline |
+| Neighbourhoods | neighbourhoods-of-nairobi | Choose by workplace |
+| Nakuru, Kisumu, Eldoret, Mombasa routes | buses-and-shuttles-from-nairobi | New, 27 December |
+
+Left alone on purpose: KRA PIN (peaks every June), eCitizen passport (falling),
+"moving to" and "cost of living in" Nairobi (no proven search from abroad; the
+pages stay as hubs), schools (peaks in January and August to October).
+
+Recheck: Bomas reopening, the Rironi to Naivasha road, Easy Coach fares,
+restaurants still open (twice a year), and the yearly water tariff adjustment.

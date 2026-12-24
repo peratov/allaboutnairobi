@@ -3,6 +3,7 @@ title: Electricity, water, internet and gas in Nairobi
 short_title: Utilities
 description: How to pay for power with tokens, what to do about water rationing, which internet to get, and how cooking gas works.
 date_created: 2026-09-22
+date_updated: 2026-12-24
 ---
 
 ## Electricity
@@ -32,6 +33,16 @@ matters to you:
 - **Storage tanks** on the roof or in the compound fill when the supply runs.
 - **Boreholes** give many newer blocks their own supply.
 - **Water bowsers** can be hired to fill a tank during long shortages.
+
+**To pay a bill:** use M-Pesa [[paybill]] **444400** with the account number
+printed on the bill. The meter number won't work. Dial **\*260#** to check what
+you owe, or call the company's toll-free line, 0800 724 366. Many flats have no
+account of their own and pay the landlord instead.
+
+<!-- release: guides/water-bills-and-connections-in-nairobi.md -->
+For meter readings, high bills and new connections, see
+[Nairobi water bills](/guides/water-bills-and-connections-in-nairobi).
+<!-- /release -->
 
 Ask about water before you sign a lease. Do not drink tap water unless it has
 been boiled or filtered; most people buy bottled water or use a dispenser.

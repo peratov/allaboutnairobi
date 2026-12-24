@@ -1,12 +1,24 @@
 ---
-title: Things to do in Nairobi
+title: "Things to do in Nairobi: sights, free ideas and day plans"
 short_title: Things to do
-description: Wildlife inside the city limits, forests, museums, markets, food and nights out - Nairobi's best things to do, with each place on the map.
+description: "Things to do in Nairobi on any day of the year: wildlife, forests, museums and markets, with plans for half a day or a full one, free ideas and rainy days."
 date_created: 2026-09-22
+date_updated: 2026-12-24
 ---
 
 Nairobi is the only capital with a national park inside its boundary, and much
 of the best of the city is outdoors. Every place below is on the [map](/map).
+
+## Pick by the time you have
+
+| You have | Do this |
+| --- | --- |
+| Two hours in town | The National Archives and the KICC rooftop, on foot, by day |
+| A morning | Nairobi National Park at 6am, then breakfast |
+| An afternoon | Karura Forest, then an early dinner in Westlands or Gigiri |
+| A full day | The park at dawn, the elephants late in the morning, the giraffes after lunch |
+| A weekend | [Nairobi in 48 hours](/guides/nairobi-in-48-hours), hour by hour |
+| A long layover | The park only, and only with six clear hours between flights |
 
 ## Wildlife
 
@@ -38,8 +50,9 @@ of the best of the city is outdoors. Every place below is on the [map](/map).
   history, culture and natural history, with the Snake Park next door.
 - **[Karen Blixen Museum](/map#place/karen-blixen-museum)** - the farmhouse
   from Out of Africa.
-- **[Bomas of Kenya](/map#place/bomas-of-kenya)** - traditional homesteads
-  and dance performances.
+- **[Bomas of Kenya](/map#place/bomas-of-kenya)** - long the place to see
+  dances from many communities. It is being rebuilt as a convention centre,
+  so check that anything is on before you go.
 - **[Nairobi Railway Museum](/map#place/nairobi-railway-museum)** - steam
   locomotives and the story of the railway the city grew around.
 - **[Nairobi Gallery](/map#place/nairobi-gallery)** and the
@@ -82,6 +95,63 @@ See [Parks and green spaces](/guides/parks-and-green-spaces-in-nairobi),
 [Libraries and bookshops](/guides/libraries-and-bookshops-in-nairobi) and
 [Street food in Nairobi](/guides/street-food-in-nairobi).
 
+## A day that works without crossing town twice
+
+Most first-timers lose their day to traffic, because the sights are on
+different sides of the city. Keep to one side.
+
+**The south and west, for wildlife.** Be at the park gate when it opens, leave
+by mid-morning for the elephant orphanage (book first), have lunch in Karen,
+then see the Giraffe Centre and the Karen Blixen Museum. All of it is within a
+few kilometres.
+
+**The north, for a slower day.** Walk or cycle in Karura in the cool of the
+morning, have lunch in Gigiri, see the National Museum and Snake Park in the
+afternoon, and finish with dinner in Westlands.
+
+**The centre, on a weekday or Saturday morning.** The Railway Museum, KICC, the
+Archives, the Nairobi Gallery and City Market are close enough to walk between.
+Do it in daylight, with your phone away.
+
+## Free, or nearly
+
+- **Uhuru Park and Central Park**, for people-watching and a boat ride that
+  costs little.
+- **Window-shopping at a Maasai Market**, which moves to a different place each
+  day of the week. Looking is free; bargaining is expected.
+- **Gallery openings**, often on weekday evenings, with the artist in the room.
+- **A Sunday service** with a good choir. Visitors are welcome almost everywhere.
+- **The Arboretum**, for a small entry fee and a picnic under the trees.
+
+Entry fees elsewhere depend on whether you are a citizen, a resident or a
+visitor, so carry ID. Many places take M-Pesa or card and no cash.
+
+## When it rains
+
+Rain in Nairobi usually comes in the afternoon, in one heavy burst. Do the
+outdoor thing first and keep one of these for later: the National Museum, a
+long lunch, a coffee tasting, a film, or a mall with a bowling alley. Forest
+paths and the park's tracks stay muddy the next morning. See
+[Weather in Nairobi](/guides/weather-in-nairobi).
+
+## With children
+
+The giraffes and the elephants come first at any age. After them, the Snake
+Park, pedal boats and Karura's flat paths by bike. See
+[Nairobi with kids](/guides/nairobi-with-kids).
+
+## Which day?
+
+- **Monday to Friday:** the park and forests are quiet. Offices make the roads
+  slow until 9.30am and again from 4pm.
+- **Saturday:** markets, brunch, and nyama choma until late.
+- **Sunday:** the easiest traffic of the week, and the fullest parks.
+- **Public holidays:** many places open, but call first. See
+  [Public holidays in Kenya](/guides/public-holidays-in-kenya).
+
 ## Further afield
 
-See [Day trips from Nairobi](/guides/day-trips-from-nairobi).
+- [Day trips from Nairobi](/guides/day-trips-from-nairobi)
+- [Weekend getaways from Nairobi](/guides/weekend-getaways-from-nairobi)
+- [Where to stay in Nairobi](/guides/where-to-stay-in-nairobi)
+- [What is on in Nairobi](/events)

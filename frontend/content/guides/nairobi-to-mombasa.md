@@ -3,7 +3,7 @@ title: Nairobi to Mombasa - SGR train vs flight vs bus vs driving
 short_title: Nairobi to Mombasa
 description: The four ways to get from Nairobi to Mombasa and the coast - the SGR Madaraka Express, flights, buses and driving - with times, fares and booking tips.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Mombasa and the beaches of the Kenyan coast are around 480 kilometres from
@@ -101,3 +101,6 @@ Leave by 5am. Stop at Mtito Andei, roughly halfway, for fuel and a break. Watch 
 - [Travelling around Kenya](/guides/travelling-around-kenya)
 - [JKIA airport guide](/guides/jkia-airport-guide)
 - [Lamu from Nairobi](/guides/lamu-from-nairobi)
+<!-- release: guides/buses-and-shuttles-from-nairobi.md -->
+- [Buses and shuttles from Nairobi](/guides/buses-and-shuttles-from-nairobi)
+<!-- /release -->

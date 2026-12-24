@@ -1,8 +1,9 @@
 ---
-title: Finding a place to live in Nairobi
+title: "Houses and flats for rent in Nairobi: how to find one"
 short_title: Finding housing
-description: How renting works in Nairobi - where to look, what a deposit covers, what to check before you sign, and the scams to avoid.
+description: "Renting in Nairobi: rough rents from bedsitters to houses, the cheapest areas, where to look, what you pay up front, what to check, and scams to avoid."
 date_created: 2026-09-22
+date_updated: 2026-12-24
 ---
 
 Renting in Nairobi is mostly straightforward: flats are plentiful, leases are
@@ -39,6 +40,28 @@ Use them to shortlist, not to budget to the shilling.
 | Kilimani, Kileleshwa, Lavington | Two bedrooms | 60,000 - 120,000 |
 | Karen, Runda, Lavington, Muthaiga | House | 150,000 and up |
 
+### The cheapest bedsitters
+
+The lowest rents are where the most new blocks are going up, along Thika Road
+and on the eastern edge of the city. Listings in 2026 put bedsitters at very
+roughly KES 6,000 to 10,000 a month in **Utawala**, and KES 8,000 to 10,000 in
+**Roysambu**, with **Zimmerman, Githurai, Kahawa West, Umoja, Kayole** and
+**Pipeline** in the same part of the market. Outside the county, look at
+[Rongai](/guides/living-in-rongai) and
+[Kitengela](/guides/living-in-syokimau-mlolongo-and-kitengela).
+
+South B, Nairobi West and Ngara cost more for the same room, but one matatu or a
+walk gets you to town. Do this sum before choosing:
+
+> rent + (two fares x working days) + any extra for water and rubbish
+
+A room that is KES 4,000 cheaper but needs two matatus each way can easily cost
+more by the end of the month. The
+[commute cost calculator](/tools/commute-cost-calculator) does it for you.
+
+When a price is far below its neighbours, ask why. Usually it is the top floor
+with no water pressure, a window on to a wall, or a flat that doesn't exist.
+
 ## Where to look
 
 - **Walk the area.** "To let" signs on gates are still one of the best
@@ -63,6 +86,22 @@ The usual arrangement:
 
 Some high-end landlords ask for several months up front. It is negotiable, and
 you should never pay more than you are willing to lose while a dispute runs.
+
+## How long it takes
+
+| When | What to do |
+| --- | --- |
+| Four weeks before | Choose two areas. Travel each commute once, at 7am |
+| Three weeks before | View six to ten places in two half-days |
+| Two weeks before | Go back to the best two in the evening. Talk to a tenant |
+| One week before | Read the lease, pay, get a receipt, photograph everything |
+| Moving day | Go mid-month or mid-week. Lorries are scarce at month end |
+
+Most tenants leave at the end of a month, so the choice is best in the last ten
+days. January is busy as families move for schools.
+
+**Ask a tenant on the stairs three things:** how often does the water go, how long
+did the last repair take, and would you rent here again?
 
 ## Before you sign
 

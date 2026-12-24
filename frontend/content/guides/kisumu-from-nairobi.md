@@ -3,7 +3,7 @@ title: Kisumu from Nairobi - a trip to Lake Victoria
 short_title: Kisumu from Nairobi
 description: A trip to Kisumu from Nairobi - by plane, bus, car or the overnight train - then Lake Victoria, fish on Dunga beach, Kit Mikayi and the Impala Sanctuary.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 **Kisumu** is Kenya's third city, on the shore of **Lake Victoria** in the
@@ -27,6 +27,11 @@ through the Rift Valley.
   with extra trips at holiday times. Check the current days and fares with
   Kenya Railways before you plan around it. See
   [Commuter trains in Nairobi](/guides/commuter-trains-in-nairobi).
+
+<!-- release: guides/buses-and-shuttles-from-nairobi.md -->
+For companies and where to board, see
+[Buses and shuttles from Nairobi](/guides/buses-and-shuttles-from-nairobi).
+<!-- /release -->
 
 ## What to do
 

@@ -1,8 +1,9 @@
 ---
-title: Nairobi's neighbourhoods, and who lives where
+title: "Nairobi neighbourhoods: where to live, and who it suits"
 short_title: Neighbourhoods
 description: A quick tour of Nairobi's main neighbourhoods - what each is like, who tends to live there, and the traffic trade-offs - with links to the map.
 date_created: 2026-09-22
+date_updated: 2026-12-24
 ---
 
 Where you live in Nairobi decides how much of your day you spend in traffic.
@@ -13,6 +14,31 @@ neighbourhood below is on the [map](/map); rough rents are in
 To weigh two against each other - rent band, distance to the CBD and JKIA,
 crowding and the 2019 census - use the
 [neighbourhood comparer](/tools/neighbourhood-comparer).
+
+## Start with where you work
+
+| Work or school in | Look first at | Lower rent, longer ride |
+| --- | --- | --- |
+| The city centre | Ngara, Pangani, South B, Nairobi West | Umoja, Buruburu, Kasarani |
+| Westlands | Parklands, Kileleshwa, Kangemi's edge | Kinoo, Kikuyu, Ruaka |
+| Upper Hill | Kilimani, Hurlingham, Madaraka | Ngong Road, Rongai |
+| Gigiri | Runda, Rosslyn, Ruaka | Ruaka, Banana, Limuru Road |
+| Industrial Area, Mombasa Road | South B, South C, Imara Daima | Syokimau, Kitengela, Pipeline |
+| JKIA | Embakasi, Syokimau | Utawala, Mlolongo |
+| Karen | Karen, Lang'ata | Ngong, Rongai |
+
+## What each choice trades
+
+| You want | You'll probably give up |
+| --- | --- |
+| A short commute | Quiet, and a chunk of your salary |
+| A garden | Being able to walk to a shop |
+| A new flat at a low rent | Reliable water, and time on the road |
+| Bars and restaurants downstairs | Sleep on a Friday |
+| Good schools close by | Rent, in Lavington, Karen or Runda |
+
+**Test it before you sign.** Do the journey at 7am on a Tuesday, both ways, by the
+transport you'll really use. Then go back at 8pm and see how the street feels.
 
 ## The CBD
 

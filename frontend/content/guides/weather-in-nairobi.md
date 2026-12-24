@@ -1,9 +1,9 @@
 ---
-title: Weather in Nairobi, month by month
+title: "Weather in Nairobi by month, and the best time to visit"
 short_title: Weather and seasons
-description: Nairobi's climate - two rainy seasons, a cool June to August, warm dry months - what to pack, and how the rains change daily life.
+description: "Nairobi weather for every month: average highs, lows, rainfall and rainy days, the best time to visit for safaris or the city, and what to pack."
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Nairobi sits at around 1,700 metres, just south of the equator, which gives it
@@ -21,9 +21,33 @@ changes through the year is the rain.
 | October - December | The **short rains**, usually heaviest in November |
 
 Daytime temperatures are typically in the low to mid twenties Celsius for most
-of the year, rising towards the high twenties in February and March. Nights
+of the year, with hot afternoons in February and March going higher. Nights
 are cooler, and in July they can drop to around ten degrees. The rains tend to
 come as heavy afternoon or evening downpours rather than all-day drizzle.
+
+## Month by month
+
+Long-term averages, from the Kenya Meteorological Department through the World
+Meteorological Organization.
+
+| Month | Low | High | Rain | Rainy days | In a word |
+| --- | --- | --- | --- | --- | --- |
+| January | 12°C | 25°C | 64 mm | 4 | Sunny |
+| February | 12°C | 26°C | 57 mm | 5 | Warmest |
+| March | 13°C | 26°C | 93 mm | 9 | Warm, then the rains start |
+| April | 14°C | 24°C | 219 mm | 16 | Wettest |
+| May | 13°C | 23°C | 177 mm | 13 | Wet, easing late |
+| June | 11°C | 22°C | 35 mm | 5 | Cool and grey |
+| July | 10°C | 21°C | 18 mm | 3 | Coldest |
+| August | 10°C | 21°C | 24 mm | 4 | Cool and dry |
+| September | 11°C | 24°C | 28 mm | 4 | Bright mornings |
+| October | 13°C | 25°C | 55 mm | 7 | Warm, showers late |
+| November | 13°C | 23°C | 154 mm | 15 | The short rains |
+| December | 13°C | 23°C | 101 mm | 8 | Showers, then sun |
+
+Read the rain column as a guide to the pattern. The city's western side gets a
+good deal more than the airport side, and one year can be twice as wet as the
+next.
 
 ## What to pack
 
@@ -50,6 +74,18 @@ come as heavy afternoon or evening downpours rather than all-day drizzle.
 January to February and June to October are the dry seasons, and the best for
 safaris and day trips, when roads are passable and wildlife gathers near
 water. See [Day trips from Nairobi](/guides/day-trips-from-nairobi).
+
+| You're coming for | Best months | Why |
+| --- | --- | --- |
+| Sun and city days | January, February, September | Dry and bright |
+| The migration in the Mara | July to October | Usual time for the crossings |
+| Clear views of Mount Kenya and Kilimanjaro | January, February | Least cloud, early in the day |
+| Birds and green hills | May, November, December | Migrants arrive from October |
+| Lower prices, fewer cars in the parks | April, May, November | The rains keep people away |
+| House hunting | April or November | You see which roads and roofs leak |
+
+**Coming in the rains?** It's far from ruined. Mornings are often clear, so go out
+early, keep the afternoon for indoors, and choose lodges on good roads.
 
 The rains also set what is in the markets: mangoes from November, potatoes
 cheapest from July to September, and milk shorter in the cold, dry months. See
@@ -84,3 +120,5 @@ It's not the same everywhere. **Limuru, Karen and Ngong** are higher, wetter and
 - Newcomers sleep badly and get short of breath for a week. It's the altitude, and it passes.
 
 A year with **El Niño** can bring far heavier short rains, and **La Niña** dry ones. The Meteorological Department publishes a forecast for each season.
+
+Source: [World Weather Information Service, Nairobi](https://worldweather.wmo.int/en/city.html?cityId=251), with figures from the Kenya Meteorological Department.

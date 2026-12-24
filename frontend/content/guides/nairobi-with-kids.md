@@ -3,7 +3,7 @@ title: Nairobi with kids
 short_title: With kids
 description: Family life in Nairobi - wildlife and outdoor places children love, childcare and nannies, health, and practical tips for getting around with children.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Nairobi is an easy city to raise children in, if you plan around the traffic.
@@ -23,8 +23,9 @@ All on the [map](/map):
   and the Nairobi Safari Walk near the main gate.
 - **[Karura Forest](/map#place/karura-forest)** - trails, bikes, a waterfall and
   caves.
-- **[Bomas of Kenya](/map#place/bomas-of-kenya)** - traditional homesteads and
-  dancing.
+- **[Bomas of Kenya](/map#place/bomas-of-kenya)** - long the home of traditional
+  homesteads and dances. It is being rebuilt as a convention centre, so check
+  what is open before you go.
 - **[Nairobi National Museum](/map#place/nairobi-national-museum)** and the
   Snake Park.
 

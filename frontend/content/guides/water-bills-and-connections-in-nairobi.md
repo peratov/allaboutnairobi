@@ -1,12 +1,24 @@
 ---
-title: "Nairobi water bills, meters and new connections explained"
+title: "Nairobi Water: paying your bill, meters and connections"
 short_title: "Water bills"
-description: "Paying a Nairobi City Water bill, reading your meter, disputing a huge bill, applying for a new connection, reconnection, and reporting leaks and dry taps."
-date_created: 2027-04-03
-publish_on: 2027-04-03
+description: "Nairobi Water paybill and USSD code, 2026 prices per unit, reading your meter, disputing a huge bill, new connections, and reporting leaks and dry taps."
+date_created: 2026-12-26
+date_updated: 2026-12-24
+publish_on: 2026-12-26
 ---
 
 Water in Nairobi comes with two headaches: some weeks nothing arrives, and other weeks a bill arrives that would fill a swimming pool. Most problems can be solved if you know **your own meter reading**.
+
+## Pay, check, report
+
+- **Pay:** M-Pesa, Pay Bill, business number **444400**. The account number is the
+  one **printed on the bill**, not the number on the meter.
+- **Check your balance:** dial **\*260#**. The same menu takes applications and
+  lets you change your contacts. Older notices give \*888#.
+- **Call:** 0800 724 366, toll-free.
+
+Paid to the wrong account number? Send the M-Pesa message to the company with
+your right account number, and ask them to move it.
 
 ## Who supplies you
 
@@ -25,7 +37,18 @@ A careful person uses 2 to 4 units a month. A family of four uses 10 to 18.
 
 ## The bill
 
-It has the water, a **sewer** charge that is a share of it if you're connected, and a meter rent. The price per unit rises as you use more. Pay by M-Pesa with your **account number**, using the paybill on the bill. You can check your balance by the company's USSD code or website.
+It has the water, a **sewer** charge if you're connected, and sometimes small fixed charges. The price per unit rises as you use more. The rates gazetted on 27 February 2026 for homes are:
+
+| Units used in the month | KES per unit |
+| --- | --- |
+| 1 to 6 | {{ WATER_TARIFF_1_6|shillings }} |
+| 7 to 20 | {{ WATER_TARIFF_7_20|shillings }} |
+| 21 to 50 | {{ WATER_TARIFF_21_50|shillings }} |
+| 51 to 100 | {{ WATER_TARIFF_51_100|shillings }} |
+
+Heavier users pay more again. Sewerage is charged on **{{ WATER_SEWER_SHARE }}%** of the water you use, at its own rate. The tariff runs to 2028/29 and may be adjusted each year, so check a recent bill. The higher price came in during 2026: if your bill rose around March or April with the same readings, that is probably why.
+
+No meter reading? The company bills an **estimate**. Give the reader access, or send a photo of the dial.
 
 ## A shocking bill
 
@@ -75,3 +98,7 @@ Write the meter reading in the [tenancy agreement](/guides/tenancy-agreements-in
 - [Utilities](/guides/utilities-in-nairobi)
 - [Water tanks and boreholes](/guides/water-tanks-and-boreholes)
 - [County services](/guides/nairobi-county-services)
+
+Sources: [The Star on the \*260# code and toll-free line](https://www.the-star.co.ke/news/2024-09-16-nairobi-water-unveils-new-shortcode-to-enhance-customer-service);
+[Nairobi Water tariffs](https://www.nairobiwater.co.ke/water-tariffs/);
+[Hapa Kenya on the 2026 rates](https://hapakenya.com/2026/03/09/nairobi-residents-to-pay-higher-bills-as-new-water-sewerage-tariffs-take-effect).

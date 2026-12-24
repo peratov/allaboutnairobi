@@ -3,7 +3,7 @@ title: Travelling around Kenya from Nairobi
 short_title: Travelling around Kenya
 description: Getting from Nairobi to the coast, the parks and the rest of Kenya - domestic flights, the SGR train, long-distance buses and driving - and what to book ahead.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Nairobi is the hub for travel around Kenya. Almost every trip starts here, by
@@ -32,6 +32,11 @@ with. See [Getting around Nairobi](/guides/getting-around-nairobi#trains).
 Coach companies such as Easy Coach and Modern Coast run to towns across Kenya
 and to Kampala. Shared shuttles run to towns in the highlands and Rift Valley.
 Buses are the cheapest option; travel by day where you can.
+
+<!-- release: guides/buses-and-shuttles-from-nairobi.md -->
+See [Buses and shuttles from Nairobi](/guides/buses-and-shuttles-from-nairobi) for
+distances, companies and where each route leaves from.
+<!-- /release -->
 
 ## Driving
 

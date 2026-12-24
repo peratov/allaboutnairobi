@@ -3,7 +3,7 @@ title: Museums and art galleries in Nairobi
 short_title: Museums and galleries
 description: Nairobi's museums and galleries - the National Museum, Nairobi Gallery, Karen Blixen, the Railway Museum, the Archives, Bomas and contemporary art.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Nairobi's museums tell the story of Kenya - from the earliest humans to
@@ -27,8 +27,9 @@ Most are inexpensive, and many have discounts for citizens and residents.
 - **[Karen Blixen Museum](/map#place/karen-blixen-museum)**, in Karen - the
   farmhouse of the Danish writer, with its gardens and views of the Ngong
   Hills.
-- **[Bomas of Kenya](/map#place/bomas-of-kenya)**, in Lang'ata - traditional
-  homesteads of Kenya's communities and daily **dance performances**.
+- **[Bomas of Kenya](/map#place/bomas-of-kenya)**, in Lang'ata - long the home of traditional
+  homesteads and dances. It is being rebuilt as a convention centre, so check
+  what is open before you go.
 
 ## Contemporary art
 
