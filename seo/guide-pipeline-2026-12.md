@@ -159,6 +159,17 @@ they say about Nairobi, and the page that answers it:
 | Neighbourhoods | neighbourhoods-of-nairobi | Choose by workplace |
 | Nakuru, Kisumu, Eldoret, Mombasa routes | buses-and-shuttles-from-nairobi | New, 27 December |
 
+The second ring, deepened the same day: getting around, matatus, Uber and Bolt,
+day trips, Maasai Mara, Westlands, Kilimani, shopping, safety for tourists,
+international schools, healthcare, pharmacies, rental scams, tenancy agreements,
+eCitizen and IDs. Already deep and left alone: cost of living, SIM cards, serviced
+apartments, county services, schools, studying.
+
+**Found on the way:** since 5 October 2026 most foreign visitors must buy Kenya's
+Inbound Travel Health Insurance (insurance.ecitizen.go.ke). Now in the eTA guide
+and ten other pages, with VISITOR_INSURANCE_USD in constants.yaml. Recheck the
+price, the age rule for children and the Nairobi court case in January.
+
 Left alone on purpose: KRA PIN (peaks every June), eCitizen passport (falling),
 "moving to" and "cost of living in" Nairobi (no proven search from abroad; the
 pages stay as hubs), schools (peaks in January and August to October).

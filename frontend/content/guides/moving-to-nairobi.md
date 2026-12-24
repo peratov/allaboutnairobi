@@ -3,6 +3,7 @@ title: Moving to Nairobi
 short_title: Moving to Nairobi
 description: Entry rules, work permits, the first fortnight's paperwork and what to expect on arrival - in the order you need them.
 date_created: 2026-09-22
+date_updated: 2026-12-24
 ---
 
 This is the order things happen in. Each step links to a longer guide.
@@ -19,6 +20,12 @@ is usually quick but not guaranteed to be.
 Since mid-2025, most African nationals no longer need an eTA at all, and
 citizens of the East African Community can simply travel. The list changes, so
 check the official site for your own passport rather than a blog post.
+
+**Visitors must also buy Kenyan health insurance.** Since 5 October 2026 most
+foreign visitors need the government's inbound cover, about
+US$ {{ VISITOR_INSURANCE_USD }} for an adult, **even if their passport needs no
+eTA**. East African Community citizens and holders of valid Kenyan residence are
+exempt. See [the compulsory health insurance](/guides/kenya-eta-step-by-step#the-compulsory-health-insurance).
 
 You will also want:
 

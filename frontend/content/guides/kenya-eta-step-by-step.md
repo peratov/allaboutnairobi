@@ -1,14 +1,16 @@
 ---
-title: How to apply for a Kenya eTA
+title: "Kenya eTA: how to apply, the fee and the insurance"
 short_title: Applying for an eTA
-description: Step by step - who needs a Kenya eTA, the fee, the documents, how long approval takes, and how to avoid unofficial eTA websites.
+description: "Who needs a Kenya eTA, the official fee, the health insurance visitors must buy since October 2026, the documents, and how to avoid copycat websites."
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Kenya replaced visas with an [[eTA]] (Electronic Travel Authorisation) in
 2024. Most visitors apply online before travelling. The standard fee is
-**US$ {{ ETA_FEE_USD }}**.
+**US$ {{ ETA_FEE_USD }}**. Since October 2026 most visitors must also buy
+[Kenyan health cover](#the-compulsory-health-insurance), about
+US$ {{ VISITOR_INSURANCE_USD }}.
 
 ## Do you need one?
 
@@ -29,7 +31,7 @@ official site.
 - **A recent photo** of your face, taken against a plain background.
 - **A scan or photo of your passport's data page.**
 - **Your travel details**: flight, arrival date, and where you are staying.
-- **A card** to pay the fee.
+- **A card** to pay the fee and the insurance.
 
 ## Step by step
 
@@ -37,14 +39,39 @@ official site.
 2. Fill in your personal and passport details exactly as in your passport.
 3. Upload the photo and passport page.
 4. Enter your travel plans and accommodation.
-5. Pay the fee.
-6. Wait for the email. Save the approved eTA and print a copy.
+5. Buy the health insurance when the form asks, unless you are exempt, and pay
+   the fee.
+6. Wait for the email. Save the approved eTA and the insurance policy, and print
+   both.
 
 ## How long it takes
 
 Most applications are approved within three working days, and many in one.
-Apply at least a week before you fly. An eTA allows a stay of up to 90 days,
+Apply two weeks before you fly if you can. An eTA allows a stay of up to 90 days,
 counted from arrival.
+
+## The compulsory health insurance
+
+Since **5 October 2026** the eTA is not the only thing to buy. Most foreign visitors must also hold Kenya's own **Inbound Travel Health Insurance**. It is a separate charge.
+
+| Question | Answer |
+| --- | --- |
+| Who needs it? | Non-Kenyans on a visit, **each with their own policy** |
+| Who doesn't? | Kenyan citizens, holders of valid Kenyan residence, East African Community citizens, diplomatic and service passports, asylum seekers, and transit passengers who don't enter Kenya |
+| What does it cost? | About **US$ {{ VISITOR_INSURANCE_USD }}** for an adult, plus small card fees, as reported in December 2026. Children are reported to pay about half. |
+| How long does it last? | 90 days |
+| What does it pay? | Up to US$ 50,000 in all, including US$ 20,000 of medical costs and US$ 25,000 of emergency transport |
+| Where do I buy it? | Inside the eTA application, or alone at **insurance.ecitizen.go.ke** |
+
+Three points catch people out:
+
+- **No eTA doesn't mean no insurance.** Citizens of African countries outside the East African Community may enter without an eTA, but the government's site says they still need the policy before boarding.
+- **Your policy from home is not reported to count instead.** Keep it anyway. The Kenyan one is medical only: nothing for lost bags or a cancelled trip.
+- **Small children:** official pages say minors need their own policy, while some travel companies say under-threes are exempt. Follow what the form asks.
+
+A court suspended the rule in August 2026, and pages from then still say it isn't enforced. The case was reported dismissed in October. Rules this new can change, so read the official page in the week you apply.
+
+Sources: [eCitizen, Inbound Travel Health Insurance](https://insurance.ecitizen.go.ke/dashboard/travel) and [the Kenyan embassy in Ankara, 19 October 2026](https://mfa.go.ke/missions/ankara/news/mandatory-travel-health-insurance-for-inbound-travellers-to-kenya). The price is from [Native Afrika Voyages, 4 December 2026](https://nativeafrikavoyages.com/blog/2026/12/04/kenya-travel-insurance-requirement/).
 
 ## Avoid copycat sites
 
@@ -54,7 +81,7 @@ probably used an agent.
 
 ## At the airport
 
-Show your passport and approved eTA at immigration. You may be asked for a
+Show your passport, approved eTA and insurance at immigration. You may be asked for a
 return ticket, your accommodation and a [yellow fever certificate](/guides/moving-to-nairobi#the-eta-or-no-eta)
 if you come from a country with yellow fever risk.
 

@@ -3,6 +3,7 @@ title: Visiting Nairobi for AFCON 2027 - a travelling fan's guide
 short_title: Visiting for AFCON 2027
 description: A guide for fans travelling to Nairobi for AFCON 2027 - visas and the eTA, where to stay near each stadium, money, SIMs, safety, weather and day trips.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 Tens of thousands of fans are expected in Nairobi for AFCON 2027. This guide is
@@ -17,6 +18,10 @@ team. For the tournament itself, see [AFCON 2027 in Nairobi](/guides/afcon-2027-
   US$ {{ ETA_FEE_USD }}. **Most African nationals do not need one**, and East
   African Community citizens travel freely. See
   [Applying for an eTA](/guides/kenya-eta-step-by-step).
+- **Kenyan health insurance** has been compulsory for most visitors since October
+  2026, at about US$ {{ VISITOR_INSURANCE_USD }} each. Fans from African countries
+  outside the East African Community need it **even though they need no eTA**. See
+  [who must buy it](/guides/kenya-eta-step-by-step#the-compulsory-health-insurance).
 - **Uganda** has announced a **visa-fee waiver** for visitors from about a
   month before kickoff to a month after the final.
 - **A single visa** for Kenya, Uganda and Tanzania during the tournament has

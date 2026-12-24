@@ -35,6 +35,9 @@ get moved, so trust your boarding pass and the screens over any list.
 
 - **An [[eTA]]** approved before you fly, if your nationality needs one. See
   [Applying for an eTA](/guides/kenya-eta-step-by-step).
+- **Kenyan health insurance.** Since October 2026 most foreign visitors must buy
+  it before boarding, with or without an eTA. See
+  [who needs it](/guides/kenya-eta-step-by-step#the-compulsory-health-insurance).
 - **A yellow fever certificate** if you are arriving from a country with
   yellow fever risk.
 - **No plastic carrier bags.** Kenya bans them, including duty-free bags.

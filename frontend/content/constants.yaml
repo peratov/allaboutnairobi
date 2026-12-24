@@ -550,6 +550,18 @@ constants:
     last_verified: 2026-09-28
     fail_on: 2027-07-01
 
+  VISITOR_INSURANCE_USD:
+    value: 44
+    unit: integer
+    description: >-
+      Adult premium for Kenya's mandatory Inbound Travel Health Insurance, in
+      force since 5 October 2026 (Gazette Notice 11492 of 30 July 2026). The
+      rule is on insurance.ecitizen.go.ke; the price is as reported by safari
+      companies in December 2026, before small card fees.
+    source: insurance.ecitizen.go.ke; nativeafrikavoyages.com, 4 December 2026
+    last_verified: 2026-12-24
+    fail_on: 2027-07-01
+
   ETA_FEE_USD:
     value: 30
     unit: integer

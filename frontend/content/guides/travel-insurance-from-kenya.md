@@ -3,7 +3,7 @@ title: Travel insurance from Kenya
 short_title: Travel insurance
 description: Buying travel insurance in Kenya - what visas demand, Schengen's minimum cover, what policies pay for, and cover for visitors coming to Nairobi.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Kenyan insurers and banks sell travel insurance for trips abroad, and for some
@@ -43,7 +43,12 @@ buying a second policy.
 
 ## Visitors to Kenya
 
-Visitors are not covered by SHA. Buy travel insurance at home that covers
+Since 5 October 2026 most foreign visitors must buy Kenya's own **Inbound Travel
+Health Insurance**, about US$ {{ VISITOR_INSURANCE_USD }} for an adult, with the
+eTA or on eCitizen. See
+[who needs it and what it pays](/guides/kenya-eta-step-by-step#the-compulsory-health-insurance).
+
+It is medical cover with limits, so also buy travel insurance at home that covers
 Kenya, including **air evacuation** - if you go on safari, an evacuation
 membership such as AMREF Flying Doctors is also common. See
 [Healthcare in Nairobi](/guides/healthcare-in-nairobi).

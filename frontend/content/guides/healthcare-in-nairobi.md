@@ -3,13 +3,30 @@ title: Healthcare in Nairobi
 short_title: Healthcare
 description: SHA and SHIF, private insurance, the main hospitals, pharmacies, emergencies and ambulances, and health precautions for Nairobi and beyond.
 date_created: 2026-09-22
-date_updated: 2026-12-22
+date_updated: 2026-12-24
 ---
 
 Nairobi has the best healthcare in East Africa, if you can pay for it: large
 private hospitals, specialist clinics and pharmacies on every corner. The
 public system is under much more strain. Most people who can afford it use
 private care, paid through insurance.
+
+## Where to go for what
+
+| Problem | Go to |
+| --- | --- |
+| Cough, stomach upset, rash | A clinic or a GP; a pharmacist for small things |
+| Fever after a trip to the coast or the lake | A clinic **the same day**, for a malaria test |
+| A child who is unwell | A children's clinic or Gertrude's |
+| A deep cut, a possible break | A hospital with an emergency department |
+| Chest pain, trouble breathing, heavy bleeding, sudden weakness | The nearest emergency department, now |
+| Teeth and eyes | [Dentists and eye care](/guides/dentists-and-eye-care-in-nairobi) |
+| Pregnancy | [Giving birth in Nairobi](/guides/giving-birth-in-nairobi) |
+| Low mood, anxiety, crisis | [Therapy and mental health](/guides/therapy-and-mental-health-in-nairobi) |
+
+Visiting from abroad? Since October 2026 most visitors must hold
+[Kenya's inbound health insurance](/guides/kenya-eta-step-by-step#the-compulsory-health-insurance).
+Its helpline tells you which hospitals accept it.
 
 ## SHA and SHIF
 
@@ -56,10 +73,52 @@ Other well-known private hospitals include MP Shah in Parklands, Karen
 Hospital, and Gertrude's Children's Hospital for children. Many malls have
 clinics for everyday problems.
 
+## What a visit is like
+
+1. **Reception.** ID, phone number, and how you're paying. With insurance, they
+   check the card and may take a fingerprint.
+2. **Triage.** A nurse takes your temperature, weight and blood pressure.
+3. **The doctor.** Say when it started, what you've taken, and where you've
+   travelled.
+4. **Tests.** Often in the same building. Ask what each one is for and what it costs
+   **before** it is done.
+5. **Results and prescription.** Ask for a copy of both.
+6. **Pharmacy and the till.** You can buy the medicine somewhere else.
+
+A clinic may take an hour. A busy hospital on a Monday morning may take three.
+Booking helps at private hospitals.
+
+## Paying without insurance
+
+The consultation is only the first line of the bill. Tests, medicine and procedures
+are charged separately, and usually **paid before each step**. So ask at the start:
+"What will today cost, with the tests you expect?"
+
+- Outpatient clinics run by mission hospitals and the county cost much less than
+  the big private hospitals.
+- For planned surgery, get **written estimates from two hospitals**, and ask whether
+  the surgeon and the anaesthetist are included.
+- Private hospitals usually want a deposit for admission. Know which card has the
+  limit for it.
+
+## Choose before you're ill
+
+Most people pick a doctor on the worst day. In your first month:
+
+1. Find a **GP or family clinic** within twenty minutes of home.
+2. Work out which **emergency department** is nearest at 2am, and which one your
+   insurance accepts. They may not be the same.
+3. Put the ambulance number, the insurer's helpline and your card number in your
+   phone, and on the fridge.
+4. Write a card for each person: allergies, medicines, blood group if known,
+   conditions, and whom to call.
+5. Bring old records and scans, and children's vaccination books.
+
 ## Pharmacies
 
-"Chemists" are everywhere, and pharmacists will advise on minor ailments. Many
-medicines are available without a prescription. Buy from a registered pharmacy
+"Chemists" are everywhere, and pharmacists will advise on minor ailments. Some
+sell prescription medicines without asking for one, which is not a good idea with
+antibiotics. Buy from a registered pharmacy
 rather than a kiosk, because counterfeit medicines exist.
 
 ## Emergencies

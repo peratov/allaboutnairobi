@@ -80,7 +80,7 @@ tasks:
     symbol: moving
     lead: >-
       Kenya's electronic travel authorisation replaced the visa. Apply online
-      at least a week before you fly, and only on the official site.
+      two weeks before you fly if you can, and only on the official site.
     guide: guides/kenya-eta-step-by-step.md
     steps:
       - id: check
@@ -89,7 +89,17 @@ tasks:
           Most visitors do, including from Europe, North America and Asia.
           Most African nationals do not, and East African Community citizens
           travel freely. The list changes, so check your own passport on
-          etakenya.go.ke.
+          etakenya.go.ke. No eTA does not mean no insurance - see the next step.
+      - id: insurance
+        title: Buy the compulsory visitor health insurance
+        where: Inside the eTA form, or insurance.ecitizen.go.ke
+        cost: >-
+          About US$ {VISITOR_INSURANCE_USD} for an adult, plus small card fees.
+        text: >-
+          Most foreign visitors have needed Kenya's own inbound health cover
+          since 5 October 2026, each with their own policy. East African
+          Community citizens and holders of valid Kenyan residence are exempt.
+          Other African visitors need it even without an eTA.
       - id: gather
         title: Gather what the form asks for
         bring:
@@ -109,11 +119,11 @@ tasks:
         title: Wait for the approval email
         text: >-
           Most are approved within three working days, many in one. Save the
-          approved eTA and print a copy.
+          approved eTA and the insurance policy, and print both.
       - id: arrive
         title: Show it at immigration
         text: >-
-          With your passport. You may be asked for a return ticket, your
+          With your passport and insurance. You may be asked for a return ticket, your
           accommodation, and a yellow fever certificate if you come from a
           country with yellow fever risk. An eTA allows up to 90 days, and is
           for visits, not work.

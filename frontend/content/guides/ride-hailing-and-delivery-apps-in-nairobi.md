@@ -3,6 +3,7 @@ title: Uber, Bolt and delivery apps in Nairobi
 short_title: Ride-hailing and delivery
 description: Using Uber, Bolt and Little in Nairobi - fares, paying by cash or M-Pesa, safety checks, boda rides on the apps, and food, grocery and parcel delivery.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Ride-hailing apps are the easiest way to get around Nairobi for many
@@ -36,6 +37,46 @@ Compare fares across two apps: prices change with demand.
 - Some drivers ask for **cash only** or cancel cash trips; you can choose
   another driver.
 
+## When the driver calls
+
+He nearly always will. Expect three questions:
+
+- **"Where are you exactly?"** The pin is often on the wrong side of the block.
+  Give a gate, a shop or a petrol station.
+- **"Where are you going?"** On some apps he can't see it until later. If he then
+  asks you to cancel, **don't**: let him do it, so any fee isn't yours.
+- **"Is it cash or M-Pesa?"** Many prefer it straight to their phone, because fuel
+  is bought today and the app pays later.
+
+If he asks for more than the app shows, you may say no. "*Nitalipa ile ya app*" -
+I'll pay what the app says.
+
+## Getting picked up without a fuss
+
+1. Go down to the gate **before** you book.
+2. Put the pin on the side of the road where the traffic is moving your way.
+3. Send a message with a landmark and what you're wearing.
+4. At a mall, use the marked pickup area. Drivers can't wait at the door.
+5. Check the plate, then the face, then get in.
+
+If two drivers cancel in a row, try the other app, move to a main road or go up one
+class of car. The cheapest class has the smallest cars and the most cancellations.
+
+## Tolls, waiting and extra stops
+
+- **The Expressway toll is yours.** Agree before the ramp, and pay the amount on
+  the board. See [The Nairobi Expressway](/guides/using-the-nairobi-expressway).
+- **Waiting** costs money after a few minutes. Stopping for a cake is a paid stop.
+- **Add a stop in the app**, not by word of mouth.
+- **Parking and airport charges** may be added at the end. Ask to see the ticket.
+
+## Something left in the car
+
+Call the driver from the trip in the app straight away, before he takes three more
+rides. If he doesn't answer, report it under that trip. Offer to pay for the
+journey back: he is losing work to bring you the bag. Photograph anything valuable
+on the seat before you ever need to prove it.
+
 ## Safety
 
 - **Check the car and number plate** match the app before getting in, and
@@ -66,6 +107,23 @@ designated areas. See [JKIA airport guide](/guides/jkia-airport-guide).
   shuttle companies carry parcels between towns.
 - **Pharmacies** - several chains deliver medicines. See
   [Pharmacies and medicines](/guides/pharmacies-and-medicines-in-nairobi).
+
+## When the food is late, cold or wrong
+
+- Take a photo **before you eat** and report it in the app within the hour. Later
+  complaints are often refused.
+- Call the restaurant about a missing item, and the app about the money.
+- Give the rider a landmark and the gate's name. In a big estate, meet him at the
+  gate.
+- Menu prices on apps are often higher than at the counter, before delivery and
+  service charges. For a big order, call the restaurant and ask.
+
+## Sending a parcel across town
+
+1. Photograph what is inside and the closed packet.
+2. Write both phone numbers on it.
+3. Pay on the app, and send the trip link to the person waiting.
+4. Don't send cash, original documents or anything you couldn't replace.
 
 ## Tipping
 

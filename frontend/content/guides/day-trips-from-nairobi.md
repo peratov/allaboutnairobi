@@ -1,13 +1,30 @@
 ---
-title: Day trips from Nairobi
+title: "Day trips from Nairobi: 8 ideas by time and effort"
 short_title: Day trips
 description: Hikes, lakes, craters, tea farms and prehistoric sites within a few hours of Nairobi - and which trips are better done overnight.
 date_created: 2026-09-22
-date_updated: 2026-12-22
+date_updated: 2026-12-24
 ---
 
 Leave early. Getting out of Nairobi is the slow part, and a 6am start can halve
 the drive. Journey times below are rough and assume moderate traffic.
+
+## Choose by time and effort
+
+| Trip | Drive each way | Effort | Good for |
+| --- | --- | --- | --- |
+| Limuru tea farms | 1 hour | None | Parents, visitors, lunch |
+| Ngong Hills | 1 hour | A morning's walk | Views, groups |
+| Fourteen Falls | 1 to 1.5 hours | Little | After the rains |
+| Mount Longonot | 1.5 to 2 hours | Hard, steep, hot | Fit walkers |
+| Hell's Gate by bike | 2 hours | Moderate | Active families |
+| Lake Naivasha | 2 hours | None | Hippos, birds, a long lunch |
+| Olorgesailie and Magadi | 2 to 3 hours | Little, but very hot | Curious people with a good car |
+| Lake Nakuru | 3 hours or more | None | Rhinos, in one very long day |
+
+If this is your only free day and you haven't seen wildlife, go to
+[Nairobi National Park](/guides/nairobi-national-park) instead. It is in the city,
+and you will be home for lunch.
 
 ## Ngong Hills
 
@@ -65,6 +82,48 @@ For getting further afield, see [Travelling around Kenya](/guides/travelling-aro
   northern white rhinos.
 - **Mombasa and the coast** - by the SGR. See
   [Getting around Nairobi](/guides/getting-around-nairobi#trains).
+
+## How a good day runs
+
+Naivasha, as an example:
+
+| Time | What |
+| --- | --- |
+| 6:00 | Leave, with the tank full from last night |
+| 7:15 | Tea at an escarpment viewpoint |
+| 8:30 | First activity, while it's cool and the animals are moving |
+| 12:00 | Lunch by the lake |
+| 14:00 | One more thing, not three |
+| 15:30 | Start back |
+| 18:30 | Home, in the last light |
+
+**The return decides the day.** Sunday traffic into Nairobi builds from about four,
+and the road down the escarpment is no place to be in the dark behind lorries.
+
+**Roadworks:** the highway from Rironi through Naivasha to Nakuru is being widened
+into 2027. Expect diversions, and add an hour until it's finished.
+
+## Sharing the cost
+
+A car or van costs the same with two people or six, so the price per head falls
+fast. Here's an example with invented round figures:
+
+| | Two people | Six people |
+| --- | --- | --- |
+| Van, driver and fuel | 15,000 | 15,000 |
+| Each person's share | 7,500 | 2,500 |
+| Entry and activity, each | 2,000 | 2,000 |
+| Lunch, each | 1,500 | 1,500 |
+| **Each pays** | **11,000** | **6,000** |
+
+Ask any tour company: Is the park fee included? Which vehicle? How many of us? When
+do we start back? Who pays if the road or the park is closed?
+
+## What to put in the car
+
+Two litres of water each, a hat, a jumper for six in the morning, cash in small
+notes, a power bank, closed shoes, toilet paper, and your ID or passport. Residents
+pay less at many gates, but only with proof.
 
 ## Before you go
 

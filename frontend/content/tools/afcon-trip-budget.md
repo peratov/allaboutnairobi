@@ -29,6 +29,10 @@ The total is in shillings and US dollars, at the exchange rate you set.
 
 - **The eTA** is US$ {{ ETA_FEE_USD }} per traveller, and most African
   nationals do not need one. See [Applying for an eTA](/guides/kenya-eta-step-by-step).
+- **Visitor health insurance** is about US$ {{ VISITOR_INSURANCE_USD }} for an adult
+  and has been compulsory for most visitors since October 2026. Citizens of the East
+  African Community are exempt. See
+  [who must buy it](/guides/kenya-eta-step-by-step#the-compulsory-health-insurance).
 - **Nairobi National Park** charges non-resident adults
   US$ {{ NNP_FEE_NONRESIDENT_USD }} a day. See
   [Nairobi National Park](/guides/nairobi-national-park).

@@ -3,6 +3,7 @@ title: Pharmacies in Nairobi and avoiding fake medicines
 short_title: Pharmacies and medicines
 description: Using pharmacies in Nairobi - checking one is registered, prescriptions and antibiotics, generics, late-night pharmacies and bringing medicines into Kenya.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Nairobi has a pharmacy - a "chemist" - on almost every street. Pharmacists
@@ -22,6 +23,29 @@ Poisons Board** (PPB). A registered pharmacy should:
 You can check a premises or a pharmacist on the PPB's website. Pharmacy
 chains and pharmacies inside hospitals and malls are generally reliable;
 roadside kiosks and hawkers selling medicines are not.
+
+## At the counter
+
+Say these four things, even if nobody asks:
+
+1. Who it's for, and the **age and weight** of a child.
+2. What else they take, including herbs.
+3. Allergies.
+4. Whether she is, or may be, pregnant or breastfeeding.
+
+Then ask: "How many, how often, for how many days, and with food or without?" Have
+it **written on the box**. Look at the expiry date while you're still in the shop.
+
+| Ask the pharmacist | See a doctor |
+| --- | --- |
+| A cold, a mild headache | Fever for more than two days, or any fever in a small baby |
+| Heartburn now and then | Chest pain, or black stools |
+| A small graze or bite | A deep or dirty wound, any animal bite |
+| Mild diarrhoea, with rehydration salts | Blood in it, or a child who won't drink |
+| Hay fever | Trouble breathing, or a swollen face |
+
+**Fever after a trip to a malaria area is not for guessing.** Get a test the same
+day. Treating "malaria" without one can hide something else.
 
 ## Prescriptions
 
@@ -45,6 +69,33 @@ advise and sell suitable over-the-counter medicine.
   [health insurance](/guides/health-insurance-in-kenya) plans pay for
   prescribed medicines at contracted pharmacies.
 - For long-term medicines, ask about a **monthly supply**.
+
+### What the generic question sounds like
+
+"The doctor wrote this brand. Is there a generic with the same ingredient and the
+same strength, and what does each cost?" The **ingredient** is in small print under
+the brand name. Match that and the number of milligrams.
+
+If you can't afford the full course, say so. The pharmacist can suggest a cheaper
+equivalent or call the doctor. **Buying half the antibiotics** is the one saving
+that doesn't work.
+
+## Medicines you take every day
+
+- Reorder when you have **two weeks** left. Imported medicines run out.
+- Keep a photo of each box, showing the name, strength and maker.
+- Use one pharmacy, so that someone knows your whole list.
+- Coming from abroad, look up the **generic name** first. The brand you know may not
+  be sold here, or may be a different medicine.
+- **Insulin and other cold medicines:** ask how the shop keeps them when the power
+  goes, and carry them home in a cool bag.
+
+## Delivery
+
+Order from a pharmacy you could walk into, and send a photo of the prescription.
+When it comes, check the name, strength, expiry date and seal before you pay the
+rider. Send back anything loose in a plain envelope. Sellers on social media with
+slimming pills, "herbal" cures and skin lighteners are where most of the danger is.
 
 ## Fake and substandard medicines
 

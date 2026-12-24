@@ -3,6 +3,7 @@ title: Travelling between AFCON 2027 host cities
 short_title: Between the host cities
 description: How to travel between AFCON 2027 host cities - Nairobi, Kampala, Dar es Salaam, Arusha, Zanzibar and more - by air and road, with visas and border tips.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 AFCON 2027 is spread across **three countries and seven cities**. Fans
@@ -52,7 +53,8 @@ SGR connects Nairobi and Mombasa. See [Nairobi to Mombasa](/guides/nairobi-to-mo
 
 ## Visas and borders
 
-- **Kenya** - the [[eTA]] for most visitors; most Africans are exempt. See
+- **Kenya** - the [[eTA]] for most visitors; most Africans are exempt. Health
+  insurance is compulsory for most visitors from outside East Africa. See
   [Applying for an eTA](/guides/kenya-eta-step-by-step).
 - **Uganda** - a visa-fee waiver for visitors around the tournament has been
   announced.

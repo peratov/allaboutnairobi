@@ -3,6 +3,7 @@ title: Living in Westlands, Nairobi - rents and safety
 short_title: Living in Westlands
 description: What it is like to live in Westlands, Nairobi - rents, the main areas, safety, traffic, malls and nightlife - and who it suits.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 Westlands is Nairobi's second city centre: office towers, malls, hotels,
@@ -45,6 +46,37 @@ Use the [move-in cost calculator](/tools/move-in-cost-calculator) to budget.
 - **Riverside and General Mathenge** - quieter, leafier, and pricier.
 - **Spring Valley and Loresho** - further out, with houses and gardens.
 
+## A month in Westlands, added up
+
+An example for one person in a one-bedroom flat, eating out twice a week and
+walking to work:
+
+| | KES |
+| --- | --- |
+| Rent | 65,000 |
+| Service charge, if it's not in the rent | 5,000 |
+| Electricity, water and gas | 7,000 |
+| Internet and phone | 5,000 |
+| Food at home | 22,000 |
+| Eating and going out | 18,000 |
+| Rides | 8,000 |
+| **Month** | **130,000** |
+
+The same life with an office in Upper Hill adds perhaps 10,000 to 15,000 in rides,
+and an hour or more a day. That is why Westlands makes most sense for people who
+work in it. Put your own numbers in the [budget planner](/tools/budget-planner).
+
+## An ordinary weekday
+
+- **6:30** - The gyms are full. Waiyaki Way is already slow towards town.
+- **8:00** - Matatus, office shuttles and people on foot fill the streets around
+  Sarit and the Mall.
+- **13:00** - Lunch queues. Office canteens and small kitchens on the side streets
+  cost far less than the malls.
+- **17:30** - Moving a car even one kilometre takes patience. Walk.
+- **21:00** - Quiet on the hill, loud around Woodvale Grove, and louder from
+  Thursday to Saturday.
+
 ## Getting around
 
 - **To the CBD** - 15 to 45 minutes; the
@@ -72,6 +104,23 @@ controlled access. See [Safety in Nairobi](/guides/safety-in-nairobi).
   [Nightlife in Nairobi](/guides/nightlife-in-nairobi).
 - **Coworking:** many spaces for remote workers. See
   [Working remotely](/guides/working-remotely-from-nairobi).
+
+## Choosing the right street
+
+| If you want | Look at | Expect |
+| --- | --- | --- |
+| Everything on foot | Between Sarit and Woodvale Grove | Noise until late, building sites |
+| A family flat, schools, temples | Parklands, the numbered avenues | Older blocks, larger rooms, heavy school traffic |
+| Calm, near offices | Riverside Drive, General Mathenge | Higher rents, few shops |
+| A garden | Spring Valley, Loresho | You need a car |
+| A lower rent | Kangemi's side of Waiyaki Way, or Ngara | A short ride; visit in the evening |
+
+## Building sites
+
+Westlands is still being built. A quiet view can become a tower within two years.
+Look for hoardings and cleared plots next to the block, ask the guard what's
+planned, and ask for a lower rent if work has begun. Cranes start early, on
+Saturdays too.
 
 ## Checklist before signing
 

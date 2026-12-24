@@ -3,6 +3,7 @@ title: AFCON 2027 in Nairobi - the complete guide
 short_title: AFCON 2027 in Nairobi
 description: Everything about AFCON 2027 in Nairobi - dates, the three stadiums, the Harambee Stars, tickets, getting around, where to stay, and what is still to be decided.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 From **19 June to 17 July 2027**, the **Africa Cup of Nations** - AFCON - comes
@@ -86,6 +87,8 @@ sales officially open - they are scams. See
 ## Coming from abroad
 
 - **Visas:** most visitors need Kenya's [[eTA]]; most African nationals do not.
+  Most visitors from outside East Africa must also buy
+  [Kenyan health insurance](/guides/kenya-eta-step-by-step#the-compulsory-health-insurance).
   Uganda has announced a visa-fee waiver for fans around the tournament, and
   the three hosts are discussing a single visa. See
   [Visiting Nairobi for AFCON](/guides/visiting-nairobi-for-afcon-2027).

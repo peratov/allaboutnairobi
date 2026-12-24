@@ -18,7 +18,7 @@ class AfconTripBudget extends HTMLElement {
 		const c = constants();
 		const state = {
 			people: 2, nights: 7, room: 9000, rooms: 1, matches: 3, ticket: 3000,
-			transport: 2500, food: 3500, sim: 1000, eta: true, rate: 129,
+			transport: 2500, food: 3500, sim: 1000, eta: true, insurance: true, rate: 129,
 			park: false, parkTour: 12000, mara: false, maraDays: 2, maraPackage: 45000, month: 'june',
 		};
 
@@ -40,6 +40,7 @@ class AfconTripBudget extends HTMLElement {
 			numberField({ label: 'Food and drinks, per person per day', value: state.food, step: '250', onInput: (v) => { state.food = v; redraw(); } }),
 			numberField({ label: 'SIM card and data, per person', value: state.sim, step: '100', onInput: (v) => { state.sim = v; redraw(); } }),
 			checkbox({ label: `Kenya eTA for each traveller (US$ ${c.ETA_FEE_USD}; most African passports are exempt)`, checked: state.eta, onChange: (v) => { state.eta = v; redraw(); } }),
+			checkbox({ label: `Kenya’s compulsory visitor health insurance (about US$ ${c.VISITOR_INSURANCE_USD}; East Africans are exempt)`, checked: state.insurance, onChange: (v) => { state.insurance = v; redraw(); } }),
 			checkbox({ label: 'A morning in Nairobi National Park', checked: state.park, onChange: (v) => { state.park = v; build(); } }),
 			state.park ? numberField({ label: 'Park tour or vehicle, for the group', value: state.parkTour, step: '1000', onInput: (v) => { state.parkTour = v; redraw(); } }) : null,
 			checkbox({ label: 'A trip to the Maasai Mara between matches', checked: state.mara, onChange: (v) => { state.mara = v; build(); } }),
@@ -61,6 +62,7 @@ class AfconTripBudget extends HTMLElement {
 			total += add(`Food and drinks: ${p} × ${state.nights} days`, p * state.nights * state.food);
 			total += add('SIM cards and data', p * state.sim);
 			if (state.eta) total += add(`eTA: ${p} × US$ ${c.ETA_FEE_USD}`, p * c.ETA_FEE_USD * state.rate);
+			if (state.insurance) total += add(`Visitor health insurance: ${p} × US$ ${c.VISITOR_INSURANCE_USD}`, p * c.VISITOR_INSURANCE_USD * state.rate);
 			if (state.park) {
 				total += add(`Nairobi National Park fees: ${p} × US$ ${c.NNP_FEE_NONRESIDENT_USD}`, p * c.NNP_FEE_NONRESIDENT_USD * state.rate);
 				total += add('Park tour or vehicle', state.parkTour);

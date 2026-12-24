@@ -3,7 +3,7 @@ title: Your first weeks in Nairobi
 short_title: First weeks
 description: Where to stay while you look for a flat - hotels, serviced apartments and short lets - and a day-by-day plan for your first fortnight in Nairobi.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-24
 ---
 
 Do not sign a lease from abroad. Stay somewhere temporary for the first few
@@ -54,7 +54,8 @@ can view flats at different times of day.
 
 ## What to sort before you fly
 
-- An [[eTA]] or your permit approval, printed.
+- An [[eTA]] or your permit approval, printed. On an eTA, the compulsory
+  [Kenyan health insurance](/guides/kenya-eta-step-by-step#the-compulsory-health-insurance) too.
 - **Two weeks** of accommodation near work, with backup power.
 - A bank card that works abroad, and a second one kept apart.
 - Certified copies of degree, birth and marriage certificates. They are slow to get
