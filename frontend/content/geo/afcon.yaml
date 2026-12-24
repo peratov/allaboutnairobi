@@ -138,16 +138,17 @@ key_dates:
     detail: Qualifier at Nyayo National Stadium. Ryan Ogam equalised in the 87th minute.
     kenya: true
   - date: 2026-10-01
-    label: Guinea v Kenya
-    detail: Qualifier in Conakry.
+    label: Guinea 1-0 Kenya
+    detail: Qualifier away to Guinea.
     kenya: true
-  - date: 2026-11-11
-    label: Kenya v South Africa
-    detail: Qualifier in Nairobi. Venue to be confirmed.
+  - date: 2026-11-13
+    label: South Africa 2-2 Kenya
+    detail: Qualifier in Johannesburg. Ryan Ogam equalised late.
     kenya: true
   - date: 2026-11-17
-    label: November window closes
-    detail: Matchdays 3 and 4 of qualifying end.
+    label: Kenya 1-2 South Africa
+    detail: Qualifier at Nyayo National Stadium. Mohammed Bajaber scored for Kenya in the 89th minute.
+    kenya: true
   - date: 2027-03-22
     label: Final qualifying window opens
     detail: Matchdays 5 and 6, from 22 to 30 March 2027. The last qualifiers are decided.
@@ -171,8 +172,9 @@ key_dates:
 # Harambee Stars.
 # -----------------------------------------------------------------------------
 kenya:
-  coach: Benni McCarthy
-  coach_since: March 2025
+  # Benni McCarthy was dismissed on 1 December 2026. Tom Saintfiet is reported
+  # as his successor; add him once the FKF announces it.
+  coach_note: Coach Benni McCarthy was dismissed on 1 December 2026, and a successor had not been officially announced when we last checked, on 24 December
   qualifying_group: D
   group_opponents: [South Africa, Guinea, Eritrea]
   qualified_as: Co-host - Kenya's place at the finals is guaranteed

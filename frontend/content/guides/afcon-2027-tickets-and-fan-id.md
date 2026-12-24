@@ -3,6 +3,7 @@ title: AFCON 2027 tickets and Fan ID in Kenya - how to buy safely
 short_title: AFCON tickets and Fan ID
 description: How AFCON 2027 tickets are expected to work - official CAF channels, when sales open, Fan ID, prices, resale, and the ticket scams to avoid in Nairobi.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 Tickets for AFCON 2027 will be the hottest item in Nairobi, especially for
@@ -85,6 +86,50 @@ official partners. Check that any package is sold by an official partner.
 
 Don't go to the stadium without one. Watch at a fan zone, a bar or at home - see
 [Watching AFCON in Nairobi](/guides/watching-afcon-2027-in-nairobi).
+
+## Where things stand
+
+Checked on 24 December 2026: CAF still hasn't announced a sale date, prices or the ticket website for the
+finals. Several sites said sales would start between August and October. They were guessing, and it didn't
+happen. Pages that show "AFCON 2027 prices" today are copying what earlier tournaments cost.
+
+## Get ready now
+
+1. **Passport or ID** valid well beyond July 2027. Your ticket will probably carry the number.
+2. **A card that works online abroad**, and enough on it. Try it with something small.
+3. An **email address** you'll still have in summer, with a safe password.
+4. The names and ID numbers of everybody you're buying for, in one place.
+5. A list: which matches you must see, which you'd like to, and the most you'd pay.
+6. **Rooms you can cancel.** Book those before the tickets, not after.
+
+## On the day sales open
+
+- Follow the link from CAF's own website, never from a message or an advert.
+- Log in half an hour early, on Wi-Fi *and* with mobile data ready.
+- Go for your most important match first. Leave the opening game to others if you aren't set on it: a group match on a weekday is far easier.
+- If the payment hangs, **look at your account before you try again**.
+- Sold out? Tickets usually come back in later rounds, when cards fail and teams return theirs.
+
+## Is the seller genuine?
+
+| Question | Genuine | Fake |
+| --- | --- | --- |
+| Web address | CAF's, or a partner **named on CAF's site** | Nearly the same, one letter more |
+| Payment | Card or an official paybill | "Send it to my number, sister" |
+| Timing | After CAF's announcement | "Secret presale", ends tonight |
+| Ticket | In the app or your account | A PDF or screenshot |
+| Choice | Some matches sold out | Everything available, the final too |
+
+## With children, or a wheelchair
+
+Look for these when the rules come out: whether a baby on your lap needs a ticket, whether there's a family
+block, how to book a wheelchair place and one beside it, and which gate is step-free. These seats are few and go
+early. Write to the organisers as soon as there's an address, and keep the answer.
+
+## Travel first, tickets later?
+
+Many will come without a single ticket, for the fan zones and the mood. That works, if your budget doesn't depend
+on a seat. Plan with the [trip budget tool](/tools/afcon-trip-budget), and put a day or two between cities.
 
 ## Next
 

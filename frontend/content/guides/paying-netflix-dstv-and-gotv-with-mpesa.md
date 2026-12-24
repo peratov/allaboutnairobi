@@ -3,6 +3,7 @@ title: "Paying Netflix, DStv and GOtv with M-Pesa"
 short_title: Netflix, DStv and GOtv
 description: Paying DStv and GOtv by M-Pesa paybill, paying Netflix and Spotify with the M-Pesa GlobalPay card, renewals, and what to do when a payment goes wrong.
 date_created: 2026-12-02
+date_updated: 2026-12-24
 publish_on: 2026-12-09
 ---
 
@@ -69,6 +70,43 @@ Sources: [Netflix, how to pay in Kenya](https://help.netflix.com/en/node/116380/
 [The Kenya Times on Netflix renewals, September 2026](https://thekenyatimes.com/explainers/safaricom-explains-why-netflix-subscription-renewals-do-not-require-m-pesa-authorization/);
 [paybillke on DStv](https://paybillke.com/guides/pay-dstv-via-mpesa) and
 [GOtv](https://paybillke.com/guides/pay-gotv-via-mpesa).
+
+## Which one is worth paying for?
+
+| You watch | Look at |
+| --- | --- |
+| Premier League, big matches | DStv, but check **which package** has your league before you pay |
+| Local series and news | GOtv, or free channels with an aerial |
+| Films and series in the evening | One streaming service at a time |
+| Mostly on the phone | A mobile plan: cheaper, one small screen |
+| Children's programmes | Look for a profile with a lock |
+
+You don't need three at once. Take Netflix for two months, watch what you want, cancel, and take another. Your profile is
+usually kept for months.
+
+## Don't lose days
+
+- Pay **the day before** it runs out. Reconnecting on a match evening, with half the country trying too, takes longest.
+- Leave the decoder on for fifteen minutes before and after paying.
+- Moving down a package? Do it before the renewal, not after.
+- Save the smartcard number in your phone as a contact called "DStv".
+- Paying for your mother upcountry? Ask her to read you the number from the screen, twice.
+
+## Streaming and data
+
+An evening of films in normal quality can use several gigabytes, and more in high definition. On mobile data, choose the
+lowest quality and download on Wi-Fi. If your home internet is slow only at eight in the evening, it isn't the television.
+See [Home internet in Nairobi](/guides/home-internet-in-nairobi).
+
+## Stopping a subscription
+
+1. Cancel **in the service itself**, on its website, and wait for the email.
+2. Look at the date: you can normally watch until the end of the month you've paid.
+3. A month later, check M-Pesa for a charge.
+4. Free trials: cancel on the first day. Most let you use the rest.
+
+Somebody offers "Netflix for 200 shillings a month" on Facebook? It's a shared or stolen login. It stops after a week, and
+they have your number.
 
 ## Next
 

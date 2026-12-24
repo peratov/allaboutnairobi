@@ -3,6 +3,7 @@ title: Power of attorney in Kenya - letting someone act for you
 short_title: Power of attorney
 description: How a power of attorney works in Kenya - general and specific powers, signing in Kenya or abroad, stamp duty, registration, land and revoking it.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 A **power of attorney** is a legal document that lets someone - the
@@ -69,6 +70,51 @@ ends when you die; after that, your estate is handled under succession law.
 Forged powers of attorney are used in land fraud. If you are buying land
 from someone acting under a power of attorney, check it is registered, speak
 to the owner directly if possible, and use an advocate.
+
+## Narrow is better
+
+| Instead of | Write |
+| --- | --- |
+| "To deal with all my property" | "To sell Kiambu/Block 5/1234 for not less than KES 4,500,000" |
+| "To operate my accounts" | "To pay school fees from account ending 220, up to KES 150,000 a term" |
+| "Until I return" | "Until 31 December 2027" |
+| "To receive the money" | "The price to be paid straight to my account ending 881" |
+
+The last line prevents most of the family tragedies. Your brother can sign for you, while **the
+money goes to you**.
+
+## From abroad, with real distances
+
+1. The Kenyan advocate emails the draft. Read it slowly, and check the title number yourself.
+2. Print it. Don't sign it at home.
+3. Sign before the notary or at the Kenyan mission, with your passport.
+4. Have it authenticated, if the notary's signature needs that.
+5. Send **the original** by courier with tracking. Lands offices don't accept a scan.
+6. The advocate has it stamped and registered, and sends you a photo of the registered copy.
+
+Allow four to eight weeks before anyone can use it. If a buyer is waiting, tell them so.
+
+## Do you need one at all?
+
+- To **collect a paper** from an office, a signed letter and copies of both IDs are often enough.
+- To **manage a rental**, a contract with an agent does it.
+- For **a bank account**, ask the bank. Many have their own form.
+- For **eCitizen and KRA**, you can do most things yourself online from anywhere.
+- To **sell or charge land**, yes, you do.
+
+## If you're the one trusted
+
+Keep every receipt, and a separate account if you can. Send a short report monthly, even when
+nothing has happened. Sign as "Jane Wairimu, attorney for Peter Kamau", never just with your own name.
+Don't buy the property yourself or sell it to your spouse. And don't be offended when you're asked
+for the figures.
+
+## A parent who is getting forgetful
+
+A power of attorney needs someone who **understands** what they sign. Arrange it early, with their own
+advocate and without a brother or sister in the room pushing. Once a person no longer understands, an
+ordinary power isn't safe to rely on, and the family may need the court to name a guardian. Ask an
+advocate which applies.
 
 ## Next
 

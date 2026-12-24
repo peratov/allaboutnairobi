@@ -3,7 +3,7 @@ title: KCSE results and certificates
 short_title: KCSE certificates
 description: Checking KCSE results, collecting certificates from your school, verifying them for jobs, and what to do about a lost KCPE or KCSE certificate through KNEC.
 date_created: 2026-11-14
-date_updated: 2026-12-22
+date_updated: 2026-12-24
 ---
 
 Your **KCSE** certificate is asked for again and again - for university and
@@ -23,8 +23,8 @@ over unpaid fees, once it takes effect.
 ## Getting your results
 
 - KCSE results are usually released early in the following year.
-- Results can be checked by **SMS** and on **KNEC's online portal** using
-  your index number; the details are announced with the results.
+- Results are checked on **KNEC's online portal** with your index number. The
+  SMS service has been dropped.
 - Your **school** receives the official **result slips**.
 
 Next steps after results are in
@@ -73,6 +73,43 @@ The same applies to **KCPE** certificates. For the newer CBC assessments,
 see [Senior school and Grade 10 placement](/guides/senior-school-and-grade-10-placement).
 
 Source: [tech-ish on the new assessments council](https://tech-ish.com/2026/12/17/knec-replaced-kneac-exams-certificates-kenya/).
+
+## The 2026 results: when, and how
+
+No date has been given as of late December 2026. The ministry is aiming for **January 2027**. The last two sets came
+out on **9 January**, and the exact day is usually announced only a day or two before.
+
+1. Go to **results.knec.ac.ke**, typed in by yourself.
+2. Enter the full **index number**, and one of the names exactly as it was registered.
+3. Accept the notice, and look at the grades.
+4. Save a screenshot straight away.
+
+**Checking by SMS has been dropped** in recent releases. If a message offers your results for a fee, or wants your
+M-Pesa PIN, it's a fraud. Nobody can "improve" a grade either.
+
+Sources: [254.ke on the release date](https://254.ke/kcse-2026-results-date-last-2-years-came-out-on-january-9/); [MyCyber on the portal, 23 December 2026](https://mycyber.co.ke/how-to-check-kcse-results-online/).
+
+## The page won't open
+
+More than a million candidates sat the exam, so on the first morning the site is slow. Try late in the evening, or call
+the school, which has the whole list. "Not found" is usually a typing mistake: check the index number on the
+registration slip and try another of your names.
+
+## Is something wrong with the grade?
+
+Speak to the **school** first and quickly: asking for a re-mark goes through the head, has a short deadline and costs a
+fee for each paper. Ask yourself whether the result surprises only you, or your teachers too. A letter such as X, Y or P
+in place of a grade isn't a mark. It means absent, under investigation or held back, and the head can find out why.
+
+## That evening
+
+For the candidate: whatever is on the screen, you're the same person as this morning. For parents: say that first. Don't
+compare, and don't post the grade without asking. If a young person goes very quiet or talks of not wanting to be here,
+stay with them and call for help. See [Therapy and mental health](/guides/therapy-and-mental-health-in-nairobi).
+
+Then, in the next weeks, look at **all** the roads: a degree, a diploma, a certificate, a trade, or sitting again as a
+private candidate. A C- closes some doors, not all of them. See
+[TVET colleges and trades](/guides/tvet-colleges-and-learning-a-trade).
 
 ## Next
 

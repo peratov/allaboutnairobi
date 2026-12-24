@@ -57,8 +57,8 @@ are on the [map](/map#place/raila-odinga-international-stadium).
 
 ## The Harambee Stars
 
-Kenya's national team, the **Harambee Stars**, are in the finals as co-hosts,
-coached by South African legend **Benni McCarthy**. Kenya has played at six
+Kenya's national team, the **Harambee Stars**, are in the finals as co-hosts.
+Their coach, Benni McCarthy, was dismissed in December 2026. Kenya has played at six
 AFCONs but has never got past the group stage. Home crowds - and the run to the
 quarter-finals at CHAN 2024 - give real hope of changing that. See
 [Harambee Stars and AFCON](/guides/harambee-stars-and-afcon).

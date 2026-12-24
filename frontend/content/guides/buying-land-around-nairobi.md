@@ -3,6 +3,7 @@ title: Buying land around Nairobi - areas, prices and staying safe
 short_title: Buying land around Nairobi
 description: Where people buy plots around Nairobi - Kitengela, Juja, Ruiru, Kamulu, Joska and more - what drives prices, and the checks that protect you from land fraud.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 Buying a plot on the edge of Nairobi is one of the most common investments in
@@ -71,6 +72,53 @@ approved or titles issued. Ask:
 - **Advocate's fees**, valuation, and Land Control Board consent for
   agricultural land.
 - **Survey and registration fees.**
+
+## What a cheap plot really costs
+
+A 50 by 100 plot is advertised at KES 900,000. Before you can live on it, you may also pay for:
+
+- the search, advocate, valuation and stamp duty
+- a survey, and new beacons if the old ones are gone
+- electricity from the nearest line, which may mean poles
+- a borehole share, or tanks and lorries of water
+- a wall or fence, often the first thing built
+- murram for the last kilometre of road
+
+Ask people who have **already built** what they spent. A dearer plot beside the tarmac, with
+power at the gate, is often the cheaper one in the end.
+
+## Go twice, once in the rain
+
+| Look for | Why |
+| --- | --- |
+| Black cotton soil: dark, cracked when dry, sticky when wet | Needs deeper, dearer foundations |
+| Tide marks, reeds, or a dip in the land | It floods |
+| A stream | You can't build close to it |
+| Power lines overhead | The land beneath can't be used |
+| Beacons in all four corners | None means you can't see what you're buying |
+| Neighbours' houses, finished and lived in | The best sign there is |
+
+Send yourself the location from the plot, and check it against the survey map later. Buyers
+have been shown one plot and sold another.
+
+## At the "free site visit"
+
+Land companies run buses on Saturdays, with lunch and a discount that ends that evening. Go,
+and enjoy lunch. Take **no money**, and don't sign. Ask for a copy of the mother title, the
+subdivision approval and one finished title from an earlier project. Then ring somebody who
+bought from them three years ago and ask, "Do you have your title?"
+
+## Buying in instalments
+
+Twelve months to pay sounds easy. Check who owns the land in the meantime, what you lose if
+you miss a payment, when the title comes after the last one, and whether the price is higher
+than for cash. Keep every receipt until the title is in your hand, and after.
+
+## Buying as a group
+
+Chamas buy larger pieces and divide them. Agree beforehand who gets which plot, who pays for
+the road, and what happens when someone drops out. Register the land in the group's name. See
+[Chamas in Kenya](/guides/chamas-in-kenya).
 
 ## Next
 

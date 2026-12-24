@@ -3,6 +3,7 @@ title: Private health insurance in Kenya - how to compare cover
 short_title: Health insurance
 description: How private health insurance works in Kenya alongside SHA - inpatient and outpatient cover, waiting periods, limits, and local vs international plans.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 [[SHA]] gives every registered resident a basic level of cover. Many people in
@@ -74,6 +75,52 @@ large claim matters more than a small difference in premium.
 Keep your SHA contributions up to date even with private cover: hospitals
 often bill SHA first, and some private plans expect it. See
 [Registering for SHA](/guides/registering-for-sha).
+
+## What the limits mean on a bad day
+
+An example with invented bills, for a plan with 1 million inpatient and 50,000 outpatient:
+
+| | Bill | Plan pays | You pay |
+| --- | --- | --- | --- |
+| Six visits with tests and medicine | 54,000 | 50,000 | 4,000 |
+| Appendix, three days | 280,000 | 280,000 | 0 |
+| Twelve days, five in intensive care | 1,450,000 | 720,000 left | 730,000 |
+
+The first two are what people think about when they choose. The third is what insurance is for. **If
+you have to save, take less outpatient and more inpatient.**
+
+## Who needs what?
+
+- **Single, 27, healthy.** A good inpatient limit, small or no outpatient, and an emergency fund.
+- **Planning a baby.** Look at the maternity waiting period *now*. It's often ten to twelve months, and it can't be shortened.
+- **A family with small children.** Outpatient gets used every month. Is a children's hospital on the list?
+- **Parents over 60.** Few plans take new members, at high prices. Ask early, and check what your employer's scheme allows.
+- **Diabetes or high blood pressure.** Declare it, and ask for the chronic limit in shillings.
+
+## Ten minutes on the phone before you sign
+
+1. Which hospitals near my home, by name?
+2. What isn't paid in the first year?
+3. Is the limit for each person or shared by the family?
+4. Is intensive care limited by day?
+5. Does cancer treatment have its own, lower limit?
+6. How much did the premium go up last year for somebody my age?
+7. What do I pay myself at each visit?
+8. Can you refuse to renew after a big claim?
+
+Ask for the **policy document**, not the brochure, and look for the page called "Exclusions".
+
+## Using it
+
+Keep the card and the helpline in your phone. For a planned operation, get **approval in writing** a
+week before. In an emergency, go first and call from the ward: most policies want to hear within 24 or
+48 hours. Look at the bill before you sign it, as the hospital charges it to your limit.
+
+## Changing jobs
+
+Company cover usually ends on your last day. Ask the insurer whether you can carry on as a private
+member **without new waiting periods**, and do it before the old cover stops. One month's gap can mean
+starting again.
 
 ## Next
 

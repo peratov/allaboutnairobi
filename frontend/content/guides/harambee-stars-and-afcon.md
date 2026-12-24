@@ -1,8 +1,9 @@
 ---
 title: Harambee Stars and AFCON - Kenya's road to 2027
 short_title: Harambee Stars and AFCON
-description: Kenya's national team at the Africa Cup of Nations - six appearances, CHAN 2024, coach Benni McCarthy, the road to AFCON 2027 at home, and how to support.
+description: Kenya's national team at the Africa Cup of Nations - six appearances, CHAN 2024, the qualifiers so far, the road to AFCON 2027 at home, and how to support.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 Kenya's men's national football team is the **Harambee Stars** - from
@@ -36,9 +37,15 @@ fines from CAF, what has to be better organised for AFCON.
 
 ## The coach
 
-**Benni McCarthy**, the South African former striker who won the Champions
-League with Porto and later coached at Manchester United, was appointed in
-**March 2025**, with a contract through AFCON 2027.
+**Benni McCarthy**, the South African former striker, was appointed in March 2025
+and took the team to the CHAN quarter-final. The Football Kenya Federation
+**dismissed him and his whole staff on 1 December 2026** without giving a reason.
+Reports had described a dispute over unpaid money for months. In December several outlets reported that the Belgian **Tom
+Saintfiet**, who had coached Mali, would take over. We hadn't seen an official
+announcement from the federation by 24 December.
+
+Sources: [Pulse on the dismissal](https://www.pulse.co.ke/story/benni-mccarthy-sacked-harambee-stars-fkf-2026120114070019451)
+and [on his successor](https://www.pulse.co.ke/story/belgian-coach-wins-race-to-succeed-benni-mccarthy-as-harambee-stars-boss-2026120614252345781).
 
 ## The road to 2027
 
@@ -48,8 +55,9 @@ matches. Only the best-placed team other than Kenya qualifies from the group.
 
 - **26 September 2026** - Kenya 1-1 Eritrea at Nyayo, with Ryan Ogam equalising
   in the 87th minute.
-- **1 October 2026** - Guinea v Kenya in Conakry.
-- **11 November 2026** - Kenya v South Africa in Nairobi.
+- **October 2026** - Guinea 1-0 Kenya.
+- **13 November 2026** - South Africa 2-2 Kenya in Johannesburg.
+- **17 November 2026** - Kenya 1-2 South Africa at Nyayo.
 - **March 2027** - the final qualifying matches.
 
 The [AFCON hub](/afcon#key-dates) keeps the fixtures and results up to date,
@@ -76,6 +84,49 @@ Kenya's women's national team is the **Harambee Starlets**. The women's AFCON
 The domestic league is the **FKF Premier League**, with big Nairobi clubs such
 as **Gor Mahia** and **AFC Leopards**, whose rivalry, the **Mashemeji Derby**,
 is Kenya's biggest club match. See [Sport and fitness in Nairobi](/guides/sport-and-fitness-in-nairobi).
+
+## Kenya's group so far
+
+| Match | Result |
+| --- | --- |
+| Kenya v Eritrea, Nyayo, 26 September | 1-1 |
+| Guinea v Kenya, October | 1-0 |
+| South Africa v Kenya, Johannesburg, 13 November | 2-2 |
+| Kenya v South Africa, Nyayo, 17 November | 1-2 |
+
+After four matches South Africa have 10 points, Guinea 9, Kenya 2 and Eritrea 1. Kenya's place in the finals
+doesn't depend on it. The worry is something else: **no win in four**, and conceding late.
+
+There were good moments. Substitute **Ryan Ogam** scored late to level in Johannesburg, and in Nairobi
+**Mohammed Bajaber** gave the crowd hope in the 89th minute. In March 2027 Kenya go to Eritrea and then
+receive **Guinea at home**, the last competitive tests before June.
+
+Sources: [Eastleigh Voice, November 2026](https://eastleighvoice.co.ke/football/424818/south-africa-beat-kenya-2-1-in-thrilling-afcon-group-d-qualifier-at-nyayo-national-stadium); [the group table](https://en.wikipedia.org/wiki/2027_Africa_Cup_of_Nations_qualification_Group_D).
+
+## What to look for before June
+
+| Question | Why it matters |
+| --- | --- |
+| Is a coach signed, with his staff? | Six months is short |
+| Who plays in goal and in central defence? | Late goals have cost points |
+| Do the players abroad come every time? | Pairs need matches together |
+| Have bonuses been agreed in writing? | Arguments about pay have hurt Kenya before |
+| Who are the friendlies against? | Strong opponents teach more than easy wins |
+
+## Going to a match with a novice
+
+Go to a league game first. It's cheap, there's room, and you learn the songs. For an international at Nyayo or
+Kasarani, eat before you go, take a power bank and a poncho, wear shoes you can stand in for four hours, and
+agree on a meeting place outside, because the network goes down when 30,000 people post at once. Leave big bags
+and glass at home. Get there **two hours early**; the crush is always in the last half hour.
+
+## Words you'll hear
+
+- *Goool!* needs no translation.
+- *Refa!* - the referee, usually not meant kindly.
+- *Twende!* - let's go.
+- *Mpira ni dakika tisini* - football lasts ninety minutes. In other words, don't leave yet.
+- *Tuko pamoja* - we're in it together. You say it after a defeat.
 
 ## Next
 

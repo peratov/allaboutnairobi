@@ -176,3 +176,17 @@ pages stay as hubs), schools (peaks in January and August to October).
 
 Recheck: Bomas reopening, the Rironi to Naivasha road, Easy Coach fares,
 restaurants still open (twice a year), and the yearly water tariff adjustment.
+
+## The last thin guides (24 December 2026)
+
+Fifty-three live guides that had never been deepened got tables, worked examples,
+sample letters and what goes wrong. The two left as they were, the 47 counties and
+national honours, are reference lists. Every example figure is labelled as one.
+
+Corrected on the way: Kenya's qualifying results and coach (AFCON hub, two guides),
+KCSE results are no longer sent by SMS, the Rent Restriction Act's KES 2,500 limit,
+and US visa rules for Kenyans in 2026.
+
+Recheck in January: the new Harambee Stars coach, the KCSE release date, the degree
+rule for candidates (Bill in mediation), AFCON ticket sales, US visa fees and bonds,
+and travel to Tanzania on an ID card.

@@ -3,6 +3,7 @@ title: Rubbish collection and recycling in Nairobi
 short_title: Waste and recycling
 description: How rubbish collection works in Nairobi, the law on sorting waste at home, the plastic bag ban, and where to recycle, compost and get rid of bulky or e-waste.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Rubbish collection in Nairobi is uneven: some estates have a reliable weekly
@@ -73,6 +74,51 @@ you throw away. See [Setting up your home](/guides/setting-up-your-home).
 Report illegal dumping or uncollected waste to **Nairobi County**, and
 serious pollution to the **National Environment Management Authority**
 (NEMA). See [Nairobi county services](/guides/nairobi-county-services).
+
+## What goes where
+
+| Thing | What to do with it |
+| --- | --- |
+| Peelings, leftovers | Compost, or a separate bucket for the collector |
+| Plastic bottles, jerrycans | Rinse, crush, sell or give to a collector |
+| Newspapers, boxes | Keep dry, tie up; somebody will want them |
+| Tins and scrap metal | A scrap dealer pays by weight |
+| Glass | Whole bottles are reused; wrap broken glass and label it |
+| Nappies, sanitary pads | Wrap well, into the general bin |
+| Batteries, bulbs, old phones | E-waste collection point, never the bin |
+| Cooking oil | Cool it, bottle it, bin it. Not down the sink. |
+| Old clothes | A children's home, the house help, a church |
+| Needles | A hard bottle with a lid, to a clinic or pharmacy |
+
+## Sorting in a small flat
+
+You don't need three smart bins. A bucket with a lid for food, a sack behind the door for dry
+things, and one bin for the rest is enough. Empty the bucket every day or two and it won't
+smell. **If the collector mixes everything in the lorry**, tell the management. Under the law
+he's meant to keep it apart, and it helps the people who live from sorting it.
+
+## When nobody comes
+
+1. Ask the neighbours: is it only your block?
+2. Call the collector, and note the date.
+3. Ask who has the contract: the landlord, the residents' association or each household.
+4. Stop paying only after telling them in writing why.
+5. Report heaps on public land to the county, with a photo and the location.
+
+**Don't burn it.** Plastic smoke is poisonous, it's against the rules, and it comes back in
+through your own window.
+
+## Changing collector
+
+Ask for the county licence, which days they come, whether bags are supplied, what they do with
+sorted waste, and where the rest goes. A group of houses gets a better price than one. Pay
+monthly by M-Pesa, not a year ahead.
+
+## Less to throw away
+
+Take your own bag and containers to the market. Buy milk from a dispenser with your own bottle.
+Refill the drinking water bottle. Repair shoes, zips and pans: someone on your street does it
+for a few hundred shillings.
 
 ## Next
 

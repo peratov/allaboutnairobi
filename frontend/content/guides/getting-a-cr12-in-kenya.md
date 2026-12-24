@@ -3,6 +3,7 @@ title: "CR12 in Kenya: what it is and how to get one"
 short_title: Getting a CR12
 description: What a CR12 shows about a Kenyan company, how to apply for one on eCitizen, what it costs, how long it takes, and why banks and tenders ask for a recent one.
 date_created: 2026-12-12
+date_updated: 2026-12-24
 publish_on: 2026-12-14
 ---
 
@@ -68,6 +69,40 @@ Sources: [Ultimus Advisory on the CR12](https://www.ultimusadvisory.com/cr12-in-
 [MyCyber on the steps](https://mycyber.co.ke/cr12-kenya/);
 [MNA Registrars on updated CR12s](https://mnaregistrars.com/updated-cr12-in-kenya/).
 Confirm the fee on eCitizen before you pay.
+
+## Reading one before you do business
+
+You're about to pay a supplier KES 400,000. Spend a few minutes on their CR12:
+
+| Look at | Ask yourself |
+| --- | --- |
+| Name and number | Exactly the same as on the invoice and the bank account? |
+| Date of registration | "Fifteen years in business", but registered in March? |
+| Directors | Is the person I'm talking to there? |
+| Shareholders | A company owned by another company: who is behind that? |
+| Charges | Has a bank a claim on everything they own? |
+| Date of the CR12 | Issued this month, or two years ago? |
+
+**Order it yourself.** A PDF sent by the other side can be edited. The fee is small beside what
+you're about to pay.
+
+## CR12, certificate, CR13
+
+- The **certificate of incorporation** proves the company was born.
+- The **CR12** shows who is behind it today.
+- A **business name** has no CR12. Ask for the registration certificate and the owner's ID.
+- For a **partnership or LLP** there's a similar official search under its own name.
+
+## A tender closes on Friday
+
+1. Look at the tender document: how old may the CR12 be? Often three or six months.
+2. Check that the directors match the IDs you're attaching.
+3. If a change was filed recently, make sure it's been **approved**, not only submitted.
+4. Apply at least a week before. BRS may ask the company to update its records first.
+5. Print it in colour, and keep the PDF.
+
+Different spellings on the CR12, the PIN certificate and the tax compliance certificate are a
+common reason for being thrown out in the first round.
 
 ## Next
 

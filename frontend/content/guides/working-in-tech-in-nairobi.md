@@ -3,6 +3,7 @@ title: Working in tech in Nairobi
 short_title: Working in tech
 description: Nairobi's tech scene - where the jobs are, learning to code, tech hubs and communities, working remotely for companies abroad, and tax for tech workers.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Nairobi is one of Africa's biggest technology centres, nicknamed
@@ -75,6 +76,51 @@ VAT. Work out your take-home pay in the [salary calculator](/tools/salary-calcul
 Foreign tech workers need a work permit, or a digital nomad permit if
 working for employers abroad. See [Class D work permit](/guides/class-d-work-permit)
 and [Class N digital nomad permit](/guides/class-n-digital-nomad-permit).
+
+## Where to start, from where you are
+
+| You are | A realistic first step |
+| --- | --- |
+| Finishing a degree | An internship, even a short one, and two projects online |
+| Changing career at 30 | Data, testing, support or product, using what you know from the old job |
+| Self-taught | One real client: a school, a clinic, a cousin's shop |
+| A developer with three years | Remote roles, or a bank's technology team |
+| A designer | Five case studies that show how you think, not only the screens |
+
+## A portfolio that gets interviews
+
+Three projects are enough. Each needs a link that **works on a phone**, a page explaining the
+problem and what you decided, and code somebody else can run. An M-Pesa payment that handles a
+failed transaction properly impresses a Kenyan employer more than another copy of a famous app.
+
+## What the interviews are like
+
+1. A call: your story, your salary, when you could start.
+2. A task to do at home. More than a day of unpaid work is too much, and you may say so.
+3. A technical talk about your task. Be ready to say what you'd do differently.
+4. Meeting the team. Ask them what broke last month and how they found out.
+
+## Comparing two offers
+
+A startup pays 180,000 with shares. A bank pays 150,000 with medical cover for the family, a
+pension and a bonus. Before you choose, ask the startup **how many months of money are left**,
+whether salaries have ever been late, and what happens to the shares if you leave. Shares are a
+lottery ticket. Don't pay rent with them. See
+[Understanding a salary offer](/guides/understanding-a-salary-offer).
+
+## Working for a foreign company from here
+
+- Agree the hours you overlap. Night shifts for California wear people out.
+- Ask for pay on a fixed day, in a named currency, and who carries the transfer fees.
+- Keep back tax from every payment. Nobody will deduct it for you.
+- Save three months of costs: contracts end by email.
+- Get out of the house. A desk twice a week keeps you sane and brings the next job.
+
+## Fake recruiters
+
+They send a "test" that asks you to run a program, or want a fee for a laptop. Check the
+company's own careers page, look the recruiter up, and never run unknown code on the computer
+that holds your passwords.
 
 ## Next
 

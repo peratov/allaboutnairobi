@@ -3,6 +3,7 @@ title: Being a landlord in Kenya
 short_title: Being a landlord
 description: Letting out a flat or house in Kenya - finding tenants, the agreement and deposit, rental income tax, repairs, and ending a tenancy lawfully.
 date_created: 2026-09-23
+date_updated: 2026-12-24
 ---
 
 Letting out a flat is one of the most common investments in Nairobi. Doing it
@@ -65,6 +66,56 @@ working electrics, secure gates and locks, and clear access in an emergency.
 ## Is it worth it?
 
 Work out the return after costs and tax with the [rental yield calculator](/tools/rental-yield-calculator).
+
+## What a flat really earns
+
+An example, with a two-bedroom flat let at KES 50,000 a month:
+
+| A year | KES |
+| --- | --- |
+| Rent for 11 months; one empty between tenants | 550,000 |
+| Service charge paid by you | -72,000 |
+| Repairs and repainting | -45,000 |
+| Agent for finding the tenant, one month | -50,000 |
+| Land rates, insurance, small costs | -20,000 |
+| **Left before tax and any loan** | **363,000** |
+
+On a flat that cost KES 8 million that's about 4.5%, before tax. The advert would have said
+7.5%, by multiplying 50,000 by 12. **Work from what's left, not from the rent.**
+
+## A tenant's first week
+
+1. Walk through together with a checklist, and photograph everything.
+2. Write down both meter numbers and readings.
+3. Hand over keys against a signature.
+4. Give the tenant one number for repairs and say when they'll hear back.
+5. Send a receipt for the deposit and first rent, separately.
+
+Tenants who start like this look after the place and pay on time more often.
+
+## When the rent is late
+
+| Day | What to do |
+| --- | --- |
+| 3 | A friendly message. Most have forgotten or are waiting for a salary. |
+| 7 | Call. Ask what happened and when it will come. |
+| 14 | Put a payment plan in writing, with dates |
+| 30 | Formal notice under the agreement |
+| After that | The court or a licensed auctioneer, on an advocate's advice |
+
+Never cut off the water, however angry you are. The tenant's claim may then be bigger than
+yours.
+
+## Mistakes that cost the most
+
+- Holding out for 5,000 more while the flat stands empty for two months.
+- Choosing the tenant who pays fastest without calling the previous landlord.
+- Mixing the deposit with your own money and not having it on the day they leave.
+- Leaving a leak until the ceiling below falls.
+- Forgetting the monthly tax return in a month with no rent.
+
+If you live abroad, name one person who may spend up to a fixed amount without asking you,
+and have the rent paid straight to your account, not through them.
 
 ## Next
 

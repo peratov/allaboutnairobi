@@ -3,6 +3,7 @@ title: How to transfer a car logbook in Kenya
 short_title: Transferring a logbook
 description: Step by step - transferring car ownership on NTSA via eCitizen, what the seller and buyer each do, the fees, and the checks that stop you buying a problem car.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 When a car changes hands in Kenya, ownership is transferred online through
@@ -65,6 +66,46 @@ completed within 14 days of the sale.
 A car owned by a company needs the company's authority to sell. A car still
 registered to a bank or lender needs a letter from them releasing it; the
 lender then starts or approves the transfer.
+
+## The two of you, side by side
+
+The safest transfer is done sitting at one table, with both phones charged.
+
+| Minute | Seller | Buyer |
+| --- | --- | --- |
+| 0 | Shows ID and logbook | Shows ID, does the NTSA search |
+| 10 | Signs the sale agreement | Signs, photographs both IDs |
+| 15 | Starts the transfer, pays the fee | Sends the ID number |
+| 20 | | Accepts the transfer with the code |
+| 25 | Confirms the money is in the bank | Pays |
+| 30 | Hands over keys and papers | Has insurance start **now** |
+
+## When it gets stuck
+
+- **The code doesn't come.** The phone number on the eCitizen account is an old one. Update it first.
+- **Names or ID don't match.** The logbook has an earlier spelling, or the owner now has a new ID. NTSA has to correct the record.
+- **The bank still shows.** The loan was cleared years ago, but nobody told NTSA. The bank must release it. Allow for weeks, and don't pay before then.
+- **Unpaid fines or an expired inspection.** Clear them, and try again.
+- **"Pending" for more than a week.** Write to NTSA with the transaction number, or go to a Huduma Centre with both parties' IDs.
+
+## If you bought a car and never transferred it
+
+Plenty of people drive cars in someone else's name. It works until there's an accident, a
+theft, a sale or a police stop. Find the seller **now**, while the number still works. If the
+owner can't be found, take the sale agreement, proof of payment and a police abstract to NTSA
+and ask what they need. If the owner has died, the family must first get a
+[grant from the court](/guides/death-and-succession-in-kenya).
+
+## If you sold a car and it's still yours on paper
+
+You could receive the fines, and a letter after a crash. Start the transfer from your own
+account, and message the buyer to accept it. If they won't, write to NTSA with the agreement,
+the date and the buyer's ID. Keep that letter.
+
+## Giving a car to your child or spouse
+
+It's the same process, with the same fee. A simple signed letter saying it's a gift, with
+copies of both IDs, takes the place of the sale agreement.
 
 ## Next
 

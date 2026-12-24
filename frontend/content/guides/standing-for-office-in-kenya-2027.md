@@ -3,6 +3,7 @@ title: "Who can stand in 2027: MCA, MP, governor, president"
 short_title: Standing for office in 2027
 description: What the law asks of candidates for MCA, MP, senator, governor and president in 2027, the degree requirement row, independents and public officers.
 date_created: 2026-12-12
+date_updated: 2026-12-24
 publish_on: 2026-12-16
 ---
 
@@ -78,6 +79,49 @@ Articles 85, 99, 137, 180 and 193;
 [The Star on the IEBC and degrees, August 2026](https://www.the-star.co.ke/news/2026-08-24-no-degree-you-can-still-run-in-2027-iebc-says);
 [Nairobi Law Monthly on the Senate committee](https://nairobilawmonthly.com/senators-reject-degree-requirement-for-mps-and-mcas/);
 [The Standard on the 10 February deadline](https://www.standardmedia.co.ke/national/article/2001555832/iebc-sets-february-10-deadline-for-public-officers-eyeing-2027-seats).
+
+## The degree question at the end of 2026
+
+On **25 November 2026** the Senate rejected eleven of the National Assembly's changes to the election Bill, and it went
+to a **mediation committee** of both Houses. The biggest fight there is about livestreaming the results. We found no
+report of an agreed text by 24 December. So the position hasn't changed: listen to the IEBC, and have your papers
+ready either way.
+
+Source: [Nairobi Law Monthly on the Senate vote](https://nairobilawmonthly.com/senate-national-assembly-clash-over-iebc-livestreaming/).
+
+## If you're thinking of standing as MCA
+
+| When | What |
+| --- | --- |
+| Now | Check that you're registered to vote, and where. Choose: party or independent? |
+| January | Clear up tax, HELB, and any credit listing. Order a certificate of good conduct. |
+| By 10 February | Public officers resign |
+| Early in the year | Party members: read your party's nomination rules, and what it charges |
+| At least three months before | Independents must be out of any party |
+| When the IEBC announces it | Hand in the nomination papers, with all signatures |
+| 10 August | Election day |
+
+The IEBC publishes exact dates. Its notice always counts, not a table like this one.
+
+## Read this before you spend
+
+- **Leaving a party takes a form, not a speech.** Ask the Registrar of Political Parties for proof that you're no longer listed. Some people find they're members of a party they never joined.
+- **Collect more signatures than you need.** Some will be struck out for a wrong ID number or the wrong ward.
+- **Open a separate campaign account.** Decide the total you can lose without your family suffering for it, and write it down.
+- **Handouts are an offence**, and everybody knows who paid.
+- Have one person who is allowed to tell you the truth.
+
+## What does the job involve?
+
+An **MCA** makes county laws, watches how the governor spends money and speaks for the ward. An **MP** makes national
+laws and controls the budget. Neither builds roads out of their own pocket, whatever the poster says. Spend a morning
+in the public gallery of the county assembly before you decide. It's free.
+
+## Not standing, but want to matter?
+
+Be a polling clerk or an observer, help neighbours register, go to a county budget meeting, or ask your ward's
+candidates the same three questions and publish the answers. See
+[Kenya's 2027 general election](/guides/kenyas-2027-general-election).
 
 ## Next
 

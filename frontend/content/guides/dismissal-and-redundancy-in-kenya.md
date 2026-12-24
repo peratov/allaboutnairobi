@@ -3,6 +3,7 @@ title: Dismissal and redundancy in Kenya - your final dues
 short_title: Dismissal and redundancy
 description: When a Kenyan employer can dismiss you, the hearing you are owed, redundancy and severance, final dues, the certificate of service, and how to bring a claim.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Under the **Employment Act 2007**, an employer in Kenya needs a **valid
@@ -85,6 +86,54 @@ job and the dates you worked. It cannot be refused.
 If the court finds the dismissal unfair, it can order reinstatement or award
 compensation of up to **{{ UNFAIR_DISMISSAL_MAX_MONTHS }} months' gross pay**,
 on top of the dues you were owed.
+
+## A worked example
+
+Otieno earned KES 60,000 a month and is made redundant after five full years, with six
+days of leave left. Counting a day as one-thirtieth of the month, or KES 2,000:
+
+| | KES |
+| --- | --- |
+| Salary to the last day, say half the month | 30,000 |
+| One month's pay in place of notice | 60,000 |
+| Six days of leave | 12,000 |
+| Severance, {{ SEVERANCE_DAYS_PER_YEAR }} days for each of five years | {{ (SEVERANCE_DAYS_PER_YEAR * 5 * 2000)|shillings }} |
+| **Before tax** | **{{ (30000 + 60000 + 12000 + SEVERANCE_DAYS_PER_YEAR * 5 * 2000)|shillings }}** |
+
+Employers count a day's pay in different ways, by 30, 26 or 22 days. Ask which one was
+used, because it changes the total.
+
+## The first 48 hours
+
+1. **Don't sign anything on the spot.** "I acknowledge receipt" is fine. "I accept this in
+   full and final settlement" isn't, until you've checked the figures.
+2. **Don't resign because you're told to.** People who resign lose most of the arguments
+   on this page.
+3. Ask for the reason **in writing**.
+4. Write down what was said, by whom and when, while you remember it.
+5. Save your own payslips, contract and appraisals. Leave company files alone.
+6. Hand over the laptop and keys against a signature.
+
+## If you're called to a hearing
+
+Ask for the accusation and the evidence beforehand, and enough time to read them. Bring a
+colleague. Answer in writing as well as in person. If you made a mistake, say so and explain
+it. Calm notes count for more later than a good speech.
+
+## Money and cover after the job
+
+- **SHA** contributions stop with the salary. Carry on yourself.
+- Ask when the **company medical cover** ends. It's often the last day.
+- Tell the bank or SACCO before a loan payment is missed.
+- Leave your pension where it is, if you can. See [Pensions in Kenya](/guides/pensions-in-kenya).
+- Ask for the **certificate of service** and a named person for references.
+
+## Is it worth a claim?
+
+Weigh what you're owed against months of waiting. Many cases settle at the labour office
+once the employer sees an organised folder. A Bill before Parliament in 2026 would change
+who can complain of unfair termination, so ask about the current rule for people with short
+service.
 
 ## Next
 

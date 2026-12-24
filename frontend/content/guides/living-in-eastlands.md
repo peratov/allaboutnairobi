@@ -3,6 +3,7 @@ title: Living in Eastlands, Nairobi - Buruburu to Embakasi
 short_title: Living in Eastlands
 description: What it is like to live in Nairobi's Eastlands - Buruburu, Donholm, Umoja, Kayole, Embakasi and Utawala - rents, commutes, safety, water and daily life.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 **Eastlands** is the name Nairobians give to the large, busy estates east of
@@ -89,6 +90,53 @@ compare areas in the [neighbourhood comparer](/tools/neighbourhood-comparer).
 ## How people live here, by the census
 
 {% with guide_slug="living-in-eastlands" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
+
+## A month in Eastlands, added up
+
+An example for a couple with one child, in a two-bedroom flat in Donholm, both working in town:
+
+| | KES |
+| --- | --- |
+| Rent | 28,000 |
+| Rubbish, security, water | 2,500 |
+| Electricity and gas | 4,500 |
+| Internet and phones | 4,000 |
+| Food | 25,000 |
+| Matatus for two, 22 days | 10,000 |
+| **Month, before school fees** | **74,000** |
+
+The same family in Kilimani would pay 60,000 or more for the rent alone. What they give up is
+time: an hour each way on a bad day.
+
+## Which part suits you?
+
+| If you want | Look first at |
+| --- | --- |
+| A house with a small garden, settled neighbours | Buruburu |
+| A newer flat with parking | Donholm, Greenspan, Fedha |
+| The lowest rent | Kayole, Umoja, Pipeline |
+| Space to build | Utawala, Ruai |
+| A walk to the train | Near Makadara, Donholm or Embakasi Village stations |
+| A job at the airport | Fedha, Tassia, Utawala |
+
+## An ordinary weekday
+
+- **5:15** - The first matatus are already full. Traders are on their way to Gikomba and Marikiti.
+- **6:30** - Jogoo Road slows down. Leaving at six rather than half past saves more time than any shortcut.
+- **10:00** - The estates go quiet. Good for plumbers, shopping and visiting flats.
+- **17:30** - Vegetables, smokies and roast maize along every road home.
+- **20:00** - Children still outside, football on in every bar.
+
+## Viewing a flat here
+
+Go once at seven in the evening. You'll see who lives there, whether the lift works, and
+whether water reaches the fourth floor. Then ask a woman with shopping, not the agent, "Is it
+safe to walk from the stage at nine?"
+
+In the very tall, tightly packed blocks, look for **a second staircase**, light in the corridor
+and space between buildings. If you can touch the next block from the window, there'll be no sun
+and little air. Ask what the rent includes: at the cheaper end, water is often fetched and
+electricity shared between rooms.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Saving and investing in Kenya - the options explained
 short_title: Saving and investing
 description: How Kenyan money market funds, fixed deposits, Treasury bills and bonds, SACCOs, shares and pensions work, how they are taxed, and who regulates them.
 date_created: 2026-09-23
+date_updated: 2026-12-24
 ---
 
 This explains how the common ways of saving in Kenya work, what they cost and
@@ -74,6 +75,50 @@ the group's account rather than with one person.
 Beyond [[NSSF]], employer pension schemes and personal pension plans get tax
 relief on contributions up to a limit. Pension schemes are regulated by the
 **Retirement Benefits Authority (RBA)**.
+
+## Side by side
+
+| | Get it back in | Can the value fall? | Good for |
+| --- | --- | --- | --- |
+| Bank savings | At once | No, up to the insured limit | This month's bills |
+| Money market fund | A few days | Rarely | Emergencies, short goals |
+| Fixed deposit | At the end | No, up to the insured limit | A known date |
+| Treasury bill | 3 to 12 months | Not if you hold it | A larger sum, a known date |
+| Bond | Years; can be sold | Yes, if you sell early | Regular income |
+| SACCO | When you leave | Rarely; depends on the SACCO | Borrowing later |
+| Shares | A few days | Yes, by half in a bad year | Five years and more |
+| Land | Months or years | Yes, and fraud is common | Building, or patience |
+
+## An order that suits most people
+
+1. **Pay off mobile loans.** Nothing you can buy earns what they cost.
+2. Save one month of costs. Then three.
+3. Get medical cover, so one bad week doesn't take it all.
+4. Join the pension or SACCO at work, if the employer adds something.
+5. Then think about bonds, shares or land.
+
+## Someone on KES 60,000 take-home
+
+She sends 6,000 to a money market fund on payday, before anything else, and 3,000 to a SACCO.
+After a year that's 72,000 plus interest for emergencies, and 36,000 she can borrow against. The
+second year she adds a bill. It looks slow, but in five years she's further on than a friend who
+waited for a big deal.
+
+**Save on the 1st, not the 30th.** What's left at the end of the month is usually nothing.
+
+## Eight per cent isn't always eight
+
+Take off tax. Then take off rising prices. If a fund pays 9%, tax leaves about 7.7%, and with
+prices up 5% you're really 2.7% better off. With prices up 9%, you'd be going backwards. That's
+the reason not to leave long-term money in an ordinary account.
+
+## How to spot a trap
+
+Kenya has lost billions to schemes that paid beautifully for six months. The same signs come
+every time: a fixed return each week or month, a bonus for bringing friends, a leader with cars,
+and a licence for something else. **If your pastor, cousin or boss is in it, that isn't proof.**
+They were told by somebody they trust, too. See
+[Checking a firm is licensed](/guides/checking-a-financial-firm-is-licensed-in-kenya).
 
 ## Step-by-step guides
 

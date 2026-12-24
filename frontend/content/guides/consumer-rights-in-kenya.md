@@ -3,6 +3,7 @@ title: Consumer rights in Kenya - refunds and complaints
 short_title: Consumer rights
 description: Your rights as a shopper in Kenya - faulty and fake goods, refunds, false adverts and unfair terms - and how to complain to the seller, CAK or KEBS.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 The **Consumer Protection Act 2012** and the Constitution give shoppers in
@@ -70,6 +71,50 @@ keep screenshots of the listing and messages. See
 - **Read warranties** - what is covered, for how long, and where repairs are
   done.
 - **Take photos** of faults and of the product when it arrives.
+
+## Three cases, start to finish
+
+**The fridge that stopped after five weeks.** Take a photo of the display and the serial number. Go
+back with the receipt. The shop says, "Call the manufacturer." You bought it from the shop, so
+answer, "I'll give you their number, but please book the repair." Get a job card with a date. After
+two failed repairs, ask for another fridge or your money, in writing.
+
+**The sofa that isn't the sofa.** You ordered brown leather from a photo, and black plastic arrives.
+Don't sign for it. If it's already inside, write the same day: "This isn't what I ordered. Please
+collect it and return my deposit by Friday."
+
+**The dress that doesn't suit you.** Nothing is wrong with it. You've no right to a refund, only to
+whatever the shop offers. Smile, and ask nicely.
+
+## How long do I have?
+
+Say something **as soon as you notice**. The longer you use a thing, the harder it is to show that
+it was faulty when you bought it. A warranty adds to your rights and doesn't replace them. If the
+shop writes "no return, no exchange" on the wall, that is about changing your mind, not about a
+kettle that never worked.
+
+## A message that gets an answer
+
+> I bought a blender from you on 2 April for KES 6,800, receipt 1190. It stopped on 19 April and
+> smells burnt; video attached. Please repair or replace it by 30 April. If not, I'll complain to
+> the Competition Authority and file in the Small Claims Court.
+
+## Before you pay for a service
+
+For a caterer, painter, mechanic or photographer:
+
+1. What exactly do I get, by when, and for how much? In a message is enough.
+2. A deposit of a third, not all of it.
+3. The last payment only after you've looked at the work.
+4. What if it rains, or you're ill?
+
+## Prices and scales
+
+- The till shows more than the shelf? Take a photo of the label and ask for the shelf price.
+- Weigh a "kilo" of meat on another scale once in a while.
+- At the petrol station, look for the zero before he starts.
+- Is a service charge on the bill? Ask what it's for.
+- "Free" delivery, and the price went up? Compare the total.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Buying a used car in Kenya - checks before you pay
 short_title: Buying a used car
 description: How to buy a second-hand car in Kenya - where to look, the NTSA vehicle search, checking for loans, inspection, paying safely and transferring ownership.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Most cars on Kenyan roads are bought second-hand - either imported used
@@ -79,6 +80,52 @@ legal minimum. See [Car insurance in Kenya](/guides/car-insurance-in-kenya).
 - Logbook details that do not match, or "the logbook is with the bank, but
   it is fine".
 - Requests to pay a deposit to hold the car before you have seen it.
+
+## Twenty minutes with the car
+
+Go in daylight, with the engine **cold**. Ask the seller not to warm it up.
+
+| Check | A bad sign |
+| --- | --- |
+| Start it yourself | Blue or white smoke that stays, rattling |
+| Oil cap and dipstick | Creamy sludge |
+| Coolant | Oil on top |
+| Gaps between doors and panels | Uneven: it has been hit |
+| Paint in the shade | One panel a different colour |
+| Tyres | Worn on one side only |
+| Under the carpets and spare wheel | Rust, silt, a musty smell: flood |
+| Dashboard | A warning light that never comes on at start-up: the bulb was removed |
+| Gearbox | A jerk or a delay into Drive or Reverse |
+
+Drive it for half an hour, over bumps, up a hill and at 80. Switch off, wait ten minutes and
+start it again.
+
+## Work out the first year, not just the price
+
+A car at KES 900,000 often needs, in its first months, insurance, the transfer, a full service,
+a pair of tyres and a battery. Keep **around a tenth of the price** back for it. Then ask a
+mechanic about the usual faults of that model, and what a gearbox or a suspension arm costs. A
+rare model is cheap to buy because it's dear to repair.
+
+## Bargaining
+
+Come with the prices of three similar cars. Go through the faults one by one, with what each
+costs to fix, and take that off. Be ready to leave your number and walk away. "Another buyer is
+coming at four" is part of the performance.
+
+## Paying without losing sleep
+
+1. Do the NTSA search **the same day**, not last week.
+2. Meet at the seller's bank or yours.
+3. Sign the agreement, with the time as well as the date. From that minute, fines and accidents are yours.
+4. The seller starts the transfer on their phone while you watch.
+5. You pay, and take **both keys**, the service book and the original import papers.
+
+## Bought at auction or from a bank
+
+Repossessed cars can be bargains. You usually can't drive them first, they're sold as they
+stand, and the deposit is lost if you change your mind. Take a mechanic to the viewing day, and
+set your limit before the bidding starts.
 
 ## Next
 

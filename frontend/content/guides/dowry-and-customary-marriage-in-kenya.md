@@ -3,6 +3,7 @@ title: Dowry and customary marriage ceremonies in Kenya
 short_title: Dowry and customary marriage
 description: How dowry and customary marriage ceremonies work in Kenya - the visits, the negotiations, ruracio and other traditions, and registering the marriage.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 For many Kenyan couples, the wedding in a church or at the registrar comes
@@ -61,6 +62,55 @@ A foreign partner marrying a Kenyan can expect to take part in the family
 ceremonies. Ask the Kenyan family to explain each step and what is expected,
 and see [Planning a wedding in Nairobi](/guides/planning-a-wedding-in-nairobi)
 for the legal paperwork.
+
+## A day of negotiation
+
+Every family does it differently. This is one Saturday, to give you the feeling:
+
+- **10:00** - His group arrives, late, with crates of soda, sugar, flour and a goat. They're kept waiting at the gate, with a joke.
+- **11:00** - Tea. Everybody is introduced, slowly, down to the aunts.
+- **12:00** - "We've seen a beautiful flower in this compound." The spokesmen speak in pictures. The couple says nothing.
+- **13:00** - The elders withdraw. They come back with a list. Somebody laughs; somebody counts on their fingers.
+- **14:30** - Agreement: so much today, so much later, and three things for the grandmother that can't wait.
+- **15:00** - The bride is asked in front of all: "Do you know these people? Shall we eat their food?" She says yes.
+- **15:30** - Lunch for eighty.
+
+## Planning it as a couple
+
+| Decide beforehand | Because |
+| --- | --- |
+| What we can pay **without a loan** | Nobody should start a marriage in debt |
+| Who speaks for us | Calm, witty, and not easily offended |
+| What we'd do if the figure is too high | Offer part now; never walk out |
+| How many people come | The other side has to feed them |
+| What we'll have written down | Who paid what, on which date, before which witnesses |
+
+A quiet word from her mother to his aunt a week before settles more than three hours of negotiating.
+
+## Do we have to?
+
+Not in law, for a civil or religious wedding. But parents may feel that without it the marriage isn't quite
+real, and it can matter at a funeral or over land. Many couples find a middle way: a symbolic amount, one
+visit, both families at one table. Decide it together, and tell your parents together.
+
+## Difficult situations
+
+- **Nothing was ever paid, and we have three children.** It can be done later. Some families do it when the children are grown, and it's a lovely party.
+- **We're separating. Must it be returned?** Customs differ, and it's argued over. Speak to elders first and to a lawyer if land or children are involved. A child doesn't belong to whoever paid.
+- **They keep asking for more.** Look at what was written down. That's why you wrote it.
+- **She's under 18, or doesn't want to.** Then there's no marriage. It's a crime, whatever was paid. Call **116** or **1195**, free.
+
+## Make it count in law
+
+Take the date, the place, both families' witnesses and photos to the Registrar of Marriages, and register.
+Without a certificate, a widow can spend years proving she was a wife. See
+[Getting married in Kenya](/guides/getting-married-in-kenya).
+
+## If you're the guest from abroad
+
+Wear something that covers knees and shoulders. Bring sugar, tea or a blanket rather than flowers. Eat with
+your right hand. You'll be laughed with, and probably given a name. Ask before you film, and don't talk about
+"buying a wife", even as a joke.
 
 ## Next
 

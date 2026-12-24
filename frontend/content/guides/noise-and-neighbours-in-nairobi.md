@@ -3,6 +3,7 @@ title: Noisy neighbours in Nairobi - the rules
 short_title: Noise and neighbours
 description: Nairobi's noise limits, loud bars, churches and parties near homes, how to complain to the county, NEMA and the police, and settling disputes with neighbours.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Loud bars next to apartments, all-night church services, construction at
@@ -67,6 +68,53 @@ mediator - is often quicker and cheaper than court.
 Before renting or buying, visit at night and at the weekend, and check what
 is nearby: bars, churches, event venues and building sites. See
 [Neighbourhoods of Nairobi](/guides/neighbourhoods-of-nairobi).
+
+## Who to go to, by kind of noise
+
+| Noise | Start with | Then |
+| --- | --- | --- |
+| Party next door, once | A knock, or the guard | Let it go |
+| Party every weekend | Caretaker or landlord | Written complaint, police at the time |
+| A bar or club | The manager, by day | Residents' association, county, NEMA |
+| All-night services | The pastor or elder, by day | County, NEMA |
+| Building work at night | The foreman; ask for the permit | County, NEMA |
+| Generator | Building management | Ask for a silencer or fixed hours |
+| Barking dog | The owner, who may be out all day and not know | Management |
+
+## A noise diary
+
+One page like this does more than ten angry phone calls:
+
+| Date | From - to | What | Measured indoors | Who else |
+| --- | --- | --- | --- | --- |
+| Fri 6 March | 22:40 - 03:15 | Live band, club opposite | 62 dB, bedroom, window shut | B2, B5 |
+| Sat 7 March | 23:00 - 04:00 | DJ, same place | 65 dB | B2, B5, C1 |
+
+A free phone app isn't a certified meter. It still shows how bad it is, and gives an officer
+a reason to come and measure properly. Keep it for two weeks, then send it with a letter
+signed by several flats.
+
+## What to say at the door
+
+"Hi, I'm in 4B, underneath. The music comes right through the floor, and I start work at six.
+Could you turn the bass down after ten?" Ask for **one thing you can check**. Bass travels
+furthest, so turning that down alone often solves it.
+
+Before your own party, tell the neighbours the date and the end time, and give them your
+number. They'll call you instead of the guard.
+
+## Making a home quieter
+
+- A thick rug, full bookshelves and heavy curtains take the edge off.
+- Seal the gaps around windows and under doors with foam strips. It's cheap, and works on street noise.
+- Move the bed away from the shared wall.
+- Earplugs. Really.
+
+## When it's time to leave
+
+If a club has a licence and money, a fight can take a year. For a tenant, moving may be
+cheaper than the lost sleep. Ask for early release from the agreement and show the diary. A
+landlord who knew about the noise may prefer that to a dispute.
 
 ## Next
 

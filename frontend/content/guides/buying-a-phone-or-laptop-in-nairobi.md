@@ -3,6 +3,7 @@ title: Buying a phone or laptop in Nairobi without fakes
 short_title: Buying a phone or laptop
 description: Where to buy phones and laptops in Nairobi, how to check an IMEI is genuine, refurbished and ex-UK devices, warranties and paying in instalments.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Nairobi has every option, from brand shops in the malls to the crowded
@@ -73,6 +74,52 @@ price first, and see [The true cost of mobile loans](/guides/mobile-loans-true-c
 
 Phones bought abroad or online from overseas can attract duty and VAT when
 they arrive. Estimate it with the [import duty calculator](/tools/import-duty-calculator).
+
+## What do you need?
+
+| Mostly for | Spend on | Save on |
+| --- | --- | --- |
+| WhatsApp, M-Pesa, calls | Battery, a known brand | Camera, 5G |
+| Photos and video | Camera, storage | The very latest model |
+| School and office laptop | 8 GB of memory or more, an SSD | Screen, graphics |
+| Coding, design | 16 GB, a good screen | Weight |
+| A child's first phone | A case and a screen protector | Everything else |
+
+An **ex-office laptop** three to five years old, from a business range, is often better than a new
+one at the same price. It was built to be repaired, and parts are easy to find in town.
+
+## At the counter, step by step
+
+1. Ask the price of the same model in three shops before you say you're interested.
+2. Ask to open **the box you'll take home**, not the one on display.
+3. Dial \*#06#, and compare it with the box. Send the 1555 message.
+4. Put in your SIM. Call someone. Open a web page.
+5. Plug in the charger: does it charge?
+6. Take a photo, record a voice note, play music.
+7. Check the storage in the settings. Fakes claim 256 GB and have 32.
+8. Get the receipt with the IMEI or serial number **written on it**.
+9. Then pay, to the shop's till.
+
+"Just pay and I'll fetch it from the store" ends with another box. Go with them, or go elsewhere.
+
+## New, refurbished or second-hand?
+
+A phone at 60,000 new may be 38,000 refurbished with six months' warranty, or 28,000 from a private
+seller with none. The gap is the price of the risk. Buy privately only from someone you can find
+again next week.
+
+## The first evening
+
+- Update it. Set a screen lock and the "find my phone" service.
+- Photograph the IMEI and send it to yourself.
+- Move M-Pesa and bank apps over, then wipe the old one before you sell it.
+- Put a protector on it. A new screen can cost a third of the phone.
+
+## If it fails
+
+Go back the same day if you can, with everything that was in the box. Ask for a repair, another one
+or your money, and get the date written down. If they refuse, see
+[Consumer rights in Kenya](/guides/consumer-rights-in-kenya).
 
 ## Next
 

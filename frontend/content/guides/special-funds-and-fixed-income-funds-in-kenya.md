@@ -3,6 +3,7 @@ title: Special funds and fixed income funds in Kenya
 short_title: Special and fixed income funds
 description: Kenya's fast-growing special funds and fixed income funds explained - what they invest in, why they can pay more than money market funds, and the extra risks.
 date_created: 2026-11-10
+date_updated: 2026-12-24
 ---
 
 Money market funds no longer hold most of the money in Kenyan unit trusts.
@@ -69,6 +70,46 @@ for a few years can take more risk.
 - Be wary of "funds" sold through WhatsApp groups, promising fixed high
   returns, or without published factsheets. See
   [Crypto and investment scams](/guides/crypto-and-investment-scams-in-kenya).
+
+## Why a "safe" bond fund can fall
+
+A bond pays 13% a year. Interest rates then rise, and new bonds pay 15%. Nobody will give full
+price for yours, so its price drops until a buyer earns 15% too. The government still pays every
+shilling at the end. But your fund shows **today's** price, and if you withdraw today, that's
+what you get. When rates fall, the opposite happens.
+
+A rough rule: for each point that rates move, a fund whose bonds have on average five years to
+run moves by something like **four or five per cent**. Ask for the fund's "duration".
+
+## Match the money to the fund
+
+| When will you need it? | What usually fits |
+| --- | --- |
+| Next month, or in an emergency | Money market fund |
+| In 6 to 12 months | Money market fund, Treasury bill |
+| In 2 to 4 years | Fixed income fund |
+| In 5 years or more | Balanced or equity fund; a special fund you understand |
+| Rent or fees for next term | None of these last three |
+
+## Reading a factsheet in five minutes
+
+1. **The date.** Older than three months? Ask for the new one.
+2. **The top ten holdings.** Do you recognise anything? Is half of it in one place?
+3. **The return.** For which period, and after which fees? One great year hides a lot.
+4. **The size.** Growing very fast means the past was earned with much less money.
+5. **The manager's own words on risk.** If there aren't any, that tells you something.
+
+## Ask the person selling it
+
+"What would have to happen for me to lose 10%?" A good adviser can answer that in two sentences.
+"It can't happen" is the wrong answer. Then ask what they earn if you invest.
+
+## If it has already dropped
+
+Look at why you bought it. If it was for three years and nothing about the fund has changed,
+falling prices alone aren't a reason to sell. If it was your emergency money, move what you need
+to a money market fund and see it as a lesson. If withdrawals are being delayed, or the manager
+has stopped answering, write to the **Capital Markets Authority**.
 
 ## Next
 

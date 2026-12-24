@@ -3,6 +3,7 @@ title: Building a house in Kenya - costs, approvals and contractors
 short_title: Building a house
 description: What it costs to build a house around Nairobi in 2026, the approvals you need from the county, NEMA and NCA, choosing a contractor, and paying in stages.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 Building your own home is a goal for many Kenyans. Done well, it gives you a
@@ -78,6 +79,49 @@ staged building as money allows. See the
 ## Building from abroad
 
 See [Building from abroad without being scammed](/guides/building-from-abroad).
+
+## Paying by stages
+
+An example schedule. Agree your own, and never let the payments run ahead of the work.
+
+| Stage | When you can see | Share |
+| --- | --- | --- |
+| Foundation and slab | Slab cured, steel checked before pouring | 20% |
+| Walls to the ring beam | Straight walls, openings in the right place | 25% |
+| Roof | No daylight, gutters fixed | 20% |
+| Plaster, pipes, wiring | Pipes tested under pressure **before** plastering | 20% |
+| Finishes | Tiles, paint, doors, fittings | 10% |
+| Held back | Six months without a leak | 5% |
+
+## Where the money goes missing
+
+- **Changes.** Moving a wall on paper costs nothing. After the slab, it costs weeks.
+- **Cement and steel.** Count bags in and bags used. Lock the store.
+- **"Labour only" with no measure.** Agree a price for each piece of work, not for each day.
+- **Finishes.** Tiles, taps and kitchens can cost as much as the walls. Choose them before you start.
+- **Stopping halfway.** Bare walls and rusting steel lose value in every rainy season. If the money comes in parts, plan to stop at a **safe point**: the slab, or a roofed shell.
+
+## Your weekly visit
+
+1. Same day, different hour.
+2. Photograph the same corners, so that you can compare.
+3. Compare the materials delivered with the receipts.
+4. Ask the foreman what comes next week and what he needs.
+5. Write the decisions in one message and send it to everyone.
+
+Pay for the **structural engineer** to look at the foundation trenches, the steel before each
+pour, and the ring beam. Those are the three things nobody can check afterwards.
+
+## Time
+
+For a three-bedroom bungalow with the money ready, eight to twelve months from approval to
+moving in is common. Rain, late materials and slow decisions add to it. Start the foundation in
+a dry season, and have the roof on before the next long rains.
+
+## Before the first stone
+
+Have in hand: the title in your name, the approved drawings, the soil report, a bill of
+quantities, a signed contract, water on site, a store, and a toilet for the workers.
 
 ## Next
 

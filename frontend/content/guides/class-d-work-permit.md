@@ -3,6 +3,7 @@ title: Kenya Class D work permit - documents, fees and timelines
 short_title: Class D work permit
 description: How Kenya's Class D employment permit works - who qualifies, the documents, the KES 500,000 annual fee, the understudy rule, and how long it takes.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 A **Class D permit** lets a foreign national work for a specific employer in
@@ -77,6 +78,54 @@ the permit is approved - working on a visitor's entry is illegal.
 - **Class N** - digital nomads working for employers or clients abroad. See
   [Working remotely from Nairobi](/guides/working-remotely-from-nairobi).
 - **Class K** - people of independent means, including retirees.
+
+## What it adds up to
+
+For a two-year permit, at the fees above:
+
+| | KES |
+| --- | --- |
+| Processing | {{ CLASS_D_PROCESSING_FEE|shillings }} |
+| Permit fee, two years | {{ (CLASS_D_PERMIT_FEE * 2)|shillings }} |
+| **Government fees** | **{{ (CLASS_D_PROCESSING_FEE + CLASS_D_PERMIT_FEE * 2)|shillings }}** |
+
+Certified copies, translations, a foreigner certificate, passes for the family and an agent, if
+you use one, come on top. Before you accept the job, get these answered **in the contract**: who
+pays, what happens if it's refused, and whether you must pay any of it back if you leave early.
+
+## A calendar that works
+
+| Before you start | You | Employer |
+| --- | --- | --- |
+| 5 months | Get degrees certified, order police clearance | Advertises the job |
+| 4 months | Passport with two years left, CV, photos | Chooses the understudy |
+| 3 months | Check every name and date | Files the application |
+| 1 to 2 months | Answer questions the same day | Follows it up weekly |
+| Approval | Only now book the movers | Pays within 30 days |
+
+## Why applications are refused or sent back
+
+- The advert ran for a week, in one place, with requirements nobody could meet.
+- "Fifteen years' experience" on a CV that only shows nine.
+- The understudy is the receptionist.
+- The employer's tax compliance certificate ran out during the process.
+- Kenyans doing that job are easy to find, and the letter doesn't say why this person.
+- Names differ between passport and degree after a marriage. Attach the certificate.
+
+Refused? You'll be given a reason and can ask for a review. A better letter and one missing
+document often change the answer. A second identical application doesn't.
+
+## Coming in while you wait
+
+Visiting on an eTA to see houses and schools is fine. **Working isn't**, not even "just helping
+the team for a week". If you have to be here for the start, ask Immigration or your employer's
+lawyer about a **special pass**, which covers short work.
+
+## If you lose the job
+
+Ask at once how many days you have, and get it in writing. A new employer has to apply from the
+beginning. Close the KRA matters, and your lease, before you fly. See
+[Leaving Kenya](/guides/leaving-kenya).
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Funerals in Kenya - customs, costs and what to do
 short_title: Funerals in Kenya
 description: How Kenyan funerals work - the family committee, harambee contributions, mortuaries, burial permits, burying upcountry or in Nairobi, and attending one.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Funerals in Kenya are large, communal events, often lasting days or weeks
@@ -71,6 +72,58 @@ expense** cover from an insurer, SACCO or employer pays a sum quickly. See
 
 Contact the person's embassy, which can advise on repatriation and
 documents. See [Death and succession in Kenya](/guides/death-and-succession-in-kenya#deaths-of-foreign-nationals).
+
+## The first three days, step by step
+
+| When | Who does it | What |
+| --- | --- | --- |
+| Same day | Closest family | Doctor or police; mortuary; ring the closest relatives before anyone posts it |
+| Day 1 | One organised person | ID of the person who died, notification of death, employer and insurer |
+| Day 2 | Family | Where and roughly when. Committee: chair, treasurer, secretary. |
+| Day 3 | Committee | Budget, group chat, account, announcement |
+
+Choose **one** person to speak to the mortuary, and one to answer messages. The widow or widower should
+be neither.
+
+## A budget to start from
+
+Fill this in on the second evening, before the good ideas come:
+
+| Item | Ask |
+| --- | --- |
+| Mortuary | Price by the day, embalming, dressing, and when the bill must be paid |
+| Coffin | Two prices; it will be seen for an hour |
+| Hearse and buses | With the distance, driver's meals and the return |
+| Food | How many people, truthfully, times one plate |
+| Tents, chairs, sound | From the village; it's cheaper there |
+| Grave | Digging, cement, the family's customs |
+| Programme and photos | Fewer pages, fewer copies |
+| Costs afterwards | Keep something for the family's next three months |
+
+Each extra day adds to the mortuary, the evening meetings and the food. **An earlier date is the biggest
+saving there is**, and nobody loves the dead person less for it.
+
+## Money that everybody can trust
+
+One account, in the committee's name or the treasurer's, announced by the family itself. Post the total
+each evening. Write down every gift, however small: people will ask, and one day the family will want to
+give back. At the end, show the accounts, and hand what's left to the family **in front of everyone**.
+
+## What to say, and what to give
+
+"*Pole sana*" is enough. You needn't find wise words. Useful things: a bag of sugar and tea leaves,
+an evening with the children, a lift upcountry, 500 shillings. Go again **a month later**, when the
+house is quiet. That's when it counts.
+
+If you're a foreigner and invited, go. Sit where you're shown, eat a little, and stand when others stand.
+You may be asked to say a few words: your name, how you knew them, one kind memory, thank you.
+
+## Arguments that come up
+
+Where to bury, which wife sits where, who speaks, who gets the ID and the phone. Let an elder that both
+sides respect lead that talk, away from the crowd. If it can't be settled, a court can stop a burial
+until it is, and that is expensive and bitter. Lock away the land papers and bank cards for now, and
+leave the inheritance for later. See [Death and succession](/guides/death-and-succession-in-kenya).
 
 ## Next
 

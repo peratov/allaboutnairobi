@@ -3,6 +3,7 @@ title: "Kenya Police, AP, GSU and DCI: who does what"
 short_title: Police services explained
 description: The difference between the Kenya Police, the Administration Police, the GSU and the DCI, who to go to for what, and how to complain about an officer.
 date_created: 2026-12-02
+date_updated: 2026-12-24
 publish_on: 2026-12-06
 ---
 
@@ -66,6 +67,44 @@ to take one.
 Sources: [People Daily on the July 2026 command structure](https://peopledaily.digital/news/national-police-service-establishes-specialised-police-units-in-new-command-structure-reforms);
 [Kenyans.co.ke on the Inspector-General's new powers](https://www.kenyans.co.ke/news/125768-ig-gets-powers-reorganise-dci-police-commands-under-new-rules);
 [National Police Service](https://nationalpolice.go.ke/sites/default/files/2024-08/Restructuring%20pack%202.pdf).
+
+## Who turns up, situation by situation
+
+| What happened | You'll mostly meet |
+| --- | --- |
+| Phone snatched | Officers at the nearest station |
+| Crash on Thika Road | Traffic police |
+| Break-in at home | The station first; the DCI if it's serious |
+| Fraud by phone or online | The station for the OB number; the DCI's cybercrime unit |
+| A march in the CBD | Kenya Police, and the GSU behind them |
+| Car clamped, stall cleared away | County askaris, who aren't police |
+| Fight over grazing or water upcountry | Administration Police, the chief |
+| Lost passport, as a visitor | The station, or tourist police if there's a post nearby |
+
+## Uniform and badge
+
+Police officers carry a **certificate of appointment** with a photo, name and number. You can ask to see it,
+politely, at any time, and especially when they're in plain clothes. "*Afande, naomba kuona kitambulisho chako*"
+means "Officer, may I see your identification?" DCI officers often wear ordinary clothes, so for them it matters
+most.
+
+## If you're stopped or arrested
+
+1. Stay calm, keep your hands visible, and ask **why**.
+2. You have the right to be told the reason in a language you understand.
+3. You may remain silent, and call a lawyer or someone close to you.
+4. You must be brought before a court **within 24 hours**, or on the next court day.
+5. If you're offered bail at the station, ask for the **receipt**. It's paid back when you appear.
+6. Don't sign what you haven't read.
+
+These come from Article 49 of the Constitution. If a friend has been taken, find out the station and the OB number,
+go there with ID, and write down whom you spoke to. See [Free legal aid](/guides/free-legal-aid-in-kenya).
+
+## Chiefs, and a local problem
+
+The **chief** and assistant chief belong to the national administration. They aren't police, but they know everybody
+and can call in the APs. For a lost ID letter, a quarrel over a fence or a family matter, starting there is often
+quicker. Many estates also have a *nyumba kumi* group, where about ten households look out for one another.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Gyms, swimming and fitness classes in Nairobi
 short_title: Gyms and pools
 description: Choosing a gym in Nairobi - chains, estate gyms, hotel clubs and apartment gyms - contracts, personal trainers, swimming pools and fitness on a budget.
 date_created: 2026-11-10
+date_updated: 2026-12-24
 ---
 
 Nairobi has every kind of gym, from a room of weights above a shop in an
@@ -67,6 +68,50 @@ lessons for adults and children are widely offered.
 - **Outdoor bootcamps** in parks, at a fraction of gym prices.
 - **Home workouts** - a mat, a skipping rope and resistance bands go far.
 - **Hike** with a [weekend group](/guides/hiking-near-nairobi).
+
+## Work out the price per visit
+
+| | A month | Visits | Each visit |
+| --- | --- | --- | --- |
+| Smart gym by the office | 9,000 | 12 | 750 |
+| Same gym, after the first month | 9,000 | 3 | 3,000 |
+| Estate gym round the corner | 3,000 | 12 | 250 |
+| Day pass at a hotel, with pool | - | 2 | whatever they charge |
+
+These are example prices. Be honest about the second line. If you've joined three gyms and dropped
+out of them all, pay **by the visit** for two months and see how often you really go.
+
+## What to look at on the trial day
+
+1. How long do you wait for the machine you want at six in the evening?
+2. Is anybody watching the beginners, or are the trainers on their phones?
+3. Do people wipe things down? Look at the mats.
+4. Hot water, lockers that lock, a dry floor.
+5. Is there room for the free weights, or do people step over each other?
+6. How do you get home at eight?
+
+## If you're starting from nothing
+
+Three times a week is enough. Twenty minutes of brisk walking or cycling, then five movements: squat,
+push, pull, lift, and something for the stomach. Leave each time feeling that you could have done a
+little more. The first two weeks are the hardest. You'll ache on the second day, which is normal. A
+sharp pain isn't.
+
+New arrivals should take it slowly. At about 1,700 metres you'll be out of breath for a couple of weeks.
+Check with a doctor first if you have a heart condition, diabetes, or haven't moved much for years.
+
+## Children and swimming
+
+Nairobi's children often learn late, and the pool at the birthday party is where that shows. When you
+choose lessons, ask how many children there are for each teacher (six is plenty for beginners), whether
+the teacher is **in the water**, and who watches the others. In any pool, an adult who can swim watches
+the small ones the whole time, without a phone. Hotel pools rarely have a lifeguard.
+
+## For women who'd rather not be stared at
+
+Ask about women-only hours or rooms: several gyms have them, though they don't advertise it. Dance and
+aerobics classes are usually mostly women. If a trainer or member makes you uncomfortable, tell the
+manager. A good gym acts the same day. If yours doesn't, ask for the rest of your money back.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: HELB loans in Kenya - applying, repaying and clearance
 short_title: HELB loans
 description: How HELB student loans work - applying, when repayment starts, penalties for missed payments, checking your balance, and getting a compliance certificate.
 date_created: 2026-09-28
-date_updated: 2026-12-22
+date_updated: 2026-12-24
 ---
 
 The **Higher Education Loans Board (HELB)** lends to Kenyan students at
@@ -68,6 +68,42 @@ Apply on the HELB portal or through [[eCitizen]]. See
 
 Sources: [tech-ish on TEFA replacing HELB](https://tech-ish.com/2026/12/16/helb-replaced-by-tefa-student-loans-kenya/);
 [Education News on existing loans](https://educationnews.co.ke/news/as-tefa-replaces-helb-what-happens-to-student-debt).
+
+## From first salary to clearance
+
+**Cynthia** finished in 2024 with KES 180,000 to repay, and found a job in 2026.
+
+1. In her first week, she looks up the balance on the portal and takes a screenshot.
+2. She tells HR about the loan herself. That's better than a letter arriving.
+3. She checks the payslip: is the deduction there, and is it **the amount agreed**?
+4. Every three months she compares the portal with the payslips. An employer who deducts but doesn't pay on is a problem she'd rather find early.
+5. In a good month she pays something extra, with her ID number as the reference.
+6. At zero, she asks for the **clearance certificate**, and keeps the PDF for ever.
+
+## Can't pay at the moment
+
+| Situation | What to do |
+| --- | --- |
+| No job | Write before the first month is missed; ask for a plan, and offer a small amount |
+| A new business, irregular income | Pay a fixed small sum by standing order; more in good months |
+| Studying again | Ask to have repayment put off, with the admission letter |
+| Ill | Send a doctor's letter |
+| Living abroad | You can pay from there. Being away doesn't stop the penalties. |
+
+At **KES {{ HELB_REPAYMENT_PENALTY|shillings }}** a month, silence costs {{ (HELB_REPAYMENT_PENALTY * 12)|shillings }} a year without the loan getting any smaller.
+
+## You need a certificate for a job on Friday
+
+Up to date? Apply on the portal and download it. In arrears? Pay something substantial, agree the plan in writing, and
+ask whether they'll issue a compliance letter on that basis. Never had a loan? You still need the paper that says so.
+Apply as soon as you start looking for work, not when the advert closes.
+
+## Common muddles
+
+- **"I never took a loan", but there's a balance.** Ask for the statement and the application form. Someone may have used your ID.
+- **"I deferred and never went back."** The money that was paid is still owed.
+- **"I've finished paying", and the portal says 3,400.** Usually interest since the last statement, or a month the employer paid late.
+- **A guarantor is being called.** Speak to them today. They signed because they trusted you.
 
 ## Next
 

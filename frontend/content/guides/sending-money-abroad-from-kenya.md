@@ -3,6 +3,7 @@ title: Sending money abroad from Kenya
 short_title: Sending money abroad
 description: How to send money out of Kenya - bank transfers, transfer companies and M-Pesa - the real cost, documents for large amounts, and paying fees abroad.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Paying school fees overseas, supporting family abroad, paying a foreign
@@ -65,6 +66,54 @@ advertised fee.
 If you pay regularly in dollars, a **dollar account** at a Kenyan bank lets
 you buy when the rate suits you. A [dollar money market fund](/guides/dollar-money-market-funds-in-kenya)
 can earn interest on dollar savings.
+
+## Compare what arrives
+
+You have KES 130,000 to send for rent in London. Two quotes, with invented figures:
+
+| | Bank A | Service B |
+| --- | --- | --- |
+| Fee | 1,500 | 0 |
+| Left to change | 128,500 | 130,000 |
+| Shillings for a pound | 171 | 178 |
+| Arrives | £751 | £730 |
+| Taken by a bank on the way | perhaps £15 | 0 |
+| **In the account** | **£736** | **£730** |
+
+"No fee" was nearly the same in the end. Always ask one question: "If I pay this many shillings
+**now**, how much will be in the account over there?"
+
+## Which one for what?
+
+| You're sending | Usually best |
+| --- | --- |
+| University fees | Bank transfer, or the payment service the university names |
+| 200 dollars to a sister, today | Mobile money or a transfer company |
+| Every month, the same person | An online service; compare again twice a year |
+| A supplier's invoice | Bank transfer, with the invoice number |
+| To Uganda, Tanzania or Rwanda | Mobile money to mobile money |
+
+## Before you press send
+
+1. Copy and paste the account number, and check the last four digits with the person **by voice**.
+2. Write the name as the bank has it.
+3. Put the student number or invoice number in the reference.
+4. Is it Friday, or a holiday there? It may wait until Tuesday.
+5. For a new recipient, send a small amount first.
+
+## It hasn't arrived
+
+Allow five working days. Then ask your bank for the SWIFT confirmation and send it to the
+recipient, whose bank can search with it. Still missing? Ask your bank for a **trace**. The
+usual causes are a wrong digit, a name that doesn't match, or a bank on the way asking what the
+payment is for. Answer such questions the same day.
+
+## When it isn't your idea
+
+Stop if someone you've only met online needs money for a ticket, a parcel or a hospital, if a
+"supplier" has changed banks, or if anyone asks you to receive money and pass it on. The last one
+is money laundering, and it's your name on the account. Once a transfer has been collected, it
+doesn't come back.
 
 ## Next
 

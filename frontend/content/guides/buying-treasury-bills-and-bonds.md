@@ -3,6 +3,7 @@ title: How to buy Treasury bills and bonds in Kenya on DhowCSD
 short_title: Treasury bills and bonds
 description: Step by step - opening a DhowCSD account with the Central Bank, bidding for Treasury bills and bonds, paying, and what you actually earn after tax.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 You can lend money to the Kenyan government directly, without a bank or
@@ -74,6 +75,51 @@ months to your bank.
   rates have risen.
 - **Money market funds** suit small amounts and money you might need quickly.
   See [Money market funds](/guides/money-market-funds-in-kenya).
+
+## What you pay and what you get
+
+A 91-day bill with a face value of KES 100,000, at an example rate of 8% a year:
+
+| | KES |
+| --- | --- |
+| You pay now | 98,039 |
+| You get after 91 days | 100,000 |
+| Interest | 1,961 |
+| Withholding tax at {{ INTEREST_WHT_RATE|percent }}% | -294 |
+| **You keep** | **1,667** |
+
+That's for three months. To compare it with a fund, look at the yearly rate **after tax**, and
+count the days your money sits in the bank between two bills earning nothing.
+
+## A ladder
+
+If you have KES 300,000 and might need part of it, don't put it all in one 364-day bill. Buy
+three smaller ones that end at different times. Something then comes back every few months, and
+you decide each time whether to buy again.
+
+## Bond or bill? Two examples
+
+- **School fees each January and May.** A bond that pays in those months does the saving for you. Look at the dates in the prospectus.
+- **A deposit for a plot next year.** A 364-day bill. You know the date and the amount.
+
+## What goes wrong
+
+- **Paying late.** You were allotted, forgot the Monday, and the bid is cancelled. If it happens again, you may be shut out for a while. Set an alarm.
+- **Wrong payment key.** Copy it, don't type it.
+- **The bank's limit.** Your app may not send that much in a day. Ask before the auction.
+- **The bank account is in a nickname**, or belongs to your spouse. It must match your ID.
+- **Bids under pressure.** Leave Thursday's deadline alone and bid on Wednesday.
+
+## Selling early
+
+A bill is hard to get out of, so don't buy with money you may need. A bond can be sold through a
+stockbroker, at **the market's price that day**, which may be less than you paid.
+
+## If something happens to you
+
+Tell your family the account exists. The Central Bank pays the heirs, but first they have to know
+to ask, and then get a grant from the court. See
+[Making a will in Kenya](/guides/making-a-will-in-kenya).
 
 ## Next
 

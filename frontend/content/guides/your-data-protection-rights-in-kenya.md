@@ -3,6 +3,7 @@ title: Your data protection rights in Kenya
 short_title: Data protection rights
 description: Your rights under Kenya's Data Protection Act - to see, correct and delete your data and stop marketing - and how to complain to the Data Commissioner.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 Banks, loan apps, employers, schools, landlords, hospitals and shops all
@@ -71,6 +72,50 @@ If you collect personal data from customers or staff, the Act applies to you
 too. Larger organisations, and those handling sensitive data such as health
 records, must register with the ODPC. Collect only what you need, tell people
 why, and keep it secure.
+
+## Letters you can copy
+
+**To see what they have:**
+
+> I'm a former customer, ID ending 512. Under the Data Protection Act 2019, please send me a copy
+> of the personal data you hold about me, where you got it and whom you've given it to.
+
+**To stop messages:**
+
+> Stop using 07xx xxx xxx for marketing, and delete it from your lists and your partners' lists.
+> Please confirm by 30 June.
+
+**To a loan app that called your friends:**
+
+> On 4 May you called three people in my contacts about a loan. They didn't guarantee it and I
+> didn't agree to this. Stop today, delete my contacts and tell me how you got them.
+
+## What's normal, and what isn't
+
+| Situation | Reasonable? |
+| --- | --- |
+| Bank copies your ID to open an account | Yes, the law requires it |
+| Guard writes your ID number in a book anybody can read | Doubtful; ask whether a name is enough |
+| Guard keeps your ID until you leave | You can refuse and offer to show it |
+| Shop wants your phone number for a receipt | You may say no |
+| School puts your child's photo on Facebook | Only if you agreed |
+| Employer reads work email | Possibly, if there's a policy you were shown |
+| Neighbour's camera points at your door | Talk first; you can complain |
+| Clinic discusses your result at the desk | No |
+
+## Evidence that helps
+
+Take a screenshot that shows the **number, date and time**. Ask friends who were called to send
+you theirs. Save the app's permissions page before you delete it. Note how it hurt you: a job, a
+relationship, sleep. Compensation depends partly on that.
+
+## Give away less in the first place
+
+- Don't allow an app to see contacts or messages unless it couldn't work without them.
+- Write on ID copies: "For the tenancy at Block C only, 3 May 2026".
+- Use a second email for shops and Wi-Fi.
+- Check which SIM cards are in your name. See [Checking SIMs registered in your name](/guides/checking-sim-cards-registered-in-your-name).
+- Hang up on "a short survey" that wants your ID number.
 
 ## Next
 

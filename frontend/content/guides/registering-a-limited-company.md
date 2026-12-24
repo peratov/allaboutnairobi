@@ -3,6 +3,7 @@ title: How to register a limited company in Kenya
 short_title: Registering a company
 description: Step by step - registering a private limited company on eCitizen, the KES 10,650 fee, directors and shareholders, what comes after, and the yearly duties.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 A **private limited company** is a separate legal person: it can own
@@ -72,6 +73,47 @@ See [Getting a tax compliance certificate](/guides/kra-tax-compliance-certificat
 Foreigners can own and direct Kenyan companies, but working for your own
 company still needs the right permit - usually a **Class G** investor permit.
 See [Moving to Nairobi](/guides/moving-to-nairobi#if-you-are-coming-to-work).
+
+## Decide these five things first
+
+The form takes an hour. These decisions take longer, and changing them later costs money.
+
+1. **Who owns what.** Two friends at 50/50 can block each other for ever. Think about 51/49, or a written rule for breaking a tie.
+2. **What each brings.** One has the money and the other does the work? Write down what happens if the worker leaves after six months.
+3. **How many shares.** A simple number such as 1,000 is easy to divide later.
+4. **Who can sign at the bank.** Two together is safer.
+5. **The name.** Check that the web address and the social media names are free too.
+
+## Choosing a name that gets through
+
+Names are refused when they're too close to one that exists, too general ("Nairobi Traders"),
+or suggest a link to government, a bank or an insurer. Send three that are truly different.
+"Baraka Foods", "Baraka Foods Kenya" and "Baraka Food Company" count as one.
+
+## The first 90 days
+
+| When | What |
+| --- | --- |
+| Week 1 | Save the certificate, CR12 and PIN in three places |
+| Week 2 | Bank account, first deposit from each owner |
+| Week 3 | eTIMS, letterhead, invoice numbers |
+| Month 1 | County permit; NSSF, SHA and PAYE if you have staff |
+| Month 2 | Bookkeeping: an hour every Friday |
+| Month 3 | Put the tax and annual return dates in the calendar |
+
+## Do you need a company at all?
+
+If you're testing an idea alone, a **business name** is cheaper and has far less paperwork.
+Move to a company when a client insists on it, you take a partner or investor, you sign a lease
+or loan you couldn't pay yourself, or you employ people. See
+[Registering a business](/guides/registering-a-business-in-kenya).
+
+## Mistakes people regret
+
+- Putting a cousin down as director "to make up the numbers". They have real rights and duties.
+- Paying company money into a personal account. Limited liability gets weaker each time.
+- Letting an agent register with **their** email and phone. You then can't get in.
+- Registering, never trading, and never filing. Penalties grow in silence. If it's finished, close it properly.
 
 ## Next
 

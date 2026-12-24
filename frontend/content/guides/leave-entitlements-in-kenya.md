@@ -3,6 +3,7 @@ title: Leave in Kenya - annual, sick and maternity leave
 short_title: Leave entitlements
 description: The leave every employee in Kenya is owed under the Employment Act - annual, sick, maternity, paternity and pre-adoptive leave, public holidays and leave pay.
 date_created: 2026-11-14
+date_updated: 2026-12-24
 ---
 
 The **Employment Act 2007** sets the minimum leave for every employee in
@@ -77,6 +78,44 @@ same leave rights. See [Hiring household staff](/guides/hiring-household-staff).
 Raise it in writing and keep copies. If it is not resolved, the county
 **labour office** can call a conciliation meeting. See
 [Working in Kenya](/guides/working-in-kenya#when-things-go-wrong).
+
+## How leave builds up
+
+{{ ANNUAL_LEAVE_DAYS }} days over twelve months is **{{ ANNUAL_LEAVE_DAYS / 12 }} days for every month worked**.
+
+| You have worked | Leave earned at the legal minimum |
+| --- | --- |
+| 2 months | {{ ANNUAL_LEAVE_DAYS / 6 }} days |
+| 4 months | {{ ANNUAL_LEAVE_DAYS / 3 }} days |
+| 8 months | {{ ANNUAL_LEAVE_DAYS / 12 * 8 }} days |
+| 12 months | {{ ANNUAL_LEAVE_DAYS }} days |
+
+Your contract decides whether Saturday counts as a working day. It matters: a week off
+uses five days in one office and six in another.
+
+**An example.** Atieno resigns after eight months, having taken five days. She earned 14,
+so nine are left. Her employer either lets her take them during the notice, if both agree,
+or pays for them in her final dues.
+
+## Asking so that you get it
+
+1. Look at the calendar first. Leave around Easter, Madaraka Day or Christmas goes a
+   long way, and everyone else knows it too. Ask by October for December.
+2. Apply in writing or on the HR system. A nod in the corridor isn't approval.
+3. Say who covers your work.
+4. Don't buy the ticket until you have the reply.
+
+An employer can say no to **these dates** for a good reason. They can't say no to leave
+altogether, year after year.
+
+## Common questions
+
+- **Can I be told when to take leave?** Often, yes. Schools and factories close at set times. Check the contract.
+- **I fell ill during my leave.** Get a medical certificate and ask for the days to be changed to sick leave. Policies differ.
+- **Does leave carry over?** Usually only part of it, and with a time limit. Get any longer arrangement in writing.
+- **I'm on probation.** You earn leave from the first day, though many employers ask you to wait before taking it.
+- **Maternity leave of six months?** It has been proposed, not passed. The law still says {{ MATERNITY_LEAVE_MONTHS }} months, as of December 2026.
+- **A sick child?** There's no separate legal leave for that. Most people use annual leave, or an arrangement with their manager.
 
 ## Next
 

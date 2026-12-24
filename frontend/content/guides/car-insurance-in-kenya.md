@@ -3,6 +3,7 @@ title: "Car insurance in Kenya - comprehensive or third party?"
 short_title: Car insurance
 description: How car insurance works in Kenya - third party vs comprehensive, what it costs as a share of the car's value, excess protector, and how to make a claim.
 date_created: 2026-09-28
+date_updated: 2026-12-24
 ---
 
 Every car on a Kenyan road must be insured for at least **third-party**
@@ -70,6 +71,56 @@ without paying out more, and too little means a lower payout.
 
 The previous owner's policy does not pass to you. Insure it in your name
 before driving it away. See [Transferring a logbook](/guides/transferring-a-car-logbook).
+
+## A worked example
+
+A car valued at KES 1.2 million:
+
+| | Third party | Comprehensive at 4% |
+| --- | --- | --- |
+| Premium before levies | about 7,500 | 48,000 |
+| You hit another car | They're paid | They're paid |
+| Your own repair, 180,000 | You pay it all | You pay the excess |
+| Car stolen | You lose 1.2 million | Paid at market value, less the excess |
+
+Comprehensive costs about 40,000 more here. Over ten years without a claim that's a lot of
+money, and one theft pays it all back. A simple test: **could you buy the car again next
+month?** If not, insure it fully. For a car worth 250,000, third party with fire and theft is
+often enough.
+
+## Compare policies, not prices
+
+Put these side by side for each quote:
+
+1. The **excess**, as a percentage and as a minimum in shillings.
+2. The extra excess for young or new drivers.
+3. The limit for damage to other people's property.
+4. Which garages you may use.
+5. Whether floods, riots and theft of parts such as side mirrors are included.
+6. How many days of a hire car.
+7. Whether you may use it for **Uber, deliveries or hire**. Private cover usually stops there.
+
+## Paying in instalments
+
+Many insurers split the premium over two or three months. Cover ends if a payment is missed, and
+the certificate on the windscreen won't tell you. Put the dates in your phone.
+
+## After a crash, in the first hour
+
+Move people to safety, call for help if anyone is hurt, then photograph the road, both number
+plates, both insurance details and the damage. Get names and numbers from two witnesses. Don't
+sign a paper admitting fault, and don't agree a cash deal at the roadside if anyone is injured.
+See [After a car accident](/guides/after-a-car-accident-in-kenya).
+
+## Why claims are refused
+
+- The driver had no valid licence, or had been drinking.
+- The car was used for hire on a private policy.
+- The accident was reported weeks later.
+- Repairs began before the assessor came.
+- The value, the age of the driver or an earlier crash wasn't declared.
+
+Refused unfairly? See [Insurance claims and complaints](/guides/insurance-claims-and-complaints-in-kenya).
 
 ## Next
 

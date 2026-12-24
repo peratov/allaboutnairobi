@@ -3,6 +3,7 @@ title: Home and contents insurance in Kenya
 short_title: Home insurance
 description: Home insurance in Kenya - buildings vs contents, domestic packages, all-risks cover for phones and laptops, exclusions, and claiming after a burglary.
 date_created: 2026-11-10
+date_updated: 2026-12-24
 ---
 
 Few Nairobi tenants insure what they own, and most only think of it after a
@@ -77,6 +78,52 @@ from.
 Insurers often ask about grilles, a guard, an alarm or a gated compound, and
 some give a better rate for them. See
 [Home security in Nairobi](/guides/home-security-in-nairobi).
+
+## Add up what you own
+
+Most people guess half. Go room by room with your phone and count what it would cost to buy
+again **today**:
+
+| Room | Example, KES |
+| --- | --- |
+| Living room: TV, sofa, table, speaker | 210,000 |
+| Kitchen: fridge, cooker, washing machine, pans | 190,000 |
+| Bedrooms: beds, mattresses, wardrobes | 160,000 |
+| Clothes and shoes for two | 150,000 |
+| Phones and laptops, listed separately | 240,000 |
+| **Total** | **950,000** |
+
+If you insured this for 475,000 and lost a TV worth 80,000, the insurer could pay 40,000,
+less the excess. That's the "average" rule above, in shillings.
+
+## Is it worth it for you?
+
+- **Yes**, if a fire or burglary would send you to a loan app, or you employ someone at home.
+- **Yes**, if you live on the top floor under an old roof, or on the ground floor by a drain.
+- **Perhaps not**, if you own a bed, a phone and a gas cooker. Put the premium into savings.
+
+Ask your landlord what the building's policy covers. It covers the building and never your sofa.
+
+## Ten questions for the broker
+
+1. What's the excess on burglary, and on water damage?
+2. Do you pay for a burst pipe, and for the flat below me?
+3. Is theft by someone I let in covered?
+4. How many days may the house stand empty?
+5. Do you want grilles or a particular lock?
+6. Are power surges included?
+7. Is my laptop covered in a café? In a car?
+8. New for old, or less for age?
+9. Are my flatmate's things included? Usually not.
+10. How long did your last burglary claim take?
+
+Get the answers by email. An answer on the phone can't be shown later.
+
+## While you're paying for it
+
+Send an updated list once a year, and when you buy something large. Tell the insurer when you
+move: cover belongs to the **address**. Photograph receipts, because till paper fades. And keep
+the policy number somewhere that won't burn with the house.
 
 ## Next
 

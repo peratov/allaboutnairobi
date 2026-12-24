@@ -3,6 +3,7 @@ title: Registering a business in Kenya
 short_title: Registering a business
 description: Business name or limited company, registering on eCitizen, KRA PIN and eTIMS, turnover tax and VAT, and Nairobi's Unified Business Permit.
 date_created: 2026-09-23
+date_updated: 2026-12-24
 ---
 
 Starting a small business in Nairobi is mostly online now. The order below is
@@ -76,6 +77,50 @@ Register as an employer with **NSSF**, **SHA** (for [[SHIF]]) and, for the
 Foreigners can own Kenyan businesses and companies, but working in one needs a
 permit - usually a **Class G** permit for investors. See
 [Moving to Nairobi](/guides/moving-to-nairobi#if-you-are-coming-to-work).
+
+## Which structure? Three people
+
+- **Achieng sells cakes from home.** A business name in her own name. If it works, she can change to a company.
+- **Brian and Fatuma open a salon with a loan.** A company: they share the risk, and the shares say who owns what.
+- **Three architects set up together.** An LLP, or a company, on the advice of an accountant.
+
+| | Business name | Company | LLP |
+| --- | --- | --- | --- |
+| Your house is at risk for its debts | Yes | Generally no | Generally no |
+| Can have shareholders | No | Yes | Partners |
+| Paperwork each year | Little | More | In between |
+| Large clients accept it | Sometimes | Yes | Usually |
+| Easy to close | Yes | Slower | Slower |
+
+## A small shop's first month
+
+1. Register the name.
+2. Open a separate till or paybill, so that sales and pocket money never mix.
+3. Look at the premises, and ask the **neighbouring shop** what the permit cost them.
+4. Read the lease: goodwill, deposit, who repairs the shutter.
+5. Apply for the county permit.
+6. Set up eTIMS before the first sale.
+7. Get a fire extinguisher and its certificate. Inspectors ask.
+8. Insure the stock.
+
+## Money to have before opening
+
+Count the rent and deposit, fittings, permits, first stock and signs. Then add **three months
+of rent and wages**. Most small businesses that close didn't have a bad idea. They ran out of
+cash before the customers came.
+
+## Records that take ten minutes a day
+
+Write down sales, costs, who owes you and what you owe. Photograph receipts the same day. Pay
+yourself a fixed amount weekly, however small. With this, a tax return takes an evening and a
+bank can say yes to a loan.
+
+## Watch out for
+
+- "Officers" collecting fees in cash. Real fees are paid online, and you get a receipt.
+- Letters asking for payment to be listed in a "business directory".
+- Agents who keep your login.
+- Landlords who want a year in advance.
 
 ## Next
 
