@@ -226,9 +226,11 @@ async function suite(env) {
 	check('the old password admin is gone', (await get('admin')).status === 404);
 	const overview = await aget('overview');
 	check('the admin sees the pending place', overview.body.counts.pending === 1 && overview.body.pending[0].slug === 'sarit-centre' && overview.body.pending[0].contact_email === 'desk@saritcentre.example');
+	check('the listings count what waits for its place', (await aget('items')).body.counts.waiting === 1);
 	check('the admin sees what the pending place has logged', (await aget('place', { slug: 'sarit-centre' })).body.waiting === 1);
 	const approve = await apost('place', { action: 'approve', slug: 'sarit-centre' });
 	check('approval keeps the place\'s own link, and issues none', approve.status === 200 && !approve.body.link && (await get('portal', {}, portalKey)).body.place?.status === 'active');
+	check('and once approved, nothing waits', (await aget('items')).body.counts.waiting === 0);
 	check('approval publishes what it logged while it waited', (await get('item', { ref: waitingRef })).status === 200);
 	await post('portal', { action: 'close', ref: waitingRef }, portalKey);
 	check('an approved place cannot rename itself', (await post('portal', { action: 'details', name: 'Somewhere Else', hours: '', collect_note: '', contact_public: 'Customer service desk' }, portalKey)).body.place.name === 'Sarit Centre');

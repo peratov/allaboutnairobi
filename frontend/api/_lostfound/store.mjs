@@ -62,6 +62,8 @@ const DEFAULTS = {
 	pulse_meta: () => ({}),
 	play_days: () => ({}),
 	prompt_days: () => ({}),
+	// Donations the owner records by hand. See ../_admin/donations.mjs.
+	coffee_donations: () => ({}),
 	// The newsletter. Subscribers are written with write(), under a hash of the
 	// address; see ../_news/handlers.mjs.
 	nl_subscribers: () => ({}),

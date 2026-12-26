@@ -48,6 +48,24 @@ function isIosSafari() {
 	return iOS && realSafari;
 }
 
+/** The broad family of device, and nothing finer: what the counts are split by. */
+function platform() {
+	const ua = navigator.userAgent;
+	if (/iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) return 'ios';
+	if (/Android/i.test(ua)) return 'android';
+	if (/Windows|Macintosh|Linux|CrOS/.test(ua)) return 'desktop';
+	return 'other';
+}
+
+/** One step, added to the day's total by /api/prompts. Admin -> App installs. */
+function report(action) {
+	const body = JSON.stringify({ kind: 'install', action, platform: platform() });
+	try {
+		if (navigator.sendBeacon?.('/api/prompts?r=report', new Blob([body], { type: 'application/json' }))) return;
+	} catch { /* fall back to fetch */ }
+	fetch('/api/prompts?r=report', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true }).catch(() => {});
+}
+
 function wasDismissed() {
 	try {
 		return localStorage.getItem(DISMISSED_KEY) === 'yes';
@@ -65,8 +83,31 @@ function remember() {
 }
 
 export default function initializeInstallPrompt() {
+	if (document.querySelector('[data-admin]')) return;
+
+	if (isInstalled()) {
+		// The installed app, opened: counted once a session.
+		try {
+			if (!sessionStorage.getItem('install-app-open')) {
+				sessionStorage.setItem('install-app-open', '1');
+				report('launch');
+			}
+		} catch { /* storage refused: not counted */ }
+		return;
+	}
+
 	const panel = document.querySelector('[data-install]');
-	if (!panel || isInstalled() || wasDismissed()) return;
+	if (!panel) return;
+
+	// Before the "dismissed" check: a reader who once said no can still install
+	// from the browser's own menu, and that is an install.
+	window.addEventListener('appinstalled', () => {
+		report('installed');
+		panel.hidden = true;
+		remember();
+	});
+
+	if (wasDismissed()) return;
 
 	const button = panel.querySelector('[data-install-button]');
 	const dismiss = panel.querySelector('[data-install-dismiss]');
@@ -74,8 +115,19 @@ export default function initializeInstallPrompt() {
 
 	let deferred = null;
 
+	// The card sits above the footer, so "offered" is when it comes on screen,
+	// not when it is there to be scrolled to.
+	let watcher = null;
+
 	function show() {
 		panel.hidden = false;
+		if (watcher || !('IntersectionObserver' in window)) return;
+		watcher = new IntersectionObserver((entries) => {
+			if (!entries.some((entry) => entry.isIntersecting)) return;
+			watcher.disconnect();
+			report('offer');
+		}, { threshold: 0.5 });
+		watcher.observe(panel);
 	}
 
 	function hide() {
@@ -83,6 +135,7 @@ export default function initializeInstallPrompt() {
 	}
 
 	dismiss.addEventListener('click', () => {
+		report('notnow');
 		hide();
 		remember();
 	});
@@ -102,17 +155,13 @@ export default function initializeInstallPrompt() {
 
 		deferred.prompt();
 		const { outcome } = await deferred.userChoice;
+		report(outcome === 'accepted' ? 'accept' : 'refuse');
 		deferred = null;
 		hide();
 
 		// A refusal is an answer. Asking again next week is what makes these
 		// things hated.
 		if (outcome === 'dismissed') remember();
-	});
-
-	window.addEventListener('appinstalled', () => {
-		hide();
-		remember();
 	});
 
 	// iOS Safari: no event is coming, so show the instructions instead - but

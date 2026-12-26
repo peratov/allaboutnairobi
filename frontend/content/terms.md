@@ -267,7 +267,16 @@ guide useful?" prompt under a guide reports the same way: shown, answered or
 not, and the score. Each report is added to a count for the day and thrown
 away. It carries nothing about you, your connection or the page you were on.
 (A score also goes to Google Analytics with the guide it was for, which is how
-each guide's score is worked out.)
+each guide's score is worked out.) The "Buy me a coffee" links are counted the
+same way: which one was seen and which was pressed, added to the day's totals,
+nothing about who. Whether anyone paid is known only to Buy Me a Coffee, under
+[its own privacy policy](https://buymeacoffee.com/privacy-policy).
+
+**Installing the site as an app** is counted the same way: when the card that
+offers it comes on screen, whether you said yes, no or "not now", whether your
+browser reported the app installed, and, once installed, that the app was
+opened (once a visit). Each count carries only the broad kind of device -
+Android, iPhone or iPad, computer - and nothing about you.
 
 **Your location, once.** Before your first vote your browser asks whether this
 site may know where your phone is. If you allow it, the position - rounded to

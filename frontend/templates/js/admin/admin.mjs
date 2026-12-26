@@ -1,9 +1,10 @@
 // The admin, at /admin: the site owner's dashboard.
 //
-// Three groups. Analytics - traffic and search from Google, reader ratings,
-// and lost and found's own trends. Manage - listings, places, reports, the
-// events calendar, Nairobi Pulse's questions and the newsletter. Site - the
-// notice, the settings, the activity log and the deployment's health.
+// Grouped by what the owner is doing. How we are doing - the overview and
+// goals. Readers - traffic and search from Google, ratings, prompts, app
+// installs and calendars. Lost & found. Community - Nairobi Pulse, events, the
+// newsletter and donations. Site - the notice, settings, the activity log and
+// the deployment's health.
 //
 // One page, routed by its #fragment (#traffic, #item=REF, #place=slug...), so
 // the back button works and any view can be bookmarked. The frame - sidebar,
@@ -16,8 +17,8 @@
 
 import { element } from '/js/utils/format.mjs';
 import { shrinkPoster } from '/js/utils/shrink-poster.mjs';
-import { categoryLabel, categoryOptions, copy, districtName, districtOptions, placeKindLabel, vocab } from '/js/lostfound/common.mjs';
-import { barList, fmt, kpi, lineChart, splitBar, table } from '/js/admin/charts.mjs';
+import { categoryLabel, categoryOptions, categoryShort, copy, districtName, districtOptions, districtShort, icon, placeIcon, placeKindLabel, vocab } from '/js/lostfound/common.mjs';
+import { barList, columns, fmt, funnel, kpi, lineChart, splitBar, table } from '/js/admin/charts.mjs';
 
 const root = document.querySelector('[data-admin]');
 const $ = (selector) => root?.querySelector(selector);
@@ -26,26 +27,41 @@ const $$ = (selector) => [...(root?.querySelectorAll(selector) || [])];
 // Each view's title in the top bar, and the line above it.
 const VIEWS = {
 	overview: ['Overview', 'Today'],
-	goals: ['Goals', 'Analytics · how we are doing against our targets'],
-	traffic: ['Traffic', 'Analytics · Google Analytics'],
-	search: ['Search', 'Analytics · Search Console'],
-	ratings: ['Ratings', 'Analytics · reader votes'],
-	trends: ['Lost & found', 'Analytics · trends'],
-	prompts: ['Prompts', 'Analytics · Pulse and ratings, asked and answered'],
-	calendar: ['Add to calendar', 'Analytics · events sent to a calendar, and subscriptions'],
-	listings: ['Listings', 'Manage'],
-	places: ['Places', 'Manage'],
-	reports: ['Reports', 'Manage'],
-	events: ['Events', 'Manage · sent in, and the calendar'],
-	pulse: ['Nairobi Pulse', 'Manage · questions, and how Nairobi answers'],
-	newsletter: ['Newsletter', 'Manage · the list, issues and sending'],
+	goals: ['Goals', 'How we are doing against our targets'],
+	traffic: ['Traffic', 'Readers · Google Analytics'],
+	search: ['Search', 'Readers · Search Console'],
+	ratings: ['Ratings', 'Readers · votes under the guides'],
+	prompts: ['Prompts', 'Readers · Pulse, ratings and coffee, asked and answered'],
+	installs: ['App installs', 'Readers · offered, installed and opened'],
+	calendar: ['Add to calendar', 'Readers · events sent to a calendar, and subscriptions'],
+	listings: ['Listings', 'Lost & found'],
+	places: ['Places', 'Lost & found'],
+	reports: ['Reports', 'Lost & found'],
+	trends: ['Trends', 'Lost & found · listings, returns and replies'],
+	pulse: ['Nairobi Pulse', 'Community · questions, and how Nairobi answers'],
+	events: ['Events', 'Community · sent in, and the calendar'],
+	newsletter: ['Newsletter', 'Community · the list, issues and sending'],
+	donations: ['Donations', 'Community · what Buy me a coffee brought in'],
 	settings: ['Settings', 'Site'],
 	activity: ['Activity', 'Site · every admin action'],
 	site: ['Health', 'Site'],
 };
-const ANALYTICS = ['goals', 'traffic', 'search', 'ratings', 'prompts', 'calendar', 'trends'];
+// The sidebar's groups, for the section tabs on a narrow screen. The same as
+// `nav` in admin.html.jinja; change both together.
+const GROUPS = [
+	['overview', 'goals'],
+	['traffic', 'search', 'ratings', 'prompts', 'installs', 'calendar'],
+	['listings', 'places', 'reports', 'trends'],
+	['pulse', 'events', 'newsletter', 'donations'],
+	['settings', 'activity', 'site'],
+];
 // The phone's tab bar has five places; everything else is under More.
-const TABBAR = { overview: 'overview', goals: 'analytics', traffic: 'analytics', search: 'analytics', ratings: 'analytics', trends: 'analytics', prompts: 'analytics', calendar: 'analytics', listings: 'listings', events: 'events' };
+const TABBAR = {
+	overview: 'overview',
+	traffic: 'analytics', search: 'analytics', ratings: 'analytics', prompts: 'analytics', installs: 'analytics', calendar: 'analytics',
+	events: 'events',
+	listings: 'listings', places: 'listings', reports: 'listings', trends: 'listings',
+};
 
 const ITEM_STATUS = { open: 'Open', expired: 'Expired', returned: 'Back with owner', closed: 'Closed', hidden: 'Taken down', waiting: 'Waiting for its place' };
 const PLACE_STATUS = { pending: 'Waiting', active: 'Active', suspended: 'Suspended', rejected: 'Turned down' };
@@ -70,7 +86,7 @@ class AdminError extends Error {
 }
 
 let refreshing = false;
-const FRESHABLE = new Set(['traffic', 'search', 'ratings', 'lostfound', 'live', 'prompts', 'calendar', 'goals']);
+const FRESHABLE = new Set(['traffic', 'search', 'ratings', 'lostfound', 'live', 'prompts', 'installs', 'calendar', 'goals']);
 
 async function api(route, { params = {}, body } = {}) {
 	if (refreshing && FRESHABLE.has(route)) params = { ...params, fresh: '1' };
@@ -93,6 +109,7 @@ async function api(route, { params = {}, body } = {}) {
 		throw new AdminError('Signed out.', 401, 'auth');
 	}
 	if (!response.ok) throw new AdminError(payload.error || 'Something went wrong.', response.status, payload.code || 'server');
+	if (body && route !== 'overview') badgesSoon();
 	return payload;
 }
 
@@ -124,27 +141,39 @@ function notice(message, tone = 'error') {
 	return element('p', { class: `admin-notice is-${tone}`, role: tone === 'error' ? 'alert' : 'status', text: message });
 }
 
+// "30 Oct" this year, "30 Oct 2025" before it: a table of dates needs no year it already knows.
+const shortDay = (iso) => {
+	if (!iso) return '';
+	const d = new Date(`${String(iso).slice(0, 10)}T12:00:00Z`);
+	return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', ...(d.getUTCFullYear() === new Date().getFullYear() ? {} : { year: 'numeric' }) });
+};
+const itemArt = (item, size = '') => element('span', { class: `admin-lf-art is-${item.kind}${size ? ` is-${size}` : ''}` }, [icon(item.category)]);
+const reportsChip = (n) => (n ? chip(`${n} report${n === 1 ? '' : 's'}`, 'bad') : null);
+const itemWhere = (item) => [item.place ? item.place.name : item.place_text, districtShort(item.district)].filter(Boolean).join(' · ');
+
 function itemRow(item) {
 	return element('li', {}, [
-		element('a', { class: 'admin-row', href: `#item=${item.ref}` }, [
-			element('span', { class: 'admin-row-top' }, [
-				kindChip(item.kind),
-				element('span', { class: 'admin-ref', text: item.ref }),
-				statusChip(item.status),
-				item.flags ? chip(`${item.flags} report${item.flags === 1 ? '' : 's'}`, 'bad') : null,
+		element('a', { class: 'admin-row admin-lf-row', href: `#item=${item.ref}` }, [
+			itemArt(item),
+			element('span', { class: 'admin-lf-row-text' }, [
+				element('span', { class: 'admin-row-top' }, [kindChip(item.kind), statusChip(item.status), reportsChip(item.flags)]),
+				element('strong', { text: item.title }),
+				element('span', { class: 'admin-row-meta', text: [item.ref, categoryShort(item.category), itemWhere(item), `listed ${when(item.created_at)}`].filter(Boolean).join(' · ') }),
 			]),
-			element('strong', { text: item.title }),
-			element('span', { class: 'admin-row-meta', text: [categoryLabel(item.category), item.place ? `Held at ${item.place.name}` : item.place_text, `listed ${when(item.created_at)}`].filter(Boolean).join(' · ') }),
 		]),
 	]);
 }
 
+
 function placeRow(place) {
 	return element('li', {}, [
-		element('a', { class: 'admin-row', href: `#place=${place.slug}` }, [
-			element('span', { class: 'admin-row-top' }, [placeChip(place.status), element('span', { class: 'admin-ref', text: placeKindLabel(place.kind) })]),
-			element('strong', { text: place.name }),
-			element('span', { class: 'admin-row-meta', text: [place.address, districtName(place.district), `asked ${when(place.created_at)}`].filter(Boolean).join(' · ') }),
+		element('a', { class: 'admin-row admin-lf-row', href: `#place=${place.slug}` }, [
+			element('span', { class: 'admin-lf-art is-place' }, [placeIcon(place.kind)]),
+			element('span', { class: 'admin-lf-row-text' }, [
+				element('span', { class: 'admin-row-top' }, [placeChip(place.status), element('span', { class: 'admin-ref', text: placeKindLabel(place.kind) })]),
+				element('strong', { text: place.name }),
+				element('span', { class: 'admin-row-meta', text: [place.address, districtShort(place.district), `asked ${when(place.created_at)}`].filter(Boolean).join(' · ') }),
+			]),
 		]),
 	]);
 }
@@ -217,6 +246,10 @@ const panel = $('[data-drawer-body]');
 
 // --- toasts -----------------------------------------------------------------------------------------
 
+// A toast stays long enough to be read: eight seconds, counted only while
+// the tab is on screen and the pointer is not over it. An error stays until
+// it is dismissed. Before 2026-12-10 every toast left after four seconds,
+// whether or not anyone was looking.
 function toast(message, tone = 'info') {
 	const box = $('[data-toasts]');
 	if (!box) return;
@@ -225,8 +258,21 @@ function toast(message, tone = 'info') {
 		element('button', { type: 'button', class: 'aa-toast-close', 'aria-label': 'Dismiss', text: '×', onclick: () => item.remove() }),
 	]);
 	box.append(item);
-	setTimeout(() => item.classList.add('is-leaving'), 4200);
-	setTimeout(() => item.remove(), 4700);
+	while (box.children.length > 4) box.firstElementChild.remove();
+	if (tone === 'error') return;
+	let left = 8000;
+	let started = 0;
+	let timer = 0;
+	let held = false;
+	const leave = () => { item.classList.add('is-leaving'); setTimeout(() => item.remove(), 500); };
+	const run = () => { if (timer || held || document.hidden || !item.isConnected) return; started = Date.now(); timer = setTimeout(leave, left); };
+	const hold = () => { if (!timer) return; clearTimeout(timer); timer = 0; left = Math.max(1500, left - (Date.now() - started)); };
+	item.addEventListener('pointerenter', () => { held = true; hold(); });
+	item.addEventListener('pointerleave', () => { held = false; run(); });
+	const seen = () => (document.hidden ? hold() : run());
+	document.addEventListener('visibilitychange', seen);
+	new MutationObserver((_, watcher) => { if (!item.isConnected) { document.removeEventListener('visibilitychange', seen); watcher.disconnect(); } }).observe(box, { childList: true });
+	run();
 }
 
 // --- loading --------------------------------------------------------------------------------------------
@@ -242,8 +288,12 @@ function skeleton() {
 
 // Sub-navigation for the analytics views, shown on a phone where the four
 // share one tab.
+// On a narrow screen the sidebar is gone, so each view carries its group's
+// other views as a row of tabs.
 function analyticsNav(current) {
-	return element('nav', { class: 'aa-subnav aa-only-narrow', 'aria-label': 'Analytics' }, ANALYTICS.map((id) => element('a', {
+	const group = GROUPS.find((g) => g.includes(current));
+	if (!group || group.length < 2) return null;
+	return element('nav', { class: 'aa-subnav aa-only-narrow', 'aria-label': 'This section' }, group.map((id) => element('a', {
 		href: `#${id}`, text: VIEWS[id][0], ...(id === current ? { 'aria-current': 'page' } : {}),
 	})));
 }
@@ -295,6 +345,8 @@ async function showOverview() {
 	if (c.eventsPending) needs.push([`${c.eventsPending} event${c.eventsPending === 1 ? '' : 's'} sent in, waiting for approval`, '#events', 'warn']);
 	if (data.flagged.length) needs.push([`${data.flagged.length} reported listing${data.flagged.length === 1 ? '' : 's'}`, '#reports', 'bad']);
 	if (site?.latest && site.deploy.sha && site.latest.sha !== site.deploy.sha) needs.push(['The live site is behind master: a build may have failed', '#site', 'bad']);
+	if (site?.githubState === 'rejected') needs.push(['GitHub no longer accepts the token: events cannot be published', '#site', 'bad']);
+	if (site?.githubState === 'no-access') needs.push(['The GitHub token cannot reach this repository: events cannot be published', '#site', 'bad']);
 	if (site) for (const [key, label] of [['database', 'the database'], ['dailyPurge', 'the daily purge']]) if (!site.settings[key]) needs.push([`${label} is not set up`, '#site', 'bad']);
 	if (!trafficData.ready) needs.push(['Google Analytics is not connected', '#traffic', 'warn']);
 	if (!searchData.ready) needs.push(['Search Console is not connected', '#search', 'warn']);
@@ -313,7 +365,7 @@ async function showOverview() {
 		goalsGlance(goalsData),
 		section('Needs you', needs.length
 			? element('ul', { class: 'admin-needs' }, needs.map(([text, href, tone]) => element('li', { class: `is-${tone}` }, [element('a', { href, text })])))
-			: element('p', { class: 'admin-empty', text: 'Nothing. Every place and event is decided, nothing is reported, and the site is up to date.' })),
+			: element('p', { class: 'admin-empty', text: 'Nothing. Everything sent in is decided, nothing is reported, and the site is up to date.' })),
 		trafficData.ready ? section('Visitors', lineChart({ dates: trafficData.daily.map((d) => d.date), series: [{ name: 'Visitors', values: trafficData.daily.map((d) => d.users), tone: 'a' }, { name: 'Page views', values: trafficData.daily.map((d) => d.views), tone: 'b' }] })) : null,
 		section('Lost and found', [
 			element('div', { class: 'admin-stats' }, [
@@ -408,6 +460,23 @@ async function showSearch() {
 				element('p', { class: 'admin-hint', text: 'Positions 11 to 20, seen at least 20 times. A better page moves these most.' }),
 				table(withPage, d.nearlyThere, { filename: `page-two-${d.days}d`, empty: 'None right now.' }),
 			]),
+			section('Every search, and the page it lands on', [
+				element('p', { class: 'admin-hint', text: 'Up to a thousand searches, most seen first. Filter by words, by page, by where it ranks and by how often it is chosen - the searches a page is seen for are what its title should answer.' }),
+				table(withPage, d.pairs || [], {
+					filename: `searches-by-page-${d.days}d`,
+					filter: true,
+					placeholder: 'Filter searches',
+					facets: [
+						{ label: 'Page', all: 'Every page', value: (r) => new URL(r.page).pathname },
+						{ label: 'Position', all: 'Any position', value: (r) => (r.position <= 3 ? 'top' : r.position <= 10 ? 'one' : r.position <= 20 ? 'two' : 'far'),
+							options: [['top', 'Top 3'], ['one', '4 to 10'], ['two', '11 to 20'], ['far', 'Beyond 20']] },
+						{ label: 'Clicks', all: 'Any click-through', value: (r) => (!r.clicks ? 'none' : r.ctr < 0.01 ? 'low' : r.ctr < 0.02 ? 'mid' : 'good'),
+							options: [['none', 'No clicks'], ['low', 'Under 1%'], ['mid', '1 to 2%'], ['good', '2% or more']] },
+						{ label: 'Seen', all: 'Any number of impressions', value: (r) => (r.impressions >= 500 ? 'big' : r.impressions >= 100 ? 'mid' : 'small'),
+							options: [['big', '500 or more'], ['mid', '100 to 499'], ['small', 'Under 100']] },
+					],
+				}),
+			]),
 			section('Top queries', table(qCols, d.queries, { filename: `queries-${d.days}d` })),
 			section('Top pages', table([{ label: 'Page', value: (r) => new URL(r.key).pathname, href: (r) => r.key, external: true }, ...qCols.slice(1)], d.pages, { filename: `search-pages-${d.days}d` })),
 			section('Devices', splitBar(d.devices.map((x) => ({ label: x.key.toLowerCase(), value: x.clicks })))),
@@ -418,10 +487,87 @@ async function showSearch() {
 	return [analyticsNav('search'), element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
 }
 
+// Five little columns, one per score, coloured bad to good, so the shape -
+// loved, hated, split - reads at a glance. Ratings and Prompts both use it.
+function ratingSpread(spread, large = false) {
+	const max = Math.max(...spread, 1);
+	return element('span', { class: `rating-spread${large ? ' is-large' : ''}`, role: 'img', 'aria-label': spread.map((n, i) => `${n} voted ${i + 1}`).join(', ') },
+		spread.map((n, i) => element('span', { class: `rating-col is-${i + 1}${n ? '' : ' is-zero'}` }, [
+			element('span', { class: 'rating-count', text: n ? String(n) : '' }),
+			element('span', { class: 'rating-bar', style: `height:${n ? Math.max(12, (n / max) * 100) : 0}%` }),
+			element('span', { class: 'rating-score', text: String(i + 1) }),
+		])));
+}
+
+// A "shown, then acted on" table: each row a bar as long as its share of the
+// busiest row, filled by how many acted, and the rate coloured against the
+// average of all rows - so the moment that works, and the one that is in the
+// way, stand out without reading a number. The CSV keeps the plain counts.
+function rateTable(rows, { head, shownWord, actedWord, digits = 0, filename, empty: none }) {
+	const sorted = [...rows].sort((a, b) => b.shown - a.shown);
+	const max = Math.max(...sorted.map((r) => r.shown), 1);
+	const shownAll = sorted.reduce((a, r) => a + r.shown, 0);
+	const actedAll = sorted.reduce((a, r) => a + r.acted, 0);
+	const average = shownAll ? actedAll / shownAll : 0;
+	const rate = (r) => (r.shown ? r.acted / r.shown : 0);
+	const tone = (r) => {
+		if (r.shown < 5) return 'is-thin';
+		const v = rate(r);
+		if (v >= average * 1.15) return 'is-good';
+		if (v <= average * 0.6) return 'is-bad';
+		return 'is-mid';
+	};
+	const funnel = (r) => element('span', { class: `rate-funnel ${tone(r)}` }, [
+		element('span', { class: 'rate-track', style: `width:${Math.max(4, (r.shown / max) * 100).toFixed(1)}%`, 'aria-hidden': 'true' }, [
+			element('span', { class: 'rate-fill', style: `width:${r.shown ? Math.min(100, (r.acted / r.shown) * 100).toFixed(1) : 0}%` }),
+		]),
+		element('span', { class: 'rate-words' }, [
+			element('strong', { text: fmt.int(r.acted) }),
+			` ${actedWord} of ${fmt.int(r.shown)} ${shownWord}`,
+		]),
+	]);
+	const rateCell = (r) => element('span', { class: `rate-pill ${tone(r)}`, title: r.shown < 5 ? 'Too few to judge' : `Average ${fmt.pct(average, digits)}`, text: fmt.pct(rate(r), digits) });
+	const labelCell = (r) => {
+		const name = r.href ? element('a', { href: r.href, text: r.label }) : r.label;
+		return r.note ? element('span', { class: 'rate-label' }, [name, element('small', { text: r.note })]) : name;
+	};
+	return [
+		table([
+			{ label: head, value: (r) => r.label, format: (_, r) => labelCell(r) },
+			{ label: shownWord[0].toUpperCase() + shownWord.slice(1), value: (r) => r.shown, csvOnly: true },
+			{ label: actedWord[0].toUpperCase() + actedWord.slice(1), value: (r) => r.acted, format: (_, r) => funnel(r) },
+			{ label: 'Rate', value: (r) => rate(r).toFixed(4), numeric: true, format: (_, r) => rateCell(r) },
+		], sorted, { filename, empty: none }),
+		sorted.length > 1 && shownAll ? element('p', { class: 'admin-hint' }, [
+			`Average ${fmt.pct(average, digits)}. `,
+			element('span', { class: 'rate-pill is-good is-key', text: 'above' }), ' well above it, ',
+			element('span', { class: 'rate-pill is-bad is-key', text: 'below' }), ' well below, grey under 5 shown.',
+		]) : null,
+	];
+}
+
 async function showRatings() {
 	const d = await api('ratings');
 	if (!d.ready) return [analyticsNav('ratings'), notReady(d, 'ratings')];
 	const stars = (n) => `${n.toFixed(2)} / 5`;
+	// The mean: a number and a five-step meter once there are enough votes;
+	// before that, how far the guide is from having a score at all.
+	const meanCell = (r) => {
+		if (!r.enough) {
+			const share = Math.min(1, r.votes / d.minVotes);
+			return element('span', { class: 'rating-wait', title: `A score is shown from ${d.minVotes} votes` }, [
+				element('span', { class: 'rating-wait-text', text: `${r.votes} of ${d.minVotes} votes` }),
+				element('span', { class: 'rating-wait-bar', 'aria-hidden': 'true' }, [element('span', { style: `width:${(share * 100).toFixed(0)}%` })]),
+			]);
+		}
+		const tone = r.mean >= 4 ? 'is-good' : r.mean >= 3 ? 'is-warn' : 'is-bad';
+		return element('span', { class: `rating-mean ${tone}` }, [
+			element('strong', { text: r.mean.toFixed(1) }),
+			element('span', { class: 'rating-meter', 'aria-hidden': 'true' }, [1, 2, 3, 4, 5].map((n) =>
+				element('span', { style: `--fill:${Math.max(0, Math.min(1, r.mean - (n - 1))) * 100}%` }))),
+		]);
+	};
+	const spreadCell = ratingSpread;
 	return [
 		analyticsNav('ratings'),
 		element('div', { class: 'kpis' }, [
@@ -429,14 +575,14 @@ async function showRatings() {
 			kpi('Mean score', d.mean, { format: (n) => (d.votes ? stars(n) : '–') }),
 			kpi('Guides with a published score', d.guides.filter((g) => g.enough).length, { note: `${d.minVotes}+ votes each` }),
 		]),
-		section('Every vote', splitBar(d.spread.map((n, i) => ({ label: `${i + 1}★`, value: n })))),
+		section('Every vote', d.votes ? spreadCell(d.spread, true) : element('p', { class: 'admin-empty', text: 'No votes yet.' })),
 		section('By guide', [
 			element('p', { class: 'admin-hint', text: `Lowest first among guides with ${d.minVotes} or more votes - the ones most worth rewriting. Under ${d.minVotes} votes a mean is noise, and the site publishes none.` }),
 			table([
 				{ label: 'Guide', value: (r) => r.guide, href: (r) => `/${r.guide}`, external: true },
 				{ label: 'Votes', value: (r) => r.votes, numeric: true, format: fmt.int },
-				{ label: 'Mean', value: (r) => (r.enough ? r.mean : null), numeric: true, format: (v) => (v === null ? 'too few' : stars(v)) },
-				{ label: '1★ 2★ 3★ 4★ 5★', value: (r) => r.spread.join('  ') },
+				{ label: 'Score', value: (r) => (r.enough ? r.mean.toFixed(2) : ''), numeric: true, format: (_, r) => meanCell(r) },
+				{ label: 'Votes by score', value: (r) => r.spread.map((n, i) => `${i + 1}:${n}`).join(' '), format: (_, r) => spreadCell(r.spread) },
 			], d.guides, { filename: 'ratings', empty: 'No ratings yet.' }),
 		]),
 	];
@@ -449,6 +595,21 @@ async function showTrends() {
 		if (!d.ready) return holder.replaceChildren(notReady(d, 'lostfound'));
 		const t = d.totals;
 		const rate = (g) => (g.listed ? `${Math.round((g.returned / g.listed) * 100)}% back` : '');
+		const average = t.listed ? t.returned / t.listed : 0;
+		// Listed as the bar, returned filled green inside it; the share back
+		// turns green where it beats the average.
+		const group = (g, label) => ({
+			label,
+			value: g.listed,
+			part: g.returned,
+			sub: rate(g),
+			subTone: g.listed >= 5 && g.returned / g.listed > average * 1.15 ? 'good' : '',
+			note: [g.lost ? `${fmt.int(g.lost)} lost` : '', g.found ? `${fmt.int(g.found)} found` : ''].filter(Boolean).join(' · '),
+		});
+		const key = element('ul', { class: 'bars-key', 'aria-hidden': 'true' }, [
+			element('li', {}, [element('span', { class: 'is-whole' }), 'Listed']),
+			element('li', {}, [element('span', { class: 'is-part' }), 'Back with owners']),
+		]);
 		holder.replaceChildren(
 			element('div', { class: 'kpis' }, [
 				kpi('Listed', t.listed, { note: `${t.lost} lost · ${t.found} found` }),
@@ -457,22 +618,32 @@ async function showTrends() {
 				kpi('Replies', t.replies),
 				kpi('Median time to return', t.medianDaysToReturn ?? 0, { format: (n) => (t.medianDaysToReturn === null ? '–' : `${n} days`), note: t.timedReturns ? `from ${t.timedReturns} returns` : 'counted from returns marked from now on' }),
 			]),
-			section('Listed every day', lineChart({ dates: d.daily.map((x) => x.date), series: [{ name: 'Lost', values: d.daily.map((x) => x.lost), tone: 'lost' }, { name: 'Found', values: d.daily.map((x) => x.found), tone: 'found' }] })),
+			section('From listing to return', [
+					element('p', { class: 'admin-hint', text: 'Every listing in this period: how many someone replied to, and how many ended with the thing back with its owner.' }),
+					funnel([
+						{ label: 'Listed', value: t.listed, help: `${fmt.int(t.lost)} lost · ${fmt.int(t.found)} found` },
+						{ label: 'Someone replied', value: t.withReply, help: `${fmt.int(t.replies)} replies in all` },
+						{ label: 'Back with its owner', value: t.returned, help: t.medianDaysToReturn === null ? '' : `in ${t.medianDaysToReturn} days, the median` },
+					]),
+				]),
+				section('Listed every day', lineChart({ dates: d.daily.map((x) => x.date), series: [{ name: 'Lost', values: d.daily.map((x) => x.lost), tone: 'lost' }, { name: 'Found', values: d.daily.map((x) => x.found), tone: 'found' }] })),
 			element('div', { class: 'admin-pair' }, [
-				section('By category', barList(d.categories.map((g) => ({ label: categoryLabel(g.key), value: g.listed, sub: rate(g) })))),
-				section('By district', barList(d.districts.map((g) => ({ label: districtName(g.key) || 'No district given', value: g.listed, sub: rate(g) })))),
+				section('By category', [key, barList(d.categories.map((g) => group(g, categoryLabel(g.key))))]),
+				section('By constituency', [key.cloneNode(true), barList(d.districts.map((g) => group(g, districtName(g.key) || 'No constituency given')))]),
 			]),
-			section('Places', table([
-				{ label: 'Place', value: (r) => r.name, href: (r) => `#place=${r.slug}` },
-				{ label: 'Listed', value: (r) => r.listed, numeric: true, format: fmt.int },
-				{ label: 'Back with owners', value: (r) => r.returned, numeric: true, format: fmt.int },
-			], d.places, { filename: `places-${d.days}d`, empty: 'No places have joined yet.' })),
+			section('Places', [
+					element('p', { class: 'admin-hint', text: 'What each place listed in this period, and how much of it went back to its owner, against the average across places.' }),
+					...rateTable(d.places.map((r) => ({ label: r.name, href: `#place=${r.slug}`, shown: r.listed, acted: r.returned })),
+						{ head: 'Place', shownWord: 'listed', actedWord: 'returned', filename: `places-${d.days}d`, empty: 'No places have joined yet.' }),
+				]),
 			element('p', { class: 'admin-hint', text: `All time: ${fmt.int(d.allTime.listed)} listed, ${fmt.int(d.allTime.returned)} back with their owners.` }),
 		);
 	};
 	await draw();
 	return [analyticsNav('trends'), element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
 }
+
+const count = (n, noun) => `${fmt.int(n)} ${noun}${Math.round(n) === 1 ? '' : 's'}`;
 
 // --- Prompts: the Pulse card and the rating prompt, shown and answered -----------------------------
 //
@@ -482,7 +653,10 @@ async function showTrends() {
 
 const PULSE_WHY = { reading: 'After reading a while', leaving: 'Heading for the tabs', back: 'The back gesture', page: '/pulse\'s own button', test: '?pulse=ask (you)' };
 const PULSE_OUTCOME = { answered: 'Answered', notnow: 'Not now', close: 'Closed', never: "Don't ask me again", ignored: 'Left it open' };
+const SUPPORT_WHERE = { guide: 'End of a guide', rating: 'After a good rating', footer: 'Footer link' };
 const RATING_OUTCOME = { scored: 'Rated the guide', dismissed: 'Dismissed', ignored: 'Left it open' };
+// What each outcome means, for its colour: green is what we hoped for, rust is a reader put off.
+const OUTCOME_TONE = { answered: 'good', scored: 'good', notnow: 'mid', close: 'muted', dismissed: 'muted', ignored: 'faint', never: 'bad' };
 
 // --- goals ------------------------------------------------------------------------------------------
 //
@@ -680,6 +854,137 @@ function goalsGlance(d) {
 	]);
 }
 
+// --- donations -------------------------------------------------------------------------------
+
+const dollars = (n) => `$${(Number(n) || 0).toLocaleString('en-GB', { minimumFractionDigits: Number.isInteger(Number(n)) ? 0 : 2, maximumFractionDigits: 2 })}`;
+const monthLabel = (key) => new Date(`${key}-15T12:00:00Z`).toLocaleDateString('en-GB', { month: 'short', ...(key.slice(0, 4) === String(new Date().getFullYear()) ? {} : { year: '2-digit' }) });
+
+// Buy Me a Coffee tells the site nothing, so donations are recorded here by
+// hand from its dashboard and set beside what the site counts itself: the ask
+// seen, and pressed.
+async function showDonations() {
+	const holder = element('div');
+	let editing = null;
+
+	const date = element('input', { type: 'date', required: '', 'aria-label': 'Day it came in' });
+	const coffees = element('input', { type: 'number', min: '1', step: '1', inputmode: 'numeric', required: '', 'aria-label': 'Coffees' });
+	const amount = element('input', { type: 'number', min: '0.01', step: '0.01', inputmode: 'decimal', required: '', 'aria-label': 'US dollars received' });
+	const source = element('select', { 'aria-label': 'Paid through' });
+	const note = element('input', { type: 'text', maxlength: '200', 'data-clarity-mask': 'true', placeholder: 'Optional, e.g. after the newsletter', 'aria-label': 'Note' });
+	const formStatus = element('div', { 'aria-live': 'polite' });
+	const saveButton = element('button', { type: 'submit', class: 'admin-button is-primary', text: 'Record it' });
+	const cancelButton = element('button', { type: 'button', class: 'admin-button', text: 'Cancel', hidden: '' });
+	const reset = () => {
+		editing = null;
+		date.value = new Date().toISOString().slice(0, 10);
+		date.max = date.value;
+		coffees.value = '';
+		amount.value = '';
+		source.value = 'bmc';
+		note.value = '';
+		saveButton.textContent = 'Record it';
+		cancelButton.hidden = true;
+		formStatus.replaceChildren();
+	};
+	const form = element('form', { class: 'admin-form donation-form' }, [
+		element('div', { class: 'admin-filter-pair' }, [
+			element('label', {}, [element('span', { text: 'Day it came in' }), date]),
+			element('label', {}, [element('span', { text: 'Paid through' }), source]),
+		]),
+		element('div', { class: 'admin-filter-pair' }, [
+			element('label', {}, [element('span', { text: 'Coffees' }), coffees]),
+			element('label', {}, [element('span', { text: 'US dollars received' }), amount]),
+		]),
+		element('label', {}, [element('span', { text: 'Note' }), note]),
+		element('p', { class: 'admin-hint', text: 'From the Buy Me a Coffee dashboard: the day, how many coffees, and what reached you after its fee, in US dollars. Several on one day can be one record. Never a supporter\'s name, number or email.' }),
+		element('div', { class: 'admin-actions' }, [saveButton, cancelButton]),
+		formStatus,
+	]);
+	cancelButton.addEventListener('click', reset);
+	form.addEventListener('submit', async (event) => {
+		event.preventDefault();
+		saveButton.disabled = true;
+		try {
+			await api('donations', { body: { action: editing ? 'edit' : 'add', id: editing || undefined, date: date.value, coffees: Number(coffees.value), amount: Number(amount.value), source: source.value, note: note.value } });
+			toast(editing ? 'Changed.' : 'Recorded.', 'good');
+			reset();
+			await draw();
+		} catch (error) {
+			if (error.code !== 'auth') formStatus.replaceChildren(notice(error.message));
+		} finally {
+			saveButton.disabled = false;
+		}
+	});
+
+	const draw = async () => {
+		const d = await api('donations', { params: { days: String(rangeDays) } });
+		if (!source.options.length) {
+			source.append(...Object.entries(d.sources).map(([v, l]) => element('option', { value: v, text: l })));
+			reset();
+		}
+		const f = d.funnel;
+		const edit = (r) => {
+			editing = r.id;
+			date.value = r.date;
+			coffees.value = String(r.coffees);
+			amount.value = String(r.amount);
+			source.value = r.source;
+			note.value = r.note || '';
+			saveButton.textContent = 'Save changes';
+			cancelButton.hidden = false;
+			form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+			coffees.focus({ preventScroll: true });
+		};
+		const remove = async (r) => {
+			if (!window.confirm(`Delete the record for ${day(r.date)}: ${r.coffees} coffee${r.coffees === 1 ? '' : 's'}, ${dollars(r.amount)}?`)) return;
+			try {
+				await api('donations', { body: { action: 'delete', id: r.id } });
+				toast('Deleted.', 'good');
+				if (editing === r.id) reset();
+				await draw();
+			} catch (error) {
+				if (error.code !== 'auth') toast(error.message, 'error');
+			}
+		};
+		const stale = d.daysSinceLast === null || d.daysSinceLast > 14;
+		holder.replaceChildren(...[
+			element('div', { class: 'kpis' }, [
+				kpi(`Received, last ${d.days} days`, d.current.amount, { previous: d.previous.amount, format: dollars }),
+				kpi(`Coffees, last ${d.days} days`, d.current.coffees, { previous: d.previous.coffees }),
+				kpi('This month', d.thisMonth.amount, { format: dollars, note: `${fmt.int(d.thisMonth.coffees)} coffee${d.thisMonth.coffees === 1 ? '' : 's'}` }),
+				kpi('All time', d.allTime.amount, { format: dollars, note: d.allTime.coffees ? `${fmt.int(d.allTime.coffees)} ${d.allTime.coffees === 1 ? 'coffee' : 'coffees'}, about ${dollars(d.allTime.amount / d.allTime.coffees)} each` : 'nothing recorded yet' }),
+			]),
+			stale ? notice(d.last ? `Nothing recorded for ${d.daysSinceLast} days. Buy Me a Coffee sends the site nothing, so this page knows only what is added here - check its dashboard.` : 'Nothing recorded yet. Buy Me a Coffee sends the site nothing, so this page knows only what is added here, from its dashboard.', 'info') : null,
+			element('div', { class: 'admin-pair' }, [
+				section('Record a donation', form),
+				section(`From the ask to a coffee, last ${d.days} days`, [
+					funnel([
+						{ label: 'Saw the ask', help: 'a card, link or thanks half on screen', value: f.seen },
+						{ label: 'Pressed Buy me a coffee', value: f.pressed },
+						{ label: 'Coffees recorded', help: 'added here by hand', value: f.coffees },
+					]),
+					element('p', { class: 'admin-hint', text: 'The first two are counted by the site; the last is what you record. A coffee is not tied to a press - someone may pay days later, or come from elsewhere - so the last step is a rough match, not a measurement.' }),
+				]),
+			]),
+			section('Each month', columns(d.months.map((m) => ({ label: m.month, short: monthLabel(m.month), value: m.amount })), { format: dollars, shares: false, empty: 'Nothing recorded in the last twelve months.' })),
+			d.bySource.length > 1 ? section('Paid through', barList(d.bySource.map((s) => ({ label: s.label, value: s.amount, sub: `${fmt.int(s.coffees)} ${s.coffees === 1 ? 'coffee' : 'coffees'}` })), { format: dollars })) : null,
+			section('Records', table([
+				{ label: 'Day', value: (r) => r.date, format: (v) => day(v) },
+				{ label: 'Coffees', value: (r) => r.coffees, numeric: true },
+				{ label: 'US dollars', value: (r) => r.amount, numeric: true, format: (v) => dollars(v) },
+				{ label: 'Through', value: (r) => d.sources[r.source] || r.source },
+				{ label: 'Note', value: (r) => r.note || '' },
+				{ label: '', value: () => '', format: (_, r) => element('span', { class: 'admin-actions' }, [
+					element('button', { type: 'button', class: 'admin-link-button', text: 'Edit', onclick: () => edit(r) }),
+					element('button', { type: 'button', class: 'admin-link-button', text: 'Delete', onclick: () => remove(r) }),
+				]) },
+			], d.rows, { filename: 'donations', empty: 'No donations recorded yet.' })),
+		].filter(Boolean));
+	};
+	await draw();
+	return [analyticsNav('donations'), element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
+}
+
 async function showPrompts() {
 	const holder = element('div');
 	const draw = async () => {
@@ -723,16 +1028,14 @@ async function showPrompts() {
 			})),
 			section('Which moment works', [
 				element('p', { class: 'admin-hint', text: 'What opened each card, and how many of those were answered. A moment that is shown often and rarely answered is one readers find in the way.' }),
-				table([
-					{ label: 'What opened it', value: (r) => r.label },
-					{ label: 'Shown', value: (r) => r.shown, numeric: true, format: fmt.int },
-					{ label: 'Answered', value: (r) => r.answered, numeric: true, format: fmt.int },
-					{ label: 'Rate', value: (r) => (r.shown ? r.answered / r.shown : 0), numeric: true, format: (v) => fmt.pct(v, 0) },
-				], Object.keys(PULSE_WHY).map((id) => ({ label: PULSE_WHY[id], shown: pulse.shown?.[id] || 0, answered: pulse.answeredBy?.[id] || 0 })).filter((r) => r.shown), { filename: `pulse-moments-${d.days}d`, empty: 'No cards shown in this period.' }),
+				...rateTable(
+					Object.keys(PULSE_WHY).map((id) => ({ label: PULSE_WHY[id], shown: pulse.shown?.[id] || 0, acted: pulse.answeredBy?.[id] || 0 })).filter((r) => r.shown),
+					{ head: 'What opened it', shownWord: 'shown', actedWord: 'answered', filename: `pulse-moments-${d.days}d`, empty: 'No cards shown in this period.' },
+				),
 			]),
 			element('div', { class: 'admin-pair' }, [
 				section('What readers did with the card', shown
-					? splitBar(Object.keys(PULSE_OUTCOME).map((id) => ({ label: PULSE_OUTCOME[id], value: pulse.outcome?.[id] || 0 })).filter((r) => r.value))
+					? splitBar(Object.keys(PULSE_OUTCOME).map((id) => ({ label: PULSE_OUTCOME[id], tone: OUTCOME_TONE[id], value: pulse.outcome?.[id] || 0 })).filter((r) => r.value))
 					: empty('No cards shown in this period.')),
 				section('Answers in a row', [
 					element('p', { class: 'admin-hint', text: 'How many questions a card got through, offering the next after each answer.' }),
@@ -740,7 +1043,7 @@ async function showPrompts() {
 				]),
 			]),
 			section('The location check', [
-				element('p', { class: 'admin-hint', text: 'Asked once, before a reader\'s first vote. Of those asked: shared and inside Nairobi, outside it, refused by the browser, or no fix. Anyone may name their constituency instead.' }),
+				element('p', { class: 'admin-hint', text: 'Asked once, before a reader\'s first vote. Of those asked: shared and inside Nairobi, chose their constituency from the list, outside it, refused by the browser, or no fix.' }),
 				barList([
 					{ label: 'Asked', value: locate.asked || 0 },
 					{ label: 'Shared, in Nairobi', value: locate.ok || 0, sub: share(locate.ok || 0, locate.asked) },
@@ -753,9 +1056,16 @@ async function showPrompts() {
 			]),
 			element('div', { class: 'admin-pair' }, [
 				section('The rating prompt', rating.shown
-					? splitBar(Object.keys(RATING_OUTCOME).map((id) => ({ label: RATING_OUTCOME[id], value: rating.outcome?.[id] || 0 })).filter((r) => r.value))
+					? splitBar(Object.keys(RATING_OUTCOME).map((id) => ({ label: RATING_OUTCOME[id], tone: OUTCOME_TONE[id], value: rating.outcome?.[id] || 0 })).filter((r) => r.value))
 					: empty('Not shown in this period.')),
-				section('Scores given', barList(['5', '4', '3', '2', '1'].map((k) => ({ label: `${k} out of 5`, value: scores[k] || 0, sub: share(scores[k] || 0, scored) })), { empty: 'No scores yet.' })),
+				section('Scores given', scored ? ratingSpread(['1', '2', '3', '4', '5'].map((k) => scores[k] || 0), true) : empty('No scores yet.')),
+			]),
+			section('Buy me a coffee', [
+				element('p', { class: 'admin-hint', text: 'Where the ask was seen and where it was pressed. "Seen" is the card or link half on screen, or the thanks after a rating of 4 or 5. A press opens the Buy Me a Coffee page - whether anyone paid is in its own dashboard, and in Donations once you record it.' }),
+				...rateTable(
+					Object.entries(SUPPORT_WHERE).map(([id, label]) => ({ label, shown: c.support?.seen?.[id] || 0, acted: c.support?.click?.[id] || 0 })).filter((r) => r.shown || r.acted),
+					{ head: 'Where', shownWord: 'seen', actedWord: 'pressed', digits: 1, filename: `coffee-${d.days}d`, empty: 'Nothing counted in this period yet.' },
+				),
 			]),
 			element('p', { class: 'admin-hint', text: `Since counting began on ${day(d.first)}: ${count(total(d.allTime.pulse?.shown), 'card')} shown and ${count(d.allTime.pulse?.answers || 0, 'vote')} from them; ${count(d.allTime.rating?.shown || 0, 'rating prompt')} and ${count(total(d.allTime.rating?.score), 'rating')}. Which guide a rating was for is in Ratings, from GA4.` }),
 		);
@@ -764,8 +1074,72 @@ async function showPrompts() {
 	return [analyticsNav('prompts'), element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
 }
 
+// The app: offered, installed, opened. From the same day documents as the
+// prompts (kind "install" - see _prompts/handlers.mjs and install-prompt.mjs).
 const PLATFORM_LABELS = { android: 'Android', ios: 'iPhone and iPad', desktop: 'Computer', other: 'Other' };
-const vocabPlatforms = (d) => d.vocab?.platforms || ['android', 'ios', 'desktop', 'other'];
+
+
+async function showInstalls() {
+	const holder = element('div');
+	const draw = async (fresh = false) => {
+		const d = await api('installs', { params: { days: String(rangeDays), ...(fresh ? { fresh: '1' } : {}) } });
+		const total = (map) => Object.values(map || {}).reduce((a, n) => a + (typeof n === 'number' ? n : 0), 0);
+		const c = d.current.install || {};
+		const p = d.previous.install || {};
+		const all = d.allTime.install || {};
+		if (!total(all.offer) && !total(all.launch) && !total(all.installed)) {
+			holder.replaceChildren(section('Nothing counted yet', [
+				element('p', { text: 'The card that invites a reader to install the site, above the footer, reports when it comes on screen, what the reader did with it and whether the browser installed the app; the installed app reports each time it is opened. The first counts appear here within a minute of the first invitation.' }),
+				element('p', { class: 'admin-hint', text: 'Only Chrome, Edge and Samsung Internet on Android and computers can be asked to install. On an iPhone it is Share, then Add to Home Screen, which no page can see happen - opens of the installed app are how those installs show up.' }),
+			]));
+			return;
+		}
+		const share = (n, of) => (of ? `${Math.round((n / of) * 100)}% of ${fmt.int(of)}` : '');
+		const offered = total(c.offer);
+		const accepted = total(c.accept);
+		const installed = total(c.installed);
+		const opens = total(c.launch);
+		const platforms = vocabPlatforms(d);
+		holder.replaceChildren(
+			element('div', { class: 'kpis' }, [
+				kpi('Invitations shown', offered, { previous: total(p.offer), spark: d.daily.map((x) => x.installOffers) }),
+				kpi('Said yes', accepted, { previous: total(p.accept), note: share(accepted, offered) }),
+				kpi('Installed', installed, { previous: total(p.installed), spark: d.daily.map((x) => x.installs), note: 'the browser confirmed it' }),
+				kpi('App opens', opens, { previous: total(p.launch), spark: d.daily.map((x) => x.launches), note: 'the installed app, once a visit' }),
+				kpi('"Not now"', total(c.notnow), { previous: total(p.notnow), invert: true, note: share(total(c.notnow), offered) }),
+				kpi('Installed, all time', total(all.installed), { note: `${fmt.int(total(all.launch))} app opens since counting began` }),
+			]),
+			section('Every day', lineChart({
+				dates: d.daily.map((x) => x.date),
+				series: [
+					{ name: 'Installed', values: d.daily.map((x) => x.installs), tone: 'a' },
+					{ name: 'App opens', values: d.daily.map((x) => x.launches), tone: 'b' },
+				],
+				label: 'App installs and opens by day',
+			})),
+			section('From invitation to app', [
+				funnel([
+					{ label: 'Invitation shown', value: offered },
+					{ label: 'Said yes', value: accepted, help: "in the browser's own dialog" },
+					{ label: 'Installed', value: installed, help: 'Android and computers only' },
+				]),
+				element('p', { class: 'admin-hint', text: 'An iPhone shows the two steps instead of a button, and never says whether they were followed: its installs appear only as app opens.' }),
+			]),
+			section('By device', table([
+				{ label: 'Device', value: (r) => PLATFORM_LABELS[r.id] || r.id },
+				{ label: 'Shown', value: (r) => c.offer?.[r.id] || 0, numeric: true, format: fmt.int },
+				{ label: 'Said yes', value: (r) => c.accept?.[r.id] || 0, numeric: true, format: fmt.int },
+				{ label: 'Said no', value: (r) => c.refuse?.[r.id] || 0, numeric: true, format: fmt.int },
+				{ label: 'Not now', value: (r) => c.notnow?.[r.id] || 0, numeric: true, format: fmt.int },
+				{ label: 'Installed', value: (r) => c.installed?.[r.id] || 0, numeric: true, format: fmt.int },
+				{ label: 'App opens', value: (r) => c.launch?.[r.id] || 0, numeric: true, format: fmt.int },
+			], platforms.map((id) => ({ id })).filter((r) => ['offer', 'accept', 'refuse', 'notnow', 'installed', 'launch'].some((k) => c[k]?.[r.id])), { filename: `installs-by-device-${d.days}d`, empty: 'Nothing in this period.' })),
+			element('p', { class: 'admin-hint' }, [`${fmt.day(d.from)} – ${fmt.day(d.to)}, against the ${d.days} days before. Counts only: nothing about who installed. `, element('button', { type: 'button', class: 'admin-link-button', text: 'Refresh now', onclick: () => draw(true) })]),
+		);
+	};
+	await draw();
+	return [element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
+}
 
 // Add to calendar (calendar-sheet.mjs): how often a card's sheet is opened,
 // which calendar readers choose, and how they subscribe to every event.
@@ -829,16 +1203,57 @@ async function showCalendar() {
 		);
 	};
 	await draw();
-	return [analyticsNav('calendar'), element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
+	return [element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
 }
+const vocabPlatforms = (d) => d.vocab?.platforms || ['android', 'ios', 'desktop', 'other'];
 
 const listingState = { status: '', kind: '', category: '', q: '', page: 0 };
 
+// The listings as a table: what, where, when, replies and where it stands,
+// under tabs that say how many are in each state.
 async function showListings(preset) {
 	if (preset !== undefined) Object.assign(listingState, { status: preset, page: 0 });
+	const tabs = element('div');
 	const results = element('div', { 'aria-live': 'polite' });
 	const more = element('button', { type: 'button', class: 'admin-button', hidden: '', text: 'Show more' });
+	let rows = [];
 	let searchTimer = null;
+
+	const columns = [
+		{
+			label: 'Listing',
+			value: (r) => `${r.ref} ${r.title}`,
+			format: (_, r) => element('a', { class: 'admin-lf-cell', href: `#item=${r.ref}` }, [
+				itemArt(r, 'small'),
+				element('span', {}, [element('strong', { text: r.title }), element('small', { text: `${r.ref} · ${categoryShort(r.category)}` })]),
+			]),
+		},
+		{ label: 'Kind', value: (r) => (r.kind === 'lost' ? 'Lost' : 'Found'), format: (_, r) => kindChip(r.kind) },
+		{ label: 'Where', value: (r) => itemWhere(r), format: (v, r) => element('span', { class: 'admin-lf-where' }, [r.place ? element('a', { href: `#place=${r.place.slug}`, text: r.place.name }) : element('span', { text: r.place_text || '' }), r.district ? element('small', { text: districtShort(r.district) }) : null]) },
+		{ label: 'Happened', value: (r) => day(r.happened_on), format: (_, r) => element('span', { class: 'admin-nowrap', text: shortDay(r.happened_on) }) },
+		{ label: 'Listed', value: (r) => when(r.created_at), format: (_, r) => element('span', { class: 'admin-nowrap', text: shortDay(r.created_at) }) },
+		{ label: 'Replies', value: (r) => r.replies || 0, numeric: true, format: (v) => (v ? element('strong', { text: String(v) }) : '—') },
+		{ label: 'Status', value: (r) => ITEM_STATUS[r.status] || r.status, format: (_, r) => element('span', { class: 'admin-shop-chips' }, [statusChip(r.status), reportsChip(r.flags)]) },
+		{ label: 'Reference', value: (r) => r.ref, csvOnly: true },
+		{ label: 'Title', value: (r) => r.title, csvOnly: true },
+	];
+	const draw = () => {
+		const filtered = listingState.q || listingState.kind || listingState.category;
+		// A table on a wide screen; on a phone, where a table becomes a card of
+		// six labelled lines a listing, the rows the overview uses.
+		results.replaceChildren(
+			element('div', { class: 'admin-lf-wide' }, [table(columns, rows, { filename: 'lost-and-found-listings', empty: filtered || listingState.status ? 'Nothing matches.' : 'Nothing has been listed yet.' })]),
+			rows.length ? element('ul', { class: 'admin-list admin-lf-narrow' }, rows.map(itemRow)) : null,
+		);
+	};
+
+	function drawTabs(counts) {
+		const n = (k) => (counts ? ` ${fmt.int(counts[k] || 0)}` : '');
+		tabs.replaceChildren(segmented(
+			[['', `All${n('all')}`], ...Object.entries(ITEM_STATUS).map(([k, label]) => [k, `${label}${n(k)}`])],
+			listingState.status, (v) => { listingState.status = v; load(); }, 'Status',
+		));
+	}
 
 	async function load(append = false) {
 		listingState.page = append ? listingState.page + 1 : 0;
@@ -846,9 +1261,9 @@ async function showListings(preset) {
 		for (const key of ['status', 'kind', 'category', 'q']) if (listingState[key]) params[key] = listingState[key];
 		try {
 			const data = await api('items', { params });
-			const rows = data.items.map(itemRow);
-			if (append) results.querySelector('ul')?.append(...rows);
-			else results.replaceChildren(data.items.length ? element('ul', { class: 'admin-list' }, rows) : empty('Nothing matches.'));
+			rows = append ? rows.concat(data.items) : data.items;
+			if (data.counts) drawTabs(data.counts);
+			draw();
 			more.hidden = !data.more;
 		} catch (error) {
 			if (error.code !== 'auth') results.replaceChildren(notice(error.message));
@@ -863,55 +1278,88 @@ async function showListings(preset) {
 		searchTimer = setTimeout(() => { listingState.q = search.value.trim(); load(); }, 300);
 	});
 
-	const filters = element('div', { class: 'admin-filters' }, [
-		segmented([['', 'All'], ...Object.entries(ITEM_STATUS)], listingState.status, (v) => { listingState.status = v; load(); }, 'Status'),
-		search,
-		element('div', { class: 'admin-filter-pair' }, [
-			selectBox('Lost or found', [['lost', 'Lost'], ['found', 'Found']], listingState.kind, (v) => { listingState.kind = v; load(); }, 'Lost and found'),
+	drawTabs(null);
+	load();
+	return [section('', [
+		tabs,
+		element('div', { class: 'admin-lf-filters' }, [
+			search,
+			selectBox('Lost or found', [['lost', 'Lost'], ['found', 'Found']], listingState.kind, (v) => { listingState.kind = v; load(); }, 'Lost or found'),
 			selectBox('Category', categoryOptions(), listingState.category, (v) => { listingState.category = v; load(); }, 'Any category'),
 		]),
-	]);
-	load();
-	return [section('', [filters, results, more])];
+		results,
+		more,
+	])];
 }
 
+// One listing: what it says, how far along it is, then what can be done.
 async function showItem(ref) {
 	const data = await api('item', { params: { ref } });
 	const draw = (d) => {
 		const i = d.item;
 		const replies = d.claims.reduce((n, c) => ({ ...n, [c.status]: (n[c.status] || 0) + 1 }), {});
 		const open = i.status === 'open';
+		const ended = ['returned', 'closed'].includes(i.status);
+		const steps = [
+			['Listed', when(i.created_at), true],
+			[d.claims.length ? `${d.claims.length} repl${d.claims.length === 1 ? 'y' : 'ies'}` : 'No replies yet', d.claims.length ? `latest ${when(d.claims[0].created_at)}` : '', d.claims.length > 0],
+			replies.accepted ? ['A match', 'accepted by the lister', true] : null,
+			ended ? [i.status === 'returned' ? 'Back with its owner' : 'Closed', when(i.ended_at), true]
+				: i.status === 'waiting' ? ['Not public yet', 'its place is not approved', false]
+				: i.status === 'hidden' ? ['Taken down', 'after reports, or by you', true]
+					: [i.status === 'expired' ? 'Expired' : 'Closes', when(i.expires_at), i.status === 'expired'],
+		].filter(Boolean);
+		const redraw = (next) => panel.replaceChildren(...draw(next).filter(Boolean));
 		return [
-			section('', [
-				element('div', { class: 'admin-row-top' }, [kindChip(i.kind), element('span', { class: 'admin-ref', text: i.ref }), statusChip(i.status), i.flags ? chip(`${i.flags} report${i.flags === 1 ? '' : 's'}`, 'bad') : null]),
-				element('h2', { class: 'admin-title', text: i.title }),
-				i.details ? element('p', { text: i.details }) : null,
-				element('dl', { class: 'admin-facts' }, [
-					fact('Category', categoryLabel(i.category)),
-					fact('Where', [i.place_text, districtName(i.district)].filter(Boolean).join(' · ')),
-					fact('Held at', i.place ? element('a', { href: `#place=${i.place.slug}`, text: i.place.name }) : null),
-					fact(i.kind === 'lost' ? 'Lost on' : 'Found on', day(i.happened_on)),
-					fact('Listed', when(i.created_at)),
-					fact('Closes', when(i.expires_at)),
-					fact('Replies', d.claims.length ? Object.entries(replies).map(([s, n]) => `${n} ${s}`).join(', ') : 'none'),
-					fact('Contact details', i.has_contact ? 'held - not shown here' : 'erased'),
+			element('section', { class: `section admin-panel admin-lf-head is-${i.kind}` }, [
+				element('div', { class: 'admin-lf-head-top' }, [
+					itemArt(i, 'large'),
+					element('div', {}, [
+						element('div', { class: 'admin-row-top' }, [kindChip(i.kind), statusChip(i.status), reportsChip(i.flags), element('span', { class: 'admin-ref', text: i.ref })]),
+						element('h2', { class: 'admin-title', text: i.title }),
+						element('p', { class: 'admin-hint', text: [categoryLabel(i.category), itemWhere(i)].filter(Boolean).join(' · ') }),
+					]),
 				]),
-				element('p', {}, [element('a', { href: `/lost-and-found#item=${i.ref}`, text: 'See it on the site ➞' })]),
+				i.details ? element('blockquote', { class: 'admin-lf-details', text: i.details }) : null,
+				element('ol', { class: 'admin-lf-steps' }, steps.map(([label, sub, done]) => element('li', { class: done ? 'is-done' : '' }, [
+					element('span', { class: 'admin-lf-step-dot', 'aria-hidden': 'true' }),
+					element('strong', { text: label }),
+					sub ? element('small', { text: sub }) : null,
+				]))),
 			]),
-			d.reports.length ? section('Reports', element('ul', { class: 'admin-reasons' }, d.reports.map((r) => element('li', { text: `${r.reason || 'No reason given'} - ${when(r.created_at)}` })))) : null,
+			d.reports.length ? section(`Reports · ${d.reports.length}`, element('ul', { class: 'admin-lf-reasons' }, d.reports.map((r) => element('li', {}, [
+				icon('flag'), element('span', { text: r.reason || 'No reason given' }), element('small', { text: when(r.created_at) }),
+			]))), { class: 'section admin-panel is-highlight' }) : null,
 			section('Actions', [
 				actions([
-					i.status !== 'hidden' && { label: 'Take down', tone: 'bad', confirm: 'Take this listing down? It leaves the site until you restore it.', run: (note) => api('item', { body: { action: 'hide', ref: i.ref, note } }) },
-					(i.status === 'hidden' || i.status === 'closed' || i.status === 'expired') && { label: 'Restore', run: (note) => api('item', { body: { action: 'restore', ref: i.ref, note } }) },
+					(i.status === 'hidden' || i.status === 'closed' || i.status === 'expired') && { label: 'Restore', tone: 'primary', run: (note) => api('item', { body: { action: 'restore', ref: i.ref, note } }) },
+					(open || i.status === 'expired') && { label: open ? 'Extend' : 'Extend and reopen', run: (note) => api('item', { body: { action: 'extend', ref: i.ref, note } }) },
 					open && { label: 'Close', run: (note) => api('item', { body: { action: 'close', ref: i.ref, note } }) },
-					(open || i.status === 'expired') && { label: 'Extend', run: (note) => api('item', { body: { action: 'extend', ref: i.ref, note } }) },
 					i.flags > 0 && { label: 'Clear reports', run: (note) => api('item', { body: { action: 'clearReports', ref: i.ref, note } }) },
-					i.has_contact && { label: 'Erase personal details', tone: 'bad', confirm: 'Erase the name, phone and email on this listing and on every reply to it? This cannot be undone. An open listing is closed too.', run: (note) => api('item', { body: { action: 'erase', ref: i.ref, note } }) },
-				], { noteFor: true, onDone: (next) => panel.replaceChildren(...draw(next).filter(Boolean)) }),
-				element('p', { class: 'admin-hint', text: 'Erase when someone asks for their details to be removed, as /terms says they can.' }),
+					i.status !== 'hidden' && { label: 'Take down', tone: 'bad', confirm: 'Take this listing down? It leaves the site until you restore it.', run: (note) => api('item', { body: { action: 'hide', ref: i.ref, note } }) },
+				], { noteFor: true, onDone: redraw }),
 			]),
-			section('Edit', itemEditor(i, (next) => panel.replaceChildren(...draw(next).filter(Boolean)))),
-			section('Delete for good', itemDeleter(i)),
+			section('', element('dl', { class: 'admin-facts' }, [
+				fact('Category', categoryLabel(i.category)),
+				fact('Where', [i.place_text, districtName(i.district)].filter(Boolean).join(' · ')),
+				fact('Held at', i.place ? element('a', { href: `#place=${i.place.slug}`, text: i.place.name }) : null),
+				fact(i.kind === 'lost' ? 'Lost on' : 'Found on', day(i.happened_on)),
+				fact('Replies', d.claims.length ? Object.entries(replies).map(([s, n]) => `${n} ${s === 'new' ? 'waiting' : s}`).join(', ') : 'none'),
+				fact('Contact details', i.has_contact ? 'held - not shown here' : 'erased'),
+				fact('On the site', i.status === 'hidden' ? 'hidden' : element('a', { href: `/lost-and-found#item=${i.ref}`, text: 'Open it ➞' })),
+			])),
+			element('details', { class: 'section admin-panel admin-lf-more' }, [
+				element('summary', { text: 'Edit the wording' }),
+				itemEditor(i, redraw),
+			]),
+			element('details', { class: 'section admin-panel admin-lf-more is-danger' }, [
+				element('summary', { text: 'Erase or delete' }),
+				i.has_contact ? element('div', { class: 'admin-lf-erase' }, [
+					element('p', { text: 'When someone asks for their details to be removed, as /terms says they can: blanks the name, phone and email on this listing and every reply to it. An open listing closes too.' }),
+					actions([{ label: 'Erase personal details', tone: 'bad', confirm: 'Erase the name, phone and email on this listing and on every reply to it? This cannot be undone.', run: (note) => api('item', { body: { action: 'erase', ref: i.ref, note } }) }], { onDone: redraw }),
+				]) : null,
+				itemDeleter(i),
+			]),
 		];
 	};
 	return draw(data);
@@ -929,7 +1377,7 @@ function itemEditor(item, onSaved) {
 		input('place_text', 'Where', 120),
 		input('happened_on', 'Date', 10, String(item.happened_on || '').slice(0, 10), 'date'),
 		['category', 'Category', selectBox('Category', categoryOptions(), item.category, () => {}, 'Category')],
-		['district', 'District', selectBox('District', districtOptions(), item.district, () => {}, 'No district')],
+		['district', 'Constituency', selectBox('Constituency', districtOptions(), item.district, () => {}, 'No constituency')],
 	];
 	const status = element('div', { 'aria-live': 'polite' });
 	const form = element('form', { class: 'admin-form' }, [
@@ -942,6 +1390,7 @@ function itemEditor(item, onSaved) {
 		event.preventDefault();
 		try {
 			onSaved(await api('item', { body: { action: 'edit', ref: item.ref, fields: Object.fromEntries(fields.map(([key, , node]) => [key, node.value])) } }));
+			toast('Saved.', 'good');
 		} catch (error) {
 			if (error.code !== 'auth') status.replaceChildren(notice(error.message));
 		}
@@ -952,14 +1401,15 @@ function itemEditor(item, onSaved) {
 function itemDeleter(item) {
 	const confirmBox = element('input', { type: 'text', placeholder: item.ref, 'aria-label': `Type ${item.ref} to confirm`, 'data-clarity-mask': 'true' });
 	const status = element('div', { 'aria-live': 'polite' });
-	return element('div', { class: 'admin-action-block' }, [
-		element('p', { text: `Removes the listing, every reply to it and every report about it, permanently. Taking it down is usually enough. Type ${item.ref} to confirm.` }),
+	return element('div', { class: 'admin-action-block admin-lf-delete' }, [
+		element('p', { text: `Delete for good: the listing, every reply to it and every report about it. Taking it down is usually enough. Type ${item.ref} to confirm.` }),
 		confirmBox,
 		element('div', { class: 'admin-actions' }, [element('button', {
 			type: 'button', class: 'admin-button is-bad', text: 'Delete for good',
 			onclick: async () => {
 				try {
 					await api('item', { body: { action: 'delete', ref: item.ref, confirm: confirmBox.value.trim().toUpperCase() } });
+					toast(`${item.ref} deleted.`, 'good');
 					location.hash = 'listings';
 				} catch (error) {
 					if (error.code !== 'auth') status.replaceChildren(notice(error.message));
@@ -972,22 +1422,38 @@ function itemDeleter(item) {
 
 let placeFilter = 'pending';
 
+// Places as cards, under tabs with their counts. All of them are read at once
+// - there are a few dozen at most - and the tabs filter here.
 async function showPlaces(preset) {
 	if (preset !== undefined) placeFilter = preset;
+	const data = await api('places');
+	const counts = data.places.reduce((n, p) => ({ ...n, [p.status]: (n[p.status] || 0) + 1 }), {});
+	if (placeFilter === 'pending' && !counts.pending && data.places.length) placeFilter = 'active';
 	const results = element('div', { 'aria-live': 'polite' });
-	async function load() {
-		try {
-			const data = await api('places', { params: placeFilter ? { status: placeFilter } : {} });
-			results.replaceChildren(list(data.places, placeRow, placeFilter === 'pending' ? 'No places are waiting.' : 'None.'));
-		} catch (error) {
-			if (error.code !== 'auth') results.replaceChildren(notice(error.message));
-		}
-	}
-	load();
-	return [section('', [
-		segmented([['pending', 'Waiting'], ['active', 'Active'], ['suspended', 'Suspended'], ['rejected', 'Turned down'], ['', 'All']], placeFilter, (v) => { placeFilter = v; load(); }, 'Status'),
-		results,
-	])];
+	const draw = () => {
+		const rows = data.places.filter((p) => !placeFilter || p.status === placeFilter);
+		results.replaceChildren(rows.length ? element('ul', { class: 'admin-lf-places' }, rows.map((p) => element('li', {}, [
+			element('a', { class: `admin-lf-place is-${p.status}`, href: `#place=${p.slug}` }, [
+				element('span', { class: 'admin-lf-place-top' }, [
+					element('span', { class: 'admin-lf-art is-place' }, [placeIcon(p.kind)]),
+					placeChip(p.status),
+				]),
+				element('strong', { text: p.name }),
+				element('span', { class: 'admin-hint', text: [placeKindLabel(p.kind), districtShort(p.district)].filter(Boolean).join(' · ') }),
+				element('span', { class: 'admin-lf-place-foot' }, p.status === 'active'
+					? [element('strong', { text: String(p.holding || 0) }), element('span', { text: ` holding now` })]
+					: p.status === 'pending'
+						? [element('span', { text: `Asked ${when(p.created_at)} · check it is real, then approve` })]
+						: [element('span', { text: `Asked ${day(p.created_at)}` })]),
+			]),
+		]))) : empty(placeFilter === 'pending' ? 'No places are waiting.' : 'None.'));
+	};
+	const tabs = segmented([
+		['pending', `Waiting ${counts.pending || 0}`], ['active', `Active ${counts.active || 0}`],
+		['suspended', `Suspended ${counts.suspended || 0}`], ['rejected', `Turned down ${counts.rejected || 0}`], ['', `All ${data.places.length}`],
+	], placeFilter, (v) => { placeFilter = v; draw(); }, 'Status');
+	draw();
+	return [section('', [tabs, results])];
 }
 
 function placeEditor(place, onSaved) {
@@ -996,7 +1462,7 @@ function placeEditor(place, onSaved) {
 		['collect_note', 'Where to collect', 200], ['contact_public', 'Public contact', 60],
 	];
 	const inputs = {};
-	const form = element('form', { class: 'admin-form', hidden: '' });
+	const form = element('form', { class: 'admin-form' });
 	for (const [key, label, max] of fields) {
 		inputs[key] = element('input', { type: 'text', maxlength: String(max), 'data-clarity-mask': 'true' });
 		inputs[key].value = place[key] || '';
@@ -1006,15 +1472,13 @@ function placeEditor(place, onSaved) {
 	inputs.district = selectBox('Constituency', districtOptions(), place.district, () => {}, 'No constituency');
 	form.append(element('label', {}, [element('span', { text: 'Kind of place' }), inputs.kind]), element('label', {}, [element('span', { text: 'Constituency' }), inputs.district]));
 	const status = element('div', { 'aria-live': 'polite' });
-	form.append(element('div', { class: 'admin-actions' }, [
-		element('button', { type: 'submit', class: 'admin-button is-primary', text: 'Save' }),
-		element('button', { type: 'button', class: 'admin-button', text: 'Cancel', onclick: () => { form.hidden = true; } }),
-	]), status);
+	form.append(element('div', { class: 'admin-actions' }, [element('button', { type: 'submit', class: 'admin-button is-primary', text: 'Save' })]), status);
 	form.addEventListener('submit', async (event) => {
 		event.preventDefault();
 		const values = Object.fromEntries(Object.entries(inputs).map(([k, input]) => [k, input.value]));
 		try {
 			onSaved(await api('place', { body: { action: 'edit', slug: place.slug, fields: values } }));
+			toast('Saved.', 'good');
 		} catch (error) {
 			if (error.code !== 'auth') status.replaceChildren(notice(error.message));
 		}
@@ -1026,6 +1490,7 @@ async function showPlace(slug) {
 	const data = await api('place', { params: { slug } });
 	const draw = (d) => {
 		const p = d.place;
+		const redraw = (next) => { if (next) panel.replaceChildren(...draw(next).filter(Boolean)); };
 		const linkBox = d.link ? section('Portal link - shown once', [
 			element('p', { text: p.contact_email ? `Emailed to ${p.contact_email} if email is set up. It is not stored anywhere: copy it now if you need to send it yourself.` : 'It is not stored anywhere: copy it now and send it to the place yourself.' }),
 			element('div', { class: 'admin-link' }, [
@@ -1033,39 +1498,36 @@ async function showPlace(slug) {
 				element('button', { type: 'button', class: 'admin-button is-primary', text: 'Copy', onclick: (e) => copy(d.link, e.currentTarget) }),
 			]),
 		], { class: 'section admin-panel is-highlight' }) : null;
-		const editor = placeEditor(p, (next) => panel.replaceChildren(...draw(next).filter(Boolean)));
+		// Before approving: the three things that make "held at" mean something.
+		// Numbered, not ticked - they are to do, not done.
+		const checks = p.status === 'pending' ? section('Before you approve', [
+			element('p', { class: 'admin-hint', text: p.has_portal
+				? `They already have their portal and can log items; nothing of theirs is public yet. Approving puts up their page${d.waiting ? ` and the ${d.waiting} item${d.waiting === 1 ? '' : 's'} they have logged` : ''}, and emails them that it is live.`
+				: 'They asked before portals were issued at once: approving issues their link.' }),
+			element('ul', { class: 'admin-lf-checks' }, [
+			['Call the number, or write to the email', p.contact_phone || p.contact_email ? `${p.contact_name || 'They'} left ${[p.contact_phone, p.contact_email].filter(Boolean).join(' and ')}.` : 'They left no way to check.'],
+			['The email is the business\'s own', p.contact_email ? (/@(gmail|yahoo|hotmail|outlook|live|icloud)\./i.test(p.contact_email) ? 'A free webmail address: ask who they are at the place.' : `Not a free webmail address: check ${p.contact_email.split('@')[1]} is theirs.`) : 'No email.'],
+			['The address is real', p.address],
+		].map(([label, note], n) => element('li', {}, [element('span', { class: 'admin-lf-check-n', text: String(n + 1) }), element('span', {}, [element('strong', { text: label }), element('small', { text: note })])]))),
+		]) : null;
 		return [
 			linkBox,
-			section('', [
-				element('div', { class: 'admin-row-top' }, [placeChip(p.status), element('span', { class: 'admin-ref', text: placeKindLabel(p.kind) })]),
-				element('h2', { class: 'admin-title', text: p.name }),
-				element('dl', { class: 'admin-facts' }, [
-					fact('Address', p.address),
-					fact('Constituency', districtName(p.district)),
-					fact('Hours', p.hours),
-					fact('Collect from', p.collect_note),
-					fact('Public contact', p.contact_public),
-					fact('Asked by', p.contact_name),
-					fact('Phone', p.contact_phone ? element('a', { href: `tel:${p.contact_phone}`, text: p.contact_phone }) : null),
-					fact('Email', p.contact_email ? element('a', { href: `mailto:${p.contact_email}`, text: p.contact_email }) : null),
-					fact('Asked', when(p.created_at)),
-					fact('Holding now', `${d.holding} item${d.holding === 1 ? '' : 's'}`),
-					fact('Portal', p.has_portal ? 'issued' : 'never issued'),
-					d.waiting ? fact('Logged, not public yet', `${d.waiting} item${d.waiting === 1 ? '' : 's'}`) : null,
+			element('section', { class: 'section admin-panel admin-lf-head' }, [
+				element('div', { class: 'admin-lf-head-top' }, [
+					element('span', { class: 'admin-lf-art is-place is-large' }, [placeIcon(p.kind)]),
+					element('div', {}, [
+						element('div', { class: 'admin-row-top' }, [placeChip(p.status), element('span', { class: 'admin-ref', text: placeKindLabel(p.kind) })]),
+						element('h2', { class: 'admin-title', text: p.name }),
+						element('p', { class: 'admin-hint', text: [p.address, districtShort(p.district)].filter(Boolean).join(' · ') }),
+					]),
 				]),
-				p.status === 'active' ? element('p', {}, [element('a', { href: `/lost-and-found/place?p=${p.slug}`, text: 'See its page on the site ➞' })]) : null,
+				p.status === 'pending' ? null : element('div', { class: 'admin-lf-place-stats' }, [
+					element('span', {}, [element('strong', { text: String(d.holding) }), element('small', { text: 'holding now' })]),
+					element('span', {}, [element('strong', { text: String(d.items.length) }), element('small', { text: d.items.length === 20 ? 'latest listings' : 'listed in all' })]),
+					element('span', {}, [element('strong', { text: p.has_portal ? 'Yes' : 'No' }), element('small', { text: 'portal issued' })]),
+				]),
 			]),
-			// Before approving: what makes "held at" on a listing mean something.
-			p.status === 'pending' ? section('Before you approve', [
-				element('p', { class: 'admin-hint', text: p.has_portal
-					? `They already have their portal and can log items; nothing of theirs is public yet. Approving puts up their page${d.waiting ? ` and the ${d.waiting} item${d.waiting === 1 ? '' : 's'} they have logged` : ''}, and emails them that it is live if email is set up.`
-					: 'They asked before portals were issued at once: approving issues their link.' }),
-				element('ol', {}, [
-					`Call the number they left${p.contact_phone ? `, ${p.contact_phone}` : ''}, and check the place is theirs.`,
-					p.contact_email ? (/@(gmail|yahoo|hotmail|outlook|live|icloud)\./i.test(p.contact_email) ? 'The email is a free webmail address: ask who they are at the place.' : `Check that ${p.contact_email.split('@')[1]} is the business's own.`) : 'They left no email.',
-					`Check the address is real: ${p.address}.`,
-				].map((text) => element('li', { text }))),
-			]) : null,
+			checks,
 			section('Actions', [
 				actions([
 					p.status === 'pending' && { label: p.has_portal ? 'Approve and publish' : 'Approve and issue portal', tone: 'primary', run: (note) => api('place', { body: { action: 'approve', slug: p.slug, note } }) },
@@ -1074,9 +1536,21 @@ async function showPlace(slug) {
 					p.status === 'active' && { label: 'New portal link', confirm: 'Issue a new portal link? The old one stops working at once.', run: (note) => api('place', { body: { action: 'relink', slug: p.slug, note } }) },
 					p.status === 'active' && { label: 'Suspend', tone: 'bad', confirm: `Suspend ${p.name}? Its page and portal stop working until you reactivate it.`, run: (note) => api('place', { body: { action: 'suspend', slug: p.slug, note } }) },
 					p.status === 'suspended' && { label: 'Reactivate', run: (note) => api('place', { body: { action: 'reactivate', slug: p.slug, note } }) },
-					{ label: 'Edit details', run: async () => { editor.hidden = false; editor.querySelector('input')?.focus(); return null; } },
-				], { noteFor: true, onDone: (next) => { if (next) panel.replaceChildren(...draw(next).filter(Boolean)); } }),
-				editor,
+				], { noteFor: true, onDone: redraw }),
+			]),
+			section('', element('dl', { class: 'admin-facts' }, [
+				fact('Hours', p.hours),
+				fact('Collect from', p.collect_note),
+				fact('Public contact', p.contact_public),
+				fact('Asked by', p.contact_name),
+				fact('Phone', p.contact_phone ? element('a', { href: `tel:${p.contact_phone}`, text: p.contact_phone }) : null),
+				fact('Email', p.contact_email ? element('a', { href: `mailto:${p.contact_email}`, text: p.contact_email }) : null),
+				fact('Asked', when(p.created_at)),
+				fact('On the site', p.status === 'active' ? element('a', { href: `/lost-and-found/place?p=${p.slug}`, text: 'Its page ➞' }) : 'not shown'),
+			])),
+			element('details', { class: 'section admin-panel admin-lf-more' }, [
+				element('summary', { text: 'Edit its details' }),
+				placeEditor(p, redraw),
 			]),
 			section(`Its listings`, list(d.items, itemRow, 'Nothing listed by this place yet.')),
 		];
@@ -1084,15 +1558,39 @@ async function showPlace(slug) {
 	return draw(data);
 }
 
+// Reported listings as a queue: each with why, and the three usual answers
+// one tap away, without opening the drawer.
 async function showReports() {
-	const data = await api('reports');
+	const holder = element('div');
+	const load = async () => {
+		const data = await api('reports');
+		holder.replaceChildren(data.items.length ? element('ul', { class: 'admin-lf-queue' }, data.items.map((item) => {
+			const act = async (action, note) => { await api('item', { body: { action, ref: item.ref, note } }); load(); return true; };
+			return element('li', { class: `admin-lf-report${item.status === 'hidden' ? ' is-down' : ''}` }, [
+				element('a', { class: 'admin-lf-report-head', href: `#item=${item.ref}` }, [
+					itemArt(item),
+					element('span', { class: 'admin-lf-row-text' }, [
+						element('span', { class: 'admin-row-top' }, [kindChip(item.kind), statusChip(item.status), reportsChip(item.flags)]),
+						element('strong', { text: item.title }),
+						element('span', { class: 'admin-row-meta', text: [item.ref, itemWhere(item), `listed ${when(item.created_at)}`].filter(Boolean).join(' · ') }),
+					]),
+				]),
+				item.details ? element('p', { class: 'admin-lf-report-text', text: item.details }) : null,
+				item.reasons.length ? element('ul', { class: 'admin-lf-reasons is-inline' }, item.reasons.slice(0, 5).map((r) => element('li', {}, [icon('flag'), element('span', { text: r })]))) : null,
+				actions([
+					item.status === 'hidden'
+						? { label: 'Restore it', tone: 'primary', done: 'Restored, and its reports cleared.', run: () => act('restore', 'restored from the reports queue') }
+						: { label: 'It is fine', tone: 'primary', done: 'Reports cleared.', run: () => act('clearReports', 'cleared from the reports queue') },
+					item.status !== 'hidden' && { label: 'Take it down', tone: 'bad', done: 'Taken down.', run: () => act('hide', 'taken down from the reports queue') },
+					item.status === 'hidden' && { label: 'Leave it down', done: 'Left down, reports cleared.', run: () => act('clearReports', 'left down from the reports queue') },
+				]),
+			]);
+		})) : element('div', { class: 'admin-shop-quiet' }, [element('strong', { text: 'Nothing reported' }), element('span', { text: 'Listings readers report show up here. Three reports take one down until you look.' })]));
+	};
+	await load();
 	return [section('', [
-		element('p', { class: 'admin-hint', text: 'Three reports take a listing down until you look at it. Restore it, or leave it down.' }),
-		data.items.length ? element('ul', { class: 'admin-list' }, data.items.map((item) => {
-			const row = itemRow(item);
-			if (item.reasons.length) row.firstChild.append(element('span', { class: 'admin-row-meta', text: `"${item.reasons.slice(0, 3).join('", "')}"` }));
-			return row;
-		})) : empty('Nothing has been reported.'),
+		element('p', { class: 'admin-hint', text: 'Three reports take a listing down until you look at it. "It is fine" clears the reports and leaves it up; a listing that is down can be restored or left down.' }),
+		holder,
 	])];
 }
 
@@ -1181,7 +1679,7 @@ function eventForm(event, { categories, submitLabel, onSubmit, onCancel, allowAn
 		field('venue', 'Venue', { max: 140 }),
 		element('div', { class: 'admin-filter-pair' }, [field('area', 'Area', { max: 80 }), element('label', {}, [element('span', { text: 'Category' }), category])]),
 		field('organiser', 'Organiser', { max: 100 }),
-		field('price', 'Price', { max: 60, hint: 'Words are fine: "Free", "Paid entry", "From GH₵100".' }),
+		field('price', 'Price', { max: 60, hint: 'Words are fine: "Free", "Paid entry", "From KES 1,000".' }),
 		field('url', 'Link', { type: 'url', max: 300 }),
 		image, posterRow, posterPick,
 		allowPoster ? element('div', { class: 'admin-filter-pair' }, [from, credit]) : null,
@@ -1477,7 +1975,7 @@ async function pulseFlip(button, body, { votes = 0 } = {}) {
 function pulseRow(q) {
 	const meta = [
 		`${fmt.int(q.votes)} votes`,
-		q.coverage && q.status === 'live' ? `${q.coverage.shown} of 29 districts on the map` : null,
+		q.coverage && q.status === 'live' ? `${q.coverage.shown} of 17 constituencies on the map` : null,
 		q.status === 'live' && q.closes_at ? `closes ${day(q.closes_at)}` : null,
 		q.status === 'closed' ? `closed ${day(q.closed_at || q.closes_at)}` : null,
 		q.featured ? 'featured' : null,
@@ -1791,7 +2289,7 @@ function pulseEditor(vocab, current, { locked = false, buttons }) {
 			locked
 				? element('p', { class: 'admin-hint', text: 'People have voted on this, so its answers can be reworded but not added, removed or reordered.' })
 				: element('div', { class: 'admin-filter-pair' }, [kindPick, presets]),
-			element('p', { class: 'admin-hint', text: 'On a scale, give each answer a number from -3 to 3: the map colours good answers green and bad ones laterite, and works out each district\'s mood.' }),
+			element('p', { class: 'admin-hint', text: 'On a scale, give each answer a number from -3 to 3: the map colours good answers green and bad ones laterite, and works out each constituency\'s mood.' }),
 			rows,
 			add,
 		]),
@@ -1873,7 +2371,7 @@ async function showPulseQuestion(id) {
 		q.context ? element('p', { class: 'admin-hint', text: q.context }) : null,
 		element('dl', { class: 'admin-facts' }, [
 			fact('Votes', fmt.int(q.votes)),
-			q.coverage ? fact('Districts voting', `${q.coverage.voting} of 29`) : null,
+			q.coverage ? fact('Constituencies voting', `${q.coverage.voting} of 17`) : null,
 			q.coverage ? fact(`On the map (${data.vocab.min}+ votes)`, `${q.coverage.shown} of 29`) : null,
 			q.bank_key ? fact('From', 'The question bank') : null,
 			q.opened_at ? fact('Opened', when(q.opened_at)) : null,
@@ -1899,13 +2397,13 @@ async function showPulseQuestion(id) {
 	]);
 
 	const columns = [
-		{ label: 'District', value: (d) => d.name },
+		{ label: 'Constituency', value: (d) => d.name },
 		{ label: 'Votes', value: (d) => d.total, numeric: true },
 		...q.options.map((o) => ({ label: o.label, value: (d) => d.counts[o.id], numeric: true })),
 		{ label: 'Public', value: (d) => (d.total >= data.vocab.min ? 'Yes' : d.total ? `${data.vocab.min - d.total} more` : '') },
 	];
-	const districts = section('Every district', [
-		element('p', { class: 'admin-hint', text: `Every count, including districts under ${data.vocab.min} votes that the public map hatches. A district that jumps overnight is worth a second look.` }),
+	const districts = section('Every constituency', [
+		element('p', { class: 'admin-hint', text: `Every count, including constituencies under ${data.vocab.min} votes that the public map hatches. A constituency that jumps overnight is worth a second look.` }),
 		table(columns, data.districts.filter((d) => d.total), { filename: `pulse-${q.ref}`, empty: 'No votes yet.' }),
 	]);
 
@@ -2525,21 +3023,89 @@ const ACTION_LABELS = {
 	'news.tags': 'Changed the tags on', 'news.delete': 'Erased a subscriber', 'news.settings': 'Changed newsletter settings:',
 	'news.create': 'Wrote the issue', 'news.update': 'Edited the issue', 'news.test': 'Sent a test of', 'news.start': 'Started sending',
 	'news.sent': 'Finished sending', 'news.stop': 'Stopped sending', 'news.discard': 'Discarded the issue',
+	'donation.add': 'Recorded a donation', 'donation.edit': 'Changed a donation record', 'donation.delete': 'Deleted a donation record',
 };
 
+// What each action prefix belongs to, for the log's filter.
+const LOG_AREAS = [
+	['lostfound', 'Lost and found', ['item', 'place', 'claim']],
+	['events', 'Events', ['event', 'submission']],
+	['pulse', 'Pulse', ['pulse']],
+	['newsletter', 'Newsletter', ['news']],
+	['site', 'Settings, goals, donations', ['settings', 'goals', 'donation', 'donations', 'notice']],
+];
+const logArea = (action) => {
+	const prefix = String(action).split(/[.-]/)[0];
+	return LOG_AREAS.find(([, , prefixes]) => prefixes.includes(prefix))?.[0] || 'other';
+};
+
+function logLink(e) {
+	const a = e.action;
+	if (a.startsWith('item.') && a !== 'item.delete') return element('a', { href: `#item=${e.target}`, text: e.target });
+	if (a.startsWith('place.')) return element('a', { href: `#place=${e.target}`, text: e.target });
+	if (a.startsWith('event.')) return element('a', { href: '#events', text: e.target });
+	if (a.startsWith('submission.')) return element('a', { href: `#submission=${e.target}`, text: e.target });
+	if (a.startsWith('settings.') || a.startsWith('donation.')) return null;
+	return element('span', { text: e.target });
+}
+
 async function showActivity() {
-	const data = await api('log');
-	return [section('', data.entries.length ? element('ol', { class: 'admin-log' }, data.entries.map((e) => element('li', {}, [
-		element('span', { class: 'admin-log-when', text: when(e.created_at) }),
-		element('span', {}, [
-			`${ACTION_LABELS[e.action] || e.action} `,
-			e.action.startsWith('item.') && e.action !== 'item.delete' ? element('a', { href: `#item=${e.target}`, text: e.target })
-				: e.action.startsWith('place.') ? element('a', { href: `#place=${e.target}`, text: e.target })
-				: e.action.startsWith('event.') ? element('a', { href: '#events', text: e.target })
-				: e.action.startsWith('settings.') ? null : element('span', { text: e.target }),
-			e.note ? element('span', { class: 'admin-log-note', text: ` - ${e.note}` }) : null,
-		]),
-	]))) : empty('Nothing has been done here yet. Every action you take is recorded.'))];
+	const entries = [];
+	let page = 0;
+	let more = true;
+	const load = async () => {
+		const data = await api('log', { params: { page: String(page) } });
+		entries.push(...data.entries);
+		more = data.more;
+		page += 1;
+	};
+	await load();
+	if (!entries.length) return [section('', empty('Nothing has been done here yet. Every action you take is recorded.'))];
+
+	let area = '';
+	const box = element('input', { type: 'search', class: 'admin-filter-box', placeholder: 'Filter by reference, action or note', 'aria-label': 'Filter the activity log', 'data-clarity-mask': 'true' });
+	const fold = (s) => String(s ?? '').toLowerCase();
+	const listEl = element('ol', { class: 'admin-log' });
+	const count = element('span', { class: 'admin-filter-count', 'aria-live': 'polite' });
+	const older = element('button', { type: 'button', class: 'admin-button is-small', text: 'Load older entries' });
+	const areas = element('div', { class: 'admin-cats', role: 'group', 'aria-label': 'Area' });
+	const drawChips = () => {
+		const tally = new Map();
+		for (const e of entries) tally.set(logArea(e.action), (tally.get(logArea(e.action)) || 0) + 1);
+		const options = [['', 'Everything', entries.length], ...LOG_AREAS.filter(([id]) => tally.get(id)).map(([id, label]) => [id, label, tally.get(id)]), ...(tally.get('other') ? [['other', 'Other', tally.get('other')]] : [])];
+		areas.replaceChildren(...options.map(([id, label, n]) => element('button', {
+			type: 'button', class: 'admin-cat-filter', 'aria-pressed': String(id === area),
+			onclick: () => { area = id; drawChips(); draw(); },
+		}, [`${label} ${n}`])));
+	};
+	const draw = () => {
+		const words = fold(box.value).split(/\s+/).filter(Boolean);
+		const shown = entries.filter((e) => (!area || logArea(e.action) === area)
+			&& words.every((w) => fold(`${ACTION_LABELS[e.action] || e.action} ${e.action} ${e.target} ${e.note}`).includes(w)));
+		listEl.replaceChildren(...(shown.length ? shown.map((e) => element('li', {}, [
+			element('span', { class: 'admin-log-when', text: when(e.created_at) }),
+			element('span', {}, [
+				`${ACTION_LABELS[e.action] || e.action} `,
+				logLink(e),
+				e.note ? element('span', { class: 'admin-log-note', text: ` - ${e.note}` }) : null,
+			]),
+		])) : [element('li', { class: 'admin-empty', text: 'Nothing in the entries loaded matches.' })]));
+		count.textContent = `${shown.length} of ${entries.length} loaded`;
+		older.hidden = !more;
+	};
+	box.addEventListener('input', draw);
+	older.addEventListener('click', async () => {
+		older.disabled = true;
+		try { await load(); drawChips(); draw(); } finally { older.disabled = false; }
+	});
+	drawChips();
+	draw();
+	return [section('', [
+		element('div', { class: 'admin-filter' }, [box, count]),
+		areas,
+		listEl,
+		older,
+	])];
 }
 
 async function showSite() {
@@ -2569,15 +3135,25 @@ async function showSite() {
 			fact('Live', live ? element('a', { href: `${repo}/commit/${live}`, text: `${short(live)} ${site.deploy.message}` }) : 'not on Vercel'),
 			fact('Latest on master', site.latest
 				? element('a', { href: `${repo}/commit/${site.latest.sha}`, text: `${short(site.latest.sha)} ${site.latest.message}` })
-				: site.settings.github ? 'GitHub could not be reached' : 'set GITHUB_TOKEN to compare'),
+				: site.githubState === 'rejected' ? 'GitHub rejects GITHUB_TOKEN - it has expired or been revoked'
+					: site.githubState === 'no-access' ? 'GITHUB_TOKEN cannot see this repository'
+						: site.settings.github ? 'GitHub could not be reached' : 'set GITHUB_TOKEN to compare'),
 			fact('State', !site.latest || !live ? null : behind ? chip('Live is behind master: a build may have failed', 'bad') : chip('Up to date', 'good')),
 			fact('Environment', `${site.deploy.environment}${site.deploy.region ? ` · ${site.deploy.region}` : ''}`),
 			fact('Database', site.database),
 		])),
-		section('Settings', element('ul', { class: 'admin-checks' }, settings.map(([key, label]) => element('li', { class: site.settings[key] ? 'is-on' : 'is-off' }, [
-			element('span', { 'aria-hidden': 'true', text: site.settings[key] ? '✓' : '✗' }),
-			element('span', { text: `${label}: ${site.settings[key] ? 'set' : 'not set'}` }),
-		])))),
+		section('Settings', element('ul', { class: 'admin-checks' }, settings.map(([key, label]) => {
+			// A token GitHub refuses is set and still broken: say which.
+			const broken = key === 'github' && (site.githubState === 'rejected' || site.githubState === 'no-access');
+			const on = site.settings[key] && !broken;
+			const state = !site.settings[key] ? 'not set'
+				: !broken ? 'set'
+					: site.githubState === 'rejected' ? 'set, but GitHub rejects it (expired or revoked) - make a new one' : 'set, but it cannot see this repository';
+			return element('li', { class: on ? 'is-on' : 'is-off' }, [
+				element('span', { 'aria-hidden': 'true', text: on ? '✓' : '✗' }),
+				element('span', { text: `${label}: ${state}` }),
+			]);
+		}))),
 		status ? section('Figures to re-check', [
 			element('p', { class: 'admin-hint', text: 'Every figure on the site expires, and the build complains when one does. These are past their date or due within 30 days.' }),
 			(() => {
@@ -2595,7 +3171,7 @@ async function showSite() {
 		status ? section('Pages', element('dl', { class: 'admin-facts' }, Object.entries(status.pages).map(([k, n]) => fact(k[0].toUpperCase() + k.slice(1), String(n))))) : null,
 		section('Elsewhere', element('ul', { class: 'admin-links' }, [
 			['Vercel: deployments and logs', 'https://vercel.com/dashboard'],
-			['Firestore data', 'https://console.firebase.google.com/'],
+			['Firestore data', 'https://console.firebase.google.com/project/allaboutnairobi-ke/firestore'],
 			['Google Search Console', 'https://search.google.com/search-console'],
 			['Google Analytics', 'https://analytics.google.com/'],
 			['Microsoft Clarity', 'https://clarity.microsoft.com/'],
@@ -2614,7 +3190,9 @@ const ROUTES = {
 	ratings: showRatings,
 	trends: showTrends,
 	prompts: showPrompts,
+	installs: showInstalls,
 	calendar: showCalendar,
+	donations: showDonations,
 	events: showEvents,
 	pulse: showPulse,
 	newsletter: showNewsletter,
@@ -2646,7 +3224,7 @@ function markNav(tab) {
 	const [title, eyebrow] = VIEWS[tab] || VIEWS.overview;
 	$('[data-admin-title]').textContent = title;
 	$('[data-admin-eyebrow]').textContent = eyebrow;
-	document.title = `${title} - Admin`;
+	titled(`${title} - Admin`);
 }
 
 function stamp() {
@@ -2678,7 +3256,10 @@ async function drawMain(tab, arg) {
 	try {
 		const parts = await ROUTES[tab](arg);
 		if (mine === drawing) {
-			view.replaceChildren(...[].concat(parts).filter(Boolean));
+			const drawn = [].concat(parts).filter(Boolean);
+			// Every view carries its section's tabs on a narrow screen.
+			if (!drawn.some((n) => n.classList?.contains('aa-subnav'))) drawn.unshift(analyticsNav(tab));
+			view.replaceChildren(...drawn.filter(Boolean));
 			stamp();
 			poll(tab);
 		}
@@ -2860,15 +3441,42 @@ document.addEventListener('keydown', (event) => {
 
 // --- counts on the navigation -------------------------------------------------------------------------------------
 
+// Counts of what is waiting, on every place it can be reached from, and in
+// the tab's title so a waiting count shows from another tab. Asked again
+// every two minutes while the tab is on screen, the moment it comes back on
+// screen, and after anything that changes something.
+let waiting = 0;
+let badgesAt = 0;
+
 async function refreshBadges() {
+	badgesAt = Date.now();
 	try {
 		const o = await api('overview');
-		const set = (key, n) => { for (const b of $$(`[data-badge="${key}"]`)) { b.hidden = !n; b.textContent = n > 99 ? '99+' : String(n); } };
-		set('places', o.counts.pending);
-		set('reports', o.flagged.length);
-		set('events', o.counts.eventsPending || 0);
-		set('more', o.counts.pending + o.flagged.length);
+		const c = o.counts;
+		const n = {
+			places: c.pending || 0,
+			reports: o.flagged.length,
+			events: c.eventsPending || 0,
+		};
+		// The phone's tab bar carries Events and Lost & found, so More has none of its own.
+		n.lostfound = n.places + n.reports;
+		n.more = 0;
+		const all = n.events + n.lostfound;
+		const set = (key, value) => { for (const b of $$(`[data-badge="${key}"]`)) { b.hidden = !value; b.textContent = value > 99 ? '99+' : String(value); } };
+		for (const [key, value] of Object.entries(n)) set(key, value);
+		waiting = all;
+		titled(document.title);
 	} catch { /* badges are a courtesy */ }
+}
+
+function titled(text) {
+	const head = String(text).replace(/^\(\d+\+?\) /, '');
+	document.title = waiting ? `(${waiting > 99 ? '99+' : waiting}) ${head}` : head;
+}
+
+function badgesSoon() {
+	clearTimeout(badgesSoon.timer);
+	badgesSoon.timer = setTimeout(refreshBadges, 800);
 }
 
 $('[data-admin-refresh]')?.addEventListener('click', async (event) => {
@@ -2888,20 +3496,72 @@ $('[data-admin-refresh]')?.addEventListener('click', async (event) => {
 
 // --- signing in and out --------------------------------------------------------------------------
 
+// Static markup only: the sign-in page's few drawings.
+const signinArt = (markup) => document.createRange().createContextualFragment(markup);
+const SIGNIN_ICONS = {
+	google: '<svg class="admin-google-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>',
+	lock: '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg>',
+	chart: '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 19.5h17"/><path d="M5 15.5l4.5-5 4 3.5L20 6.5"/></svg>',
+	pin: '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>',
+	vote: '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 5.5h15v10h-8l-4.5 4v-4h-2.5z"/><path d="M9 10.5l2 2 4-4"/></svg>',
+	cup: '<svg class="ai" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 9.5h11v4.5a5.5 5.5 0 0 1-11 0z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8.5 3.5c-1 1.4 1 2 0 3.4M12.5 3.5c-1 1.4 1 2 0 3.4M4 20.5h13"/></svg>',
+};
+
 function showSignIn() {
 	const reason = /signin=([\w-]+)/.exec(location.hash)?.[1];
 	if (reason) history.replaceState(history.state, '', location.pathname);
 	clearInterval(livePoll);
 	closeDetail();
 	root.classList.add('is-signed-out');
-	view.replaceChildren(element('section', { class: 'admin-signin' }, [
-		element('span', { class: 'aa-brand-mark is-large', 'aria-hidden': 'true', text: 'aa' }),
-		element('h1', { text: 'All About Nairobi admin' }),
-		element('p', { text: 'For the owner of the site only.' }),
-		reason ? notice(SIGNIN_ERRORS[reason] || SIGNIN_ERRORS.server) : null,
-		element('a', { class: 'admin-button is-primary admin-google', href: '/api/admin?r=login' }, [
-			element('span', { 'aria-hidden': 'true', class: 'admin-google-g', text: 'G' }),
-			element('span', { text: 'Sign in with Google' }),
+	document.title = 'Sign in - All About Nairobi admin';
+
+	const label = element('span', { text: 'Continue with Google' });
+	const button = element('a', { class: 'admin-google', href: '/api/admin?r=login' }, [
+		signinArt(SIGNIN_ICONS.google),
+		element('span', { class: 'admin-google-spin', 'aria-hidden': 'true' }),
+		label,
+	]);
+	// Google can take a moment to answer: say so, and stop a second tap starting a second sign-in.
+	button.addEventListener('click', () => {
+		button.classList.add('is-busy');
+		button.setAttribute('aria-busy', 'true');
+		label.textContent = 'Opening Google...';
+	});
+	// Coming back with the browser's back button restores the page as it was left.
+	window.addEventListener('pageshow', () => {
+		button.classList.remove('is-busy');
+		button.removeAttribute('aria-busy');
+		label.textContent = 'Continue with Google';
+	});
+
+	const inside = [
+		['chart', 'Readers, search and goals'],
+		['pin', 'Lost and found, places and events'],
+		['vote', 'Nairobi Pulse and the newsletter'],
+		['cup', 'Installs and donations'],
+	];
+
+	view.replaceChildren(element('section', { class: 'admin-signin', 'aria-labelledby': 'admin-signin-title' }, [
+		element('div', { class: 'admin-signin-brand' }, [
+			element('div', { class: 'admin-signin-id' }, [
+				element('span', { class: 'aa-brand-mark', 'aria-hidden': 'true', text: 'aa' }),
+				element('span', {}, [element('strong', { text: 'All About Nairobi' }), element('span', { text: 'Admin' })]),
+			]),
+			element('h2', { text: 'The whole site, in one place.' }),
+			element('ul', { 'aria-label': 'What the admin holds' }, inside.map(([name, text]) =>
+				element('li', {}, [signinArt(SIGNIN_ICONS[name]), element('span', { text })]))),
+		]),
+		element('div', { class: 'admin-signin-form' }, [
+			element('p', { class: 'admin-signin-eyebrow', text: 'Owner sign-in' }),
+			element('h1', { id: 'admin-signin-title', text: 'Welcome back' }),
+			element('p', { class: 'admin-signin-lede', text: "Sign in with the site owner's Google account to open the admin." }),
+			reason ? notice(SIGNIN_ERRORS[reason] || SIGNIN_ERRORS.server) : null,
+			button,
+			element('p', { class: 'admin-signin-safe' }, [
+				signinArt(SIGNIN_ICONS.lock),
+				element('span', { text: 'Google checks who you are, and this site never sees your password. No other account can get in.' }),
+			]),
+			element('a', { class: 'admin-signin-back', href: '/', text: '← Back to allaboutnairobi.com' }),
 		]),
 	]));
 }
@@ -2929,7 +3589,10 @@ async function start() {
 	window.addEventListener('hashchange', route);
 	route();
 	refreshBadges();
-	setInterval(() => { if (!document.hidden) refreshBadges(); }, 5 * 60000);
+	setInterval(() => { if (!document.hidden) refreshBadges(); }, 2 * 60000);
+	const back = () => { if (!document.hidden && Date.now() - badgesAt > 20000) refreshBadges(); };
+	document.addEventListener('visibilitychange', back);
+	window.addEventListener('focus', back);
 }
 
 if (root) start();

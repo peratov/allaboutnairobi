@@ -16,6 +16,7 @@ import { HttpError } from '../_lostfound/http.mjs';
 import { approvePlace, cleanPoster, forgetSettings, issuePortal, rules, settingsOf } from '../_lostfound/handlers.mjs';
 import { OWNER_EMAIL } from './owner.mjs';
 import { guarded, live as liveVisitors, lostFoundStats, rangeOf, ratings, search, traffic } from './analytics.mjs';
+import { action as donationAction, view as donationView } from './donations.mjs';
 import { CATEGORIES as EVENT_CATEGORIES, applyChange, commitCalendar, commitFile, readCalendar, validEvent } from './events.mjs';
 import { pulseRoutes } from '../_pulse/admin.mjs';
 import { newsRoutes } from '../_news/admin.mjs';
@@ -96,15 +97,16 @@ let statusCache = { at: 0, value: null };
 async function statusCounts(store) {
 	if (statusCache.value && Date.now() - statusCache.at < 60000) return statusCache.value;
 	const now = nowIso();
-	const [open, expired, returned, closed, hidden, flagged] = await Promise.all([
+	const [open, expired, returned, closed, hidden, waiting, flagged] = await Promise.all([
 		store.count('lf_items', live()),
 		store.count('lf_items', [['status', 'eq', 'open'], ['expires_at', 'lte', now]]),
 		store.count('lf_items', [['status', 'eq', 'returned']]),
 		store.count('lf_items', [['status', 'eq', 'closed']]),
 		store.count('lf_items', [['status', 'eq', 'hidden']]),
+		store.count('lf_items', [['status', 'eq', 'waiting']]),
 		store.count('lf_items', [['flags', 'gt', 0]]),
 	]);
-	statusCache = { at: Date.now(), value: { open, expired, returned, closed, hidden, flagged, all: open + expired + returned + closed + hidden } };
+	statusCache = { at: Date.now(), value: { open, expired, returned, closed, hidden, waiting, flagged, all: open + expired + returned + closed + hidden + waiting } };
 	return statusCache.value;
 }
 
@@ -254,6 +256,7 @@ export const routes = {
 
 	async placeAction({ store, body, base, notify }) {
 		const row = await one(store, 'lf_places', 'slug', body.slug, 'place');
+		statusCache = { at: 0, value: null }; // approving puts up what the place logged
 		let link = null;
 		switch (body.action) {
 			case 'approve':
@@ -551,11 +554,15 @@ export const routes = {
 		// The repository is private, so GitHub answers only with a token: a
 		// fine-grained one, read-only, on this repository alone.
 		let latest = null;
+		// Whether GitHub accepts the token, not only whether one is set: an
+		// expired token is still "set", and events then fail to publish.
+		let githubState = env.GITHUB_TOKEN ? 'unreachable' : 'missing';
 		if (env.GITHUB_TOKEN) try {
 			const response = await fetch(`https://api.github.com/repos/${repo}/commits/master`, {
 				headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'allaboutnairobi-admin', Authorization: `Bearer ${env.GITHUB_TOKEN}` },
 				signal: AbortSignal.timeout(3000),
 			});
+			githubState = response.ok ? 'ok' : response.status === 401 ? 'rejected' : response.status === 403 || response.status === 404 ? 'no-access' : 'unreachable';
 			if (response.ok) {
 				const commit = await response.json();
 				latest = { sha: commit.sha, message: commit.commit?.message?.split('\n')[0] || '', date: commit.commit?.committer?.date || '' };
@@ -570,6 +577,7 @@ export const routes = {
 				repo,
 			},
 			latest,
+			githubState,
 			database: store?.kind || 'none',
 			// Whether each is set - never what it is.
 			settings: {
@@ -605,4 +613,17 @@ routes.goalsAction = async ({ store, env, body }) => {
 	const done = await goalsAction(store, body, (target, note) => log(store, 'goals.target', target, note));
 	if (done.error) throw new HttpError(400, done.error, 'invalid');
 	return goalsView(store, env);
+};
+
+// The app: how often it is offered and installed, and opened once installed.
+// The same day documents as the prompts; the view reads their install part.
+routes.installStats = routes.promptStats;
+
+// Donations from "Buy me a coffee", recorded by hand from its dashboard,
+// beside how often the ask was seen and pressed. See donations.mjs.
+routes.donations = ({ store, query }) => donationView(store, rangeOf(query.days));
+routes.donationAction = async ({ store, body }) => {
+	const done = await donationAction(store, body, (what, target, note) => log(store, what, target, note));
+	if (done.error) throw new HttpError(done.missing ? 404 : 400, done.error, done.missing ? 'missing' : 'invalid');
+	return done;
 };

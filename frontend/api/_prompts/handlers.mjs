@@ -24,6 +24,16 @@
 // ignored; the score, 1 to 5; and contact, whether the "tell us" link under a
 // low score was followed.
 //
+// A "Buy me a coffee" report (kind "support", since 2026-12): where - the card
+// at the end of a guide (guide), the thanks after a good rating (rating) or
+// the footer link (footer) - and whether it was seen or clicked.
+//
+// An install report (kind "install", since 2026-12): the card that invites a
+// reader to install the site, and the installed app itself. action - offer
+// (the card came on screen), accept or refuse (the browser's own install
+// dialog), notnow (our "Not now"), installed (the browser says it was), launch
+// (the installed app was opened, once a session); and platform.
+//
 // A calendar report (kind "calendar", since 2026-12): the Add to calendar
 // sheet on /events and the home page. action - open (a card's sheet opened),
 // google, file or outlook (the calendar chosen for one event), all-open (the
@@ -47,6 +57,9 @@ export const vocab = {
 	located: ['ok', 'self', 'outside', 'refused', 'failed'],
 	ratingOutcomes: ['scored', 'dismissed', 'ignored'],
 	platforms: ['android', 'ios', 'desktop', 'other'],
+	supportPlaces: ['guide', 'rating', 'footer'],
+	supportActions: ['seen', 'click'],
+	installActions: ['offer', 'accept', 'refuse', 'notnow', 'installed', 'launch'],
 	calendarActions: ['open', 'google', 'file', 'outlook', 'all-open', 'all-google', 'all-apple', 'all-outlook', 'all-copy', 'all-download'],
 	perHour: 200,
 };
@@ -95,6 +108,15 @@ export function increments(body) {
 		bump(`rating.outcome.${outcome}`);
 		if (score) bump(`rating.score.${score}`);
 		if (body.contact === true) bump('rating.contact');
+	} else if (body?.kind === 'support') {
+		const where = one(body.where, vocab.supportPlaces, null);
+		const action = one(body.action, vocab.supportActions, null);
+		if (!where || !action) fail('Not a report this counts.', 'kind');
+		bump(`support.${action}.${where}`);
+	} else if (body?.kind === 'install') {
+		const action = one(body.action, vocab.installActions, null);
+		if (!action) fail('Not a report this counts.', 'kind');
+		bump(`install.${action}.${one(body.platform, vocab.platforms, 'other')}`);
 	} else if (body?.kind === 'calendar') {
 		const action = one(body.action, vocab.calendarActions, null);
 		if (!action) fail('Not a report this counts.', 'kind');
@@ -155,6 +177,9 @@ export async function summary(store, days, { fresh = false } = {}) {
 			pulseAnswered: total(r.pulse?.answeredBy),
 			ratingShown: r.rating?.shown || 0,
 			ratingScored: r.rating?.outcome?.scored || 0,
+			installOffers: total(r.install?.offer),
+			installs: total(r.install?.installed),
+			launches: total(r.install?.launch),
 			calendarOpens: total(r.calendar?.open) + total(r.calendar?.['all-open']),
 			calendarAdds: ['google', 'file', 'outlook'].reduce((a, k) => a + total(r.calendar?.[k]), 0),
 			calendarSubs: ['all-google', 'all-apple', 'all-outlook', 'all-copy', 'all-download'].reduce((a, k) => a + total(r.calendar?.[k]), 0),

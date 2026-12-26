@@ -394,7 +394,7 @@
 					<a href="{{ CANONICAL_ORIGIN }}/feed.xml">Feed</a>
 					<a href="{{ X_URL }}" target="_blank" rel="noopener me">@{{ X_HANDLE }}</a>
 					{% from "_blocks/supportAsk.html" import cup with context %}
-					<a class="footer-cup" href="{{ SUPPORT_URL }}" target="_blank" rel="noopener">{{ cup(20)|safe }}Buy me a coffee</a>
+					<a class="footer-cup" href="{{ SUPPORT_URL }}" target="_blank" rel="noopener" data-support-link data-support-where="footer">{{ cup(20)|safe }}Buy me a coffee</a>
 				</nav>
 				<p class="footer-meta">
 					Built in Nairobi. Last generated {{ now.strftime('%d %B %Y') }}.
@@ -458,11 +458,13 @@
 			import initializeGlossaryTooltips from '/js/components/glossary-tooltip.mjs';
 			import initializeThemeToggle from '/js/components/theme-toggle.mjs';
 			import initializeInstallPrompt from '/js/components/install-prompt.mjs';
+			import initializeSupport from '/js/components/support.mjs';
 
 			initializeTableOfContents();
 			initializeGlossaryTooltips();
 			initializeThemeToggle();
 			initializeInstallPrompt();
+			initializeSupport();
 			{% if LOSTFOUND_LIVE or PULSE_LIVE or NEWSLETTER_LIVE %}
 			// The owner's site-wide notice comes from the API, so it is asked for
 			// only once a backend feature is live; before that every page view

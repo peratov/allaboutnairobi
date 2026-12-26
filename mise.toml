@@ -102,6 +102,11 @@ description = "Fetch the pictures organisers publish for their events, for /even
 dir = "frontend"
 run = "../.venv/Scripts/python.exe scripts/build_event_pictures.py"
 
+[tasks.check-donations]
+description = "The admin's Donations view: what a record must be, adding, changing and deleting on both stores, the totals, and that only the owner gets in (needs Node)"
+dir = "frontend"
+run = "node scripts/check_donations.mjs"
+
 [tasks.check-goals]
 description = "The admin's goals: what counts as winnable, how each goal is measured and judged, and the route against stand-ins for Search Console and GA4 (needs Node)"
 dir = "frontend"

@@ -224,8 +224,8 @@ export function search(env, days, fresh) {
 			searchQuery(env, { ...span }),
 			searchQuery(env, { startDate: iso(prevStart), endDate: iso(prevEnd) }),
 			searchQuery(env, { ...span, dimensions: ['date'], rowLimit: 500 }),
-			searchQuery(env, { ...span, dimensions: ['query'], rowLimit: 25 }),
-			searchQuery(env, { ...span, dimensions: ['page'], rowLimit: 25 }),
+			searchQuery(env, { ...span, dimensions: ['query'], rowLimit: 250 }),
+			searchQuery(env, { ...span, dimensions: ['page'], rowLimit: 250 }),
 			searchQuery(env, { ...span, dimensions: ['device'], rowLimit: 5 }),
 			searchQuery(env, { ...span, dimensions: ['query', 'page'], rowLimit: 1000 }),
 		]);
@@ -244,6 +244,9 @@ export function search(env, days, fresh) {
 			queries: flat(queries),
 			pages: flat(pages),
 			devices: flat(devices),
+			// Every search and the page it lands on, for the view's filters:
+			// which searches a page is seen for is what a retitle is judged on.
+			pairs: pairs.sort((a, b) => b.impressions - a.impressions),
 			// The lesson from the first exports: ranking without clicks means the
 			// title and description are the bug. On page one, seen often, rarely
 			// chosen.

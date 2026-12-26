@@ -27,9 +27,10 @@
 		{%- elif name == 'search' -%}<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/>
 		{%- elif name == 'ratings' -%}<path d="M12 3.8l2.5 5.1 5.6.8-4 4 .9 5.6L12 16.6 7 19.3l.9-5.6-4-4 5.6-.8z"/>
 		{%- elif name == 'trends' -%}<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>
-		{%- elif name == 'calendar' -%}<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/>
 		{%- elif name == 'prompts' -%}<path d="M4.5 5.5h15v10h-8l-4.5 4v-4h-2.5z"/><path d="M9.5 9.5h5M9.5 12h3"/>
-		{%- elif name == 'game' -%}<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2"/><path d="M12 14v6.5M10.2 11 4 9M13.8 11 20 9"/>
+		{%- elif name == 'donations' -%}<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/>
+		{%- elif name == 'installs' -%}<rect x="6.5" y="2.5" width="11" height="19" rx="2.2"/><path d="M12 7v7M9 11.2l3 3 3-3M10.5 18.5h3"/>
+		{%- elif name == 'calendar' -%}<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/>
 		{%- elif name == 'listings' -%}<path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12"/><circle cx="4.2" cy="6.5" r="1.1"/><circle cx="4.2" cy="12" r="1.1"/><circle cx="4.2" cy="17.5" r="1.1"/>
 		{%- elif name == 'places' -%}<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>
 		{%- elif name == 'reports' -%}<path d="M5 21V4M5 4.5h11.5l-2 4 2 4H5"/>
@@ -50,10 +51,17 @@
 	</svg>
 {%- endmacro %}
 
+{#
+	Grouped by what the owner is doing, not by which database it lives in:
+	how we are doing, who reads, lost and found, the community features
+	and the site itself. admin.mjs keeps the same
+	groups in GROUPS for the phone's section tabs; change both together.
+#}
 {% set nav = [
-	('', [('overview', 'Overview')]),
-	('Analytics', [('goals', 'Goals'), ('traffic', 'Traffic'), ('search', 'Search'), ('ratings', 'Ratings'), ('prompts', 'Prompts'), ('calendar', 'Add to calendar'), ('trends', 'Lost & found')]),
-	('Manage', [('listings', 'Listings'), ('places', 'Places'), ('reports', 'Reports'), ('events', 'Events'), ('pulse', 'Pulse'), ('newsletter', 'Newsletter')]),
+	('', [('overview', 'Overview'), ('goals', 'Goals')]),
+	('Readers', [('traffic', 'Traffic'), ('search', 'Search'), ('ratings', 'Ratings'), ('prompts', 'Prompts'), ('installs', 'App installs'), ('calendar', 'Add to calendar')]),
+	('Lost & found', [('listings', 'Listings'), ('places', 'Places'), ('reports', 'Reports'), ('trends', 'Trends')]),
+	('Community', [('pulse', 'Pulse'), ('events', 'Events'), ('newsletter', 'Newsletter'), ('donations', 'Donations')]),
 	('Site', [('settings', 'Settings'), ('activity', 'Activity'), ('site', 'Health')]),
 ] %}
 
@@ -125,19 +133,24 @@
 		{# The phone's way round: five places, the rest in a sheet. #}
 		<nav class="aa-tabbar" aria-label="Admin sections">
 			<a href="#overview" data-tab="overview">{{ icon('overview') }}<span>Overview</span></a>
-			<a href="#goals" data-tab="analytics">{{ icon('analytics') }}<span>Analytics</span></a>
-			<a href="#listings" data-tab="listings">{{ icon('listings') }}<span>Listings</span><b class="aa-badge" data-badge="listings" hidden></b></a>
+			<a href="#traffic" data-tab="analytics">{{ icon('analytics') }}<span>Readers</span></a>
 			<a href="#events" data-tab="events">{{ icon('events') }}<span>Events</span><b class="aa-badge" data-badge="events" hidden></b></a>
+			<a href="#listings" data-tab="listings">{{ icon('listings') }}<span>Lost &amp; found</span><b class="aa-badge" data-badge="lostfound" hidden></b></a>
 			<button type="button" data-more-open data-tab="more">{{ icon('more') }}<span>More</span><b class="aa-badge" data-badge="more" hidden></b></button>
 		</nav>
 
 		<div class="aa-sheet" data-more hidden>
 			<div class="aa-sheet-panel" role="dialog" aria-modal="true" aria-label="More">
 				<div class="aa-sheet-grip" aria-hidden="true"></div>
-				<nav class="aa-sheet-grid" aria-label="Everything else">
-					{% for group, items in nav %}{% for id, label in items %}
-						<a href="#{{ id }}" data-tab="{{ id }}">{{ icon(id) }}<span>{{ label }}</span><b class="aa-badge" data-badge="{{ id }}" hidden></b></a>
-					{% endfor %}{% endfor %}
+				<nav class="aa-sheet-nav" aria-label="Everything">
+					{% for group, items in nav %}
+						{% if group %}<p class="aa-sheet-group">{{ group }}</p>{% endif %}
+						<div class="aa-sheet-grid">
+							{% for id, label in items %}
+								<a href="#{{ id }}" data-tab="{{ id }}">{{ icon(id) }}<span>{{ label }}</span><b class="aa-badge" data-badge="{{ id }}" hidden></b></a>
+							{% endfor %}
+						</div>
+					{% endfor %}
 				</nav>
 				<a class="aa-sheet-link" href="{{ SITE_URL }}/" target="_blank" rel="noopener">{{ icon('external') }} Open the site</a>
 			</div>

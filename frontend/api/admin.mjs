@@ -37,13 +37,13 @@ const READS = {
 	me: 'me', overview: 'overview', items: 'items', item: 'item', places: 'places', place: 'place', reports: 'reports', log: 'log', site: 'site',
 	traffic: 'traffic', live: 'live', search: 'search', ratings: 'ratings', lostfound: 'lostfoundStats', settings: 'settings', events: 'events',
 	submissions: 'submissions', submission: 'submission', pulse: 'pulseList', 'pulse-question': 'pulseQuestion',
-	prompts: 'promptStats', calendar: 'calendarStats',
+	prompts: 'promptStats', installs: 'installStats', calendar: 'calendarStats',
 	news: 'newsList', 'news-subscribers': 'newsSubscribers', 'news-subscriber': 'newsSubscriber', 'news-export': 'newsExport', 'news-campaign': 'newsCampaign',
-	goals: 'goals',
+	goals: 'goals', donations: 'donations',
 };
 const WRITES = {
 	item: 'itemAction', place: 'placeAction', settings: 'saveSettings', event: 'saveEvent', submission: 'submissionAction', pulse: 'pulseAction',
-	news: 'newsAction', goals: 'goalsAction',
+	news: 'newsAction', goals: 'goalsAction', donations: 'donationAction',
 };
 // Google and GitHub answer these; the database does not have to be set up.
 const NO_STORE_NEEDED = new Set(['me', 'site', 'traffic', 'live', 'search', 'ratings', 'events', 'goals']);
