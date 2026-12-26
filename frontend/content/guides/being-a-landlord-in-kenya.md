@@ -36,7 +36,8 @@ itemised cost of damage beyond fair wear and tear.
 Resident landlords whose gross residential rent is more than KES
 {{ MRI_LOWER_LIMIT|shillings }} and up to KES {{ MRI_UPPER_LIMIT|shillings }}
 a year pay a flat **monthly rental income tax** on the gross rent received,
-with no deductions. KRA's published rate is {{ MRI_RATE|percent }}%. File and
+with no deductions. The rate in the Income Tax Act is {{ MRI_RATE|percent }}%; a rise
+to 10% was proposed in 2026 but left out of the Finance Act. File and
 pay on [[iTax]] by the 20th of the following month.
 
 - Work it out with the [rental income tax calculator](/tools/rental-income-tax-calculator).

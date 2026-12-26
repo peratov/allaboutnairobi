@@ -23,7 +23,7 @@ class RentalYieldCalculator extends HTMLElement {
 			if (state.price <= 0 || state.rent <= 0) return [note('Enter the price and the rent.')];
 			const gross = state.rent * 12;
 			const collected = state.rent * (12 - state.vacant);
-			const tax = collected >= c.MRI_LOWER_LIMIT && collected <= c.MRI_UPPER_LIMIT ? collected * c.MRI_RATE / 100 : 0;
+			const tax = collected > c.MRI_LOWER_LIMIT && collected <= c.MRI_UPPER_LIMIT ? collected * c.MRI_RATE / 100 : 0;
 			const agent = collected * state.agent / 100;
 			const service = state.service * 12;
 			const net = collected - tax - agent - service - state.repairs;

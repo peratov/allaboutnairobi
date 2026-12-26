@@ -18,7 +18,7 @@ general information, not financial advice.
 <tr><th scope="col"></th><th scope="col">Money market fund</th><th scope="col">SACCO</th><th scope="col">Treasury bill</th><th scope="col">Fixed deposit</th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">Return</th><td>Changes daily; about {{ MMF.average.KES }}% before tax on average in {{ MMF.period }}</td><td>A yearly interest on deposits and dividend on shares, set after the year ends</td><td>Fixed when you buy; the 91-day bill paid {{ TBILL_91_RATE }}% at the end of September 2026</td><td>Fixed for the term; negotiated with the bank</td></tr>
+<tr><th scope="row">Return</th><td>Changes daily; about {{ MMF.average.KES }}% before tax on average in {{ MMF.period }}</td><td>A yearly interest on deposits and dividend on shares, set after the year ends</td><td>Fixed when you buy; the 91-day bill paid {{ TBILL_91_RATE }}% at the auction of 24 December 2026</td><td>Fixed for the term; negotiated with the bank</td></tr>
 <tr><th scope="row">Getting money out</th><td>Usually 1-3 working days</td><td>Deposits usually only when you leave, after notice</td><td>At maturity (91, 182 or 364 days), or sell early</td><td>At maturity; breaking early costs interest</td></tr>
 <tr><th scope="row">Minimum</th><td>Often KES 100 to KES 5,000</td><td>Monthly contributions set by the SACCO</td><td>KES {{ TBILL_MIN_BID|shillings }}</td><td>Set by the bank, often higher</td></tr>
 <tr><th scope="row">Tax</th><td>{{ INTEREST_WHT_RATE|percent }}% withholding, final</td><td>{{ DIVIDEND_WHT_RATE|percent }}% on dividends; interest on deposits taxed at source</td><td>{{ INTEREST_WHT_RATE|percent }}% withholding, final</td><td>{{ INTEREST_WHT_RATE|percent }}% withholding, final</td></tr>

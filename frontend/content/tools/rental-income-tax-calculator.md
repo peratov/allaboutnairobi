@@ -3,7 +3,7 @@ title: Rental income tax calculator for Kenyan landlords
 short_title: Rental income tax calculator
 description: Work out monthly residential rental income tax in Kenya - a flat rate on gross rent, filed on iTax by the 20th of the next month.
 date_created: 2026-09-23
-date_updated: 2026-12-12
+date_updated: 2026-12-26
 tool: rental-income-tax-calculator
 ---
 
@@ -34,9 +34,10 @@ of the next month.
   1 July 2026, at {{ NONRESIDENT_RENT_TAX_RATE|percent }}% of gross rent unless
   tax is already withheld.
 
-KRA's published rate is {{ MRI_RATE|percent }}%. A higher rate was proposed in
-the Finance Bill 2026, so confirm the current rate on KRA's website before you
-file.
+The rate in the Income Tax Act is {{ MRI_RATE|percent }}%. The Finance Bill 2026
+proposed 10%, but the Finance Act 2026 left it out. Some websites still say it
+went up, and one line on KRA's own page mentions 10%, so check the tax iTax
+works out before you pay.
 
 ## Filing
 

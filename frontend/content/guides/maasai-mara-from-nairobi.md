@@ -3,7 +3,7 @@ title: The Maasai Mara from Nairobi - road or air, fees and costs
 short_title: Maasai Mara from Nairobi
 description: How to get from Nairobi to the Maasai Mara by road or by air, 2026 reserve fees, when to see the migration, and how to choose a safari package.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 The Maasai Mara is Kenya's most famous reserve, and the most popular safari
@@ -24,11 +24,14 @@ usually small and requires soft bags.
 
 ## Reserve fees
 
-The Maasai Mara National Reserve is run by Narok County. In 2026, the daily
-fee for a non-resident adult is:
+The Maasai Mara National Reserve is run by Narok County, which sets
+the fees in its Finance Act. The daily fee for a non-resident adult is:
 
 - **US$ {{ MARA_FEE_LOW_USD }}** from 1 January to 30 June.
 - **US$ {{ MARA_FEE_PEAK_USD }}** from 1 July to 31 December.
+
+These are the 2023 rates. In late December 2026 we found no newer schedule for
+2027, but the county can change them, so confirm before you pay.
 
 Citizens, residents and children pay lower rates. A ticket covers one
 12-hour day, so a three-day safari means three days of fees. Most packages

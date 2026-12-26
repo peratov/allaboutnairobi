@@ -18,7 +18,7 @@ the web and as a phone app.
   then return your money at the end.
 - **Infrastructure bonds** are bonds whose interest is tax-free.
 
-At the auction dated 28 September 2026, the average rate was
+At the auction of 24 December 2026, the average rate was
 **{{ TBILL_91_RATE|percent }}%** for the 91-day bill and
 **{{ TBILL_364_RATE|percent }}%** for the 364-day bill. The Central Bank
 publishes new results every week.

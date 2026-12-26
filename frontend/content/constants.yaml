@@ -367,18 +367,20 @@ constants:
     unit: percent
     description: >-
       Monthly residential rental income tax for resident landlords, on gross
-      rent, final tax. KRA gives 7.5% from 1 January 2024. The Finance Bill 2026
-      proposed 10%; check KRA before filing.
+      rent, final tax. Third Schedule, head B, paragraph 10, read on Kenya Law as
+      consolidated on 1 July 2026, after the Finance Act 2026. The Finance Bill
+      2026 proposed 10%; the Act left it out. No later section of the Act changes
+      it. KRA's page says 7.5% but also has an old line saying 10%.
     source: Income Tax Act
-    last_verified: 2026-09-23
-    fail_on: 2027-01-01
+    last_verified: 2026-12-26
+    fail_on: 2027-07-01
 
   MRI_LOWER_LIMIT:
-    value: 280000
+    value: 288000
     unit: shillings
-    description: Annual gross residential rent above which the monthly rental income regime applies, per KRA.
+    description: Annual gross residential rent above which the monthly rental income regime applies. Section 6A, "in excess of" this amount.
     source: Income Tax Act
-    last_verified: 2026-09-23
+    last_verified: 2026-12-26
     fail_on: 2027-07-01
 
   MRI_UPPER_LIMIT:
@@ -584,20 +586,20 @@ constants:
   # ===========================================================================
 
   TBILL_91_RATE:
-    value: 8.78
+    value: 8.75
     unit: decimal
-    description: Weighted average rate of accepted bids, 91-day Treasury bill, CBK auction dated 28 September 2026.
+    description: Weighted average rate of accepted bids, 91-day Treasury bill, CBK auction of 24 December 2026 (8.7471%, from the CBK Weekly Bulletin as reported by the press). The guides name the auction date, so change both.
     source: Central Bank of Kenya
-    last_verified: 2026-09-28
-    fail_on: 2027-01-01
+    last_verified: 2026-12-26
+    fail_on: 2027-04-01
 
   TBILL_364_RATE:
-    value: 9.04
+    value: 8.98
     unit: decimal
-    description: Weighted average rate of accepted bids, 364-day Treasury bill, CBK auction dated 28 September 2026.
+    description: Weighted average rate of accepted bids, 364-day Treasury bill, CBK auction of 24 December 2026 (8.9824%, from the CBK Weekly Bulletin as reported by the press).
     source: Central Bank of Kenya
-    last_verified: 2026-09-28
-    fail_on: 2027-01-01
+    last_verified: 2026-12-26
+    fail_on: 2027-04-01
 
   TBILL_MIN_BID:
     value: 50000
@@ -608,16 +610,16 @@ constants:
     fail_on: 2027-07-01
 
   MMF_AVERAGE_YIELD:
-    value: 9.06
+    value: 9.12
     unit: decimal
     description: >-
       Average yield, before tax, of Kenya's shilling money market funds in
-      October 2026 (daily cumulative average across 30 funds), from fund
+      November 2026 (daily cumulative average across 30 funds), from fund
       managers' disclosures collected by Vasili Africa. Must match the KES
       average in content/geo/mmf.yaml, which the build checks.
     source: Vasili Africa
-    last_verified: 2026-11-10
-    fail_on: 2027-01-01
+    last_verified: 2026-12-26
+    fail_on: 2027-03-01
 
   PAYPAL_MPESA_FEE:
     value: 3
@@ -730,18 +732,18 @@ constants:
   MARA_FEE_LOW_USD:
     value: 100
     unit: integer
-    description: Maasai Mara National Reserve daily fee, non-resident adult, 1 January to 30 June. Narok County.
+    description: Maasai Mara National Reserve daily fee, non-resident adult, 1 January to 30 June. Narok County Finance Act 2023; no newer schedule found in December 2026.
     source: Narok County
-    last_verified: 2026-09-28
-    fail_on: 2027-01-01
+    last_verified: 2026-12-26
+    fail_on: 2027-07-01
 
   MARA_FEE_PEAK_USD:
     value: 200
     unit: integer
-    description: Maasai Mara National Reserve daily fee, non-resident adult, 1 July to 31 December. Narok County.
+    description: Maasai Mara National Reserve daily fee, non-resident adult, 1 July to 31 December. Narok County Finance Act 2023; no newer schedule found in December 2026.
     source: Narok County
-    last_verified: 2026-09-28
-    fail_on: 2027-01-01
+    last_verified: 2026-12-26
+    fail_on: 2027-07-01
 
   COMPANY_REGISTRATION_FEE:
     value: 10650

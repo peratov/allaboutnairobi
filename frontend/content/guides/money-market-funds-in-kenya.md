@@ -3,7 +3,7 @@ title: Money market funds in Kenya - the complete guide
 short_title: Money market funds
 description: How Kenyan money market funds work, what they pay, fees, tax, withdrawals, risks and how to choose and open one - with every fund's latest yield compared.
 date_created: 2026-09-28
-date_updated: 2026-11-10
+date_updated: 2026-12-26
 ---
 
 Money market funds (MMFs) are where Kenyans keep savings that should earn
@@ -48,7 +48,7 @@ Yields move with interest rates, mostly with what Treasury bills pay. In
 after it - from {{ MMF.KES[0]['yield'] }}% at the top fund down to
 {{ MMF.KES|selectattr('yield')|map(attribute='yield')|min }}% at the lowest.
 That spread is the reason to compare. For reference, the 91-day Treasury bill
-paid {{ TBILL_91_RATE }}% at the end of September 2026.
+paid {{ TBILL_91_RATE }}% at the auction of 24 December 2026.
 
 - **[MMF comparer](/tools/mmf-comparer)** - every fund ranked, with what
   your amount would earn.

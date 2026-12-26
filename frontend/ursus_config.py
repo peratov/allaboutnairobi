@@ -307,7 +307,7 @@ def _tool_examples() -> dict:
     # Rental yield: a KES 8 million flat let at 50,000, one month empty, with
     # 5,000 service charge, a 10% agent and 30,000 a year of repairs.
     collected = 50_000 * 11
-    mri = collected * num("MRI_RATE") / 100 if num("MRI_LOWER_LIMIT") <= collected <= num("MRI_UPPER_LIMIT") else 0
+    mri = collected * num("MRI_RATE") / 100 if num("MRI_LOWER_LIMIT") < collected <= num("MRI_UPPER_LIMIT") else 0
     net = collected - mri - collected * 0.10 - 5_000 * 12 - 30_000
     out["yield"] = {"price": 8_000_000, "rent": 50_000, "gross_pct": round(100 * 50_000 * 12 / 8_000_000, 1),
                     "collected": collected, "tax": round(mri), "agent": round(collected * 0.10),

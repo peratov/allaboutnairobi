@@ -17,7 +17,7 @@ class RentalIncomeTaxCalculator extends HTMLElement {
 			numberField({
 				label: 'Tax rate', value: state.rate, step: '0.5', prefix: '%',
 				onInput: (v) => { state.rate = v; redraw(); },
-				hint: `KRA's published rate is ${c.MRI_RATE}%. Change it here if the law changes.`,
+				hint: `The rate in the Income Tax Act is ${c.MRI_RATE}%. Change it here if the law changes.`,
 			}),
 		], () => {
 			if (state.rent <= 0) return [note('Enter the rent received.')];
