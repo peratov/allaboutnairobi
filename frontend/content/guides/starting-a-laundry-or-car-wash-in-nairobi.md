@@ -92,6 +92,10 @@ At KES 90 a kilo you'd charge 630, and make about 325. With 6 loads a day it wor
 
 If a wash is KES 300, the worker gets 100, and water, soap and power take 50, then each car leaves 150. Rent of KES 45,000 a month needs 300 cars, or about 12 a day, before you've earned anything. Tea and samosas count, so put them on the sheet as well.
 
+## Turning strangers into regulars
+
+Say when it'll be ready, and be right. Send a message when it is. Offer a monthly price: eight shirts a week, or four washes. Leave a card with the guards of ten blocks near you, and pay them a small sum for each new household that stays. When you've spoiled something, say so before the customer finds it, and pay that day. People tell that story for years, in your favour.
+
 ## Next
 
 - [Laundry and dry cleaning](/guides/laundry-and-dry-cleaning-in-nairobi)

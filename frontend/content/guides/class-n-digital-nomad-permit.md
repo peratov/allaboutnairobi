@@ -113,6 +113,13 @@ Health insurance comes on top. Spread over twelve months it's about US$107. If y
 - Police clearance older than six months.
 - A visitor's stay that ends before the decision comes. Apply early, and don't overstay while you wait.
 
+## If your plans change
+
+- **A Kenyan company offers you a job:** don't start. The employer must first get you the right permit.
+- **You want to stay longer:** begin the renewal two or three months before the end date.
+- **You're leaving early:** tell immigration and hand back the alien card, and keep the receipt.
+- **You lose your client or job abroad:** the permit rests on that income, so ask an adviser before the renewal date.
+
 ## Next
 
 - [Working remotely from Nairobi](/guides/working-remotely-from-nairobi)

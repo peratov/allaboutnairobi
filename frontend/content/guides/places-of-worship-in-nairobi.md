@@ -99,6 +99,10 @@ In a mixed family or office, small things matter: ask Muslim guests about halal 
 
 You don't always have to be a member. Many run food banks, counselling, clinics, youth football, nurseries, funeral support, language classes and groups for widows or new parents. When you're new or in trouble, ask at the office on a weekday morning. If you have something to give, such as an hour of tutoring, ask there as well.
 
+## Bringing children
+
+Most churches have a children's programme during the service, and mosques and temples run weekend classes. Ask who looks after the children, how many adults are in the room, and how they check who collects each child. Stay with a small one the first time. A good place welcomes those questions. If your family has two faiths, tell the teacher, so that your child isn't put on the spot.
+
 ## Next
 
 - [Culture and etiquette in Kenya](/guides/culture-and-etiquette-in-kenya)

@@ -83,6 +83,18 @@ Sources: [The Star on the 2026/27 applications](https://www.the-star.co.ke/news/
 [Kenyans.co.ke on what HELB asks for](https://www.kenyans.co.ke/news/124371-helb-lists-requirements-students-ahead-july-loan-application-portal-opening);
 [tech-ish on TEFA replacing HELB](https://tech-ish.com/2026/12/16/helb-replaced-by-tefa-student-loans-kenya/).
 
+## What paying it back looks like
+
+For a loan of KES 160,000 at 4% a year, as an example:
+
+| You pay a month | Finished in about | Interest, about |
+| --- | --- | --- |
+| KES 2,500 | 6 years | 20,000 |
+| KES 4,000 | 3 years 7 months | 12,000 |
+| KES 5,000 | 2 years 10 months | 9,500 |
+
+It's cheap money, so if you also have a mobile loan, clear that one first.
+
 ## Next
 
 - [HELB loans](/guides/helb-loans-repayment-and-clearance)

@@ -3,7 +3,7 @@ title: Hiring household staff in Nairobi
 short_title: Household staff
 description: Employing a house manager, nanny, gardener or askari in Nairobi - finding someone, the minimum wage, contracts, deductions, leave and fair notice.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Many Nairobi households employ someone at home: a house manager (often called
@@ -88,6 +88,27 @@ If someone will be alone with a baby, pay for a first aid course. It is a small 
 ## Live-in help
 
 Living in doesn't mean being on call all day and night. Write down when the day ends, who gets up for the baby, and who works on Sunday. Give them a lockable room, the same food as the family, and time on the phone with their own children. Don't hire anyone under 18.
+
+{% set w = NAIROBI_MIN_WAGE_GENERAL_LABOURER %}{% set h = (w * HOUSING_ALLOWANCE_RATE / 100)|round|int %}{% set g = w + h %}{% set n = (g * NSSF_RATE / 100)|round|int %}{% set l = (g * HOUSING_LEVY_RATE / 100)|round|int %}{% set s = [(g * SHIF_RATE / 100)|round|int, SHIF_MINIMUM]|max %}
+## What the lowest legal wage costs you
+
+For someone who doesn't live in, in Nairobi:
+
+| A month | KES |
+| --- | --- |
+| Basic pay | {{ w|shillings }} |
+| Housing allowance | {{ h|shillings }} |
+| **Gross pay** | **{{ g|shillings }}** |
+| Your NSSF share | {{ n|shillings }} |
+| Your Housing Levy share | {{ l|shillings }} |
+| **You pay in all** | **{{ (g + n + l)|shillings }}** |
+| They receive, after their NSSF, SHIF and levy | {{ (g - n - l - s)|shillings }} |
+
+Put aside a twelfth for the month when they're on leave and you need someone else.
+
+## Four questions for a reference
+
+"What did they do for you? Why did they leave? Were they ever alone with your children? Would you take them back tomorrow?" Listen for the pause before the last answer.
 
 ## Next
 

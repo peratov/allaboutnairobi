@@ -3,7 +3,7 @@ title: Climbing Mount Kenya - routes, guides and kit
 short_title: Climbing Mount Kenya
 description: Planning a Mount Kenya climb to Point Lenana from Nairobi - the Sirimon, Chogoria and Naro Moru routes, guides and porters, park fees, kit and altitude.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 **Mount Kenya**, Africa's second-highest mountain, is a few hours' drive
@@ -97,6 +97,26 @@ Eat even if you aren't hungry. Wear everything, and keep water inside your jacke
 ## The week before
 
 Break in your boots, cut your toenails, sleep well, and buy [insurance that covers trekking to 5,000 metres](/guides/travel-insurance-from-kenya). Many ordinary policies stop much lower.
+
+## What it adds up to: an example
+
+Four friends, five days, with a guided group. Park fees aren't included, because they depend on your category:
+
+| For each person | KES |
+| --- | --- |
+| Guide, cook and porters, shared | 28,000 |
+| Food | 7,500 |
+| Huts or tent hire | 6,000 |
+| Boots, jacket, sleeping bag hire | 5,000 |
+| Shuttle to Nanyuki and vehicle to the gate | 5,500 |
+| Tips | 6,000 |
+| **Total** | **58,000** |
+
+Going alone can cost nearly twice as much, since one person pays for the guide.
+
+## In the day bag
+
+Porters walk ahead, so carry what you'll need yourself: two litres of water, rain jacket, warm hat, gloves, snacks, sun cream, toilet paper with a bag to bring it back, any medicines, a head torch, and your phone kept warm in an inside pocket.
 
 ## Next
 

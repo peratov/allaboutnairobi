@@ -94,6 +94,10 @@ If you die, nobody can reset your wallet. Leave a sealed note with your will say
 
 It doesn't protect you from a falling price, a mistake with an address, a lost phrase or a coin that turns out to be worthless. A licence means that a regulator has checked the business. It says nothing about whether the coin is a good idea.
 
+## If you're buying for the first time
+
+Use only money you could lose without telling anyone. Buy a small amount, then sell some of it and bring the shillings back to M-Pesa, so that you know the way out works. Before you send coins to an address, send a tiny sum first: a wrong address can't be corrected. Write the recovery phrase on paper, twice, in two places, and never type it into a website.
+
 ## Next
 
 - [Buying and selling crypto in Kenya](/guides/buying-and-selling-crypto-in-kenya)

@@ -3,7 +3,7 @@ title: Building in Kenya from abroad without being scammed
 short_title: Building from abroad
 description: How Kenyans abroad can build safely at home - the common frauds, choosing who to trust, paying in stages, independent checks and keeping records.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Building a house at home is a dream for many Kenyans abroad, and stories of
@@ -101,6 +101,23 @@ A quantity surveyor or engineer who visits once a stage might cost 2 to 5% of th
 - A supplier's quote that arrives from the contractor's own phone. Call the hardware shop yourself.
 
 If you can, build in one go. Half-built houses lose materials, and the weather damages them.
+
+## A weekly report to ask for
+
+Send this to your site contact, and ask for it back every Friday with photos:
+
+> 1. What was finished this week?
+> 2. What was delivered? List, with delivery notes.
+> 3. How many people worked, and on which days?
+> 4. What's left in the store?
+> 5. What's needed next week, with prices from two shops?
+> 6. Any problem, delay or accident?
+
+Four quiet Fridays in a row mean that nothing is being built.
+
+## Saying no to a relative
+
+Give them a role they can be proud of, away from the money: "Uncle, please be the one who welcomes the engineer and tells me what you see. The payments go through the bank and the surveyor, for everybody, so that nobody can blame you." Most are relieved.
 
 ## Next
 

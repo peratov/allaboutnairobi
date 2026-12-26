@@ -3,7 +3,7 @@ title: Moving to Nairobi
 short_title: Moving to Nairobi
 description: Entry rules, work permits, the first fortnight's paperwork and what to expect on arrival - in the order you need them.
 date_created: 2026-09-22
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 This is the order things happen in. Each step links to a longer guide.
@@ -104,6 +104,26 @@ street machine at night.
 
 See [Culture and etiquette in Kenya](/guides/culture-and-etiquette-in-kenya) and [Setting up your home](/guides/setting-up-your-home).
 Shipping furniture? See [Shipping belongings to Kenya](/guides/shipping-belongings-to-kenya).
+
+## What the first month can cost
+
+An example for one person with a mid-range life, before you get your first salary:
+
+| | KES |
+| --- | --- |
+| Serviced apartment, four weeks | 110,000 |
+| Deposit and first month on a flat | 160,000 |
+| Rides, while you learn the city | 20,000 |
+| Food and going out | 40,000 |
+| SIM, internet set-up, small things for the house | 25,000 |
+| **Total** | **355,000** |
+
+Permits, flights and furniture come on top. If your employer pays any of it, ask whether they pay first or refund you later.
+
+## Bring it, or buy it here?
+
+**Bring:** prescription medicines for three months with the prescription, good shoes, a favourite pillow, electronics you like, certified copies of certificates.
+**Buy here:** furniture, kitchen things, bedding, school uniforms, umbrellas, coffee.
 
 ## Common mistakes
 

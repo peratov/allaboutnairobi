@@ -107,6 +107,10 @@ Small things that have good evidence behind them:
 
 None of it replaces treatment for a serious illness. If you've been given medicine, don't stop it because you feel well: ask the doctor how to come off it.
 
+## Teenagers and couples
+
+Teenagers often talk more easily if a parent isn't in the room. Ask the therapist at the start what they'll keep private and when they'd tell you: that's normally if there's danger. For couples, choose someone trained in it who sees you both together, and don't expect a judge. If there's violence at home, couples therapy isn't the place to begin. Get safe help first.
+
 ## Next
 
 - [Healthcare in Nairobi](/guides/healthcare-in-nairobi)

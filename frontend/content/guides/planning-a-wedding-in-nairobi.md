@@ -3,7 +3,7 @@ title: Planning a wedding in Nairobi - venues, costs and traditions
 short_title: Planning a wedding
 description: Planning a wedding in Nairobi - venues, the main costs, wedding committees and contributions, traditional ceremonies, vendors, and making it legal.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Weddings in Nairobi range from small civil ceremonies to celebrations with
@@ -93,6 +93,30 @@ Tell people the total and what you're paying yourselves. Let one person hold the
 ## A small one is fine
 
 Twenty people, the registrar and a good lunch is a legal, happy wedding. See [Getting married in Kenya](/guides/getting-married-in-kenya).
+
+## A wedding for KES 500,000
+
+An example for 120 guests in a garden:
+
+| | KES |
+| --- | --- |
+| Food and soft drinks, 1,500 each | 180,000 |
+| Garden, tents, chairs, toilets | 110,000 |
+| Outfits and rings | 80,000 |
+| Photographer | 45,000 |
+| Sound and MC | 35,000 |
+| Cake, flowers, printing | 25,000 |
+| Officiant, transport | 15,000 |
+| For what you forgot | 10,000 |
+| **Total** | **500,000** |
+
+## Ask the caterer
+
+1. What exactly is on the plate, and how much meat for each guest?
+2. How many serving points? One line for 120 people takes an hour and a half.
+3. What do you charge if 30 more come?
+4. Who takes away the rubbish and the leftovers?
+5. Can we taste it, cooked by the people who'll be there?
 
 ## Next
 

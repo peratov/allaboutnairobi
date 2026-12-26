@@ -88,6 +88,10 @@ If the jar costs you KES 120 to make, you keep 42, and that has to pay for rent,
 
 Suppose you deliver 1,000 jars a month and are paid after 60 days. You've spent KES 120,000 in the first month, another 120,000 in the second and more in the third before the first payment lands. That's about KES 360,000 of your own money, sitting on somebody else's shelf. Don't accept the order until you know where it's coming from.
 
+## The first delivery
+
+Go with it yourself. Have the order, the delivery note in three copies, the invoice, the barcodes printed clearly, and boxes marked with the product, number and expiry date. Ask what time the receiving bay is quiet. Count together, and get the stamp and the name of whoever signs. Then walk to the shelf and see where it ends up. If anything is refused, have them write the reason.
+
 ## Next
 
 - [KEBS mark](/guides/kebs-mark-and-product-certification-in-kenya)

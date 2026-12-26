@@ -99,6 +99,19 @@ Source: [PwC on Kenyan tax deductions](https://taxsummaries.pwc.com/Kenya/Indivi
 
 Take the flat you'd buy at KES 8 million. Multiply by the mortgage rate, say 13%: that's about KES 1,040,000 a year, or KES 87,000 a month in interest on the full price. If you can rent the same flat for KES 45,000, buying costs you far more each month in the early years. You're betting that prices will rise, or paying for the security of owning. Both can be good reasons. Just know which one is yours.
 
+## The cash you need on the first day
+
+An example for a flat at KES 8,000,000, with a deposit of 10%:
+
+| | KES |
+| --- | --- |
+| Deposit | 800,000 |
+| Stamp duty | {{ (8000000 * STAMP_DUTY_URBAN / 100)|int|shillings }} |
+| Lawyers, valuation, bank fees, insurance | 240,000 |
+| Moving, curtains, cooker, first repairs | 150,000 |
+
+Together that's well over a million before the first repayment, so ask yourself what's left for emergencies.
+
 ## Next
 
 - [Mortgage affordability calculator](/tools/mortgage-affordability-calculator)

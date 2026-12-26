@@ -82,14 +82,14 @@ A daycare with 16 places:
 | A month | KES |
 | --- | --- |
 | Rent | 45,000 |
-| Three staff at 18,000 | 54,000 |
+| Three staff at 21,000, housing allowance included | 63,000 |
 | Food | 20,000 |
 | Water, power, cleaning, nappies | 10,000 |
 | Insurance and licences, a month's share | 5,000 |
 | Repairs and toys | 6,000 |
-| **Total** | **140,000** |
+| **Total** | **149,000** |
 
-70% of 16 is about 11 children, so the lowest fee is about KES 12,700. When it's full you'd have some KES 63,000 left, and that has to pay you, replace staff who are ill and cover August.
+70% of 16 is about 11 children, so the lowest fee is about KES 13,600. When it's full you'd have some KES 68,000 left, and that has to pay you, replace staff who are ill and cover August.
 
 ## A day that works
 
@@ -102,6 +102,10 @@ A daycare with 16 places:
 | 12.30 | Sleep, with someone always in the room |
 | 15.00 | Snack, stories, outside |
 | 17.00 | Going home, by the signed list |
+
+## Settling in a new child
+
+Offer three short days first: an hour with the parent, two hours with the parent nearby, then a morning alone. Ask for a cloth or toy from home. Let the parent say goodbye clearly and go, because creeping away makes the next day harder. Ring after half an hour to say how it is, truthfully. Most children settle within two weeks. If one doesn't, talk with the family and don't hide it.
 
 ## Next
 

@@ -208,3 +208,14 @@ The 212 guides in this range, 140 live and 72 scheduled, each got one to three n
 sections: worked budgets, decision tables, timetables, sample messages and common
 questions. All are now above 715 words. `kenyan-national-honours` was left alone
 again, as a reference list. Figures in the examples are illustrations, as before.
+
+## Guides of 700 to 799 words (26 December 2026)
+
+All 89 guides in this range (55 live, 34 scheduled) are now at 800 words or
+more. 42 had not been touched that day and got one or two new sections: worked
+budgets, letters and messages to copy, checklists, comparison tables. The other
+47 had already grown in the 600 to 699 batch and got one more short section.
+
+Example wages were also put right in three guides: the daycare budget used pay
+below the Nairobi minimum, and two examples now say that the helper works half
+days.

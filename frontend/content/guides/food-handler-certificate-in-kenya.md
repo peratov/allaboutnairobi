@@ -91,6 +91,10 @@ Hang it where the staff can see it, and keep copies of every card in one file by
 - **A new cook starts tomorrow. Can they work without it?** Not with food. Let them clean, serve drinks in bottles or learn the till until the result is in.
 - **My certificate is from another county.** Ask the public health office where you now work whether they accept it, before an inspector asks you.
 
+## On the morning of the test
+
+Bring your ID, the photo, the fee by M-Pesa, and the stool sample if they ask for a fresh one: ring to check, and get the container the day before. Tell them about any medicine you're taking, especially antibiotics, which can hide an infection. Ask when and how the result comes, and check your name and ID number on the certificate before you leave.
+
 ## Next
 
 - [Starting a food business](/guides/starting-a-food-business-in-nairobi)

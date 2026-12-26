@@ -92,6 +92,10 @@ A purifier with a HEPA filter does clean the air of one closed room. Before you 
 
 It does nothing with the windows open, and it doesn't remove carbon monoxide. For most homes, moving the *jiko* outside and stopping the rubbish fire next door makes a bigger difference and costs less. House plants don't clean the air enough to matter.
 
+## If you walk or cycle to work
+
+Leaving half an hour earlier often means less smoke as well as less traffic. Walk on the side the wind comes from, one street back from the highway if there's a safe one. At junctions, wait a few steps behind the exhausts. On a bicycle, don't sit behind a lorry uphill: let it go. A cloth scarf keeps out dust, but not fine particles.
+
 ## Next
 
 - [Waste and recycling in Nairobi](/guides/waste-and-recycling-in-nairobi)

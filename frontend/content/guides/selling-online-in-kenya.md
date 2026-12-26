@@ -91,6 +91,10 @@ At ten a week that's KES 20,000 a month, before tax and your time. If you sell a
 - **After payment:** "Received, thank you. The rider comes tomorrow between 10 and 1."
 - **A complaint:** "I'm sorry. Please send me a photo, and I'll swap it or refund you today."
 
+## When something doesn't sell
+
+Give it three weeks. Then change one thing at a time: first the photo, then the words, then the price. After six weeks, sell it with something popular, or let it go at cost. Money stuck in a slow shirt can't buy the one people keep asking about. Write down what didn't move and why, before you order again.
+
 ## Next
 
 - [Online shopping](/guides/online-shopping-in-kenya)

@@ -3,6 +3,7 @@ title: Opening a bank account in Kenya
 short_title: Opening a bank account
 description: Which banks to consider, the documents you need as a resident or a foreigner, how to move money between banks and M-Pesa, and sending money in and out of Kenya.
 date_created: 2026-09-22
+date_updated: 2026-12-26
 ---
 
 You can live day to day on [[M-Pesa]], but you will want a bank account for
@@ -110,6 +111,20 @@ For money market funds, Treasury bills and SACCOs, see [Saving and investing in 
 Visa and Mastercard debit cards work in malls, supermarkets and online. Use
 ATMs inside banks and malls. Tell your bank before travelling abroad, and turn
 on transaction alerts.
+
+## Which one suits you?
+
+| You are | Look for |
+| --- | --- |
+| On a salary | No monthly fee when your salary comes in, and a good app |
+| Paid by M-Pesa and in cash | A digital account with free deposits and a till link |
+| Paid in dollars | A dollar account, and the bank's selling and buying rates on the same day |
+| A student | No minimum balance |
+| Saving for something | A separate account you can't reach with one tap |
+
+## On the day
+
+Go mid-morning in the middle of the month, when branches are quiet. Take originals and copies. Before you leave, make sure that the app works, the card's PIN is set, alerts reach your phone, and you have the account number in writing with the branch code. Then send KES 100 in and KES 100 out to test it.
 
 ## Next
 

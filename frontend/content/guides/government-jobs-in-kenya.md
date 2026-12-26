@@ -100,6 +100,19 @@ You may ask why. Write to the board, quote the vacancy number, and ask which req
 
 Take a contract or an internship while you wait. A year inside, with a good report, helps more than another certificate.
 
+## What the pay is made of
+
+An example of how a basic salary grows:
+
+| | KES |
+| --- | --- |
+| Basic pay | 45,000 |
+| House allowance | 16,500 |
+| Commuter allowance | 6,000 |
+| **Gross** | **67,500** |
+
+House allowance is higher in Nairobi than in a small town, so a transfer can change your pay. Ask which of these count towards the pension: usually only the basic.
+
 ## Next
 
 - [Finding a job in Nairobi](/guides/finding-a-job-in-nairobi)

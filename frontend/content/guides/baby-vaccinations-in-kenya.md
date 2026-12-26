@@ -3,7 +3,7 @@ title: Baby vaccinations in Kenya - the schedule
 short_title: Baby vaccinations
 description: The routine vaccines Kenyan babies and children get, from BCG at birth to measles-rubella and HPV, where to get them free in Nairobi, and the clinic card.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya's routine childhood vaccines are **free** at public health facilities
@@ -91,6 +91,23 @@ Any clinic will carry on from the booklet, including one from another county or 
 Public clinics have at times run out of BCG, polio or other vaccines. Ask when to return, try another health centre, and don't assume that the dose has "passed".
 
 Source: [WHO on Kenya's single-dose HPV schedule](https://afro.who.int/pt/node/22661)
+
+## What each one is for
+
+| Vaccine | Protects against |
+| --- | --- |
+| BCG | The severe forms of tuberculosis in small children |
+| Polio, drops and injection | Paralysis |
+| Pentavalent | Diphtheria, tetanus, whooping cough, hepatitis B and Hib, a cause of meningitis |
+| Pneumococcal | Pneumonia, meningitis, ear infections |
+| Rotavirus | The worst kind of baby diarrhoea |
+| Measles-rubella | Measles, and rubella, which harms unborn babies |
+| Yellow fever | A mosquito-borne disease of the liver |
+| HPV | Cervical cancer, years later |
+
+## If you're unsure
+
+Ask the nurse, and not a forwarded video. Good questions are: "What does this one prevent? What reactions have you seen here? What would you do for your own child?" You may ask to see the bottle and its expiry date. Most parents who hesitate feel better after five minutes with someone who gives forty of these a day.
 
 ## Next
 

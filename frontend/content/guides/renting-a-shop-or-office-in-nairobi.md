@@ -92,6 +92,10 @@ So the KES 40,000 shop costs nearly 60,000. Divide by 26 trading days, and you n
 
 Stand outside for an hour at 10am, 1pm and 6pm, on a Tuesday and on a Saturday. Count who passes, who looks and who goes into the shop next door. Ask the neighbours how January was. If the last three tenants left within a year, find one and ask why.
 
+## Getting out at the end
+
+Give notice in the form the lease asks for, by letter and email, and keep proof. Ask for a joint inspection a month before, so there's time to repaint or repair. Read the meters together, get a final statement, and hand over the keys against a signature. Ask for the deposit back in writing with a date. Tell the county, KRA and your customers the new address.
+
 ## Next
 
 - [Nairobi business permit](/guides/nairobi-business-permit)

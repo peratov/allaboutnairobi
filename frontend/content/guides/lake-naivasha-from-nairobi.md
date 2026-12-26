@@ -90,6 +90,10 @@ Skip the bikes. Crescent Island in the morning, lunch on a lawn, and then home d
 
 Drive to a hotel with a fire, have a long lunch, and leave before dark. The boat isn't safe in a storm: wind gets up fast on the lake in the afternoon.
 
+## Take with you
+
+A warm layer for the boat, a hat, sun cream, binoculars, closed shoes for walking among animals, insect repellent for the evening, cash for tips, and ID with proof of residence. If you're self-catering, shop in Nairobi or in Naivasha town, because the small shops along the lake road have less and charge more.
+
 ## Next
 
 - [Hell's Gate](/guides/hells-gate-from-nairobi)

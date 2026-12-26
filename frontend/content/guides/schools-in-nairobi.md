@@ -3,7 +3,7 @@ title: Schools in Nairobi
 short_title: Schools
 description: How Kenya's Competency-Based Education system works, public and private schools, the international schools, and how to choose and apply.
 date_created: 2026-09-22
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi has everything from free public primary schools to international
@@ -104,6 +104,25 @@ Drive it, or ride the bus route, at 6.45am on a school day in term time. Ten kil
 ## Changing schools or systems
 
 Ask for the leaving certificate, reports and assessment number before you give notice. Moving between CBE and a British or IB school is easiest in the primary years and hardest in the two years before a major exam.
+
+## Comparing three schools on one page
+
+Give each a mark out of five, after the visit. An example:
+
+| | A | B | C |
+| --- | --- | --- | --- |
+| Teachers and mood | 4 | 5 | 3 |
+| Journey | 2 | 4 | 5 |
+| Full yearly cost | 3 | 3 | 5 |
+| Outdoor space and sport | 5 | 3 | 2 |
+| How our child felt | 3 | 5 | 3 |
+| **Total** | **17** | **20** | **18** |
+
+Suppose A is the famous one: it still came last. The numbers don't decide for you, but they show where you disagree with each other, and that's the conversation to have.
+
+## Ask your child
+
+"Who would you sit with? Where would you go if you were sad? What did you see that you'd like to try?" Ask a day later, and not in the car park.
 
 ## Next
 

@@ -72,6 +72,18 @@ You don't need to finish first. With one level done, look for assistant, junior 
 Sources: [KASNEB's qualifications booklet, 2026](https://www.kasneb.or.ke/sites/default/files/2026-04/QUALIFICATIONS%20BOOKLET.pdf);
 [ACCA on the 2027 qualification](https://www.accaglobal.com/uk/en/qualifications/future-qualifications.html).
 
+## A week with a job and three papers
+
+| | Hours |
+| --- | --- |
+| Three evening or online classes | 6 |
+| Two early mornings, past questions | 3 |
+| Saturday until lunch, one full topic | 4 |
+| Sunday evening, a timed question | 1 |
+| **Total** | **14** |
+
+Count back 16 weeks from the sitting. Finish the syllabus by week 12, and spend the last four on past papers only. Tell your employer the exam dates as soon as you've booked, because month end and exam week have a way of meeting.
+
 ## Next
 
 - [Finding a job](/guides/finding-a-job-in-nairobi)

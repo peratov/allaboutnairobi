@@ -3,7 +3,7 @@ title: eTIMS in Kenya for small businesses and freelancers
 short_title: eTIMS explained
 description: What KRA's eTIMS electronic invoicing system is, who must use it, the free eTIMS Lite option, and why expenses without eTIMS invoices are now disallowed.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 **eTIMS** (electronic Tax Invoice Management System) is KRA's system for
@@ -87,6 +87,22 @@ Every Friday, compare three lists: eTIMS invoices, M-Pesa and bank receipts, and
 ## Do I need one for small cash sales?
 
 The duty isn't limited to big invoices. Many shops issue a receipt per sale from a till system linked to eTIMS. Ask KRA or your integrator how to handle a day of small sales before you make up your own method.
+
+## Messages that save time
+
+**Before you invoice a client:**
+
+> Hello, I'm preparing your eTIMS invoice. Please confirm the company name as on the PIN certificate, the KRA PIN, and what the description should say.
+
+**To a supplier who gave you a paper receipt:**
+
+> Hello, thank you for the delivery on Tuesday. I need an eTIMS invoice to count it as a cost. My PIN is A00..., and the amount was KES 14,200. Could you send it today?
+
+Ask on the day. After a month nobody remembers the sale.
+
+## Is it on, and is it right?
+
+Check a few of your own invoices with the QR code. The name, PIN and total should be what you typed. If a customer says that an invoice doesn't show on their side, look at the PIN first: one wrong letter sends it to someone else.
 
 ## Next
 

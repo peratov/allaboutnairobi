@@ -3,7 +3,7 @@ title: Travelling around Kenya from Nairobi
 short_title: Travelling around Kenya
 description: Getting from Nairobi to the coast, the parks and the rest of Kenya - domestic flights, the SGR train, long-distance buses and driving - and what to book ahead.
 date_created: 2026-09-23
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Nairobi is the hub for travel around Kenya. Almost every trip starts here, by
@@ -96,6 +96,23 @@ Choose a company with seat belts that you can use. Sit in the middle, not in fro
 ## A first ten days
 
 Nairobi (1), Amboseli (2), back through Nairobi to Naivasha and Hell's Gate (2), the Mara (2), then fly to Diani or Watamu (3). Leave out one stop if you have children. Everyone who tries to fit in Samburu too spends the holiday looking out of a window.
+
+## What to pack for each place
+
+| Going to | Don't forget |
+| --- | --- |
+| The Mara, Amboseli | Fleece for 6am, binoculars, scarf for dust, dull colours |
+| The coast | Light long sleeves for evenings, repellent, something modest for the old towns |
+| Mount Kenya, Nanyuki | Proper cold-weather clothes, gloves |
+| Naivasha, Nakuru | Rain jacket, closed shoes |
+| Kisumu and the west | Repellent, malaria tablets if advised, a hat |
+| Turkana, the north | Twice the water you think, cash, a second SIM |
+
+Leave plastic carrier bags at home, because they're banned in Kenya and not allowed in the parks.
+
+## Tell someone
+
+Send one person your route, where you're sleeping and the car's number plate. Agree a time each evening for "arrived". Signal disappears for hours in the north and in some parks, so say that beforehand, or they'll worry for nothing.
 
 ## Next
 

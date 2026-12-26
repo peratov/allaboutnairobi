@@ -77,6 +77,27 @@ If your employer made staying impossible - months without pay, harassment, a sud
 
 Write a handover note, train one person and thank people by name. Nairobi's industries are small, and the person you sat beside may interview you in five years.
 
+## A letter to copy
+
+> 1 February 2027
+> Dear Ms Mutua,
+> I resign from my position as sales coordinator. As my contract asks for 30 days' notice, my last working day will be 3 March 2027.
+> I'll prepare a handover note and can train whoever takes over. Please let me know how my leave balance and final pay will be handled.
+> Thank you for the three years here.
+> Yours sincerely, Kevin Barasa
+
+## Final pay, worked out
+
+An example with a salary of KES 60,000, leaving halfway through a month with six days of leave unused:
+
+| | KES |
+| --- | --- |
+| Half a month | 30,000 |
+| Six days' leave at 60,000 ÷ 26 | 13,846 |
+| **Before tax and deductions** | **43,846** |
+
+Some employers divide by 22 or 30, so look in the contract. Ask for the calculation on paper before you sign that you've been paid in full.
+
 ## Next
 
 - [Salary offers](/guides/understanding-a-salary-offer)

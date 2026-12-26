@@ -104,6 +104,17 @@ you're about to pay.
 Different spellings on the CR12, the PIN certificate and the tax compliance certificate are a
 common reason for being thrown out in the first round.
 
+## Your own company's record
+
+Look yourself up once a year, before anybody else does. Check that:
+
+- everyone who left has been removed, and everyone who joined is there
+- names are spelled as on the ID
+- the address is one where a letter would reach you
+- annual returns and the register of beneficial owners, the real people behind the shares, are up to date
+
+It costs one search fee, and it's far easier to correct in a quiet month than in the week a bank or a client is waiting.
+
 ## Next
 
 - [Registering a limited company](/guides/registering-a-limited-company)

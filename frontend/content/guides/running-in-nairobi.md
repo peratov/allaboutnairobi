@@ -3,7 +3,7 @@ title: Running in Nairobi - routes, races, clubs and the altitude
 short_title: Running
 description: Where to run in Nairobi - Karura Forest, Ngong Road Forest, the Arboretum - plus running clubs, road races, training at altitude and staying safe.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya produces the world's best distance runners, and Nairobi is a good city
@@ -89,6 +89,21 @@ Run slowly enough to talk. If a week feels hard, do it again. At this height, br
 - Second-hand shoes at Gikomba or Toi can be a bargain, but press the sole. If it is hard, leave them.
 
 See a doctor before you start if you have heart disease, chest pain, or haven't exercised for years.
+
+## Aches, and what they mean
+
+| Feeling | Usually | Do |
+| --- | --- | --- |
+| Stiff thighs a day later | Normal | Easy walk, and run again when it's gone |
+| Stitch in the side | You ate too late, or began too fast | Slow down, breathe out hard |
+| Sore along the shin | Too much too soon, or old shoes | A week off, then half the distance |
+| Pain under the heel in the morning | Tight calves | Stretch, softer shoes, see a physiotherapist if it stays |
+| Sharp pain on one spot of bone | Possibly a stress fracture | Stop, and see a doctor |
+| Dizziness, chest pain | Not normal | Stop now, get help |
+
+## Women running
+
+Many run in pairs or groups at Karura and the Arboretum in the morning. Change your days and routes, leave the exact route off public apps until you're home, and trust the feeling that says "turn round".
 
 ## Next
 

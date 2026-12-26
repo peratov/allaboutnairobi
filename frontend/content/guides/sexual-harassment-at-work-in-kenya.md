@@ -3,7 +3,7 @@ title: Sexual harassment at work in Kenya - reporting it
 short_title: Harassment at work
 description: What counts as sexual harassment at work under Kenya's Employment Act, employers' duty to have a policy, how to report it, evidence, and going further.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Sexual harassment at work is against the law in Kenya. The **Employment Act**
@@ -93,6 +93,18 @@ In a small firm the owner may be the problem. Go to the labour office or legal a
 ## If a colleague tells you
 
 Believe them. Ask "What do you want to happen?" and don't confront anyone without their consent. Write down what you saw yourself. Your note may be the witness they need.
+
+## A complaint you can copy
+
+> To: Human Resources
+> Date: 10 June 2026
+> **Formal complaint of sexual harassment**
+>
+> I wish to report the conduct of Mr K., store supervisor. On 9 June at about 4.15pm, in the store room, he touched my waist and suggested that a promotion depended on it. I told him not to touch me. He sent me messages on 2 and 5 June, attached.
+>
+> I'm asking for an investigation under the company's policy, for this to be kept confidential, and not to be placed on shift with him meanwhile. Please confirm in writing that you've received this, and tell me the next step and its date.
+
+Send it from your own email, and copy yourself. If there's no reply within a week, send it again with the first date in the subject line.
 
 ## Next
 

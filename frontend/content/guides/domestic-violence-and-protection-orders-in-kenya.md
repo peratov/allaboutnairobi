@@ -3,7 +3,7 @@ title: Domestic violence in Kenya - help and protection
 short_title: Domestic violence
 description: Help for anyone facing abuse at home in Nairobi - emergency contacts, the GBV helpline 1195, shelters, reporting to police, and court protection orders.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Domestic violence is a crime in Kenya, and the law protects anyone abused by
@@ -98,6 +98,21 @@ If the order is broken, call the police and give them its number. They can arres
 The time around leaving can be the most dangerous. Plan it with someone, go when the person is out, take the children and documents if you can do so safely, and don't say where you are going. Clothes and furniture can be collected later, with a police officer if necessary.
 
 Source: [Protection Against Domestic Violence Act, Kenya Law](https://new.kenyalaw.org/akn/ke/act/2015/2/eng@2022-12-31)
+
+## Words for a hard moment
+
+- **To a neighbour:** "If you hear me shouting, please call the police. Don't come in alone."
+- **To the police:** "My husband has hit me tonight. He's still here, and there are two children. We're at..."
+- **To a friend:** "I'm not ready to talk about it. Can I leave a bag at your place?"
+- **To a child old enough to understand:** "It isn't your fault. Don't try to stop it. Go to Mama Achieng's, and ring this number."
+
+## What could be in the bag
+
+ID, birth certificates, clinic booklets, bank card, some cash, medicines, a spare key, school things, a change of clothes, a charger and one toy. Leave it with someone else, not under the bed.
+
+## It happens to men too
+
+The law protects everyone in the home, including men, parents and grown-up children. The same helpline, hospital and court are open to you.
 
 ## Next
 

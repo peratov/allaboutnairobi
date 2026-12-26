@@ -3,7 +3,7 @@ title: Kenya's 2027 general election explained
 short_title: The 2027 election
 description: A plain guide to Kenya's general election on 10 August 2027 - the six elective posts, voting day, results, and living in Nairobi during the election.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya holds its next **general election on Tuesday 10 August 2027**. The
@@ -90,6 +90,28 @@ Most of what you see each day, the drains, lights, clinics and rubbish, is decid
 - A screenshot of a result isn't a result.
 - Before you forward something, ask who'd gain from your anger.
 - Hate speech is a crime, in a private group too.
+
+## Vote in Nairobi, or at home upcountry?
+
+You can only be registered in one place.
+
+| | In the city | At home |
+| --- | --- | --- |
+| Governor and MCA who affect your days | Yes | No |
+| Travel | A short walk | A day each way, at raised fares |
+| Queue | Often long | Often shorter |
+| Family | - | Probably what decides it |
+
+If you live here nine months of the year, voting here has a lot to be said for it. Change it well before the IEBC closes transfers.
+
+## The week itself: a checklist
+
+- ID found, and polling station checked
+- Water, food, medicines, gas and power units for a week
+- Fuel in the car and some cash at home
+- No important meetings, flights or deliveries from 9 to 18 August, if you can help it
+- A comfortable pair of shoes, a hat, water and something to read in the queue
+- Agree in the family group: nobody forwards results
 
 ## Next
 

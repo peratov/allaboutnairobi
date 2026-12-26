@@ -3,7 +3,7 @@ title: Affidavits and commissioners for oaths in Kenya
 short_title: Affidavits
 description: What an affidavit is, when you need one in Kenya, how to swear it before a commissioner for oaths, and when a document needs a notary public instead.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 An **affidavit** is a written statement of facts that you swear or affirm is
@@ -100,6 +100,19 @@ Change paragraphs 2 and 3 for your own facts. Say what happened, when, and what 
 ## If you can't read or write English
 
 The commissioner should make sure that it is read over and explained to you in a language you understand, and say so on the document. You can sign with a thumbprint.
+
+## Paragraphs for a lost document
+
+Use the same heading and ending as above, with these in the middle:
+
+> 1. THAT I am the registered owner of motor vehicle KXX 000X.
+> 2. THAT on or about 4 May 2026 I discovered that the logbook was missing from my house in Umoja.
+> 3. THAT I have searched for it and have not found it.
+> 4. THAT I reported the loss at Buruburu Police Station and was issued with a police abstract, a copy of which is attached and marked "JWO 1".
+> 5. THAT the logbook has not been sold, pledged or given to anyone as security.
+> 6. THAT I swear this affidavit in support of my application for a replacement.
+
+Leave out any line that isn't true for you. If you're not sure of a date, "on or about" is honest, and an exact date that turns out wrong isn't.
 
 ## Next
 

@@ -85,6 +85,10 @@ Tell the laboratory if the possible fathers are brothers, or father and son. Clo
 
 Be careful of anyone who offers a result in an hour, or who asks which answer you would like.
 
+## Keeping it private
+
+Before you give a sample, decide how the result should reach you. A letter on the kitchen table or a shared email has ended badly for some families. Ask the laboratory to give it to you in person or in a locked file, and to discuss it with nobody else. Ask how long they keep the samples, and for written proof when they've been destroyed.
+
 ## Next
 
 - [Custody and maintenance](/guides/child-custody-and-maintenance-in-kenya)

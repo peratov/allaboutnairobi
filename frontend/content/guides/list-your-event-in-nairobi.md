@@ -3,6 +3,7 @@ title: "How to get your event listed and seen in Nairobi"
 short_title: Listing your event
 description: "For organisers: how to get a concert, festival, meetup or market onto the Nairobi events calendar, what makes a listing work, and where else to tell people."
 date_created: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 You have booked the venue and paid the deposit. Now people have to hear about
@@ -101,6 +102,17 @@ print a poster.
   pay. Taking payment yourself? A till looks safer to buyers than a personal
   number: see [M-Pesa and mobile money](/guides/mpesa-and-mobile-money).
 - **The venue's own list** and posters where your audience already is.
+
+## An example worth copying
+
+> **Kilimani Makers' Market**
+> Saturday 13 March 2027, 10am to 5pm
+> The Oak Garden, Lenana Road, opposite the petrol station
+> Forty stalls with jewellery, pottery, plants and food made in Nairobi. Children can paint a pot from 11 to 1. Two acoustic sets after lunch.
+> Free entry. Pot painting KES 500. M-Pesa and cards.
+> Parking is limited, so come by taxi if you can.
+
+The event is invented, but notice that a stranger could turn up at the right gate, at the right time, with the right money, without asking you anything.
 
 ## If you are starting out
 

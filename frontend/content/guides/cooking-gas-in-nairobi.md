@@ -68,6 +68,20 @@ Fuel prices are not capped for LPG the way they are for petrol, so compare. The 
 Sources: [EPRA, safety notice to cylinder sellers, February 2026](https://epra.go.ke/sites/default/files/2026-02/Safety%20Requirements%20for%20LPG%20Cylinder%20Wholesalers%20and%20Retailers%20Notice.pdf);
 [Citizen Digital on the exchange rules](https://www.citizen.digital/business/new-rules-bar-kenyans-from-exchanging-gas-cylinder-brands-257806).
 
+## Weighing it: an example
+
+The collar says the empty weight is 13.5 kg. A full 13 kg cylinder should then show about 26.5 kg on the scale. If it shows 24.5, two kilos are missing, and you're paying for air. Send it back.
+
+## What a month of cooking costs
+
+If a 13 kg refill costs KES 3,300 and lasts you six weeks, that's KES 550 a week, or about 2,400 a month. Work out your own from the date you wrote on the cylinder. Ways to make it last:
+
+- soak beans and maize overnight
+- put a lid on, and turn it down once it boils
+- match the pot to the flame, so that none comes up the sides
+- boil water for tea once, and keep it in a flask
+- clean the burner. A yellow flame wastes gas and blackens pots.
+
 ## Next
 
 - [Setting up home](/guides/setting-up-your-home)

@@ -87,6 +87,10 @@ If you can't tell, show it to a pharmacist, with a photo from the first day.
 
 Tell them the rule in one line: "Don't hit it. Blow it." Check the cot and the pillow before bed in the rainy months, and keep the night light away from the bed. Cut nails short, so that a scratched blister doesn't get infected. A child with a burn can go to school, since it doesn't spread. Send a note saying so, because teachers sometimes send them home.
 
+## Keep these in the house in the rains
+
+Soap by every basin, a clean soft cloth, a mild steroid cream chosen with a pharmacist, antihistamine tablets, sterile saline for eyes, and tape to pick up the beetles without touching them. All of it costs little and lasts for years, so check the dates each March and October.
+
 ## Next
 
 - [Pest control](/guides/pest-control-in-nairobi)

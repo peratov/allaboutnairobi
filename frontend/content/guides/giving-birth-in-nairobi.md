@@ -3,7 +3,7 @@ title: Giving birth in Nairobi - maternity costs
 short_title: Giving birth in Nairobi
 description: Having a baby in Nairobi - antenatal care, maternity packages and what they cost, SHA and insurance, choosing a hospital, and registering the birth.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Many families - Kenyan and expatriate - have babies in Nairobi, and the
@@ -102,6 +102,30 @@ Don't wait for morning, and don't drive yourself.
 ## Afterwards
 
 Accept help with food and washing. Feeling tearful for a few days is common. If it lasts more than two weeks, or you have thoughts of harming yourself or the baby, see a doctor now. It is an illness, and it can be treated. See [Therapy and mental health](/guides/therapy-and-mental-health-in-nairobi).
+
+## What a private birth can add up to
+
+An example for a normal delivery:
+
+| | KES |
+| --- | --- |
+| Antenatal visits, tests and scans | 45,000 |
+| Hospital package | 130,000 |
+| Doctor's fee, if separate | 40,000 |
+| Baby doctor and first vaccines | 12,000 |
+| Things for the baby | 25,000 |
+| **Total** | **252,000** |
+
+Take off what SHA and your insurer will pay, in writing. Then keep about the price of a caesarean in reach, by savings or a family member who has promised, since nobody can choose how it goes.
+
+## Questions for the tour
+
+1. Who will be there at 3am on a Sunday?
+2. How often are babies here born by caesarean?
+3. May my partner stay the whole time?
+4. Can the baby stay in my room?
+5. What happens if the baby needs a unit you don't have?
+6. What have people paid on top of the package?
 
 ## Next
 

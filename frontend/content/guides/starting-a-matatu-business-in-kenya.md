@@ -96,6 +96,18 @@ The five extra days are nearly all of the profit. That's why owners care so much
 
 Show these figures, filled in for your route, to an owner who isn't selling you the vehicle. Ask, "Which line is too low?" Then ask how many days theirs stood still last year.
 
+## A one-page agreement with the crew
+
+- the daily target, and what happens on a day with rain, a strike or a breakdown
+- who pays for fuel, washing, punctures and fines
+- where the vehicle sleeps, and by what time
+- no other driver without a call to you
+- accidents: ring the owner first, and don't sign anything
+- one day off a week each
+- how either side ends it
+
+Read it aloud together, and both sign.
+
 ## Next
 
 - [PSV badge](/guides/psv-badge-in-kenya)

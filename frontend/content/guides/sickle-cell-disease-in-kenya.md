@@ -80,6 +80,17 @@ Hand it over in person at the start of each year, since the teachers change.
 
 The clinic letter and card, a list of medicines, pain tablets, a thermometer, a water bottle, a blanket, a charger, some cash and a book. Crises often begin at night, and nobody packs well at 2am.
 
+## Questions for each clinic visit
+
+1. What's the haemoglobin today, and what's normal for my child?
+2. Is the hydroxyurea dose still right for the weight?
+3. Which vaccines are due?
+4. Is it time for a scan of the brain's blood vessels, to look at the risk of stroke?
+5. How are the eyes, hips and kidneys?
+6. Whom do we ring at night?
+
+Write the answers in one book, and take it to every hospital.
+
 ## Next
 
 - [Donating blood](/guides/donating-blood-in-nairobi)

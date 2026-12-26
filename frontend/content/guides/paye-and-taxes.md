@@ -129,6 +129,10 @@ get no personal relief.
 
 If a line is off, ask payroll which figure they used. Allowances for housing and transport normally count as gross pay.
 
+## Two jobs, or a change in mid-year
+
+Personal relief can be used only once each month. If two employers both give it to you, or if each taxes you as though it were your only job, too little tax is taken, and you'll owe the difference when you file. Tell the second employer that relief is already used. After a change of job, collect a P9 from both, and add them together on the return.
+
 ## Next
 
 - [Working in Kenya](/guides/working-in-kenya)

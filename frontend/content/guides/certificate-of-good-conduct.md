@@ -3,7 +3,7 @@ title: How to get a certificate of good conduct in Kenya
 short_title: Good conduct certificate
 description: Applying for a DCI good conduct certificate on eCitizen, where to give fingerprints, how long it takes, applying from abroad, and fixing delays.
 date_created: 2026-09-28
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 A [[good conduct certificate]] - officially a **Police Clearance
@@ -103,6 +103,22 @@ Sources: [DCI statement on the new biometric system, via Pulse Kenya, 15 July
 2026](https://www.pulse.co.ke/story/current-changes-on-the-application-of-certificate-of-good-conduct-step-by-step-guideline-2026071510004987981);
 [DCI on applying from abroad, via Kenyans.co.ke, 29 September
 2026](https://www.kenyans.co.ke/news/127447-dci-outlines-how-kenyans-abroad-foreign-nationals-can-apply-good-conduct).
+
+## Working back from a deadline
+
+Say that a visa appointment is on 30 June:
+
+| By | Do |
+| --- | --- |
+| 1 April | Check that your eCitizen name matches your passport |
+| 5 April | Apply and pay |
+| 10 April | Fingerprints |
+| 25 May | It should be there. If not, go to Kiambu Road with the invoice. |
+| 1 June | Downloaded, printed twice, and saved in your email |
+
+## On fingerprint day
+
+Wash your hands and take off nail extensions or anything that covers the tips. Cuts, henna and very dry skin make scans fail, so use cream the night before, not on the day. Farm workers and masons sometimes need several tries.
 
 ## Next
 

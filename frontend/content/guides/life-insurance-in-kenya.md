@@ -92,6 +92,15 @@ If you know that you'd raid the fund, the policy's strictness has a value. If no
 
 The family needs the death certificate, the policy number, their IDs and bank details, and the insurer's form. Keep beneficiaries up to date, with full names and ID numbers. Money left to a child under 18 goes through a guardian or trustee, so name one.
 
+## Four questions for the agent
+
+1. How much of my first year's premium goes to your commission and charges?
+2. What would I get back if I stopped after three years, in shillings?
+3. Which part of this forecast is guaranteed?
+4. Would you put that in an email?
+
+If the answer to the last one is no, you've learned enough.
+
 ## Next
 
 - [Pensions in Kenya](/guides/pensions-in-kenya)

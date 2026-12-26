@@ -81,6 +81,22 @@ Most aren't, and it's no judgement on you. Ask if you were short of something. T
 Sources: [Kenyans.co.ke on the December 2026 police recruitment](https://www.kenyans.co.ke/news/129531-nps-sets-december-10-mass-police-constable-recruitment-lists-requirements);
 [Kenyans.co.ke on the KDF's December 2026 limits](https://www.kenyans.co.ke/news/129391-kdf-makes-changes-age-limits-academic-requirements-december-recruitment).
 
+## At the interview
+
+It's short, and they're watching how you stand as much as what you say. Prepare these:
+
+1. Why this service, and not another?
+2. What would you do if a senior told you to do something wrong?
+3. What happens in your home area that the police or army should know about?
+4. Have you ever been arrested? If you have, tell the truth, since they'll check.
+5. What will you do if you aren't selected?
+
+Answer in three sentences, look at them, and say "Sir" or "Madam".
+
+## The night before
+
+Pack the envelope: originals on one side, copies on the other. Eat something plain, put out your running shoes, and set two alarms. Sleep near the field if you live far away, since those who come at nine often don't get in.
+
 ## Next
 
 - [Government jobs](/guides/government-jobs-in-kenya)

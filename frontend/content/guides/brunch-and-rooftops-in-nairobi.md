@@ -86,6 +86,10 @@ Walk in Karura at eight, while it's cool. Brunch at eleven in Gigiri or Westland
 
 Ring and ask about steps, the lift and the toilet door. "It's fine" isn't an answer. Ask for a photo of the entrance. The larger hotels are usually the safest choice, and many rooftops have a last flight of stairs after the lift.
 
+## A birthday there
+
+Ask when you book: may we bring a cake, and is there a charge for cutting it? Will you split the bill, or do we pay as one? Is there music at that hour? Tell your guests the price of a normal meal in the invitation, so nobody is caught out. Collect the money before the day by till. One person arrives half an hour early to look at the table.
+
 ## Next
 
 - [Food and eating out](/guides/kenyan-food-and-eating-out)

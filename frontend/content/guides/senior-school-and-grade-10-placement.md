@@ -3,7 +3,7 @@ title: "Grade 10 placement in Kenya: results, reporting and pathways"
 short_title: Senior school and Grade 10
 description: How Grade 10 placement works, when KJSEA results and placements come out, the 2027 reporting date and term dates, and choosing a pathway.
 date_created: 2026-09-28
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 Under Kenya's **Competency-Based Education (CBE)** system, learners move
@@ -110,6 +110,16 @@ school after placement, within set windows. Ask the school's head, and follow
 official guidance.
 
 Sources: [Education News, 23 November 2026, on the 2027 calendar](https://educationnews.co.ke/news/2027-school-calendar-term-dates-holidays-and-national-examination-window); [Kahawatungu on the KJSEA release, November 2026](https://kahawatungu.com/kjsea-results-to-be-released-in-december-ahead-of-grade-10-placement-in-january-says-ogamba).
+
+## The week before reporting
+
+- Read the letter twice, and tick each item on its list
+- Pay by the bank account or paybill in the letter, and keep the slip
+- Mark clothes, mattress, books and shoes with a name
+- Medical form signed, and medicines in a labelled bag
+- Copies of the birth certificate, KJSEA slip and parents' IDs
+- Fare and a time agreed, with someone to go along
+- One long talk: whom to ask for help, when you'll ring, and that being homesick for a month is normal
 
 ## Next
 

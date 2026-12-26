@@ -3,7 +3,7 @@ title: Visiting Nairobi for AFCON 2027 - a travelling fan's guide
 short_title: Visiting for AFCON 2027
 description: A guide for fans travelling to Nairobi for AFCON 2027 - visas and the eTA, where to stay near each stadium, money, SIMs, safety, weather and day trips.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Tens of thousands of fans are expected in Nairobi for AFCON 2027. This guide is
@@ -117,6 +117,29 @@ See [Is Nairobi safe for tourists?](/guides/is-nairobi-safe-for-tourists).
   [Weekend getaways](/guides/weekend-getaways-from-nairobi).
 - **The coast** - by SGR train or a short flight. See
   [Nairobi to Mombasa](/guides/nairobi-to-mombasa).
+
+## A day's money: an example
+
+For one fan on a match day, without the ticket:
+
+| | Careful (KES) | Comfortable (KES) |
+| --- | --- | --- |
+| Bed | 2,500 | 9,000 |
+| Food | 1,200 | 4,000 |
+| Getting around | 600 | 2,500 |
+| Drinks, data, a scarf | 1,000 | 3,500 |
+| **Total** | **5,300** | **19,000** |
+
+Prices for rooms and rides will rise around big matches.
+
+## A short phrasebook for the stands
+
+- *Habari!* - hello, how are you?
+- *Twende!* - let's go!
+- *Bao!* - goal!
+- *Asante sana* - thank you very much
+- *Bei gani?* - how much?
+- *Pole* - sorry, bad luck. Say it kindly to the losing side.
 
 ## Next
 

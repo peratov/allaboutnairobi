@@ -100,6 +100,10 @@ You should never have to **pay** to be shortlisted, interviewed or "processed". 
 
 Notice what's there: a job, a number, a result. The name and details are made up, so use the shape and not the words.
 
+## If there's a gap
+
+Don't hide it, since they'll see the dates. One plain line is enough: "2022 to 2023: cared for a parent, and completed a course in bookkeeping." If you were laid off, "post ended when the branch closed" is normal. If you were dismissed, you needn't write it, but don't lie when asked: say what happened in two sentences, and what you do differently now.
+
 ## Next
 
 - [Finding a job](/guides/finding-a-job-in-nairobi)

@@ -105,6 +105,10 @@ Sharing makes the biggest difference. One guard for a close of six houses costs 
 
 Take a copy of the ID and a reference before the first day. Don't give a full set of keys in the first month. When someone leaves, change the lock and the alarm code the same evening, however friendly the goodbye. If a workman asks who lives here, when you travel or where the safe is, stop the job.
 
+## Walk round it as a thief would
+
+Go outside after dark and look at your home for five minutes. Which window can't be seen from the road? What could you climb on? Is there a key under the pot? Can you see a television, a laptop or a handbag through the curtains? Which light has been broken since March? Fix the easiest of these this week. Do it again after you've had workmen in.
+
 ## Next
 
 - [Safety in Nairobi](/guides/safety-in-nairobi)

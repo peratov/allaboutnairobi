@@ -84,6 +84,10 @@ Then carry on with the things you liked and drop the rest.
 
 Each has a day, a time and an easy way out. "We should hang out" has none of those.
 
+## If you're shy
+
+Take a job in the group. The person who brings the water, keeps the list or takes the photos always has a reason to talk. Arrive early, when there are only three people and not thirty. Prepare one question, such as "How did you end up here?", and one thing about yourself. Leave after an hour if you've had enough. Going again next week counts more than being brilliant tonight.
+
 ## Next
 
 - [First weeks](/guides/your-first-weeks-in-nairobi)

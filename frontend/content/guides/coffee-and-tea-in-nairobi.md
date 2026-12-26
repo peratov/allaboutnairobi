@@ -94,6 +94,10 @@ If it's bitter, grind coarser or wait less. If it's sour and thin, grind finer o
 
 Buy something every couple of hours, and don't hold a table for four at lunchtime. Ask for the Wi-Fi password and a seat near a socket before you order. Bring headphones and a charged battery for power cuts. Take calls outside, and don't leave the laptop with a stranger while you go to the toilet.
 
+## A tasting at home
+
+Buy three small bags: one from Nyeri or Kirinyaga, one from Kiambu and one from a western county such as Kisii or Bungoma. Make a small cup of each in the same way. Taste them hot, and again when they've cooled, because the fruit comes out then. Write one word for each before anyone speaks. It costs about as much as two café visits and makes a good Sunday.
+
 ## Next
 
 - [Kenyan food and eating out](/guides/kenyan-food-and-eating-out)

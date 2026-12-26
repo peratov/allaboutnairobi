@@ -3,7 +3,7 @@ title: Understanding a salary offer in Nairobi
 short_title: Salary offers
 description: How to read and compare a job offer in Nairobi - gross vs take-home pay, allowances, medical cover, pension, and the questions to ask before you accept.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Job offers in Kenya are usually quoted as a **gross monthly salary**. What
@@ -95,6 +95,17 @@ On paper A pays KES 15,000 more. The pension alone closes most of that gap, and 
 - Get the answer in the letter, not on the phone.
 
 Employers often ask for your current payslip. You can say that you would rather discuss the value of this role.
+
+## Read these lines twice
+
+- **"Up to"** before a bonus. It can mean nothing.
+- **"Consolidated"** pay. House allowance is already inside.
+- **"Consultant"** or "contractor", for a normal full-time job. You'd have no leave, notice or pension.
+- **A bond** for training, or a long ban on joining a competitor
+- **"Any other duties"** together with "any location in Kenya"
+- **Net salary quoted**, with nothing about who pays the tax
+
+Ask about each one before you sign. The answers often improve the offer.
 
 ## Next
 

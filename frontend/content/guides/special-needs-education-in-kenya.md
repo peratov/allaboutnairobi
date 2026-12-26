@@ -82,6 +82,16 @@ Sources: [EY on the 2025 disability law](https://www.ey.com/en_gl/technical/tax-
 [KRA's draft rules for parents](https://www.kra.go.ke/images/publications/The-draft-Income-Tax-Persons-with-Disabilities-Parents-or-Guardians-Tax-Exemptions-Regulations-2026.pdf);
 [Pulse on the six education laws of December 2026](https://www.pulse.co.ke/story/what-six-education-laws-signed-by-ruto-change-for-parents-teachers-students-and-schools-2026120912442650727).
 
+## A letter before the first day
+
+> Dear Mrs Naliaka,
+> Our son Tito, 7, will join Grade 1 on Monday. He has cerebral palsy. He understands everything and speaks slowly, so please give him time to finish.
+> He needs a chair with arms near the front, help on the steps, and ten minutes longer to eat. He goes to the toilet alone if the door isn't heavy.
+> He loves football and numbers. If he's upset, sit beside him and wait.
+> May we meet for fifteen minutes on Friday, and again at half-term?
+
+Begin with who the child is, and only then what they need. Keep it to one page, and give a copy to each teacher, the matron and the driver.
+
 ## Next
 
 - [Autism and special needs](/guides/autism-and-special-needs-in-nairobi)

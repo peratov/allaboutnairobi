@@ -3,7 +3,7 @@ title: Staying safe in Nairobi
 short_title: Safety
 description: The real risks in Nairobi and how people who live here manage them - phones and bags, getting around at night, scams, protests, and emergency numbers.
 date_created: 2026-09-22
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most of daily life in Nairobi is uneventful. The risks are real, though, and
@@ -99,6 +99,19 @@ Hand them over slowly, with your hands in view. Don't stare, argue or chase. Thi
 Ask three people who live there: a shopkeeper, a guard and a tenant. "Where do you not walk after eight?" gets a better answer than "is it safe?"
 
 Source: [Citizen Digital on NTSA's 2025 figures](https://www.citizen.digital/news/ntsa-reports-spike-in-road-fatalities-as-2025-death-toll-hits-4458-n374206)
+
+## The first hour after your phone or bag goes
+
+| Minutes | Do |
+| --- | --- |
+| 0 to 10 | Get to a safe place, and borrow a phone |
+| 10 to 20 | Call your network to block the SIM. That stops M-Pesa as well. |
+| 20 to 30 | Call your bank and freeze cards and the app |
+| 30 to 45 | Sign in on another device. Lock the phone remotely, change the email password. |
+| 45 to 60 | Tell family and work, so nobody answers "your" messages asking for money |
+| Later that day | Police, OB number, new SIM |
+
+To do that, you need two or three numbers that aren't only in the phone. Write your bank's and one relative's on a card in your shoe or wallet today, and note the phone's IMEI, which you get with `*#06#`.
 
 ## Next
 

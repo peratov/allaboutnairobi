@@ -98,6 +98,10 @@ If you go to the wrong airport, call the airline at once. The two are about 30 m
 
 Weather and mechanical checks do cancel small planes, and you want them to. Ask for the next seat, tell your camp by phone so that the driver doesn't wait, and ask who pays for a night in the city. Travel insurance usually needs a letter from the airline stating the reason, so get one before you leave the desk.
 
+## Children, wheelchairs and big passengers
+
+Tell the airline when you book, not at the desk. Small planes have a few narrow steps, no lift, and seats without much room. Staff will usually help someone up, but they need to know. Children over two normally have their own seat and baggage allowance. Some airlines ask passengers for their body weight, because it decides how the plane is loaded. Give the true figure.
+
 ## Next
 
 - [JKIA airport guide](/guides/jkia-airport-guide)

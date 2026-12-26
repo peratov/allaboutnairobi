@@ -99,6 +99,10 @@ The free *African Storybook* site has short stories in dozens of African languag
 4. One person brings five questions. "Who annoyed you?" is a good first.
 5. Those who didn't finish still come.
 
+## Reading on a phone
+
+You don't need a special device. Old classics are free and legal at Project Gutenberg, and many international libraries lend e-books if you still have a membership from another country. Download over Wi-Fi, set the screen to dark with large letters, and read in matatu queues with the phone held close. Pirated PDFs passed around in groups take money from the Kenyan writers you'd like to see write more.
+
 ## Next
 
 - [Things to do in Nairobi](/guides/things-to-do-in-nairobi)

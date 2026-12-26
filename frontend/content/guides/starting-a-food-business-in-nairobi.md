@@ -3,7 +3,7 @@ title: Starting a food business in Nairobi - permits
 short_title: Starting a food business
 description: The licences and checks a food business in Nairobi needs - business permit, food hygiene licence, food handlers' medical certificates, fire, KEBS and KRA.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Food is one of the most popular small businesses in Nairobi - a kibanda, a
@@ -98,6 +98,27 @@ Food poisoning can end you. Keep hot food really hot and cold food cold, don't r
 ## Suppliers
 
 Find two for each main thing. Tomatoes can triple in price in a wet month: change the menu, not the size of the plate.
+
+## What a small kitchen takes to open
+
+An example for a *kibanda* with a proper roof and a few stools:
+
+| | KES |
+| --- | --- |
+| Structure, table, stools, paint | 60,000 |
+| Two burners, gas, pots, plates | 35,000 |
+| Hand basin, water tank, drainage | 18,000 |
+| Permit, licences, staff tests | 20,000 |
+| Rent and deposit | 24,000 |
+| First stock | 8,000 |
+| Money to live on for a month | 25,000 |
+| **Total** | **190,000** |
+
+Fees for permits depend on size and place, so ask the county for yours.
+
+## The first ten days
+
+Serve two dishes, not eight. Write down what sold by one o'clock and what came back on the plate. Learn ten names. If the same person comes three days in a row, ask what they'd change.
 
 ## Next
 

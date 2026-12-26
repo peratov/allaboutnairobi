@@ -3,7 +3,7 @@ title: Emergencies in Nairobi - numbers, ambulances and what to do
 short_title: Emergencies
 description: What to do in an emergency in Nairobi - the numbers to call, ambulances, fire, crime and gender-based violence, and what to save in your phone now.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Emergencies are easier to handle if you prepare before one happens. Save the
@@ -104,6 +104,20 @@ A half-day first aid course teaches these properly. The Kenya Red Cross and St J
 At rush hour, a private car or taxi may be faster for someone who can sit up. For a possible neck or back injury, wait for a crew unless there is danger. Phone the hospital on the way so that they are ready.
 
 Source: [Capital FM on the 922 ambulance line](https://allafrica.com/stories/202608060070.html).
+
+## A card for the fridge
+
+Copy this, fill it in, and take a photo for everyone who lives with you:
+
+> **Our address, as a driver would say it:** ...
+> **Nearest casualty, open at night:** ...
+> **Insurance and SHA numbers:** ...
+> **Allergies and medicines, by person:** ...
+> **Neighbour with a car:** ...
+> **Main switch, water valve and gas are:** ...
+> **We meet outside at:** ...
+
+Read it once with the house help and the children. A six-year-old can learn to give the name of the estate and the gate colour.
 
 ## Next
 

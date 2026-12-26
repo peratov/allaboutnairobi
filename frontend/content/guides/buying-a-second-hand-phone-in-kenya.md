@@ -83,6 +83,10 @@ If you'd be in trouble without a phone for a week, buy the new one. If you like 
 
 Both sign, and both take a photo of it.
 
+## If it fails within the week
+
+Go back the same day, with the phone, receipt and a short video of the fault. Say what you want: "Please repair it, change it or give me my money back." If they refuse, write the same thing in a message, so there's a date. For a shop, consumer law and the small claims court are on your side. With a private seller, you have only what you both signed.
+
 ## Next
 
 - [Buying a phone or laptop](/guides/buying-a-phone-or-laptop-in-nairobi)

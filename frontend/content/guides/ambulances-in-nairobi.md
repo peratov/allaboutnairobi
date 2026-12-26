@@ -69,6 +69,20 @@ Choose a hospital with **casualty open 24 hours, and an ICU**. See [Hospitals in
 Sources: [Capital FM on the 922 ambulance line](https://allafrica.com/stories/202608060070.html);
 [Dawan Africa on the dispatch centre](https://www.dawan.africa/news/president-ruto-launches-922-lifeline-to-cut-emergency-response-times-nationwide).
 
+## Before you buy a membership
+
+Ask the company:
+
+1. How many ambulances are on duty at night, and where are they parked?
+2. How long did you take to reach my estate last month?
+3. Who comes: a driver, or a paramedic too?
+4. Is there oxygen and a defibrillator on board?
+5. Is every call covered, or only a number a year?
+6. Are visitors and the house help included?
+7. Will you go outside Nairobi, and at what price?
+
+If the person on the phone can't answer the first three, try another. Put the member number on the fridge and in each phone, under the name "Ambulance", so a stranger could find it.
+
 ## Next
 
 - [Emergencies](/guides/emergencies-in-nairobi)

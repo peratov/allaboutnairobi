@@ -100,6 +100,16 @@ Ask the agent to send the total monthly cost in writing: rent, service charge, w
 
 You don't have to use an agent. Choose two streets, walk them on a weekday morning, and ask the guards, "Kuna nyumba ya kupanga hapa?" (Is there a place to rent here?). Many good flats have only a small board on the gate. You save the fee, and hear at once what the block is like. Then ask for the owner or the management company, and check who has the right to let it.
 
+## Five questions that sort them quickly
+
+1. Who's the owner, and have you met them?
+2. How long has it been empty, and why did the last tenant go?
+3. What will I pay on the first day, line by line?
+4. To whom, and into which account?
+5. May I have your registration number?
+
+A good agent answers in a minute. One who says "let's first go and see it" to every question is best left at the stage.
+
 ## Next
 
 - [Finding housing in Nairobi](/guides/finding-housing)

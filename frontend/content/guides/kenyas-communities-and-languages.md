@@ -103,6 +103,10 @@ Spelling and sound change from one area to the next, so ask somebody to say it f
 
 They open longer and warmer conversations than "Which tribe are you?", and you'll be asked the same in return. Have your answers ready, with a photograph of your own village or street.
 
+## If you're invited to a ceremony
+
+Ask your host three things: what to wear, what to bring, and where to sit. Men and women may be placed apart, and elders are served first. Stand when others stand. Take photos only when your host says so, and never of a rite that others look away from. If you're given a name, or a *leso* is tied round you, accept it with thanks: it means you're no longer only a guest.
+
 ## Next
 
 - [Kenyan names](/guides/kenyan-names-and-naming-customs)

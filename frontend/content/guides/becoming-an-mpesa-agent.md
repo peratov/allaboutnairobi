@@ -97,7 +97,7 @@ Use your own figures. As an example, suppose a kiosk's share of commission avera
 | --- | --- |
 | Commission, 26 days | 23,400 |
 | Rent | - 7,000 |
-| Attendant | - 12,000 |
+| Attendant, half days | - 12,000 |
 | Power, airtime, security | - 1,500 |
 | **Left** | **2,900** |
 

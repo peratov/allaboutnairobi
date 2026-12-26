@@ -94,6 +94,10 @@ He also has a salary. The KES 248,000 is added on top, so it's taxed at the high
 - **I was given coins as a gift.** Write down who, when and the value.
 - **I haven't declared earlier years.** Come forward before KRA asks. Penalties are usually lighter, and there are times when KRA offers relief.
 
+## What to take to a tax adviser
+
+An hour is enough if you bring: statements from every platform as spreadsheets, your M-Pesa and bank statements for the year, a list of wallets you own, your P9 or other income, and any loans or gifts used to buy coins. Ask three things: am I a trader or an investor, what do I declare for each year, and what should I keep from now on? Get the answer in writing.
+
 ## Next
 
 - [Is crypto legal in Kenya?](/guides/crypto-in-kenya)

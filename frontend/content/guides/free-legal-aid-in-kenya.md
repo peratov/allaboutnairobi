@@ -3,7 +3,7 @@ title: Free legal aid in Kenya - who qualifies
 short_title: Free legal aid
 description: Where to get free or low-cost legal help in Kenya - the National Legal Aid Service, who qualifies, legal aid clinics, the Law Society and other organisations.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Lawyers are expensive, but legal help in Kenya is not only for those who can
@@ -101,6 +101,18 @@ Legal rights run out. An employment claim must generally be filed within {{ EMPL
 ## Beware of helpers outside the court
 
 Real legal aid doesn't ask for a "facilitation fee" by M-Pesa.
+
+## If you have to speak for yourself
+
+1. Arrive an hour early, and find your name on the list by the courtroom door. In a virtual court, join ten minutes early with a quiet background.
+2. Stand up when you speak. "Your Honour" is always polite.
+3. Say what you want in the first sentence: "I'm asking for my deposit of KES 45,000."
+4. Then the story in order, with a paper for each step.
+5. Don't interrupt the other side. Write down what you disagree with, and wait.
+6. If you don't understand, say so. You can ask for an interpreter.
+7. Before you leave, write down the next date and what you must do before then.
+
+Missing one date can end the case. If you're ill, send word and a doctor's note the same morning.
 
 ## Next
 

@@ -110,6 +110,10 @@ Every worker should have, at home or in email:
 
 Most disputes are decided by who has the paper. If you were never given a contract, write down when you began, what you do, the hours and the pay, and send it to your manager: "I'd like to confirm that...". If nobody corrects it, it's evidence.
 
+## Paid by the day?
+
+Casual work is meant for jobs that end within a day or so. Under the Employment Act, someone kept on without a break for a month, or for work that can't be finished within about three months in all, can be treated as a monthly employee, with leave, notice and the rest. Keep a list of the days you worked, and the M-Pesa messages. "Come back tomorrow", said for two years, isn't casual work.
+
 ## Next
 
 - [Minimum wage in Kenya](/guides/minimum-wage-in-kenya)

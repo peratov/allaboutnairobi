@@ -3,7 +3,7 @@ title: KCSE results and certificates
 short_title: KCSE certificates
 description: Checking KCSE results, collecting certificates from your school, verifying them for jobs, and what to do about a lost KCPE or KCSE certificate through KNEC.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Your **KCSE** certificate is asked for again and again - for university and
@@ -110,6 +110,19 @@ stay with them and call for help. See [Therapy and mental health](/guides/therap
 Then, in the next weeks, look at **all** the roads: a degree, a diploma, a certificate, a trade, or sitting again as a
 private candidate. A C- closes some doors, not all of them. See
 [TVET colleges and trades](/guides/tvet-colleges-and-learning-a-trade).
+
+## Which grade opens what?
+
+As a rough guide, before you look at each course:
+
+| Mean grade | Usually open to you |
+| --- | --- |
+| {{ KCSE_UNIVERSITY_ENTRY_GRADE }} and above | Degree, diploma |
+| C- to C | Diploma |
+| D to D+ | Certificate, then a diploma |
+| Below D | Artisan courses, then up step by step |
+
+Each course also asks for grades in certain subjects, so check those before you celebrate or despair.
 
 ## Next
 

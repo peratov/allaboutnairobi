@@ -3,7 +3,7 @@ title: "Kenya public holidays: every date and the weekend rule"
 short_title: Public holidays
 description: Every Kenyan public holiday for the next twelve months with its weekday, what happens when one falls on a Saturday or Sunday, and what closes.
 date_created: 2026-09-22
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 Kenya's public holidays are set by the [Public Holidays Act (Cap.
@@ -99,6 +99,20 @@ See [Working in Kenya](/guides/working-in-kenya) and the
 Nairobi empties at Christmas as people travel [[upcountry]]. Traffic out of the
 city is heavy in the days before, bus and SGR tickets sell out, and many small
 businesses close until early January.
+
+## The long weekends of 2027
+
+| Holiday | You get |
+| --- | --- |
+| New Year's Day, Friday 1 January | Three days |
+| Easter, Friday 26 to Monday 29 March | Four days |
+| Madaraka Day, Tuesday 1 June | Four days, if you take the Monday off |
+| Mazingira Day, Sunday 10 October | Three days, with the Monday |
+| Mashujaa Day, Wednesday 20 October | Five days, for two days of leave |
+| Jamhuri Day, Sunday 12 December | Three days, with the Monday |
+| Christmas, Saturday 25, and Boxing Day, Sunday 26 December | Three days, with the Monday |
+
+Labour Day falls on a Saturday, which doesn't earn you a Monday. Ask for the bridge days early, because everybody in the office has the same idea. Book the coast by February for Easter.
 
 ## Next
 

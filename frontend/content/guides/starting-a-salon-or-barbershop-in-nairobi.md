@@ -94,6 +94,10 @@ At 15 cuts a day it comes to about KES 5,600. Seven more people a day are the wh
 
 Watch three things: how they greet, how they clean, and how they finish. Give them a friend with difficult hair and an hour. Ask the friend afterwards, "Would you pay for that?" Skill can be improved. Being late on the trial day can't.
 
+## Opening week
+
+Put the prices on the wall, where people can read them from the door. Give the guards, the *mama mboga* and the stage crew a cut at half price, because they talk to everybody. Take a photo of each happy head, with permission. Write down when people come, hour by hour. By Sunday you'll know whether you need a second chair or longer evenings.
+
 ## Next
 
 - [Salons and barbers](/guides/hair-salons-and-barbers-in-nairobi)

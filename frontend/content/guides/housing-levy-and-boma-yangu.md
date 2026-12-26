@@ -3,7 +3,7 @@ title: Housing Levy and Boma Yangu explained
 short_title: Housing Levy and Boma Yangu
 description: What the Housing Levy on your payslip pays for, and how to register on Boma Yangu, save a deposit and apply for an affordable housing unit in Nairobi.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Every salaried worker in Kenya sees the **[[Housing Levy]]** on their payslip.
@@ -92,6 +92,23 @@ The State Department for Housing revised the prices of its affordable and market
 If you change your mind, the savings in your account are yours. Ask how long a refund takes.
 
 Sources: [Kenyans.co.ke on the new unit prices](https://kenyans.co.ke/news/127514-state-department-announces-new-affordable-housing-prices-effective-october-1), [The Star on deposits](https://www.the-star.co.ke/news/2025-08-14-ichungwah-affordable-housing-deposits-now-5)
+
+## How long the deposit takes
+
+For a unit priced at KES 2,000,000 as an example, with a deposit of 10%, you need KES 200,000:
+
+| You save a month | You reach it in |
+| --- | --- |
+| KES 3,000 | 67 months |
+| KES 5,000 | 40 months |
+| KES 10,000 | 20 months |
+| KES 20,000 | 10 months |
+
+If a price goes up while you save, the deposit does too, so check once a year.
+
+## Before you choose a project
+
+Go there twice, once at 7am and once after dark. Ask people who already live in a finished block about water, lifts and the service charge. Look for a primary school, a stage and a clinic. A low price beside a road you'll sit on for two hours a day isn't low.
 
 ## Next
 

@@ -103,6 +103,10 @@ Ask for the answers by email. "Free" on a poster usually means the monthly fee a
 - **Why two charges for one payment?** The second is often excise duty, or the other bank's own fee.
 - **Is a digital account safe?** Look at who holds the licence. If it's a bank supervised by the Central Bank, the same rules apply.
 
+## Free, or fee-paying? An example
+
+Account A has no monthly fee, but takes KES 60 for each transfer. Account B costs KES 300 a month with free transfers. At three transfers a month A costs 180, and at five they're equal. At ten, B is cheaper by half. Count your own last month before you choose.
+
 ## Next
 
 - [Opening a bank account](/guides/opening-a-bank-account)

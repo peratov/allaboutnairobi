@@ -91,7 +91,7 @@ A small shop's March, as an example:
 | Sales | 142,000 |
 | Stock sold, at cost | - 78,000 |
 | Rent | - 15,000 |
-| Helper | - 14,000 |
+| Helper, half days | - 14,000 |
 | Fares, data, bags | - 6,000 |
 | Set aside for tax | - 4,000 |
 | **Profit** | **25,000** |

@@ -103,6 +103,12 @@ is quick.
 
 Cash, gas cylinders, petrol, chemicals, live animals without a permit, wildlife products, weapons, and medicines without a prescription. Buses often refuse meat and fish unless they're frozen and sealed. For anything going abroad, lithium batteries, seeds, plants, honey, meat and skins are the usual problems. Look at the list of the country it's going to, not only Kenya's. A false customs form can cost the receiver a fine.
 
+## A message for the receiver
+
+> I've sent a brown box, 4 kg, with the Kisumu bus tonight. Waybill number 12345. It should be at the office near the bus park after 9am tomorrow. Take your ID and ring them first on 07xx. Please open it at the counter and send me a photo.
+
+Opening it there matters. Once it's been carried home, nobody can say where the damage happened.
+
 ## Next
 
 - [Online shopping in Kenya](/guides/online-shopping-in-kenya)

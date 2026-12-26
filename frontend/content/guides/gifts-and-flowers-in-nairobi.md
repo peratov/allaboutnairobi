@@ -95,6 +95,10 @@ Prices are rough, and markets are open to a friendly discussion.
 
 Write one line of your own underneath. It's what they'll keep.
 
+## When somebody gives to you
+
+Take it with both hands and say thank you. You needn't open it there, and if you'd like to, ask. If you're given food, share it. A visitor who brings sugar or a chicken has thought about it, however small it looks, so don't say "you shouldn't have" more than once. Send a message the next day. When you visit them, bring something of your own, but not the same thing.
+
 ## Next
 
 - [Maasai Market](/guides/maasai-market-and-souvenirs-in-nairobi)

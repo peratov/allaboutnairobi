@@ -109,6 +109,10 @@ Say **"pole"** straight away, and call or visit if you know the family. Work and
 
 If you get it wrong, a smile and "pole" is nearly always enough. People notice that you're trying.
 
+## On the phone and in WhatsApp groups
+
+Calls begin with greetings too, even short ones. "Flashing", ringing once and hanging up, means "please call me back". In groups, say good morning, congratulate and give condolences, since silence at a birth or a death is noticed. Don't post politics in a building or school group. Voice notes are normal. A thumbs-up is enough to show that you've read something.
+
 ## Next
 
 - [Swahili for daily life](/guides/swahili-for-daily-life)

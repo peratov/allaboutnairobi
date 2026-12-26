@@ -90,6 +90,21 @@ A child can join at any grade, normally by **age** and a short test. You need th
 Sources: [Pulse on the six education laws of December 2026](https://www.pulse.co.ke/story/what-six-education-laws-signed-by-ruto-change-for-parents-teachers-students-and-schools-2026120912442650727);
 [Oraro & Company on the Basic Education Act, 2026](https://www.oraro.co.ke/the-basic-education-act-2026-recognition-of-comprehensive-schools-and-the-reformation-of-basic-education-governance/).
 
+## Which class is that elsewhere?
+
+By age, and roughly:
+
+| CBE | Old 8-4-4 | British | American |
+| --- | --- | --- | --- |
+| PP2 | Nursery, pre-unit | Year 1 | Kindergarten |
+| Grade 1 | Standard 1 | Year 2 | Grade 1 |
+| Grade 4 | Standard 4 | Year 5 | Grade 4 |
+| Grade 7 | Standard 7 | Year 8 | Grade 7 |
+| Grade 9 | Form 1 | Year 10 | Grade 9 |
+| Grade 12 | Form 4 | Year 13 | Grade 12 |
+
+The school will still test your child and may suggest a year up or down. A year down is no disgrace if they're new to Kiswahili.
+
 ## Next
 
 - [Choosing a pathway](/guides/choosing-a-senior-school-pathway)

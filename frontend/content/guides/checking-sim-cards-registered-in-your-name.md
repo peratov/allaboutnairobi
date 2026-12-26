@@ -102,6 +102,10 @@ Tell your family and your chama as well. The thief may be asking them for money 
 
 A number you abandon can be given to someone else after a time. Before that happens, take it off your bank, KRA, eCitizen, email and social media. Otherwise a stranger may receive your one-time codes.
 
+## Before you sell or give away a phone
+
+Take out the SIM and the memory card, sign out of your accounts, and reset the phone. If you're giving away the line too, don't just hand it over: go to the shop together and have it moved to the other person's ID. Until then, every message and loan on it is in your name. The same goes for an old modem or a router with a SIM inside.
+
 ## Next
 
 - [M-Pesa fraud and scams](/guides/mpesa-fraud-and-scams-in-kenya)

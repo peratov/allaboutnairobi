@@ -3,7 +3,7 @@ title: Breastfeeding at work in Kenya - your rights
 short_title: Breastfeeding at work
 description: Your rights as a breastfeeding mother at work in Kenya - lactation stations, paid nursing breaks under the Health Act, returning to work, storing milk.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Going back to work doesn't have to mean stopping breastfeeding. Kenya's
@@ -88,6 +88,25 @@ No fridge? A flask of ice and clean jars work for a day. Expressing by hand is f
 ## Sore or blocked
 
 A hard, painful, red patch with fever may be mastitis. Keep feeding or pumping on that side, and see a clinician within a day.
+
+## For employers: a room for less than KES 50,000
+
+You don't need a new building. An example:
+
+| | KES |
+| --- | --- |
+| Lock and curtain for a small spare room | 5,000 |
+| Comfortable chair and side table | 12,000 |
+| Small fridge | 22,000 |
+| Hand sanitiser, wipes, bin, paper towels | 3,000 |
+| Socket and lamp | 4,000 |
+| **Total** | **46,000** |
+
+If there's no sink inside, choose a room close to one. Put a sheet on the door to book times, and tell the whole team what the room is for. Replacing someone who leaves costs far more than this.
+
+## For colleagues
+
+Don't knock, joke or ask how long it'll take. If a meeting runs into her break, say it yourself: "Let's stop for half an hour."
 
 ## Next
 

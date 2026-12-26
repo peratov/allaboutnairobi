@@ -3,7 +3,7 @@ title: "When someone dies in Kenya: burial, succession and how long"
 short_title: Death and succession
 description: What to do when someone dies in Kenya - the burial permit and death certificate, funerals and repatriation, and how succession works for the estate.
 date_created: 2026-09-28
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 Losing someone is hard enough without the paperwork. This guide sets out the
@@ -102,6 +102,23 @@ keep good records and get advice early.
 - **Write a will**, with an advocate, and keep it safe.
 - **Name beneficiaries** on pensions, insurance and SACCO accounts.
 - **Keep a list** of accounts, policies and property for your family.
+
+## Who does what in the first week
+
+Grief makes people forget things, so write names beside each:
+
+| Task | Who |
+| --- | --- |
+| Doctor, mortuary, permit | One calm person, with the ID of the one who died |
+| Telling relatives, employer, church | Two people, with a list |
+| Money: one till, one book | A treasurer and a second signature |
+| Food and visitors at home | Neighbours and friends |
+| Sitting with the closest family | Someone with no other job |
+| Lock the house, collect documents | A person everyone trusts |
+
+## An example of sharing without a will
+
+Peter leaves a wife and three children. As the law stands, his wife keeps the household goods and has the use of the rest during her life, and the children share it equally after that. She can't simply sell the land. If there are two households, or people who depended on him, it works differently. This is a common situation, and the right moment to pay for an hour with an advocate.
 
 ## Next
 

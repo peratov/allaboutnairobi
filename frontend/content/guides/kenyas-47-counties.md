@@ -113,6 +113,21 @@ constituency's name. Nairobi has 17 constituencies and 85 wards.
 Source: [the Constitution of Kenya](https://new.kenyalaw.org/akn/ke/act/2010/constitution/eng@2010-09-03),
 First and Fourth Schedules.
 
+## Which have the most people?
+
+From the 2019 census:
+
+| Most people | | Fewest people | |
+| --- | --- | --- | --- |
+| Nairobi City | 4.4 million | Lamu | 144,000 |
+| Kiambu | 2.4 million | Isiolo | 268,000 |
+| Nakuru | 2.2 million | Samburu | 310,000 |
+| Kakamega | 1.9 million | Tana River | 316,000 |
+
+## County towns people mix up
+
+Some counties don't share a name with their main town: Uasin Gishu (Eldoret), Trans Nzoia (Kitale), Elgeyo-Marakwet (Iten), Nyandarua (Ol Kalou), West Pokot (Kapenguria), Turkana (Lodwar), Samburu (Maralal), Nandi (Kapsabet), Baringo (Kabarnet), Makueni (Wote) and Tana River (Hola).
+
 ## Next
 
 - [How Kenya is governed](/guides/how-kenya-is-governed)

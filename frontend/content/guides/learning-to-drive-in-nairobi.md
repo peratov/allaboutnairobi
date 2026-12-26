@@ -92,6 +92,10 @@ Show it to the school and ask which hours their package covers. Buy the missing 
 
 Plenty of good drivers did. Ask what you failed on, and write it down before you leave. Practise that one thing for three hours, then book again. Don't pay for the whole course a second time: ask for a price for the retest and the car only.
 
+## After the second lesson, ask yourself
+
+Did I drive for most of the hour, or sit in traffic to fetch another student? Did they explain, or shout? Was the instructor on the phone? Do I know what we'll do next time? If two answers are bad, ask the office for someone else before the third lesson. It's normal, and it's easier to do early.
+
 ## Next
 
 - [Driving licence](/guides/getting-a-kenyan-driving-licence)

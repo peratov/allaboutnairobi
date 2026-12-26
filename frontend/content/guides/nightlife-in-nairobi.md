@@ -104,6 +104,10 @@ In a local bar in the estates, the same evening with *nyama choma* can cost a th
 
 Plenty of Nairobians don't drink. Try poetry and storytelling nights, stand-up comedy, live jazz in restaurants, board game cafés, open-air cinema, late dessert places, bowling, or a concert at the Alliance Française. Order a *dawa* without the vodka, or a passion juice, and nobody will ask. If they do, "I'm driving" ends the conversation.
 
+## For a group
+
+Agree before the first drink on a meeting point, a time to check on each other, and who stays sober enough to decide. Nobody goes home alone with someone they met that night without telling the others where. Order rounds one at a time and pay as you go, since a tab at 2am has a habit of growing. Send "home" to the group, and wait for everyone's.
+
 ## Next
 
 - [Night out planner](/tools/night-out-planner)

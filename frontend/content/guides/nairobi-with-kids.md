@@ -110,6 +110,10 @@ Children often remember the monkeys at the picnic better.
 
 Moving here with small children can be lonely at first. Try the playground at the same hour every week, story time at a library or bookshop, a church or mosque children's group, swimming lessons, or the parents' WhatsApp group in your building. Ask, "Would you like to come to Karura on Sunday?" The first invitation is the hard one. For teenagers, a sports club or scouts works better than anything their parents arrange.
 
+## If a child gets lost
+
+Before you go in, take a photo of what they're wearing, write your number on their arm or a wristband, and point out the uniform of the staff. Teach one rule: "Stay where you are, and call my name." If it happens, one adult stays put, the other goes to the gate, and you tell staff at once so that they can close it. Look near water first.
+
 ## Next
 
 - [Daycare and preschool](/guides/daycare-and-preschool-in-nairobi)

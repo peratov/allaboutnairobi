@@ -79,6 +79,16 @@ Doing it in another order usually means missing the elephants. Keep one driver f
 
 Yes, if you've read the book, seen the film, or like old houses and gardens. If you haven't, and you have only one day in Nairobi, see the elephants and the National Museum first. Children under ten tend to be done in twenty minutes, though the lawn is good for running. People who use a wheelchair should ring ahead and ask about the steps to the house.
 
+## Questions for your guide
+
+- Which things in this room were really hers?
+- What happened to the families who lived on the land after 1931?
+- Who was Kamante, and what became of him?
+- What did people here think of the film?
+- Where did the coffee factory stand?
+
+Guides hear "Where's the toilet?" forty times a day. A real question often gets you the best ten minutes of the visit.
+
 ## Next
 
 - [Museums and galleries](/guides/museums-and-galleries-in-nairobi)

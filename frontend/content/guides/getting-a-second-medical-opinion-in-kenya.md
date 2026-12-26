@@ -86,6 +86,10 @@ You can say it plainly: "Before I agree, I'd like another specialist to look at 
 
 Ask exactly that: "Is it safe to wait two weeks?" For many planned operations the answer is yes. For some cancers a few days matter, so ring round and take the first good appointment, not the most famous name.
 
+## If you live far from a specialist
+
+Many Nairobi specialists give a first opinion by video, once you've sent the scans and results. Ask about the price, how to send large files, and whether they'll write a report your own doctor can use. Have a nurse or clinical officer with you if an examination is needed. Travel only if the answer would change with a visit, and book the scan and the appointment for the same day.
+
 ## Next
 
 - [Hospitals in Nairobi](/guides/hospitals-in-nairobi)

@@ -102,6 +102,10 @@ Registration teams sometimes visit schools and chiefs' camps. Ask the principal 
 
 You can be asked for it, and it can be misused. Don't lend it to a friend for a SIM card or a loan. Don't send a photo of it to someone offering a job. Don't guarantee a loan as a favour: if they don't pay, you do. Keep a photo of both sides in your email, and carry the card only when you need it.
 
+## If the card has a mistake
+
+Look at it before you leave the counter. If a letter, date or place is wrong, say so at once and ask them to write it down. Later it becomes a correction, with a form, proof such as the birth certificate, and a fee. Don't open a bank account or register a SIM with the wrong details meanwhile, or you'll have to change those as well.
+
 ## Next
 
 - [eCitizen, KRA PIN and IDs](/guides/ecitizen-kra-pin-and-ids)

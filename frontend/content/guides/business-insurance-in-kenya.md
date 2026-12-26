@@ -98,6 +98,13 @@ Tell the insurer when you move, add a second shop, start deliveries, install a g
 
 If money is tight at renewal, raise the excess or drop the smallest cover. Don't lower the value of the stock.
 
+## Covers people forget
+
+- **Customers' property.** The laptop you're repairing or the dress you're altering isn't "your stock", so ask for it by name.
+- **You.** If the business stops when you're in hospital, look at income or accident cover for yourself.
+- **Theft by staff**, which is a separate policy, often called fidelity guarantee
+- **Data and fraud**, if you hold clients' records or pay by email instructions
+
 ## Next
 
 - [Insurance checker - what the law requires of you](/tools/insurance-checker)

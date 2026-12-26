@@ -97,6 +97,17 @@ First-choice pieces and shoes cost more, and prices rise with your accent and yo
 
 Write a list of three things you need, with your measurements in centimetres: chest, waist, hips, inside leg and foot. Sizes on labels come from a dozen countries and mean little. Then set a limit and carry only that. The most expensive thing at a mitumba market is the seventh bargain you never wear.
 
+## Words for the market
+
+| Say | It means |
+| --- | --- |
+| *Naangalia tu* | I'm only looking |
+| *Punguza kidogo* | Lower it a little |
+| *Bei ya mwisho?* | Your last price? |
+| *Una size ingine?* | Have you got another size? |
+| *Iko na shimo* | It has a hole |
+| *Nitarudi* | I'll come back. Nobody believes it. |
+
 ## Next
 
 - [Markets in Nairobi](/guides/markets-in-nairobi)

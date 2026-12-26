@@ -110,6 +110,10 @@ Put it in a separate account and send yourself a weekly amount. Most students wh
 
 Buy the bucket, the basin and the mattress here, after you've seen the room. Leave the television at home.
 
+## Your first evening there
+
+Photograph the room, the mattress and any damage, and send the photos to the caretaker with "Good evening, this is how I found room 14." Fit your own padlock. Find the main switch, the water tank and the way out in a fire. Learn the names of the guard and the people on both sides. It takes half an hour, and it protects your deposit in December.
+
 ## Next
 
 - [Studying in Nairobi](/guides/studying-in-nairobi)

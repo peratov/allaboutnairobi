@@ -90,6 +90,10 @@ The living costs are often as big as the fees, and no loan covers all of it.
 - Ask the professional council for its list of approved colleges, and compare two of them.
 - Repeat KCSE only if one subject stands between you and the course, and you know why you missed it.
 
+## The first day
+
+Take the originals and three copies of your letter, KCSE slip, birth certificate and ID, the medical form filled in by a doctor, fee slips and passport photos. Wear closed shoes. Before you travel, ring the campus to ask when the hostel opens, as arriving the evening before without a bed is a common start.
+
 ## Next
 
 - [Applying for HELB](/guides/applying-for-a-helb-loan)
