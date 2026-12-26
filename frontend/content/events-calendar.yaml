@@ -39,6 +39,8 @@ events:
     organiser: "Masshouse"
     price: "Paid entry"
     url: https://mookh.com/onenightinnairobiftmaleekberry/
+    image: "/staticimages/events/one-night-in-nairobi-maleek-berry-2026-12-27.webp"
+    image_from: "https://mookh.com/onenightinnairobiftmaleekberry/"
     description: >-
       The British-Nigerian singer and producer behind Kontrol, live at
       Masshouse for one night, with DJs before and after.
@@ -47,18 +49,22 @@ events:
 
   - title: "Old Mutual New Year's Eve fireworks"
     starts: 2026-12-31
-    time: "From 2pm; fireworks at midnight"
+    time: "From 4pm till late"
     venue: "Old Mutual Tower, Hospital Road"
     area: "Upper Hill"
     category: family
-    url: https://nairobieventsguide.com/event/old-mutual-fireworks-show-2026/
+    organiser: "Old Mutual Kenya"
+    price: "Free entry"
+    url: https://nairobieventsguide.com/event/old-mutual-fireworks-show-2027/
+    image: "/staticimages/events/old-mutual-new-year-s-eve-fireworks-2026-12-31.webp"
+    image_from: "https://nairobieventsguide.com/event/old-mutual-fireworks-show-2027/"
     description: >-
-      The fireworks many Nairobians look up for at midnight, set off
-      from the Old Mutual Tower. There is a gathering in Upper Hill from
-      the afternoon, and the display shows from much of the city. Leave
-      time for the traffic home.
-    source: "https://nairobieventsguide.com/event/old-mutual-fireworks-show-2026/"
-    last_verified: 2026-12-23
+      The display many Nairobians look up for at midnight, set off from
+      the Old Mutual Tower, with a drone show this year. There is a
+      gathering in Upper Hill from the afternoon, and the fireworks show
+      from much of the city. Leave time for the traffic home.
+    source: "https://nairobieventsguide.com/event/old-mutual-fireworks-show-2027/"
+    last_verified: 2026-12-26
 
   - title: "FLYTE New Year's Eve"
     starts: 2026-12-31
@@ -68,6 +74,8 @@ events:
     category: music
     price: "Paid entry"
     url: https://getaticket.co.ke/event/flyte-1
+    image: "/staticimages/events/flyte-new-year-s-eve-2026-12-31.webp"
+    image_from: "https://getaticket.co.ke/event/flyte-1"
     description: >-
       An outdoor lounge party to see the year in, with DJs and fireworks
       at midnight, on the Carnivore's lawns off Langata Road. It runs
@@ -97,6 +105,8 @@ events:
     category: sport
     price: "Paid entry"
     url: https://talantasportscity.com
+    image: "/staticimages/events/bayern-munich-v-ajax-raila-odinga-stadium-opening-match-2027-01-05.webp"
+    image_from: "https://talantasportscity.com"
     description: >-
       The friendly that opens Nairobi's new stadium at Talanta Sports
       City, five months before it hosts AFCON matches. Both clubs have
@@ -114,6 +124,8 @@ events:
     organiser: "Justine Wanda"
     price: "Paid entry"
     url: https://standupcollective.co.ke/events/fake-woke-with-justine-live-jan-9th
+    image: "/staticimages/events/fake-woke-live-nobody-s-coming-to-save-you-2027-01-09.webp"
+    image_from: "https://nairobieventsguide.com/event/fake-woke-live-show-nobodys-coming-to-save-you/"
     description: >-
       Justine Wanda takes the satirical news show Fake Woke With Justine
       off the internet and onto a stage, for two hours of stand-up on
@@ -130,6 +142,8 @@ events:
     organiser: "History in Theatre"
     price: "Paid entry"
     url: https://madfun.com/events/history-in-theatre
+    image: "/staticimages/events/raila-a-musical-2027-01-14.webp"
+    image_from: "https://madfun.com/events/history-in-theatre"
     description: >-
       A new stage musical on the life of Raila Odinga, directed by
       Gilbert Lukalia with music direction by Chris Adwar. Several
@@ -161,6 +175,8 @@ events:
     category: business
     price: "See the event page"
     url: https://nairobieventsguide.com/event/nairobi-beauty-week-2027/
+    image: "/staticimages/events/nairobi-beauty-week-2027-01-22.webp"
+    image_from: "https://nairobieventsguide.com/event/nairobi-beauty-week-2027/"
     description: >-
       Two days for African and international beauty brands, their
       founders, professionals and people who simply like the products.
@@ -192,6 +208,8 @@ events:
     organiser: "Nairobi R&B"
     price: "Paid entry"
     url: https://cavyfest.com/
+    image: "/staticimages/events/cavyfest-roots-n-riddim-2027-01-24.webp"
+    image_from: "https://cavyfest.com/"
     description: >-
       The Cavemen. bring highlife to Westlands, with Yussef Dayes, Venna
       and Elijah Fox also billed. Moved from an earlier date; tickets
@@ -237,6 +255,8 @@ events:
     organiser: "Village Market"
     price: "Paid entry"
     url: https://events.villagemarket.cloud/events/circle-rewards-community-run
+    image: "/staticimages/events/circle-rewards-community-run-2027-01-31.webp"
+    image_from: "https://events.villagemarket.cloud/events/circle-rewards-community-run"
     description: >-
       A 5km or 10km run from Village Market to buy library books for
       Karura Forest Comprehensive School.
@@ -252,6 +272,8 @@ events:
     organiser: "Messe München"
     price: "Register with the organiser"
     url: https://www.stattimes.com/events/air-cargo-africa-transport-logistic-africa-2027-feb-24-nairobi-1359869
+    image: "/staticimages/events/air-cargo-africa-and-transport-logistic-africa-2027-02-02.webp"
+    image_from: "https://www.stattimes.com/events/air-cargo-africa-transport-logistic-africa-2027-feb-24-nairobi-1359869"
     description: >-
       Two trade fairs under one roof for airlines, freight forwarders,
       ports and logistics companies from across the continent.
@@ -267,6 +289,8 @@ events:
     organiser: "Nairobi Fashion Week"
     price: "Paid entry to the finale"
     url: https://www.ticketsasa.com/events/nairobi-fashion-week-2027
+    image: "/staticimages/events/nairobi-fashion-week-2027-02-03.webp"
+    image_from: "https://www.ticketsasa.com/events/nairobi-fashion-week-2027"
     description: >-
       Season IX, themed Reclaim: The African Vanguard. The opening night
       is by invitation; then come talks, a pop-up showcase and the main
@@ -299,6 +323,8 @@ events:
     organiser: "Africa Tech Summit"
     price: "Paid entry"
     url: https://www.africatechsummit.com/nairobi/
+    image: "/staticimages/events/africa-tech-summit-nairobi-2027-02-10.webp"
+    image_from: "https://www.africatechsummit.com/nairobi/"
     description: >-
       The ninth edition of the two-day conference for founders,
       investors and the companies around Nairobi's startup scene. Early
@@ -357,6 +383,8 @@ events:
     category: music
     price: "Paid entry"
     url: https://mookh.com/billyblackeffect/
+    image: "/staticimages/events/billy-black-effect-2027-02-13.webp"
+    image_from: "https://mookh.com/billyblackeffect/"
     description: >-
       Two hours of soulful, mostly acoustic songs with a live band and
       stories in between. A seated evening for all ages.
@@ -416,6 +444,8 @@ events:
     category: music
     price: "See the ticket page"
     url: https://kilelesummit.org/
+    image: "/staticimages/events/kilele-summit-2027-02-23.webp"
+    image_from: "https://kilelesummit.org/"
     description: >-
       Adventurous music, workshops, talks and installations across a
       week, with showcases at night. The fourth edition's theme is
@@ -432,6 +462,8 @@ events:
     organiser: "Baraza Media Lab"
     price: "Paid entry"
     url: https://barazamedialab.zohobackstage.com/AfricaMediaFestival2027/
+    image: "/staticimages/events/africa-media-festival-2027-02-24.webp"
+    image_from: "https://nairobieventsguide.com/event/africa-media-festival-2027/"
     description: >-
       The fifth edition: two days of talks and workshops for
       journalists, publishers and storytellers, on the theme Media Under
@@ -448,6 +480,8 @@ events:
     organiser: "Blue Ribbon Kenya"
     price: "Paid entry"
     url: https://nairobieventsguide.com/event/ribbons-of-hope-run-walk-2027/
+    image: "/staticimages/events/ribbons-of-hope-run-2027-02-27.webp"
+    image_from: "https://nairobieventsguide.com/event/ribbons-of-hope-run-walk-2027/"
     description: >-
       A run or walk for World Cancer Day over 5km to 21km, for
       survivors, families and supporters, with a light breakfast
@@ -478,6 +512,8 @@ events:
     organiser: "Supa Mamas Kenya"
     price: "Paid entry"
     url: https://nairobieventsguide.com/event/international-womens-day-run-2027/
+    image: "/staticimages/events/international-women-s-day-run-2027-03-06.webp"
+    image_from: "https://nairobieventsguide.com/event/international-womens-day-run-2027/"
     description: >-
       Women and girls walk or run 5km to 21km against violence towards
       women. Assembly is half an hour before the start.
@@ -509,6 +545,8 @@ events:
     organiser: "Blue Ribbon Kenya"
     price: "Paid entry"
     url: https://www.blueribbon.or.ke/events/coffee-run-series-2027-the-first-sip
+    image: "/staticimages/events/coffee-run-the-first-sip-2027-03-20.webp"
+    image_from: "https://www.blueribbon.or.ke/events/coffee-run-series-2027-the-first-sip"
     description: >-
       The first of four runs in the year that start and finish at a
       coffee roaster: 8km or 15km, then a tasting.
@@ -691,6 +729,8 @@ events:
     category: sport
     price: Paid entry for runners; free to watch
     url: https://www.nairobicitymarathon.com
+    image: "/staticimages/events/nairobi-city-marathon-2026.webp"
+    image_from: "https://www.nairobicitymarathon.com"
     description: >-
       A newer city marathon, with shorter races alongside
       the full distance. Check the organiser's site for road closures.
