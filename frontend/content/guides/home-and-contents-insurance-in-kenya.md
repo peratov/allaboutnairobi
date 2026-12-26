@@ -3,7 +3,7 @@ title: Home and contents insurance in Kenya
 short_title: Home insurance
 description: Home insurance in Kenya - buildings vs contents, domestic packages, all-risks cover for phones and laptops, exclusions, and claiming after a burglary.
 date_created: 2026-11-10
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Few Nairobi tenants insure what they own, and most only think of it after a
@@ -124,6 +124,10 @@ Get the answers by email. An answer on the phone can't be shown later.
 Send an updated list once a year, and when you buy something large. Tell the insurer when you
 move: cover belongs to the **address**. Photograph receipts, because till paper fades. And keep
 the policy number somewhere that won't burn with the house.
+
+## Sharing a flat
+
+Each of you needs your own cover, or both names on one policy with two lists. Agree who pays the excess when only one person's things are taken.
 
 ## Next
 

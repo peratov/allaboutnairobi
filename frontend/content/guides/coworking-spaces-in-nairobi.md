@@ -117,6 +117,19 @@ quiet space where nobody speaks may be the wrong one if you've just arrived.
 Take calls away from the desks. Don't book a room and leave it empty. Wash your cup. Use headphones, and
 lock your laptop when you go for lunch, even among friends.
 
+## Your clients' hours, in Nairobi time
+
+A nine-to-five day elsewhere means:
+
+| Client in | Winter there | Summer there |
+| --- | --- | --- |
+| London | 12 noon to 8pm | 11am to 7pm |
+| Berlin, Paris | 11am to 7pm | 10am to 6pm |
+| New York | 5pm to 1am | 4pm to midnight |
+| Dubai | 8am to 4pm | 8am to 4pm |
+
+Kenya doesn't change its clocks. For America, ask about evening access, the guard and the lights before you look at the coffee machine.
+
 ## Next
 
 - [Working remotely from Nairobi](/guides/working-remotely-from-nairobi)

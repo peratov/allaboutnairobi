@@ -105,6 +105,10 @@ Name, SACCO or bank, total loan, **my share**, first and last instalment, the ot
 
 Call your guarantors **before** the bank does. "I've lost the job. This is what I've got, this is my plan, I'm seeing the SACCO on Monday. Will you come?" People forgive bad luck. What they don't forgive is reading it in a message from the lender.
 
+## If you've already signed
+
+Today, find out three things: what's still owed, whether every payment has been made, and when it ends. Ask the borrower first and the SACCO second. If one is missing, act this week. If all is well, put the end date in your phone and tell your family. Then decide on your own limit for the future, such as one guarantee at a time, and stick to it.
+
 ## Next
 
 - [SACCOs](/guides/saccos-in-nairobi)

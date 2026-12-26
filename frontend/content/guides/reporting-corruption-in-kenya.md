@@ -114,6 +114,12 @@ Said in a friendly voice, with somebody next to you, that's often the end of it.
 
 Ask for receipts. Go to the meeting where the county shows its budget. Read what the Auditor-General wrote about your school, hospital or road. Pay your own fines properly. It's slow, and it's how it changes.
 
+## A report that can be used
+
+> On 12 May 2027 at 10.15, at counter 4 of the ... office, a man with the name badge J. M. told me my file needed "KES 5,000 for lunch". The invoice on eCitizen is KES 1,050 and is paid; copy attached. He asked me to come back on Friday at 9. My sister was with me. Others in the queue said they'd been asked too.
+
+It has a place, a time, a sum, a witness and a next date. That gives investigators something they can still act on.
+
 ## Next
 
 - [Police complaints](/guides/complaining-about-the-police-in-kenya)

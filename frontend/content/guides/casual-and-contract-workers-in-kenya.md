@@ -3,7 +3,7 @@ title: Casual and contract workers' rights in Kenya
 short_title: Casual and contract workers
 description: When a casual worker in Kenya becomes a regular employee, rights on fixed-term and part-time contracts, deductions, and what employers must get right.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Many people in Nairobi work as **casuals** - paid by the day - or on
@@ -126,6 +126,10 @@ notes once a week, so they carry a date.
 
 If you're hurt on a site, report it that day and ask for it to be written in the accident
 book, even when the cut looks small.
+
+## If you're told not to come back tomorrow
+
+Ask why, and ask for your pay up to today. Write down who said it, when, and in front of whom. Then add up the days you've worked. If it's more than a month without a real break, ask in writing for notice and leave pay.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Sending money abroad from Kenya
 short_title: Sending money abroad
 description: How to send money out of Kenya - bank transfers, transfer companies and M-Pesa - the real cost, documents for large amounts, and paying fees abroad.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Paying school fees overseas, supporting family abroad, paying a foreign
@@ -114,6 +114,17 @@ Stop if someone you've only met online needs money for a ticket, a parcel or a h
 "supplier" has changed banks, or if anyone asks you to receive money and pass it on. The last one
 is money laundering, and it's your name on the account. Once a transfer has been collected, it
 doesn't come back.
+
+## Papers for a large transfer
+
+| It's for | Bring |
+| --- | --- |
+| Fees | Admission letter, fee invoice, student's passport copy |
+| Goods | Invoice, and the import papers when you have them |
+| Buying property | Sale contract, lawyer's account details |
+| Family | A short letter, and proof of where the money came from |
+
+Go a few days before you need it. A bank that has seen the papers once is quicker the second time.
 
 ## Next
 

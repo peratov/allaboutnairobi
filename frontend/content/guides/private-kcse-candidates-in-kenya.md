@@ -87,6 +87,19 @@ Sources: [The Standard on the last KCSE series](https://www.standardmedia.co.ke/
 [Nation on the rules for repeaters](https://nation.africa/kenya/news/education/new-rules-issued-ahead-of-mid-year-kcse-exams--4902284);
 [tech-ish on the new assessments council](https://tech-ish.com/2026/12/17/knec-replaced-kneac-exams-certificates-kenya/).
 
+## A week with a job and seven subjects
+
+| | What |
+| --- | --- |
+| Monday to Friday, 5am to 6am | Mathematics |
+| Tuesday and Thursday evening | One science each |
+| Wednesday evening | A composition or *insha*, by hand, timed |
+| Saturday morning | Class, or the lab |
+| Saturday afternoon | One full past paper |
+| Sunday | Mark it. Make a list of what went wrong. Rest. |
+
+That's about 15 hours. The list from Sunday tells you what to do on Monday. Tell your employer the exam dates as soon as the timetable is out, and ask for leave on those days.
+
 ## Next
 
 - [KCSE certificates](/guides/kcse-results-and-certificates)

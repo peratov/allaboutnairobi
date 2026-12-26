@@ -117,6 +117,10 @@ One question, one month, one figure. That gets an answer the same day more often
 
 Ask for a **sample payslip** at the pay they've offered. Two jobs with the same gross can differ by thousands, because of a pension, medical cover for the family or an allowance that disappears during leave.
 
+## The last one
+
+When you leave, it should show leave not taken, notice pay and any loan taken off. Ask for the calculation.
+
 ## Next
 
 - [PAYE and taxes](/guides/paye-and-taxes)

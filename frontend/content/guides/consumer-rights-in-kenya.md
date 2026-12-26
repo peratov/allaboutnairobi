@@ -3,7 +3,7 @@ title: Consumer rights in Kenya - refunds and complaints
 short_title: Consumer rights
 description: Your rights as a shopper in Kenya - faulty and fake goods, refunds, false adverts and unfair terms - and how to complain to the seller, CAK or KEBS.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 The **Consumer Protection Act 2012** and the Constitution give shoppers in
@@ -115,6 +115,10 @@ For a caterer, painter, mechanic or photographer:
 - At the petrol station, look for the zero before he starts.
 - Is a service charge on the bill? Ask what it's for.
 - "Free" delivery, and the price went up? Compare the total.
+
+## Buying on instalments
+
+Before you sign for a phone, fridge or motorbike, ask what you'll have paid in all by the end, who owns it until then, what one late payment costs, and whether they can lock or collect it. Compare the total with the cash price.
 
 ## Next
 

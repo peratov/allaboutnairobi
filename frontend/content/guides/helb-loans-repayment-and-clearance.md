@@ -3,7 +3,7 @@ title: HELB loans in Kenya - applying, repaying and clearance
 short_title: HELB loans
 description: How HELB student loans work - applying, when repayment starts, penalties for missed payments, checking your balance, and getting a compliance certificate.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 The **Higher Education Loans Board (HELB)** lends to Kenyan students at
@@ -104,6 +104,18 @@ Apply as soon as you start looking for work, not when the advert closes.
 - **"I deferred and never went back."** The money that was paid is still owed.
 - **"I've finished paying", and the portal says 3,400.** Usually interest since the last statement, or a month the employer paid late.
 - **A guarantor is being called.** Speak to them today. They signed because they trusted you.
+
+## How long would it take you?
+
+For KES 180,000 at 4% a year, as an example:
+
+| You pay a month | Finished in about | Interest, about |
+| --- | --- | --- |
+| 3,000 | 5 years 7 months | 21,000 |
+| 4,000 | 4 years 1 month | 15,000 |
+| 6,000 | 2 years 8 months | 10,000 |
+
+Compare that with one year of penalties, above. Any amount, paid every month, beats silence.
 
 ## Next
 

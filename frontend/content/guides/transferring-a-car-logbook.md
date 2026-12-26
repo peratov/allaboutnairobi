@@ -3,7 +3,7 @@ title: How to transfer a car logbook in Kenya
 short_title: Transferring a logbook
 description: Step by step - transferring car ownership on NTSA via eCitizen, what the seller and buyer each do, the fees, and the checks that stop you buying a problem car.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 When a car changes hands in Kenya, ownership is transferred online through
@@ -106,6 +106,12 @@ the date and the buyer's ID. Keep that letter.
 
 It's the same process, with the same fee. A simple signed letter saying it's a gift, with
 copies of both IDs, takes the place of the sale agreement.
+
+## A sale agreement you can copy
+
+> I, Ann Wambui, ID ..., sell to Peter Ouma, ID ..., a Toyota Fielder, KXX 000X, chassis ..., engine ..., for KES 1,050,000, paid today by bank transfer. The car has no loan or other claim on it. It is sold as seen and tested. The buyer is responsible for it from 2.30pm on 6 June 2027.
+
+Both sign, with two witnesses, and each keeps a copy.
 
 ## Next
 

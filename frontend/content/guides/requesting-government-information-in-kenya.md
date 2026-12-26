@@ -119,6 +119,17 @@ Make a note of the thirtieth day in red. After that you have to explain why you'
 
 Read whether it answers **every** point. If pages are missing or blacked out, ask for the reason for each. Thank the officer by name: next time you'll have someone who knows you. And share what you've learned with the people it concerns, such as the parents, the neighbours or the local radio station.
 
+## Vague and exact
+
+| Too vague | Better |
+| --- | --- |
+| "Where did the road money go?" | "Payments made on contract 14/2025, with dates" |
+| "Information about bursaries" | "The list of schools and total paid to each in our ward, 2026" |
+| "Why wasn't I hired?" | "My own scores, and the pass mark, for vacancy 23/2026" |
+| "All emails on the market" | "Minutes of the market committee, January to June 2026" |
+
+Ask for documents and not for explanations. An office can say that it has no opinion, but it either has the minutes or it hasn't.
+
 ## Next
 
 - [The Ombudsman](/guides/complaining-to-the-ombudsman-in-kenya)

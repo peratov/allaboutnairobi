@@ -3,7 +3,7 @@ title: Special funds and fixed income funds in Kenya
 short_title: Special and fixed income funds
 description: Kenya's fast-growing special funds and fixed income funds explained - what they invest in, why they can pay more than money market funds, and the extra risks.
 date_created: 2026-11-10
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Money market funds no longer hold most of the money in Kenyan unit trusts.
@@ -110,6 +110,10 @@ Look at why you bought it. If it was for three years and nothing about the fund 
 falling prices alone aren't a reason to sell. If it was your emergency money, move what you need
 to a money market fund and see it as a lesson. If withdrawals are being delayed, or the manager
 has stopped answering, write to the **Capital Markets Authority**.
+
+## Getting your money out
+
+Ask before you go in: how many days' notice, on which days they pay, whether there's a charge in the first months, and whether they may delay payments when many people leave at once. Then test it. Withdraw a small sum in the third month, and count the days until it reaches your bank.
 
 ## Next
 

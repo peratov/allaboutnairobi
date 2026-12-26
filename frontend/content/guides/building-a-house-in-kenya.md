@@ -3,7 +3,7 @@ title: Building a house in Kenya - costs, approvals and contractors
 short_title: Building a house
 description: What it costs to build a house around Nairobi in 2026, the approvals you need from the county, NEMA and NCA, choosing a contractor, and paying in stages.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Building your own home is a goal for many Kenyans. Done well, it gives you a
@@ -122,6 +122,19 @@ a dry season, and have the roof on before the next long rains.
 
 Have in hand: the title in your name, the approved drawings, the soil report, a bill of
 quantities, a signed contract, water on site, a store, and a toilet for the workers.
+
+## Comparing three quotes
+
+The lowest total often leaves something out. Lay them side by side:
+
+| | A | B | C |
+| --- | --- | --- | --- |
+| Total, KES million | 5.1 | 5.9 | 6.2 |
+| Steel and cement as in the bill of quantities? | Less steel | Yes | Yes |
+| Electrics, plumbing, tank | Not included | Included | Included |
+| Wall and gate | No | No | Yes |
+
+Add the missing items to A and it may well be the dearest. Ask each one, "What isn't in this price?"
 
 ## Next
 

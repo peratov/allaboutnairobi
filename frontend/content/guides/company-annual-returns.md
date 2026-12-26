@@ -118,6 +118,10 @@ government fee and **their** fee as separate figures, and ask for the official r
 - **Is this the same as the KRA return?** No. One goes to the business registry and the other to the tax office. Doing one doesn't do the other.
 - **Do business names file it?** No, this one is for companies. A business name has its own, lighter rules.
 
+## When a director or shareholder leaves
+
+Don't wait for the next annual return. Get a signed resignation letter or share transfer, file the change with the BRS, update the owners' register, and tell the bank to remove the signature. Then order a new CR12 to see that it went through.
+
 ## Next
 
 - [Registering a limited company](/guides/registering-a-limited-company)

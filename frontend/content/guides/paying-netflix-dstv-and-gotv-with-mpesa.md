@@ -108,6 +108,23 @@ See [Home internet in Nairobi](/guides/home-internet-in-nairobi).
 Somebody offers "Netflix for 200 shillings a month" on Facebook? It's a shared or stolen login. It stops after a week, and
 they have your number.
 
+## A year, added up
+
+An example with invented prices:
+
+| | KES a year |
+| --- | --- |
+| Aerial package, 900 × 12 | 10,800 |
+| Sports package for four months, 4,000 × 4 | 16,000 |
+| One streaming service for six months, 700 × 6 | 4,200 |
+| **Total** | **31,000** |
+
+Paying for the sports package all year would have cost 48,000 by itself. Put in today's prices from the app and count only the months you really watch.
+
+## Moving house
+
+Take the decoder, the smartcard and the power supply, and leave the dish if the landlord owns it. Have an accredited installer point the new one.
+
 ## Next
 
 - [M-Pesa and mobile money](/guides/mpesa-and-mobile-money)

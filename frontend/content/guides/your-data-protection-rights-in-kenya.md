@@ -3,7 +3,7 @@ title: Your data protection rights in Kenya
 short_title: Data protection rights
 description: Your rights under Kenya's Data Protection Act - to see, correct and delete your data and stop marketing - and how to complain to the Data Commissioner.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Banks, loan apps, employers, schools, landlords, hospitals and shops all
@@ -116,6 +116,14 @@ relationship, sleep. Compensation depends partly on that.
 - Use a second email for shops and Wi-Fi.
 - Check which SIM cards are in your name. See [Checking SIMs registered in your name](/guides/checking-sim-cards-registered-in-your-name).
 - Hang up on "a short survey" that wants your ID number.
+
+## If your details have leaked
+
+1. Change the password there, and everywhere else you used it.
+2. Call your bank, and ask your network to watch for a SIM swap.
+3. Ask the organisation in writing what was taken and when.
+4. Expect clever calls for some weeks. They'll know your name, and perhaps your balance. Hang up and ring the bank yourself.
+5. Look at your credit report after a month or two.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Buying land around Nairobi - areas, prices and staying safe
 short_title: Buying land around Nairobi
 description: Where people buy plots around Nairobi - Kitengela, Juja, Ruiru, Kamulu, Joska and more - what drives prices, and the checks that protect you from land fraud.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Buying a plot on the edge of Nairobi is one of the most common investments in
@@ -119,6 +119,16 @@ than for cash. Keep every receipt until the title is in your hand, and after.
 Chamas buy larger pieces and divide them. Agree beforehand who gets which plot, who pays for
 the road, and what happens when someone drops out. Register the land in the group's name. See
 [Chamas in Kenya](/guides/chamas-in-kenya).
+
+## What you should be holding at the end
+
+- the title in your name, and a fresh search that shows it
+- the signed sale agreement and transfer
+- stamp duty receipt, and proof of every payment
+- the consent and rates clearance, where they were needed
+- the surveyor's report with the beacons marked
+
+If your advocate says that "it's still at lands", ask for the booking number and a date.
 
 ## Next
 

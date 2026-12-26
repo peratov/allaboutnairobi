@@ -219,3 +219,14 @@ budgets, letters and messages to copy, checklists, comparison tables. The other
 Example wages were also put right in three guides: the daycare budget used pay
 below the Nairobi minimum, and two examples now say that the helper works half
 days.
+
+## Guides of 800 to 899 words (26 December 2026)
+
+65 guides in this range had not been extended on 26 December. Each got one or
+two short sections (a table, a letter to copy, a checklist or a worked sum) and
+is now at 900 words or more.
+
+252 more guides are in this range only because they grew that same day in the
+earlier batches. They were left alone: a third addition in one day would mostly
+be padding. Go back to them when there is something new to say, such as a price,
+a rule or a question from a reader.

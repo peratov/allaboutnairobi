@@ -93,6 +93,18 @@ Burst pipes, open sewers and illegal connections go to the company's toll-free l
 
 Write the meter reading in the [tenancy agreement](/guides/tenancy-agreements-in-kenya) on the day you move in and the day you leave. This one line stops half of the deposit fights.
 
+## Fifteen units: the water part of the bill
+
+Each step has its own price, so only the units above six cost more:
+
+| | KES |
+| --- | --- |
+| First 6 units at {{ WATER_TARIFF_1_6 }} | {{ (6 * WATER_TARIFF_1_6)|shillings }} |
+| Next 9 units at {{ WATER_TARIFF_7_20 }} | {{ (9 * WATER_TARIFF_7_20)|shillings }} |
+| **Water** | **{{ (6 * WATER_TARIFF_1_6 + 9 * WATER_TARIFF_7_20)|shillings }}** |
+
+Sewerage and any fixed charges come on top. If your bill for 15 units is several times this, begin with the reading.
+
 ## Next
 
 - [Utilities](/guides/utilities-in-nairobi)

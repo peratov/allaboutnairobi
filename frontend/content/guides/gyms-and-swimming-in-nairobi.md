@@ -3,7 +3,7 @@ title: Gyms, swimming and fitness classes in Nairobi
 short_title: Gyms and pools
 description: Choosing a gym in Nairobi - chains, estate gyms, hotel clubs and apartment gyms - contracts, personal trainers, swimming pools and fitness on a budget.
 date_created: 2026-11-10
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Nairobi has every kind of gym, from a room of weights above a shop in an
@@ -112,6 +112,10 @@ the small ones the whole time, without a phone. Hotel pools rarely have a lifegu
 Ask about women-only hours or rooms: several gyms have them, though they don't advertise it. Dance and
 aerobics classes are usually mostly women. If a trainer or member makes you uncomfortable, tell the
 manager. A good gym acts the same day. If yours doesn't, ask for the rest of your money back.
+
+## Before you pay for a year
+
+Do four weeks at home: three times a week, twenty minutes, at the hour you'd go to the gym. If you've managed ten out of twelve, join. If you haven't, a membership won't change that, and you've saved the money.
 
 ## Next
 

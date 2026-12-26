@@ -3,7 +3,7 @@ title: Noisy neighbours in Nairobi - the rules
 short_title: Noise and neighbours
 description: Nairobi's noise limits, loud bars, churches and parties near homes, how to complain to the county, NEMA and the police, and settling disputes with neighbours.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Loud bars next to apartments, all-night church services, construction at
@@ -115,6 +115,10 @@ number. They'll call you instead of the guard.
 If a club has a licence and money, a fight can take a year. For a tenant, moving may be
 cheaper than the lost sleep. Ask for early release from the agreement and show the diary. A
 landlord who knew about the noise may prefer that to a dispute.
+
+## If someone complains about you
+
+Say thank you, not "it wasn't loud". Ask what they hear and at what time, then go and listen from their side. Move the speaker off the floor, put felt under the chairs, and agree an hour.
 
 ## Next
 

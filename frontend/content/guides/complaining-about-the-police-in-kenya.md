@@ -112,6 +112,10 @@ For violence at home, a robbery or an accident, don't lose a day over it. Get tr
 
 Send a short email with your reference number every two months. Keep one folder. Tell IPOA at once if somebody threatens you or offers money to drop it. And don't put names on social media before you've spoken to a lawyer: it can harm the case, and you.
 
+## What can come of it
+
+It could end in a warning, a transfer, a dismissal or a criminal charge against the officer. IPOA doesn't pay you compensation. For that you'd need a court, and the time limits for claims against the government are short, for some of them only a year. So see a lawyer or a legal aid clinic in the first weeks, even while the complaint is still running. Bring the hospital notes, the receipts and a list of the days you couldn't work.
+
 ## Next
 
 - [Police services explained](/guides/kenyan-police-services-explained)

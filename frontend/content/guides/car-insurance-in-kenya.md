@@ -3,7 +3,7 @@ title: "Car insurance in Kenya - comprehensive or third party?"
 short_title: Car insurance
 description: How car insurance works in Kenya - third party vs comprehensive, what it costs as a share of the car's value, excess protector, and how to make a claim.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Every car on a Kenyan road must be insured for at least **third-party**
@@ -121,6 +121,14 @@ See [After a car accident](/guides/after-a-car-accident-in-kenya).
 - The value, the age of the driver or an earlier crash wasn't declared.
 
 Refused unfairly? See [Insurance claims and complaints](/guides/insurance-claims-and-complaints-in-kenya).
+
+## A month before renewal
+
+1. Look up what cars like yours sell for today. The value should have come down since last year.
+2. Ask your insurer for the renewal price, and two others for a quote on the same value.
+3. If you haven't claimed, ask for a no-claims discount and for a letter that proves it.
+4. Tell them what has changed: a new driver, a new parking place, a different use.
+5. Start the new cover on the day the old one ends, not the day after.
 
 ## Next
 

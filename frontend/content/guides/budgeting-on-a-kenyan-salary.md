@@ -116,6 +116,16 @@ Sit down on the same evening each month, with tea and without phones. Say first 
 
 It will, probably in month two. Don't throw the plan away. Ask only, "Which line, and why?" If food is too high three times running, the line was wrong, not you. Change it.
 
+## When the salary is late
+
+1. Write to the landlord before the 5th: "My pay is delayed. I'll send half on the 8th and the rest on the 15th."
+2. Buy food for two weeks first, then power.
+3. Put off whatever has no penalty.
+4. Use the emergency fund. This is what it's for.
+5. Don't borrow from an app for something that can wait ten days.
+
+Afterwards, put the fund back before anything new.
+
 ## Next
 
 - [Cost of living](/guides/cost-of-living-in-nairobi)

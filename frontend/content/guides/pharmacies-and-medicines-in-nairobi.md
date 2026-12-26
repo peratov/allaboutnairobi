@@ -3,7 +3,7 @@ title: Pharmacies in Nairobi and avoiding fake medicines
 short_title: Pharmacies and medicines
 description: Using pharmacies in Nairobi - checking one is registered, prescriptions and antibiotics, generics, late-night pharmacies and bringing medicines into Kenya.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Nairobi has a pharmacy - a "chemist" - on almost every street. Pharmacists
@@ -121,6 +121,10 @@ Bring personal medicines in their original packaging, with a copy of your
 **prescription** or a doctor's letter, and only a reasonable supply.
 Controlled medicines, such as strong painkillers and some sleeping and ADHD
 medicines, may need permission from the PPB - check before you travel.
+
+## A small box at home
+
+Paracetamol for adults and a separate one for children, rehydration salts, an antihistamine, plasters, gauze and antiseptic, a thermometer, tweezers, and a measuring syringe for syrup. Keep it high up and out of the bathroom. Every six months, take back what has expired. Never keep "leftover" antibiotics for next time.
 
 ## Next
 

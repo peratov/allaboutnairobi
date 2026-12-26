@@ -102,6 +102,10 @@ Don't hand over keys, a logbook or goods until the balance has changed.
 
 Write what a stranger could understand in three years: "Plot Kiambu 1234 deposit J Mwangi", not "as agreed". It's what your accountant, KRA or a court will look at.
 
+## It says "pending"
+
+Don't send it again. First, look at your own balance: has the money left? Then wait an hour for PesaLink, or until the end of the banking day for RTGS. After that, call your bank with the reference, and ask three things: "Has it left you? Which bank has it now? When will it come back if it fails?" A second payment made in a hurry is harder to recover than the first one was to find.
+
 ## Next
 
 - [Opening a bank account](/guides/opening-a-bank-account)

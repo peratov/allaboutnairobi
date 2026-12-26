@@ -3,7 +3,7 @@ title: Importing goods into Kenya for your business
 short_title: Importing goods
 description: How small businesses import goods into Kenya - KEBS certificates of conformity, the Import Declaration Form, duties, clearing agents and common mistakes.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Many Nairobi businesses import stock from China, Dubai, India, Turkey and
@@ -116,6 +116,10 @@ your agent all the papers while the ship is still at sea.
 Even a phone case ordered online is an import. Couriers clear it for you, add their fee, and ask
 you to pay before delivery. Ask for the official receipt. If an SMS wants "customs fees" on a
 personal number for a parcel you didn't order, it's a fraud.
+
+## When the boxes arrive
+
+Count them before you sign, and write any damage on the delivery note. Open them the same day, on video.
 
 ## Next
 

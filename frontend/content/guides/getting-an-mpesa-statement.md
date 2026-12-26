@@ -118,6 +118,12 @@ You needn't change anything today. Do it again in three months.
 
 Before you send it to a landlord, ask if a letter from your employer would do. If it must be the statement, you can cover up the names of people that have nothing to do with it. Say that you've done so.
 
+## A note to go with it
+
+> The deposits of KES 40,000 on 3 March and 2 April are my sister's school fees, which I collected from the family and paid on the next day (see lines marked A). My own income is the payment from Bahari Ltd on the 28th of each month.
+
+Three lines like that answer the question before it's asked.
+
 ## Next
 
 - [M-Pesa](/guides/mpesa-and-mobile-money)

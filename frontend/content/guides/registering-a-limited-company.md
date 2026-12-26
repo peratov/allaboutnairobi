@@ -3,7 +3,7 @@ title: How to register a limited company in Kenya
 short_title: Registering a company
 description: Step by step - registering a private limited company on eCitizen, the KES 10,650 fee, directors and shareholders, what comes after, and the yearly duties.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 A **private limited company** is a separate legal person: it can own
@@ -114,6 +114,10 @@ or loan you couldn't pay yourself, or you employ people. See
 - Paying company money into a personal account. Limited liability gets weaker each time.
 - Letting an agent register with **their** email and phone. You then can't get in.
 - Registering, never trading, and never filing. Penalties grow in silence. If it's finished, close it properly.
+
+## Taking money out
+
+The company's money isn't yours, even if you own all of it. There are three clean ways: a **salary**, with PAYE; a **dividend** from profit, with tax withheld; or **repayment** of money you lent it, if that was written down at the time. Write down each transfer as one of these on the day. "Drawings" with no name are what an accountant charges you to sort out.
 
 ## Next
 

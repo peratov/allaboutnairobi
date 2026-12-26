@@ -3,7 +3,7 @@ title: Rubbish collection and recycling in Nairobi
 short_title: Waste and recycling
 description: How rubbish collection works in Nairobi, the law on sorting waste at home, the plastic bag ban, and where to recycle, compost and get rid of bulky or e-waste.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Rubbish collection in Nairobi is uneven: some estates have a reliable weekly
@@ -119,6 +119,10 @@ monthly by M-Pesa, not a year ahead.
 Take your own bag and containers to the market. Buy milk from a dispenser with your own bottle.
 Refill the drinking water bottle. Repair shoes, zips and pans: someone on your street does it
 for a few hundred shillings.
+
+## What one block can do together
+
+Twenty flats need only three things: a dry corner with two labelled drums, a person who's paid a little to look after it, and a buyer who comes every two weeks for paper, bottles and metal. The money is small, but it covers the soap and the caretaker's tea. Put a photo of each drum on the noticeboard. Pictures work better than rules.
 
 ## Next
 

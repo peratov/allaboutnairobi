@@ -122,6 +122,10 @@ quotations, write "plus VAT" or "including VAT".
 - **My sales have fallen. Can I leave?** You can apply to be deregistered. Until it's approved, keep filing.
 - **I had no sales.** File a nil return anyway.
 
+## Is this invoice good enough?
+
+Look for your own PIN, the seller's PIN, the VAT on its own line, and the QR code, which should open on KRA's site with the same figures.
+
 ## Next
 
 - [VAT calculator](/tools/vat-calculator)

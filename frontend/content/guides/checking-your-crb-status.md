@@ -112,6 +112,10 @@ he files a dispute and attaches the letter. Paying took five minutes; the letter
 - **Can I still get a loan?** Some lenders will, at a higher price. Clearing the listing first is nearly always cheaper.
 - **Does checking my own report harm me?** Asking for your own record isn't an application for credit.
 
+## If the loan was never yours
+
+Don't pay it "to make it go away". Report it to the police, ask the lender for the application form and the phone number the money went to, and file a dispute with the bureau, attaching the OB number. Then check which SIM cards are in your name.
+
 ## Next
 
 - [Mobile loans and their true cost](/guides/mobile-loans-true-cost)

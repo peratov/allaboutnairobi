@@ -117,6 +117,10 @@ Then count what court would cost: fees, days off work, sleep. Take that off numb
 
 With children, talk about **weeks**, not about guilt: who takes them to school, holidays, fees, the phone call on Sunday. Put it in a calendar that a ten-year-old could read. Agree when you'll look at it again. If one of you is afraid of the other, say so to the mediator before the meeting. Then it's the wrong way.
 
+## The week after
+
+Do your part before the date, and send proof. Most agreements that fail do so over the first payment.
+
 ## Next
 
 - [Small Claims Court](/guides/small-claims-court-in-kenya)

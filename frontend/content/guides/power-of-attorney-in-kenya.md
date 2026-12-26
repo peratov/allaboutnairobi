@@ -3,7 +3,7 @@ title: Power of attorney in Kenya - letting someone act for you
 short_title: Power of attorney
 description: How a power of attorney works in Kenya - general and specific powers, signing in Kenya or abroad, stamp duty, registration, land and revoking it.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 A **power of attorney** is a legal document that lets someone - the
@@ -115,6 +115,14 @@ A power of attorney needs someone who **understands** what they sign. Arrange it
 advocate and without a brother or sister in the room pushing. Once a person no longer understands, an
 ordinary power isn't safe to rely on, and the family may need the court to name a guardian. Ask an
 advocate which applies.
+
+## Read the draft for these
+
+- both names and ID numbers, letter by letter
+- the title or account number
+- an end date
+- whether they may pass the power on to somebody else. Usually, say no.
+- where the money goes
 
 ## Next
 

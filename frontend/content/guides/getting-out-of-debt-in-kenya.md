@@ -109,6 +109,10 @@ Have ready: the contract number, what you earn, what you can pay, from when. Rin
 
 Go on paying the same amount, now to yourself. In half a year that's an emergency fund, and you won't need the app the next time a tyre bursts. Tell someone that you've done it. It deserves a good dinner. A cheap one.
 
+## When family asks in the middle of it
+
+"I'm paying off a debt until October. I can't send money before then, but I can come on Saturday and help." Say the month. It's kinder than "maybe", and it keeps you to the plan as well.
+
 ## Next
 
 - [Fuliza](/guides/fuliza-explained)

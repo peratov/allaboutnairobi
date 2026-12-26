@@ -103,6 +103,10 @@ Say you sell KES 200,000 a month, and the charge is half a per cent. That's 1,00
 
 You're growing out of Pochi when customers ask for a receipt, someone else serves, or you're near the limits of a personal line. You're growing out of a till when you have to ask people, "What was this payment for?" You can use both for a month until everybody knows the new number.
 
+## A customer paid twice
+
+Check both codes in your own app, then send the money back from the business side and write down both numbers. Don't hand over cash for a payment you haven't seen.
+
 ## Next
 
 - [M-Pesa agent business](/guides/becoming-an-mpesa-agent)

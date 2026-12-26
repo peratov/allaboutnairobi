@@ -3,7 +3,7 @@ title: "Jobs in Nairobi: where vacancies are, and how to get one"
 short_title: Finding a job
 description: Where Nairobi jobs are advertised, the documents employers ask for, CVs and interviews, salary negotiation, avoiding job scams, and working as a foreigner.
 date_created: 2026-09-23
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Nairobi is East Africa's biggest job market, with regional headquarters, the
@@ -111,6 +111,17 @@ Recruiters often phone rather than email, and they may not call twice. Answer un
 ## If you have no experience
 
 Look for attachments, internships and graduate trainee programmes, which open at set times of the year. Short contracts, events, election work, surveys and call centres all give you a referee. A referee who answers the phone is often worth more than another certificate. See [Volunteering in Nairobi](/guides/volunteering-in-nairobi).
+
+## Questions to ask them
+
+At the end they'll ask if you have any. Have two ready:
+
+- What would you want me to have done after three months?
+- Why is this post open?
+- Who would I report to, and how many are in the team?
+- When will you decide, and may I ring if I haven't heard?
+
+Leave pay for the second conversation, unless they bring it up.
 
 ## Next
 

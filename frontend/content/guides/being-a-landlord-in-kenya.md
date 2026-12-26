@@ -3,7 +3,7 @@ title: Being a landlord in Kenya
 short_title: Being a landlord
 description: Letting out a flat or house in Kenya - finding tenants, the agreement and deposit, rental income tax, repairs, and ending a tenancy lawfully.
 date_created: 2026-09-23
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Letting out a flat is one of the most common investments in Nairobi. Doing it
@@ -116,6 +116,20 @@ yours.
 
 If you live abroad, name one person who may spend up to a fixed amount without asking you,
 and have the rent paid straight to your account, not through them.
+
+## When a tenant leaves
+
+Inspect together, with the photographs from the first day. An example, for a deposit of KES 50,000 after three years:
+
+| | KES |
+| --- | --- |
+| Deposit held | 50,000 |
+| Broken window | -3,500 |
+| Unpaid water | -1,200 |
+| Repainting after three years: ordinary wear | 0 |
+| **Returned** | **45,300** |
+
+Send that list with the receipts, and pay on the date in the agreement. Take the meter readings and both sets of keys, and change the lock before the next tenant. A deposit given back on time brings you the next tenant, because people tell their friends.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: How to buy Treasury bills and bonds in Kenya on DhowCSD
 short_title: Treasury bills and bonds
 description: Step by step - opening a DhowCSD account with the Central Bank, bidding for Treasury bills and bonds, paying, and what you actually earn after tax.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 You can lend money to the Kenyan government directly, without a bank or
@@ -120,6 +120,10 @@ stockbroker, at **the market's price that day**, which may be less than you paid
 Tell your family the account exists. The Central Bank pays the heirs, but first they have to know
 to ask, and then get a grant from the court. See
 [Making a will in Kenya](/guides/making-a-will-in-kenya).
+
+## Write this down after each purchase
+
+The issue number, face value, what you paid, the date it ends, and which account the money returns to. For a bond, add both interest dates. Put the end date in your phone a week early, because that's when you decide whether to roll it over or take the money out.
 
 ## Next
 

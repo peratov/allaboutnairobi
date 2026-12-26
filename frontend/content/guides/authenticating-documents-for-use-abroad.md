@@ -109,6 +109,12 @@ A good one saves you queues, and a bad one glues on a false stamp. Ask for the f
 
 Scan everything in colour, front and back, stamps included. Send the scans to yourself. Carry originals in your hand luggage, flat, in a plastic folder, never laminated.
 
+## A message for the office abroad
+
+> I've been offered a post from 1 September and am preparing my Kenyan documents. Please confirm: (1) which documents you need, (2) whether they must carry your embassy's stamp or whether authentication by Kenya's Ministry of Foreign Affairs is enough, (3) whether you need a translation, and (4) how old they may be. Kenya isn't in the apostille system at present.
+
+Save the reply. If somebody else in that office asks for more later, you can show it to them.
+
 ## Next
 
 - [Working abroad](/guides/working-abroad-from-kenya)

@@ -100,6 +100,10 @@ Leave it alone. Don't spend it, withdraw it or send it back yourself. When Safar
 
 You'll get a message, and your balance changes. Look at both. If nothing has happened after a day or two, call customer care with the **transaction code**, the time and the amount, and ask for a reference number. Note the name of the person you spoke to.
 
+## Sent from your bank's app?
+
+Then your bank has to start the reversal, not Safaricom. Call its customer line at once with the bank reference and the M-Pesa code. The same rule applies: if the money is still there and the other person agrees, it can usually come back. Ask for a reference number, and call again the next morning.
+
 ## Next
 
 - [M-Pesa fraud and scams](/guides/mpesa-fraud-and-scams-in-kenya)

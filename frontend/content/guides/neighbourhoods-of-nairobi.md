@@ -3,7 +3,7 @@ title: "Nairobi neighbourhoods: where to live, and who it suits"
 short_title: Neighbourhoods
 description: A quick tour of Nairobi's main neighbourhoods - what each is like, who tends to live there, and the traffic trade-offs - with links to the map.
 date_created: 2026-09-22
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Where you live in Nairobi decides how much of your day you spend in traffic.
@@ -39,6 +39,12 @@ crowding and the 2019 census - use the
 
 **Test it before you sign.** Do the journey at 7am on a Tuesday, both ways, by the
 transport you'll really use. Then go back at 8pm and see how the street feels.
+
+## Three people, three answers
+
+- **Mercy, 26, works in Upper Hill** on KES 70,000. A studio in Ngara or Madaraka, and a short matatu ride.
+- **The Otienos, two children at school in Lang'ata.** An older three-bedroom in South C or Lang'ata, near school rather than near work.
+- **Sam, works from home for a company abroad.** Kilimani for the cafés, or Syokimau for twice the space, once the internet has been tested.
 
 ## The CBD
 

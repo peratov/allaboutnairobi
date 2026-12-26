@@ -112,6 +112,15 @@ Don't lend a stranger your phone "to make one call", and don't let anyone regist
 passport. Before you leave, you can check which lines are registered to you. See
 [Checking SIMs in your name](/guides/checking-sim-cards-registered-in-your-name).
 
+## If your phone is lost or stolen here
+
+1. Borrow one, and call your home network and your Kenyan one to block both lines.
+2. Lock the phone remotely from any computer.
+3. Report it to the police, since your travel insurer will want the abstract.
+4. A Safaricom or Airtel shop can put your Kenyan number on a new SIM. Bring the passport.
+
+Write your hotel's number and one from home on paper on the first day.
+
 ## Next
 
 - [Phones and SIM cards](/guides/phones-and-sim-cards)

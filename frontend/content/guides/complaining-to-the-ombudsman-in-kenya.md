@@ -108,6 +108,10 @@ It can't give you a job, change a court's judgment or decide who owns a plot. It
 
 You can write for a parent or neighbour. Attach a short signed permission and a copy of their ID. Leave your own number as well, if you're the one who picks up the phone.
 
+## When the office does reply
+
+Read it slowly. Does it give a date, or only say that "the matter is receiving attention"? If there's no date, ask for one, and copy the Ombudsman. If they ask for a paper, bring it within the week and get a stamp. When it's settled, tell the commission, so that it can close the file and help the next person.
+
 ## Next
 
 - [Access to information](/guides/requesting-government-information-in-kenya)

@@ -113,6 +113,10 @@ A landlord with a proper claim can also use an auctioneer. Come with a proposal 
 
 "Please send me the name of the lender, the amount and the contract by email. I only discuss it in writing." Then hang up. Note the time. If they call your boss or your mother, that's a complaint, with their number and the date.
 
+## If your things are already gone
+
+Ask at once where they're stored, and when the sale is. Until then you can still pay, or ask the court to stop it.
+
 ## Next
 
 - [Getting out of debt](/guides/getting-out-of-debt-in-kenya)

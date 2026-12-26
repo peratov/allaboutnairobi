@@ -106,6 +106,10 @@ Begin with 500 a month. Raise it by the same amount every birthday. Put half of 
 
 A thousand shillings for the college pot beats another plastic car. Give the family one till or account number and send a picture once a year of how it has grown. If someone wants to pay the fees directly, the school can take it, with the child's name and admission number as the reference.
 
+## If you have to stop for a while
+
+It happens: a job goes, or somebody falls ill. Lower the amount to something tiny instead of stopping, because starting again is the hard part. Use next term's money first, and leave the college pot until last. If you hold an insurance plan, ask what happens if you miss two premiums before you miss the first.
+
 ## Next
 
 - [Money market funds](/guides/money-market-funds-in-kenya)

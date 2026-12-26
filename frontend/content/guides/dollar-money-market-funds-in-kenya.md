@@ -3,7 +3,7 @@ title: Dollar money market funds in Kenya
 short_title: Dollar MMFs
 description: How US dollar money market funds work in Kenya - what they pay, minimums and lock-ins, currency risk, paying in and out, tax, and who they suit.
 date_created: 2026-11-10
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Many Kenyan fund managers run a **US dollar money market fund** alongside
@@ -110,6 +110,20 @@ for a few months.
 It isn't a bet on the dollar, and it isn't a bank deposit with a guarantee. If someone offers
 you 2% **a month** in dollars, that isn't a money market fund at all. See
 [Crypto and investment scams](/guides/crypto-and-investment-scams-in-kenya).
+
+## From payday to the fund
+
+1. Open the dollar account first, in exactly the name on your ID.
+2. Send one small amount, and wait until it shows in the fund.
+3. Compare what left the bank with what arrived. The gap is your fee.
+4. Withdraw a little, to see how long that takes.
+5. Only then set up the monthly amount.
+
+If each transfer costs USD 15, sending 100 loses 15% at once, and sending 1,000 loses 1.5%. So save up for two or three months and send it together.
+
+## Once a year
+
+Look at the balance in both currencies, the yield against other dollar funds, and whether your reason for holding dollars is still true. If you've moved back to spending only in shillings, change it slowly, in parts.
 
 ## Next
 

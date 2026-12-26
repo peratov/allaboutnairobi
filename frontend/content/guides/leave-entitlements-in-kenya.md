@@ -3,7 +3,7 @@ title: Leave in Kenya - annual, sick and maternity leave
 short_title: Leave entitlements
 description: The leave every employee in Kenya is owed under the Employment Act - annual, sick, maternity, paternity and pre-adoptive leave, public holidays and leave pay.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 The **Employment Act 2007** sets the minimum leave for every employee in
@@ -116,6 +116,12 @@ altogether, year after year.
 - **I'm on probation.** You earn leave from the first day, though many employers ask you to wait before taking it.
 - **Maternity leave of six months?** It has been proposed, not passed. The law still says {{ MATERNITY_LEAVE_MONTHS }} months, as of December 2026.
 - **A sick child?** There's no separate legal leave for that. Most people use annual leave, or an arrangement with their manager.
+
+## Part-timers, and a new baby: two examples
+
+**Three days a week.** Akoth works three days out of five. Her share of the legal minimum is {{ (ANNUAL_LEAVE_DAYS * 3 / 5)|round(1) }} days a year, and each day off uses up one of her own working days. That's about four weeks, the same as for everybody else.
+
+**Maternity and annual leave together.** Jane's leave begins on 1 March 2027, so the {{ MATERNITY_LEAVE_MONTHS }} months end on 31 May. She has agreed to add 21 working days of annual leave. Madaraka Day and the weekends don't count, so she's back on Thursday, 1 July. She asks for both in the same letter, with the dates, and gets the answer in writing before she goes.
 
 ## Next
 

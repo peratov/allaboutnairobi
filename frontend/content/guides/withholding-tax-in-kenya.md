@@ -114,6 +114,10 @@ Usually it's a wrong PIN or a payment that was forgotten. Write to the **account
 - **My client is abroad.** They normally withhold nothing for Kenya. You declare the income here yourself.
 - **I hardly earned anything this year.** File all the same, and ask for the refund. Without a return there isn't one.
 
+## When you need a round sum in hand
+
+You want KES 100,000 to arrive after tax. Don't add {{ WHT_PROFESSIONAL_RESIDENT }}% to it. Divide by {{ (1 - WHT_PROFESSIONAL_RESIDENT / 100)|round(2) }}: the invoice is KES {{ (100000 / (1 - WHT_PROFESSIONAL_RESIDENT / 100))|round|int|shillings }}. The tax on that is KES {{ (100000 / (1 - WHT_PROFESSIONAL_RESIDENT / 100) - 100000)|round|int|shillings }}, and 100,000 is left. Remember that this is only the part they withhold. Your real tax for the year may be higher, so don't spend all of it.
+
 ## Next
 
 - [Freelancing](/guides/freelancing-in-kenya)

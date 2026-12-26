@@ -3,7 +3,7 @@ title: Registering a business in Kenya
 short_title: Registering a business
 description: Business name or limited company, registering on eCitizen, KRA PIN and eTIMS, turnover tax and VAT, and Nairobi's Unified Business Permit.
 date_created: 2026-09-23
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Starting a small business in Nairobi is mostly online now. The order below is
@@ -121,6 +121,10 @@ bank can say yes to a loan.
 - Letters asking for payment to be listed in a "business directory".
 - Agents who keep your login.
 - Landlords who want a year in advance.
+
+## If it doesn't work out
+
+Close it properly: cancel the permit, the till and the tax obligations, and file the last returns. An idle PIN goes on collecting penalties.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Unclaimed money in Kenya - how to find yours
 short_title: Unclaimed money
 description: How to find and claim forgotten bank balances, shares, dividends, insurance payouts and pensions held by the Unclaimed Financial Assets Authority - for free.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Billions of shillings in Kenya belong to people who have forgotten about
@@ -112,6 +112,10 @@ twenty years, and the shares themselves. That was worth a lawyer.
 Sit down one Sunday with their ID and your phone and look together. Then write a list of what they
 have now: bank, SACCO, insurance, shares, land. It's an easier conversation when it starts with
 "let's see if someone owes you money".
+
+## A letter to an old employer
+
+> I worked at your Thika branch from 2003 to 2008, staff number 412, ID ... Please tell me whether any pension, salary or leave pay was left in my name, which scheme held it, and whether it has been passed to the UFAA. I'm attaching my last payslip.
 
 ## Next
 

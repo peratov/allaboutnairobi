@@ -123,6 +123,10 @@ Count to ten. Then go through it: money plus a margin? New code? Number typed ri
 - Go through the subscriptions every three months. Whatever you haven't opened, cancel.
 - Lost your phone? Block the line **first**, then worry about the card.
 
+## A new phone?
+
+Move the M-Pesa app first, then check that the card still shows before a renewal is due.
+
 ## Next
 
 - [Paying online from Kenya](/guides/paying-for-online-services-from-kenya)

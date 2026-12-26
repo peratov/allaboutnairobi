@@ -111,6 +111,10 @@ Many Kenyans from everywhere live and trade here. A greeting goes a long way: "*
 
 Hire porters by the job, not by the hour. Bring the lorry before seven or on a Sunday morning. And introduce yourself in the shop downstairs, because they know everyone, and take parcels in.
 
+## Before you pay a deposit
+
+Ask who the landlord is, not only the caretaker, and get a receipt with a name and an ID number.
+
 ## Next
 
 - [Buying wholesale](/guides/buying-wholesale-in-nairobi)

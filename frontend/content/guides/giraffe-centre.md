@@ -95,6 +95,10 @@ in the picture without a person is best from below, on the lawn.
 - **Is there a gift shop?** Yes, and what you spend there helps the centre too.
 - **How long should we plan with the drive?** From Westlands or Kilimani, half a day.
 
+## Bring
+
+A hat, wipes for sticky hands, closed shoes for the forest path, and a phone with M-Pesa or a card.
+
 ## Next
 
 - [Elephant orphanage](/guides/sheldrick-elephant-orphanage)

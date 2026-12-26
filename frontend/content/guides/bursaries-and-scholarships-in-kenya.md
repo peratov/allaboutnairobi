@@ -81,6 +81,21 @@ Sources: [Kenyans.co.ke on the NG-CDF appeal](https://www.kenyans.co.ke/news/120
 [Pulse on the six education laws of December 2026](https://www.pulse.co.ke/story/what-six-education-laws-signed-by-ruto-change-for-parents-teachers-students-and-schools-2026120912442650727);
 [Kenya Times on the 2027 Elimu scholarship](https://thekenyatimes.com/education/ministry-of-education-opens-2027-scholarship-opportunities-for-grade-10-learners/).
 
+## What's still missing? An example
+
+Fees for the year are KES 45,000:
+
+| | KES |
+| --- | --- |
+| CDF | 8,000 |
+| Church | 5,000 |
+| School's own fund | 5,000 |
+| Saved by the family | 15,000 |
+| **Covered** | **33,000** |
+| **Still to find** | **12,000** |
+
+Now you can go to the bursar with a sentence and not with a sigh: "We're missing 12,000. We can pay 1,500 a month from February to September." Ask for that in writing, and pay the first instalment on the same day.
+
 ## Next
 
 - [Applying for HELB](/guides/applying-for-a-helb-loan)

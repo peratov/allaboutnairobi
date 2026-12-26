@@ -118,6 +118,10 @@ Set them for the **10th**, not the 20th: 10 April, 10 June, 10 September, 10 Dec
 - **I paid too much.** It's counted in your return, against the balance or the next year.
 - **I'm registered for turnover tax and also consult.** Then you've two kinds of income. Ask a tax adviser how to separate them.
 
+## If a letter comes
+
+Compare its figures with your receipts, period by period. If a payment went under the wrong tax type, ask KRA to move it. Don't pay it twice.
+
 ## Next
 
 - [Freelancing](/guides/freelancing-in-kenya)

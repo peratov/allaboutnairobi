@@ -111,6 +111,12 @@ protects you if someone says later that you didn't come.
 
 On the first page: case number, court, the other side, your lawyer's number, and a table with every date and what happened. Behind it, copies in order of date. People who come with this folder understand their own case, pay less for legal work, and are heard with more patience.
 
+## A message to your lawyer
+
+> Dear Ms Njoki, case ... was mentioned on 4 March. Could you tell me in two lines: what happened, what's the next date, and is there anything I need to bring or sign? Thank you.
+
+Send it on the day after each date. A lawyer who never answers is a reason to ask for the file and look for someone else.
+
 ## Next
 
 - [Small Claims Court](/guides/small-claims-court-in-kenya)

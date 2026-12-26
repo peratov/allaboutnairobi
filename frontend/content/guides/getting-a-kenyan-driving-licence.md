@@ -120,6 +120,10 @@ only answer that counts.
 Report a loss to the police, then apply for a replacement in your NTSA account. If the name or date of birth is wrong on
 the card, take it up before you use it: it has to match your ID at every police stop and with every claim.
 
+## Practising between lessons
+
+Ask your school what the provisional licence allows. As a rule you need L-plates and somebody with a full licence beside you, and the car's insurance has to cover a learner. Start in an empty church or school car park on a weekday. Do one thing for half an hour, such as reversing, instead of a bit of everything.
+
 ## Next
 
 - [Driving in Nairobi](/guides/driving-in-nairobi)

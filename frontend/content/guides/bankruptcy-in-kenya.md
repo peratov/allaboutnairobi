@@ -116,6 +116,10 @@ They'll be asked to pay as soon as you no longer do. Call them before they get t
 
 Save first, even 500 a month. Pay everything on the day. After discharge, ask for the certificate and send it to the credit bureaus. Don't take the first loan that's offered. It'll come quickly, and it'll be expensive.
 
+## Ask the practitioner
+
+What's your licence number? What will this cost in all, and when do I pay it? What happens to my home and my car? Who will be told? What would you do in my place?
+
 ## Next
 
 - [Getting out of debt](/guides/getting-out-of-debt-in-kenya)

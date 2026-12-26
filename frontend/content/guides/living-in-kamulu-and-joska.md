@@ -105,6 +105,10 @@ Afterwards ask everyone in the family for **one** thing they'd miss and one they
 
 Fence it. Put up a sign with a number. Let a neighbour grow beans on it, with a **written** page saying that it's a loan. Go every two months, and take photographs. An empty plot that nobody visits soon has a new owner.
 
+## Ask someone who lives there
+
+"What do you wish you'd known?" Ask three people, at the stage, before you pay anyone.
+
 ## Next
 
 - [Living in Utawala and Ruai](/guides/living-in-utawala-and-ruai)

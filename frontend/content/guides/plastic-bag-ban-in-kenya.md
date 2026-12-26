@@ -103,6 +103,10 @@ apart from the fine.
 Bottles, sachets and wrappers are allowed and are what you'll see in the Nairobi River today. Buying larger packs, refilling water and giving bottles to
 someone who collects them makes a difference. See [Waste and recycling](/guides/waste-and-recycling-in-nairobi).
 
+## Parties and events
+
+Hire plates and glasses, or ask guests to bring a cup. Give out sweets in paper bags. In a forest or park, tell your caterer about the rule beforehand, because it's you they'll stop at the gate.
+
 ## Next
 
 - [Waste and recycling in Nairobi](/guides/waste-and-recycling-in-nairobi)

@@ -112,6 +112,10 @@ Ask first what they want help with. Often a **mandate** and two standing orders 
 - **My partner has debts. Is joint a good idea?** Wait. Keep the savings in your own name and pay the shared bills by standing order.
 - **Does it need both of us to close it?** Follow the mandate, and ask the branch what they want to see.
 
+## The first month
+
+Open it, and pay in a small amount each. Move one bill, such as the electricity, and see that both of you can follow it in the app. Next month, move the rent. Close nothing old until two paydays have gone through.
+
 ## Next
 
 - [Opening a bank account](/guides/opening-a-bank-account)

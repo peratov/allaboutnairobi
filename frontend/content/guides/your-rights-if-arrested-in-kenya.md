@@ -113,6 +113,10 @@ Arrested on a Friday afternoon, you may only see a court on Monday. Families sho
 
 Under-18s need you there. Go straight away with the birth certificate. Ask for the child to be kept apart from adults and for the children's officer. Don't let anyone question your child alone. At home, listen first. The telling-off can wait until tomorrow.
 
+## After you're released
+
+Read the bond form before you leave: which court, which date, any condition such as reporting to the station. Put the date in two phones. Collect your belongings against the list. See a doctor if you're hurt, and a lawyer before the first hearing. Missing that date can bring a warrant, even when the case was weak.
+
 ## Next
 
 - [Bail and bond](/guides/bail-and-bond-in-kenya)

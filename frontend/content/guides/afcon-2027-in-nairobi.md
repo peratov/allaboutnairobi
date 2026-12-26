@@ -3,7 +3,7 @@ title: AFCON 2027 in Nairobi - the complete guide
 short_title: AFCON 2027 in Nairobi
 description: Everything about AFCON 2027 in Nairobi - dates, the three stadiums, the Harambee Stars, tickets, getting around, where to stay, and what is still to be decided.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 From **19 June to 17 July 2027**, the **Africa Cup of Nations** - AFCON - comes
@@ -133,6 +133,17 @@ the stadium's capacity for Kenya's matches. For AFCON:
 - **Only go with a valid ticket.**
 - **Arrive early** - hours, not minutes, for big matches.
 - **Follow stewards and police**, and keep away from crushes at the gates.
+
+## What to do, and when
+
+| When | Do |
+| --- | --- |
+| January | Check passports, and book a room you can cancel |
+| March | Qualifying ends, so you'll know if your team is in |
+| After the draw | Fix your cities and dates, then book flights |
+| When sales open | Buy only on CAF's own channel, with every name as on the passport |
+| May | eTA and insurance, if you need them |
+| The week before | Check road closures and gate times |
 
 ## Next
 

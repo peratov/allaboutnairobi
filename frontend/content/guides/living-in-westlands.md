@@ -3,7 +3,7 @@ title: Living in Westlands, Nairobi - rents and safety
 short_title: Living in Westlands
 description: What it is like to live in Westlands, Nairobi - rents, the main areas, safety, traffic, malls and nightlife - and who it suits.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Westlands is Nairobi's second city centre: office towers, malls, hotels,
@@ -133,6 +133,10 @@ Saturdays too.
 ## How people live here, by the census
 
 {% with guide_slug="living-in-westlands" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
+
+## Without a car
+
+Westlands is one of the few places in Nairobi where this works. Before you give up the parking space, walk from the flat to the supermarket, the stage and your office, once in the rain and once at seven in the evening. Look for pavements, lights and somewhere safe to cross. A flat 400 metres closer is worth more than a gym downstairs.
 
 ## Compare
 
