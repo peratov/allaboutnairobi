@@ -1,7 +1,7 @@
 ---
-title: "Kenya public holidays: every date and the weekend rule"
+title: "Kenya public holidays 2027: dates and the Saturday rule"
 short_title: Public holidays
-description: Every Kenyan public holiday for the next twelve months with its weekday, what happens when one falls on a Saturday or Sunday, and what closes.
+description: "Is Monday a holiday? Every Kenya public holiday for 2027 with its weekday, what happens when one falls on a Saturday or Sunday, and whether banks open."
 date_created: 2026-09-22
 date_updated: 2026-12-26
 ---

@@ -1,7 +1,7 @@
 ---
-title: Alcohol laws in Kenya - drinking age and bar hours
+title: "Alcohol laws in Kenya: bar hours and the drinking age"
 short_title: Alcohol laws
-description: Kenya's alcohol rules in plain English - the drinking age, when bars may sell, drinking in public, drink-driving checks, and fake or illicit drinks.
+description: "The hours bars can legally sell alcohol in Kenya on weekdays and weekends, the drinking age, drinking in public, the Mututho law and alcoblow checks."
 date_created: 2026-11-15
 date_updated: 2026-12-26
 ---
@@ -19,12 +19,16 @@ so carry it.
 
 ## When alcohol can be sold
 
-The national law limits **bars** to selling in the evening on weekdays and
-from the afternoon at weekends and on public holidays, until late at night.
-Nairobi County's own rules and the type of licence - bar, restaurant,
-nightclub, hotel - change the exact hours, and nightclubs are licensed to
-open later. Supermarkets and wine shops sell during their opening hours
-under their own licences.
+The hours depend on the licence. The national licensing rules set these:
+
+| Licence | Monday to Friday | Weekends and public holidays |
+| --- | --- | --- |
+| Ordinary bar | 5pm to 11pm | 2pm to 11pm |
+| Nightclub | 7pm to 3am | 7pm to 3am |
+| Restaurant, with a meal | Any day | Any day |
+
+Nairobi County's own law gives bars the same hours. Hotels, supermarkets and
+wine shops have their own licences and conditions.
 
 The hours are often not enforced, but police crackdowns do happen,
 especially on bars near schools and in residential areas.
@@ -91,6 +95,9 @@ A national policy in 2025 proposed raising the drinking age to 21 and limiting s
 ## When a drink may be poisoned
 
 Blurred vision, a bad headache, vomiting or trouble breathing some hours after drinking can mean methanol. Don't let the person sleep it off. Take them to hospital at once, bring the bottle, and warn everyone who shared it.
+
+Sources: [Alcoholic Drinks Control (Licensing) Regulations, Fourth Schedule](https://new.kenyalaw.org/akn/ke/act/ln/2010/206/eng@2022-12-31);
+[Pulse on Nairobi's licence rules, November 2026](https://www.pulse.co.ke/story/nairobi-cuts-liquor-licence-fees-for-small-bars-see-the-new-rates-and-rules-2026111214145258874).
 
 ## Next
 

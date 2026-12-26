@@ -1,7 +1,7 @@
 ---
-title: Consumer rights in Kenya - refunds and complaints
+title: "Consumer rights in Kenya: refunds, complaints and court"
 short_title: Consumer rights
-description: Your rights as a shopper in Kenya - faulty and fake goods, refunds, false adverts and unfair terms - and how to complain to the seller, CAK or KEBS.
+description: "Faulty, fake or never delivered? Your rights as a buyer in Kenya, how to ask for a refund, where to complain, and claiming in the Small Claims Court."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

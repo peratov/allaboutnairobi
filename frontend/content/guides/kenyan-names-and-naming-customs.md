@@ -1,9 +1,9 @@
 ---
-title: Kenyan names and what they mean
+title: "Kenyan names and meanings: Luo, Kikuyu and Kalenjin"
 short_title: Kenyan names
-description: How Kenyans are named - after grandparents, Luo names for the time of birth, Kalenjin Kip- and Chep- names, Christian and Muslim names, and polite address.
+description: "What names like Otieno, Achieng, Kip- and Chep- mean, how Luo, Kikuyu and Kalenjin families choose a child's name, and how surnames work in Kenya."
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 A Kenyan's names often tell a story - the family they belong to, the time of

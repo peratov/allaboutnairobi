@@ -1,7 +1,7 @@
 ---
-title: Changing money in Nairobi - forex bureaus, ATMs and rates
+title: "Where to change money in Nairobi: forex, bank or ATM"
 short_title: Changing money
-description: The best ways to get Kenyan shillings in Nairobi - ATMs, licensed forex bureaus, banks and apps - comparing rates, notes that are refused, and scams.
+description: "Where to exchange dollars, euros or pounds in Nairobi: forex bureaus, banks, ATMs or the airport, how to spot a poor rate, and which notes are refused."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

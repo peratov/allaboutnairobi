@@ -1,7 +1,7 @@
 ---
-title: Smoking, vaping and shisha laws in Kenya
+title: "Is shisha legal in Kenya? Shisha, vape and smoking laws"
 short_title: Smoking and shisha laws
-description: Where you can and can't smoke in Nairobi, the court fight over shisha, vaping and nicotine pouches, tobacco age limits, the penalties, and help to quit.
+description: "Where shisha stands after the High Court ruling of July 2026, where you can and can't smoke in Kenya, the rules on vapes and pouches, and the age limit."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

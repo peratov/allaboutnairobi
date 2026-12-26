@@ -1,7 +1,7 @@
 ---
-title: Nyama choma in Nairobi - how to order it
+title: "Nyama choma in Nairobi: where to go and how to order"
 short_title: Nyama choma
-description: A guide to nyama choma in Nairobi - goat or beef, ordering by the kilo, kachumbari and ugali, local joints and famous names, and eating it the Kenyan way.
+description: "Where to eat nyama choma in Nairobi, from estate butcheries and Kenyatta Market to Carnivore, how to order by the kilo, and what to eat with it."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

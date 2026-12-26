@@ -1,7 +1,7 @@
 ---
-title: Starting a food business in Nairobi - permits
+title: "Food business permits in Nairobi: what you need to open"
 short_title: Starting a food business
-description: The licences and checks a food business in Nairobi needs - business permit, food hygiene licence, food handlers' medical certificates, fire, KEBS and KRA.
+description: "The permits you need to sell food in Nairobi, from a kibanda or home kitchen to a restaurant: hygiene licence, medical certificates, fire, KEBS and KRA."
 date_created: 2026-11-15
 date_updated: 2026-12-26
 ---

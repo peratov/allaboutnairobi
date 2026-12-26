@@ -1,7 +1,7 @@
 ---
-title: Parking in Nairobi - fees, seasonal tickets, clamping
+title: "Nairobi parking fees, free days and how to pay"
 short_title: Parking in Nairobi
-description: How street parking works in Nairobi - paying Nairobi County by phone, seasonal parking, weekends, clamping and towing, and parking at malls and offices.
+description: "What street parking costs in Nairobi by day or month, which days are free, how to pay on *647# or online, and what to do if your car is clamped."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---
@@ -14,8 +14,21 @@ clamping or towing, which costs far more than the fee.
 
 You pay county parking in the **CBD** and in other zones the county
 charges, usually marked by signs and painted bays. Rates are lower outside
-the most congested areas. The county sets the fees in its annual Finance
-Act, so check the current rate before you park.
+the most congested areas.
+
+## What it costs
+
+These are the county's rates, which City Hall confirmed in July 2026:
+
+| Vehicle | One day | One month |
+| --- | --- | --- |
+| Saloon car | KES {{ PARKING_DAY_SALOON|shillings }} | KES {{ PARKING_MONTH_SALOON|shillings }} |
+| Van or pick-up | KES {{ PARKING_DAY_VAN|shillings }} | Ask the county |
+| Lorry, canter or minibus up to 5 tonnes | KES {{ PARKING_DAY_LORRY|shillings }} | KES {{ PARKING_MONTH_LORRY|shillings }} |
+
+A draft county policy would raise the daily fee for a car a good deal. City Hall
+said in July that nothing had changed, but check the amount on Nairobi Pay before
+you confirm.
 
 ## How to pay
 
@@ -30,8 +43,8 @@ Act, so check the current rate before you park.
 ## When you pay
 
 - Parking is charged on **weekdays** during working hours.
-- Street parking is generally **free on weekends** and public holidays;
-  check the signs.
+- Street parking is **free on Saturdays and Sundays**. Saturdays became free in
+  January 2025. It is generally free on public holidays too; check the signs.
 - One payment usually covers the **whole day**, so you can move between bays.
 
 ## Seasonal parking
@@ -96,7 +109,7 @@ Set that against a matatu or the commuter train, or parking outside the centre a
 
 ## Daily or seasonal? Do the sum
 
-Take the current daily fee, multiply it by the days you'll really park on the street, and compare. If the fee were KES 300 and you came to town on 12 days in a month, that's KES 3,600. If the monthly ticket costs more than that, pay daily. Count honestly: take out leave, public holidays, days at home and days you use the office car park. People who buy a yearly ticket in January often work from home by March.
+Multiply the daily fee by the days you'll really park on the street, and compare. For a saloon car, 12 days in a month comes to KES {{ (12 * PARKING_DAY_SALOON)|shillings }}, which is less than the KES {{ PARKING_MONTH_SALOON|shillings }} monthly ticket, so pay daily. The ticket wins from {{ (PARKING_MONTH_SALOON / PARKING_DAY_SALOON)|round(0, 'ceil')|int }} days. Count honestly: take out leave, public holidays, days at home and days you use the office car park. People who buy a yearly ticket in January often work from home by March.
 
 ## A few habits that save trouble
 
@@ -105,6 +118,9 @@ Take the current daily fee, multiply it by the days you'll really park on the st
 - Reverse in, so you can leave quickly and see who's behind you.
 - Fold in the mirrors, and choose the spot by the guard, not the one in the shade.
 - Don't leave a child or a dog in the car, even for five minutes with the window down.
+
+Sources: [The Star on the county's parking rates, July 2026](https://www.the-star.co.ke/news/2026-07-20-sakaja-dismisses-reports-of-hiked-parking-fees);
+[The Eastleigh Voice on the draft policy](https://eastleighvoice.co.ke/city-affairs/381091/city-hall-unveils-plan-to-raise-parking-fees-from-sh300-to-sh535-per-day).
 
 ## Next
 

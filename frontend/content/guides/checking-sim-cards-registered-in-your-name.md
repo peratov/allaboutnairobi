@@ -1,7 +1,7 @@
 ---
-title: Checking the SIM cards registered in your name in Kenya
+title: "How to check SIM cards registered with your ID in Kenya"
 short_title: SIMs in your name
-description: How to see which phone numbers are registered to your ID on Safaricom, Airtel and Telkom, remove lines you don't recognise, and protect yourself from SIM fraud.
+description: "Dial *106# on Safaricom, Airtel or Telkom to see the numbers registered with your ID, then report and remove any line you don't recognise. It's free."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

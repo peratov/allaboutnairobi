@@ -1,7 +1,7 @@
 ---
-title: Reporting a crime and replacing lost documents in Kenya
+title: "Report a crime or lost ID in Kenya: the police abstract"
 short_title: Crime and lost documents
-description: How to report a crime at a Kenyan police station, what an OB number and police abstract are, and how to replace a lost ID, passport, phone or bank card.
+description: "Stolen phone or lost ID? How to report it at a Kenyan police station, get an OB number and a free police abstract, and replace your ID, passport or SIM."
 date_created: 2026-09-23
 date_updated: 2026-12-26
 ---

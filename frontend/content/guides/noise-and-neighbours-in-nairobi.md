@@ -1,7 +1,7 @@
 ---
-title: Noisy neighbours in Nairobi - the rules
+title: "Noise complaints in Nairobi: the law and who to tell"
 short_title: Noise and neighbours
-description: Nairobi's noise limits, loud bars, churches and parties near homes, how to complain to the county, NEMA and the police, and settling disputes with neighbours.
+description: "Loud bar, church or neighbour? The legal noise limits in Nairobi by day and night, what to try first, and how to complain to the county, NEMA or police."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

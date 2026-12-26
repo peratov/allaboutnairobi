@@ -1,9 +1,9 @@
 ---
-title: Uber, Bolt and delivery apps in Nairobi
+title: "Taxi and delivery apps in Nairobi: Uber, Bolt and Little"
 short_title: Ride-hailing and delivery
-description: Using Uber, Bolt and Little in Nairobi - fares, paying by cash or M-Pesa, safety checks, boda rides on the apps, and food, grocery and parcel delivery.
+description: "Which ride and delivery apps work in Nairobi, how fares change, paying by cash or M-Pesa, staying safe, and what to do if you leave something in the car."
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Ride-hailing apps are the easiest way to get around Nairobi for many

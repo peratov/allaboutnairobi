@@ -1,7 +1,7 @@
 ---
-title: Using the Nairobi Expressway - route, tolls and how to pay
+title: "Nairobi Expressway: how to pay, top up and toll charges"
 short_title: The Nairobi Expressway
-description: How the Nairobi Expressway works - the route from JKIA to Westlands, entry and exit points, toll charges, paying by cash, card, M-Pesa or tag, and the rules.
+description: "How to pay on the Nairobi Expressway: topping up an ETC tag or MTC card on *819#, paying by M-Pesa or cash, toll charges, and where to get on and off."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---
@@ -43,9 +43,24 @@ points. A barrier stays down until you pay.
 - **Cash** in shillings at some lanes.
 
 Tags and cards are registered at the operator's service centre, where you
-show the vehicle's ownership documents, and topped up by app, USSD or mobile
-money. **Never pay a toll attendant's personal M-Pesa number**; use the
+show the vehicle's ownership documents. **Never pay a toll attendant's personal M-Pesa number**; use the
 official payment options only.
+
+## How to top up a tag or card
+
+The operator lists four ways:
+
+1. **USSD** - dial **\*819#** and choose to top up your ETC or MTC account.
+2. **The Nairobi Expressway app**, on Android and iPhone.
+3. **Your online account** on nairobiexpressway.ke, which also shows statements.
+4. **Cash** at some toll stations and the service centres.
+
+Stanbic Bank's **\*208#** also tops up both by M-Pesa, and you don't need to bank
+with Stanbic. Have your tag or card number ready, and check the balance before you
+set off.
+
+Source: [The Nairobi Expressway](https://www.nairobiexpressway.ke/);
+[Stanbic Expresspay](https://www.stanbicbank.co.ke/kenya/personal/ways-to-bank/innovative-payment-solutions/expressway-expresspay).
 
 ## The rules
 

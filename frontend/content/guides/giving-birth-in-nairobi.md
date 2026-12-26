@@ -1,7 +1,7 @@
 ---
-title: Giving birth in Nairobi - maternity costs
+title: "How much does it cost to give birth in Nairobi?"
 short_title: Giving birth in Nairobi
-description: Having a baby in Nairobi - antenatal care, maternity packages and what they cost, SHA and insurance, choosing a hospital, and registering the birth.
+description: "What Nairobi's private hospitals charge for a normal or caesarean birth, what a maternity package leaves out, what SHA pays, and registering the baby."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Kenya Power: buying tokens, checking a bill, fixing errors"
+title: "Kenya Power tokens: how to buy, and if none arrives"
 short_title: Kenya Power tokens
-description: Buying KPLC tokens by M-Pesa, getting back a token that never came, checking and paying a postpaid bill, meter errors, and reporting a blackout.
+description: "Buy KPLC tokens by M-Pesa, get a missing token sent again with *977#, find your meter number, and see why the same money can buy fewer units."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

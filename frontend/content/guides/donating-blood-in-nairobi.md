@@ -1,7 +1,7 @@
 ---
-title: Donating blood in Nairobi - who can give and where
+title: "Where to donate blood in Nairobi and who can give"
 short_title: Donating blood
-description: Who can give blood in Kenya, where to donate in Nairobi, what happens when you donate, how often you can give, and why Kenya's hospitals need donors.
+description: "Where to give blood in Nairobi, the age and weight rules, what can turn you away, such as a new tattoo, low iron or malaria, and how often you can give."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

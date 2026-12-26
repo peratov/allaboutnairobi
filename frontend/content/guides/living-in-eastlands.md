@@ -1,9 +1,9 @@
 ---
-title: Living in Eastlands, Nairobi - Buruburu to Embakasi
+title: "Eastlands, Nairobi: the estates, rents and daily life"
 short_title: Living in Eastlands
-description: What it is like to live in Nairobi's Eastlands - Buruburu, Donholm, Umoja, Kayole, Embakasi and Utawala - rents, commutes, safety, water and daily life.
+description: "Where Eastlands is and what it's like to live there: Buruburu, Donholm, Umoja, Kayole, Embakasi and Utawala, with rents, commutes, water and safety."
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 **Eastlands** is the name Nairobians give to the large, busy estates east of

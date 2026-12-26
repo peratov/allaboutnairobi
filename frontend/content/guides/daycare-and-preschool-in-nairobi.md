@@ -1,7 +1,7 @@
 ---
-title: Daycare and preschool in Nairobi - costs and choosing
+title: "Daycare in Nairobi: how to choose, and what fees cover"
 short_title: Daycare and preschool
-description: Childcare in Nairobi for babies and young children - daycares, playgroups, preschools and nannies, what they cost, and what to check when choosing.
+description: "Choosing a daycare or preschool in Nairobi: what the fee covers and what's extra, how many babies per carer is safe, what to look for, or a nanny instead."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

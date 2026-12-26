@@ -48,7 +48,7 @@ and serviced flats are common and cost much more. See
   Office traffic makes the roads busy at rush hour.
 - **Ride-hailing and matatus** along Ngong Road and Haile Selassie Avenue.
 - The **Nairobi Expressway** is close, for JKIA and Westlands. See
-  [Using the Nairobi Expressway](/guides/using-the-nairobi-expressway).
+  [The Nairobi Expressway](/guides/using-the-nairobi-expressway).
 
 ## Daily life
 

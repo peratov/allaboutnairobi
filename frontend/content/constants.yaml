@@ -1438,3 +1438,43 @@ constants:
     source: "https://www.nairobiwater.co.ke/water-tariffs/"
     last_verified: 2026-12-24
     fail_on: 2027-08-01
+
+  PARKING_DAY_SALOON:
+    value: 300
+    unit: shillings
+    description: Nairobi County street parking, one day, saloon car. A draft tariffs policy proposes 535. Confirmed by City Hall on 20 July 2026.
+    source: "https://www.the-star.co.ke/news/2026-07-20-sakaja-dismisses-reports-of-hiked-parking-fees"
+    last_verified: 2026-12-26
+    fail_on: 2027-07-01
+
+  PARKING_MONTH_SALOON:
+    value: 5000
+    unit: shillings
+    description: Nairobi County street parking, one-month seasonal ticket, saloon car. Confirmed by City Hall on 20 July 2026.
+    source: "https://www.the-star.co.ke/news/2026-07-20-sakaja-dismisses-reports-of-hiked-parking-fees"
+    last_verified: 2026-12-26
+    fail_on: 2027-07-01
+
+  PARKING_DAY_VAN:
+    value: 500
+    unit: shillings
+    description: Nairobi County street parking, one day, van or pick-up. Confirmed by City Hall on 20 July 2026.
+    source: "https://www.the-star.co.ke/news/2026-07-20-sakaja-dismisses-reports-of-hiked-parking-fees"
+    last_verified: 2026-12-26
+    fail_on: 2027-07-01
+
+  PARKING_DAY_LORRY:
+    value: 1000
+    unit: shillings
+    description: Nairobi County street parking, one day, lorry, canter or minibus of up to 5 tonnes. Confirmed by City Hall on 20 July 2026.
+    source: "https://www.the-star.co.ke/news/2026-07-20-sakaja-dismisses-reports-of-hiked-parking-fees"
+    last_verified: 2026-12-26
+    fail_on: 2027-07-01
+
+  PARKING_MONTH_LORRY:
+    value: 12500
+    unit: shillings
+    description: Nairobi County street parking, one-month seasonal ticket, lorry, canter or minibus of up to 5 tonnes. Confirmed by City Hall on 20 July 2026.
+    source: "https://www.the-star.co.ke/news/2026-07-20-sakaja-dismisses-reports-of-hiked-parking-fees"
+    last_verified: 2026-12-26
+    fail_on: 2027-07-01

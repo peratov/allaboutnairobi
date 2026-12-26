@@ -1,7 +1,7 @@
 ---
-title: Land rates in Nairobi - how they work and how to pay
+title: "How to pay land rates in Nairobi and check your bill"
 short_title: Land rates
-description: Nairobi land rates explained - the rate on unimproved site value, the 2019 valuation roll, paying, arrears, and the rates clearance you need to sell.
+description: "How to find and pay your Nairobi land rates, how the county works out the bill, penalties on arrears, and the clearance certificate you need to sell."
 date_created: 2026-11-10
 date_updated: 2026-12-26
 ---
