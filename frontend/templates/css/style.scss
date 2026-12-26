@@ -59,6 +59,7 @@
 {% if 'home' in styles %}@import "css/components/home";{% endif %}
 {% if 'lostfound' in styles %}@import "css/components/lostfound";{% endif %}
 {% if 'pulse' in styles %}@import "css/components/pulse";{% endif %}
+{% if 'feedback' in styles %}@import "css/components/feedback";{% endif %}
 {% if 'admin' in styles %}@import "css/components/admin";{% endif %}
 {% if 'afcon' in styles %}@import "css/components/afcon";{% endif %}
 {% if 'seasons' in styles %}@import "css/components/seasons";{% endif %}

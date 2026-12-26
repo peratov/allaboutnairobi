@@ -377,6 +377,7 @@
 				<nav aria-label="Footer links">
 					<a href="{{ SITE_URL }}/about">About</a>
 					<a href="{{ SITE_URL }}/contact">Contact</a>
+					{% if FEEDBACK_LIVE %}<a href="{{ SITE_URL }}/feedback">Ideas and fixes</a>{% endif %}
 					<a href="{{ SITE_URL }}/events">Events</a>
 					<a href="{{ SITE_URL }}/afcon">AFCON 2027</a>
 					<a href="{{ SITE_URL }}/seasons">In season</a>
@@ -487,6 +488,8 @@
 				['[data-tool-index]', '/js/components/tool-index.mjs'],
 				['[data-insurance-checker]', '/js/components/insurance-checker.mjs'],
 				['[data-bank-finder]', '/js/components/bank-account-finder.mjs'],
+				['[data-feedback-board]', '/js/feedback/board.mjs'],
+				['[data-feedback-form]', '/js/feedback/form.mjs'],
 			]) {
 				if (document.querySelector(selector)) import(module).then((loaded) => loaded.default());
 			}

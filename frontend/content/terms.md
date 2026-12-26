@@ -86,11 +86,13 @@ A few things are remembered *on your own device* using browser storage:
   found, and the answer you gave to each question; whether to ask you
   questions at all, how many you have been asked this visit, and whether you
   said not to ask again
+- on the [feedback board](#feedback), which ideas you voted for
 
 You can clear all of them by clearing site data in your browser. None is ever
-sent to us - with one exception, also on Nairobi Pulse: the random code your
-browser keeps so that one phone has one vote, which goes with each vote and is
-stored only in a scrambled form (see [below](#pulse)).
+sent to us - with two exceptions, on Nairobi Pulse and the feedback board: the
+random code your browser keeps so that one phone has one vote, which goes with
+each vote and is stored only in a scrambled form (see [Pulse](#pulse) and
+[feedback](#feedback) below).
 
 The search index is downloaded once and searched on your device, so what you
 search for stays on your phone.
@@ -308,6 +310,42 @@ after a question closes; the totals stay, because they are the result.
 **Abuse.** Location checks are limited per connection per hour, counted with the
 same daily-scrambled code lost and found uses - not your IP address. A
 connection that appears to come from outside Kenya is refused.
+
+## Feedback and ideas {: #feedback }
+
+Anyone can [send feedback](/feedback/new) - a problem, an idea, or a guide that
+is wrong or out of date - and see on [the board](/feedback) what we have taken
+on and where it stands. This is what happens to what you send.
+
+**What is public.** Nothing, until a person has read it. If it belongs on the
+board, its kind, a line saying what it is, the details and the page it is
+about are published, often shortened or tidied first, with our reply and the
+dates it moved. Problems and corrections are usually fixed without being
+published. Long numbers and email addresses are refused in anything that may be
+published.
+
+**What is private.** The email you leave, if you leave one, is only for telling
+you when your item moves - once each time - and is never shown on the site.
+With a problem we also keep a rough description of your device, such as
+"Android, Chrome, 393 wide", to help reproduce it; it is never published.
+Only the site's owner sees either. A scrambled form of your connection's
+address is kept for thirty days to stop floods, as on lost and found.
+
+**Votes.** Your browser keeps a random code so that one phone or computer has
+one vote on each idea. It is sent with a vote and stored only in a scrambled
+form that cannot be turned back into the code. No account, and nothing about
+who you are, is kept with a vote. Several browsers are several votes; the count
+is a guide to what matters to readers, not an election.
+
+**Where it is kept.** In the same database as lost and found, described above.
+
+**How long.** Your email is erased {{ FEEDBACK.limits.keepEmailDays }} days after your item is done,
+not being done, or joined to another that asks for the same thing. To have it
+removed sooner, or an item taken down, [ask us](/contact).
+
+**Email.** If email is set up, you are sent a note that your feedback arrived,
+and one each time its status changes, through the same email delivery service
+as lost and found.
 
 ## Your rights, and who is responsible {: #your-rights }
 

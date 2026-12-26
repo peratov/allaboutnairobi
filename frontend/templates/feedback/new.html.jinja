@@ -1,0 +1,145 @@
+{% extends "_layout.html" %}
+{% set page_styles = ['feedback'] %}
+{# The form itself is never indexed; the board is the page to find. #}
+{% set page_robots = "noindex, follow" %}
+{% set metatitle = "Send feedback" %}
+{% set metadescription = "Report a problem, correct a guide or suggest an idea for All About Nairobi." %}
+
+{#
+	Three steps in one form: what kind, what it is, and (optionally) an email
+	to hear back. Drawn here in full; form.mjs shows one step at a time, fills
+	the page and device from the link that brought the reader, lists anything
+	already on the board that sounds the same, previews the card, and sends it
+	as JSON to /api/lost-found?r=feedback.
+#}
+
+{% set kind_icons = {
+	'bug': '<path d="M9 7.5V6a3 3 0 0 1 6 0v1.5"/><rect x="7" y="7.5" width="10" height="11" rx="5"/><path d="M12 11v7.5M4 10l3 1.5M20 10l-3 1.5M4 18l3-1.5M20 18l-3-1.5M3.5 14H7M17 14h3.5"/>',
+	'idea': '<path d="M9 17.5h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2v.1h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>',
+	'content': '<path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
+	'other': '<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M8 10h8M8 13h5"/>',
+} %}
+
+{% block main %}
+	<main id="main" google-side-rail-overlap="false" class="wide-column fb-page fb-new-page" aria-label="Main page">
+		<section class="fb-new-hero">
+			<p class="fb-crumb"><a href="{{ SITE_URL }}/feedback">&larr; The board</a></p>
+			<p class="fb-pill">Ideas and fixes</p>
+			<h1>Send feedback</h1>
+			<p class="fb-lede">An idea, a problem, or a guide that has gone out of date. A person reads every one, and nothing you send is public until we have.</p>
+		</section>
+
+		<div class="fb-new-layout">
+			<div class="fb-new-main">
+				{# The steps, by name; a step already done is a way back to it. #}
+				<ol class="fb-rail" data-fb-rail aria-label="Steps">
+					<li data-rail="1"><button type="button" data-fb-goto="1"><i aria-hidden="true">1</i><span>What it is about</span></button></li>
+					<li data-rail="2"><button type="button" data-fb-goto="2"><i aria-hidden="true">2</i><span>Tell us</span></button></li>
+					<li data-rail="3"><button type="button" data-fb-goto="3"><i aria-hidden="true">3</i><span>Check and send</span></button></li>
+				</ol>
+				<p class="visually-hidden" data-fb-stepn aria-live="polite">Step 1 of 3</p>
+
+				<form class="fb-form" data-feedback-form novalidate>
+					<fieldset class="fb-step" data-step="1">
+						<legend>What is it about?</legend>
+						<div class="fb-kind-tiles">
+							{%- for k in FEEDBACK.kinds %}
+							<label class="fb-kind-tile" data-kind-tile="{{ k.id }}">
+								<input type="radio" name="kind" value="{{ k.id }}"{{ ' checked' if k.id == 'idea' }}>
+								<span class="fb-kind-icon" aria-hidden="true"><svg viewBox="0 0 24 24">{{ kind_icons[k.id] | default(kind_icons['other']) | safe }}</svg></span>
+								<span class="fb-kind-words"><b>{{ k.label }}</b><span>{{ k.hint }}</span></span>
+							</label>
+							{%- endfor %}
+						</div>
+					</fieldset>
+
+					<fieldset class="fb-step" data-step="2" hidden>
+						<legend>Tell us</legend>
+						<p class="fb-step-kind" data-fb-kindline></p>
+						<label class="fb-field">
+							<span data-fb-title-label>In a line</span>
+							<input type="text" name="title" maxlength="{{ FEEDBACK.limits.titleMax }}" required autocomplete="off" data-clarity-mask="true" placeholder="A guide to renewing a passport from abroad">
+							<small class="fb-error" data-error="title" hidden></small>
+						</label>
+						{# Anything on the board that sounds the same: back it rather than send it twice. #}
+						<div class="fb-similar" data-fb-similar hidden aria-live="polite">
+							<b>Already on the board?</b>
+							<p>These sound alike. If one is yours, back it instead - it counts for more.</p>
+							<ul></ul>
+						</div>
+						<label class="fb-field">
+							<span data-fb-details-label>The details</span>
+							<textarea name="details" rows="6" maxlength="{{ FEEDBACK.limits.detailsMax }}" required data-clarity-mask="true" placeholder="What would help, and why"></textarea>
+							<small class="fb-hint fb-hint-row"><span>No phone, card or account numbers: this may be published.</span> <span class="fb-left" data-fb-left></span></small>
+							<small class="fb-error" data-error="details" hidden></small>
+						</label>
+						<label class="fb-field" data-fb-page-field>
+							<span>The page it is about <em>(optional)</em></span>
+							<input type="text" name="page" maxlength="160" autocomplete="off" inputmode="url" placeholder="/guides/rental-scams-in-nairobi" data-clarity-mask="true">
+							<small class="fb-error" data-error="page" hidden></small>
+						</label>
+						<p class="fb-hint fb-device" data-fb-device hidden></p>
+					</fieldset>
+
+					<fieldset class="fb-step" data-step="3" hidden>
+						<legend>Check and send</legend>
+						<div class="fb-review" data-fb-review></div>
+						{# Asked for only when the site can send email. #}
+						{% if FEEDBACK_EMAIL -%}
+						<label class="fb-field">
+							<span>Your email <em>(optional)</em></span>
+							<input type="email" name="contact_email" maxlength="120" autocomplete="email" inputmode="email" data-clarity-mask="true" placeholder="you@example.com">
+							<small class="fb-hint">Only to tell you when it moves. Never shown, and deleted {{ FEEDBACK.limits.keepEmailDays }} days after it is done.</small>
+							<small class="fb-error" data-error="contact_email" hidden></small>
+						</label>
+						{%- endif %}
+						{# Left empty by people; filled by bots. #}
+						<label class="fb-hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+					</fieldset>
+
+					<p class="fb-form-error" data-fb-error role="alert" hidden></p>
+					<div class="fb-nav">
+						<button type="button" class="fb-secondary" data-fb-back hidden>Back</button>
+						<button type="submit" class="fb-primary" data-fb-next>Next</button>
+					</div>
+				</form>
+
+				<div class="fb-done" data-fb-done hidden tabindex="-1">
+					<svg class="fb-done-tick" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg>
+					<h2>Thank you</h2>
+					<p data-fb-done-text>We have it, and a person will read it.</p>
+					<ol class="fb-tracker fb-done-steps" aria-label="What happens next">
+						<li class="is-past" data-status="review"><i aria-hidden="true"></i><b>Sent</b><span>Today</span></li>
+						<li class="is-now" data-status="review"><i aria-hidden="true"></i><b>Read</b><span>Within days</span></li>
+						<li data-status="planned"><i aria-hidden="true"></i><b>Decided</b><span></span></li>
+						<li data-status="done"><i aria-hidden="true"></i><b>Done</b><span></span></li>
+					</ol>
+					<p class="fb-done-actions"><a class="fb-primary" href="{{ SITE_URL }}/feedback">See the board</a> <a class="fb-secondary" href="{{ SITE_URL }}/feedback/new" data-fb-again>Send another</a></p>
+				</div>
+
+				<noscript><p>This form needs JavaScript. You can <a href="{{ SITE_URL }}/contact">write to us</a> instead.</p></noscript>
+			</div>
+
+			<aside class="fb-aside fb-new-aside" aria-label="What happens to it">
+				<div class="fb-flow">
+					<p class="fb-flow-title">What happens next</p>
+					<ol>
+						{%- for id, title, words in [
+							('review', 'A person reads it', 'Usually within a few days.'),
+							('planned', 'We decide', 'Ideas go on the board for others to back. Problems are mostly just fixed.'),
+							('progress', 'We build or fix it', 'The board shows it in progress.'),
+							('done', 'You hear back', 'If you left an email, we write when it moves.') if FEEDBACK_EMAIL else ('done', 'You see it done', 'The board says when, and links to it.'),
+						] %}
+						<li data-status="{{ id }}"><span class="fb-flow-row"><span class="fb-flow-dot" aria-hidden="true"></span><span class="fb-flow-words"><b>{{ title }}</b><span>{{ words }}</span></span></span></li>
+						{%- endfor %}
+					</ol>
+				</div>
+				<ul class="fb-promises">
+					<li><b>Nothing goes up until it is read.</b> We may tidy the words.</li>
+					<li><b>Problems and corrections stay private</b> unless they are worth others seeing.</li>
+					<li>{% if FEEDBACK_EMAIL %}<b>Your email is never shown</b>, and is deleted {{ FEEDBACK.limits.keepEmailDays }} days after it is done.{% else %}<b>No name, no email, no account.</b> We do not ask who you are.{% endif %} <a href="{{ SITE_URL }}/terms#feedback">The terms</a>.</li>
+				</ul>
+			</aside>
+		</div>
+	</main>
+{% endblock %}

@@ -28,19 +28,33 @@
 // The admin's own settings are listed in admin.mjs.
 
 import { configuredStore } from './_lostfound/store.mjs';
-import { ipHash, routes } from './_lostfound/handlers.mjs';
+import { ipHash, routes as lostFoundRoutes } from './_lostfound/handlers.mjs';
+import { feedbackRoutes, purgeFeedback } from './_feedback/handlers.mjs';
 import { HttpError, baseUrl, emailer, guardWrite, readBody, send } from './_lostfound/http.mjs';
 
 // `event` and `event-meta` are event submissions, which share this function's
 // database, limits and defences rather than standing up a second one.
-const WRITES = new Set(['report', 'claim', 'flag', 'join', 'manage', 'portal', 'event']);
-const READS = new Set(['meta', 'notice', 'summary', 'items', 'item', 'places', 'place', 'manage', 'portal', 'purge', 'event-meta']);
+const WRITES = new Set(['report', 'claim', 'flag', 'join', 'manage', 'portal', 'event', 'feedback', 'feedback-vote']);
+const READS = new Set(['meta', 'notice', 'summary', 'items', 'item', 'places', 'place', 'manage', 'portal', 'purge', 'event-meta', 'feedback-board']);
+
+// The feedback board rides on this function too (see _feedback/handlers.mjs),
+// and the daily purge blanks its old emails along with everything else.
+const routes = {
+	...lostFoundRoutes,
+	...feedbackRoutes,
+	async purge(context) {
+		const done = await lostFoundRoutes.purge(context);
+		return { ...done, feedback: await purgeFeedback(context.store) };
+	},
+};
 
 // The banner and the hub's counts are the same for everybody, so the edge may
 // keep them and serve a stale one while it fetches the next.
 const SHARED = {
 	notice: 'public, max-age=0, s-maxage=60, stale-while-revalidate=300',
 	summary: 'public, max-age=0, s-maxage=300, stale-while-revalidate=1800',
+	// The board: a vote's own answer carries the fresh count.
+	'feedback-board': 'public, max-age=0, s-maxage=20, stale-while-revalidate=120',
 };
 
 export default async function handler(req, res, env = process.env) {

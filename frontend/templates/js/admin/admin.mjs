@@ -40,6 +40,7 @@ const VIEWS = {
 	trends: ['Trends', 'Lost & found · listings, returns and replies'],
 	pulse: ['Nairobi Pulse', 'Community · questions, and how Nairobi answers'],
 	events: ['Events', 'Community · sent in, and the calendar'],
+	feedback: ['Feedback', 'Community · bugs, ideas and corrections, and the public board'],
 	newsletter: ['Newsletter', 'Community · the list, issues and sending'],
 	donations: ['Donations', 'Community · what Buy me a coffee brought in'],
 	settings: ['Settings', 'Site'],
@@ -52,7 +53,7 @@ const GROUPS = [
 	['overview', 'goals'],
 	['traffic', 'search', 'ratings', 'prompts', 'installs', 'calendar'],
 	['listings', 'places', 'reports', 'trends'],
-	['pulse', 'events', 'newsletter', 'donations'],
+	['pulse', 'events', 'feedback', 'newsletter', 'donations'],
 	['settings', 'activity', 'site'],
 ];
 // The phone's tab bar has five places; everything else is under More.
@@ -343,6 +344,7 @@ async function showOverview() {
 	const needs = [];
 	if (c.pending) needs.push([`${c.pending} place${c.pending === 1 ? '' : 's'} waiting for approval`, '#places=pending', 'warn']);
 	if (c.eventsPending) needs.push([`${c.eventsPending} event${c.eventsPending === 1 ? '' : 's'} sent in, waiting for approval`, '#events', 'warn']);
+	if (c.feedbackNew) needs.push([`${c.feedbackNew} piece${c.feedbackNew === 1 ? '' : 's'} of feedback to read${c.feedbackStale ? `, ${c.feedbackStale} waiting over a week` : ''}`, '#feedback', c.feedbackStale ? 'bad' : 'warn']);
 	if (data.flagged.length) needs.push([`${data.flagged.length} reported listing${data.flagged.length === 1 ? '' : 's'}`, '#reports', 'bad']);
 	if (site?.latest && site.deploy.sha && site.latest.sha !== site.deploy.sha) needs.push(['The live site is behind master: a build may have failed', '#site', 'bad']);
 	if (site?.githubState === 'rejected') needs.push(['GitHub no longer accepts the token: events cannot be published', '#site', 'bad']);
@@ -1916,6 +1918,834 @@ async function showSubmission(ref) {
 	return draw(await api('submission', { params: { ref } }));
 }
 
+// --- feedback ---------------------------------------------------------------------------------------
+//
+// An idea manager in the manner of Aha! Ideas, for what readers send from
+// /feedback/new. Seven views over the same items:
+//
+//   Inbox     what is new, oldest first, one at a time, with keys:
+//             J/K move, P publish, F fixed, D not doing, M merge into the
+//             likeliest repeat, R reply, O open, ? the keys
+//   Ideas     every item, filtered, sorted by score, saved filters, bulk changes
+//   Board     the status columns; drag a card, or use its menu
+//   Matrix    value against effort, the quick wins top left; scoring what is not
+//   Roadmap   Now, Next, Later, and what is not on it yet
+//   Insights  what comes in, how fast it is answered, the pages with problems
+//   Replies   the saved replies the inbox and the drawer offer
+//
+// The score is the server's (scoreOf() in api/_feedback/admin.mjs): reach x
+// impact x confidence / effort, reach being the sender, the votes, the
+// repeats and the page's traffic. Each item opens in the drawer at
+// #feedback=REF, with its score, roadmap, what shipped, related items, repeats
+// and the activity thread. A reader who left an email hears each status move
+// unless "Email the reader" is unticked - and can be previewed first.
+
+const FB_TONES = { new: 'warn', review: '', planned: '', progress: 'warn', done: 'good', declined: 'muted', merged: 'muted' };
+const FB_VIEWS = [['inbox', 'Inbox'], ['ideas', 'Ideas'], ['board', 'Board'], ['matrix', 'Matrix'], ['roadmap', 'Roadmap'], ['insights', 'Insights'], ['replies', 'Replies']];
+const FB_OPEN = new Set(['new', 'review', 'planned', 'progress']);
+let fbVocab = { kinds: [], statuses: [], tags: [], impact: [], confidence: [], effort: [], horizons: [] };
+let fbData = null;
+let fbView = localStorage.getItem('aan:admin:fb-view') || 'inbox';
+let fbFilter = { status: 'open', kind: '', tag: '', horizon: '', text: '', sort: '', scored: '', public: '' };
+let fbPicked = new Set();
+let fbInboxAt = 0;
+let fbKeys = null;
+
+const fbStatus = (id) => ({ new: 'New, unread', merged: 'Merged' }[id] || fbVocab.statuses.find((x) => x.id === id)?.label || id);
+const fbKind = (id) => fbVocab.kinds.find((x) => x.id === id)?.short || id;
+const fbTag = (id) => fbVocab.tags.find((x) => x.id === id)?.label || id;
+const fbHorizon = (id) => fbVocab.horizons.find((x) => x.id === id)?.label || '';
+const fbScaleLabel = (list, v) => fbVocab[list].find((x) => x.value === v)?.label || '';
+const fbChip = (status) => chip(fbStatus(status), FB_TONES[status] || '');
+const fbKindChip = (kind) => element('span', { class: 'fb-a-kind', 'data-kind': kind, text: fbKind(kind) });
+const fbAge = (iso) => {
+	const days = Math.floor((Date.now() - Date.parse(iso)) / 86400000);
+	return days < 1 ? 'today' : days === 1 ? 'yesterday' : days < 60 ? `${days} days` : shortDay(iso);
+};
+const fbScore = (i) => element('span', { class: `fb-a-score${i.score === null ? ' is-none' : ''}`, title: i.score === null ? 'Not scored: set impact and effort' : `Score ${i.score}: reach ${i.reach} x impact ${i.impact} x confidence ${i.confidence || 0.8} / effort ${i.effort}` }, [i.score === null ? '–' : fmt.compact(i.score)]);
+const fbMonth = (ym) => (ym ? new Date(`${ym}-15T12:00:00Z`).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' }) : '');
+const fbOpen = (ref) => { location.hash = `#feedback=${ref}`; };
+const fbSave = (ref, change) => api('feedback', { body: { action: 'save', ref, ...change } });
+
+/** Chips that toggle, for tags. */
+function fbTagPicker(selected, onChange) {
+	const chosen = new Set(selected);
+	const wrap = element('div', { class: 'fb-a-tags', role: 'group', 'aria-label': 'Tags' });
+	for (const t of fbVocab.tags) {
+		wrap.append(element('button', {
+			type: 'button', class: 'fb-a-tag', 'aria-pressed': String(chosen.has(t.id)), text: t.label,
+			onclick: (event) => {
+				chosen.has(t.id) ? chosen.delete(t.id) : chosen.add(t.id);
+				event.currentTarget.setAttribute('aria-pressed', String(chosen.has(t.id)));
+				onChange([...chosen]);
+			},
+		}));
+	}
+	return wrap;
+}
+
+/** A scale as a row of buttons, one pressed. */
+function fbScalePicker(label, list, value, onChange) {
+	const wrap = element('div', { class: 'fb-a-scale', role: 'group', 'aria-label': label }, [element('span', { class: 'fb-a-scale-label', text: label })]);
+	for (const x of fbVocab[list]) {
+		wrap.append(element('button', {
+			type: 'button', 'aria-pressed': String(x.value === value), text: x.label,
+			onclick: (event) => {
+				for (const b of wrap.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b === event.currentTarget));
+				onChange(x.value);
+			},
+		}));
+	}
+	return wrap;
+}
+
+/** The saved replies, as chips that fill a reply box (and the status, when the reply has one). */
+function fbReplyChips(replies, box, statusBox) {
+	if (!replies?.length) return null;
+	return element('div', { class: 'fb-a-replies', role: 'group', 'aria-label': 'Saved replies' }, replies.map((r) => element('button', {
+		type: 'button', class: 'fb-a-reply', text: r.label, title: r.text,
+		onclick: () => {
+			box.value = r.text;
+			if (r.status && statusBox) statusBox.value = r.status;
+			box.dispatchEvent(new Event('input'));
+			box.focus();
+		},
+	})));
+}
+
+/** The email a change would send, shown before it goes. */
+async function fbPreview(ref, status, reply, into) {
+	const d = await api('feedback', { body: { action: 'preview', ref, status, reply } });
+	into.replaceChildren(d.preview
+		? element('div', { class: 'fb-a-mail' }, [element('p', {}, [element('b', { text: 'To: ' }), d.preview.to]), element('p', {}, [element('b', { text: 'Subject: ' }), d.preview.subject]), element('pre', { text: d.preview.text })])
+		: element('p', { class: 'admin-hint', text: 'Nothing would be sent: no email was left, or the status is not moving.' }));
+}
+
+function fbFiltered(items) {
+	const f = fbFilter;
+	const words = f.text.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+	const rows = items.filter((i) => {
+		if (f.status === 'open' ? !FB_OPEN.has(i.status) : f.status && i.status !== f.status) return false;
+		if (f.kind && i.kind !== f.kind) return false;
+		if (f.tag && !i.tags.includes(f.tag)) return false;
+		if (f.horizon === 'none' ? i.horizon : f.horizon && i.horizon !== f.horizon) return false;
+		if (f.scored === 'yes' && i.score === null) return false;
+		if (f.scored === 'no' && i.score !== null) return false;
+		if (f.public === 'yes' && !i.public) return false;
+		if (f.public === 'no' && i.public) return false;
+		if (words.length) {
+			const text = `${i.ref} ${i.title} ${i.details} ${i.page} ${i.reply}`.toLowerCase();
+			if (!words.every((w) => text.includes(w))) return false;
+		}
+		return true;
+	});
+	const by = {
+		score: (a, b) => (b.score ?? -1) - (a.score ?? -1) || b.votes - a.votes,
+		votes: (a, b) => b.votes - a.votes || (b.score ?? -1) - (a.score ?? -1),
+		rising: (a, b) => b.rising - a.rising || b.votes - a.votes,
+		reach: (a, b) => b.reach - a.reach,
+		newest: (a, b) => String(b.created_at).localeCompare(String(a.created_at)),
+		waiting: (a, b) => String(a.status_at).localeCompare(String(b.status_at)),
+	}[f.sort || 'score'];
+	return rows.sort(by);
+}
+
+// --- the views ------------------------------------------------------------------------------------
+
+async function showFeedback() {
+	const holder = element('div', { class: 'fb-a', 'aria-live': 'polite' });
+	const nav = element('div', { class: 'fb-a-views' });
+
+	async function load(fresh = true) {
+		if (fresh || !fbData) {
+			fbData = await api('feedback');
+			fbVocab = fbData.vocab;
+			const valid = new Set(fbData.items.map((i) => i.ref));
+			fbPicked = new Set([...fbPicked].filter((r) => valid.has(r)));
+		}
+		draw();
+	}
+
+	function draw() {
+		const d = fbData;
+		nav.replaceChildren(segmented(FB_VIEWS.map(([id, label]) => [id, id === 'inbox' ? `${label} ${d.counts.new || 0}` : id === 'matrix' && d.counts.unscored ? `${label} · ${d.counts.unscored} to score` : label]), fbView, (v) => {
+			fbView = v;
+			localStorage.setItem('aan:admin:fb-view', v);
+			draw();
+		}, 'View'));
+		if (fbView !== 'inbox' && fbKeys) { document.removeEventListener('keydown', fbKeys); fbKeys = null; }
+		const drawView = { inbox: drawInbox, ideas: drawIdeas, board: drawBoard, matrix: drawMatrix, roadmap: drawRoadmap, insights: drawInsights, replies: drawReplies }[fbView] || drawInbox;
+		holder.replaceChildren(...[].concat(drawView(d, load)).filter(Boolean));
+	}
+
+	try {
+		await load();
+	} catch (error) {
+		if (error.code === 'auth') throw error;
+		holder.replaceChildren(notice(error.message));
+	}
+	return [
+		section('', [
+			element('div', { class: 'fb-a-head' }, [
+				nav,
+				element('div', { class: 'admin-actions' }, [
+					element('a', { class: 'admin-button', href: '/feedback', target: '_blank', rel: 'noopener', text: 'Public board' }),
+					element('button', { type: 'button', class: 'admin-button', text: 'Add an idea', onclick: () => fbAddDialog(load) }),
+				]),
+			]),
+			holder,
+		], { class: 'section admin-panel fb-a-panel' }),
+	];
+}
+
+function fbAddDialog(reload) {
+	const dialog = element('dialog', { class: 'fb-a-dialog', 'aria-label': 'Add an idea' });
+	const kind = selectBox('Kind', fbVocab.kinds.map((k) => [k.id, k.label]), 'idea', () => {}, 'Kind');
+	const status = selectBox('Where it stands', fbVocab.statuses.map((x) => [x.id, x.label]), 'planned', () => {}, 'Where it stands');
+	const horizon = selectBox('Roadmap', fbVocab.horizons.map((h) => [h.id, h.label]), 'next', () => {}, 'Not on the roadmap');
+	const title = element('input', { type: 'text', maxlength: '100', 'aria-label': 'Title' });
+	const details = element('textarea', { rows: '3', maxlength: '1500', 'aria-label': 'Details' });
+	const reply = element('textarea', { rows: '2', maxlength: '800', 'aria-label': 'Reply' });
+	const isPublic = element('input', { type: 'checkbox', checked: true });
+	let tags = [];
+	dialog.append(
+		element('h2', { text: 'Add an idea' }),
+		element('div', { class: 'admin-form' }, [
+			element('label', {}, [element('span', { text: 'Title' }), title]),
+			element('label', {}, [element('span', { text: 'What it is' }), details]),
+			element('div', { class: 'fb-a-pair' }, [
+				element('label', {}, [element('span', { text: 'Kind' }), kind]),
+				element('label', {}, [element('span', { text: 'Where it stands' }), status]),
+				element('label', {}, [element('span', { text: 'Roadmap' }), horizon]),
+			]),
+			element('div', {}, [element('span', { class: 'fb-a-scale-label', text: 'Tags' }), fbTagPicker([], (t) => { tags = t; })]),
+			element('label', {}, [element('span', { text: 'Reply from us (public)' }), reply]),
+			element('label', { class: 'admin-check' }, [isPublic, element('span', { text: 'Show it on the public board' })]),
+			actions([
+				{ label: 'Add it', tone: 'primary', done: 'Added.', run: () => api('feedback', { body: { action: 'add', kind: kind.value || 'idea', status: status.value || 'review', horizon: horizon.value, title: title.value, details: details.value, reply: reply.value, tags, public: isPublic.checked } }) },
+			], { onDone: (x) => { if (x?.item) { dialog.close(); reload(); fbOpen(x.item.ref); } } }),
+			element('button', { type: 'button', class: 'admin-button', text: 'Cancel', onclick: () => dialog.close() }),
+		]),
+	);
+	dialog.addEventListener('close', () => dialog.remove());
+	document.body.append(dialog);
+	dialog.showModal();
+	title.focus();
+}
+
+// --- inbox ------------------------------------------------------------------------------------------
+
+function drawInbox(d, reload) {
+	const queue = d.items.filter((i) => i.status === 'new').sort((a, b) => String(a.created_at).localeCompare(String(b.created_at)));
+	if (!queue.length) {
+		if (fbKeys) { document.removeEventListener('keydown', fbKeys); fbKeys = null; }
+		return [element('div', { class: 'fb-a-zero' }, [element('strong', { text: 'Inbox zero.' }), element('p', { class: 'admin-hint', text: 'Everything sent in has been read. New feedback lands here, oldest first.' })])];
+	}
+	fbInboxAt = Math.min(fbInboxAt, queue.length - 1);
+	const i = queue[fbInboxAt];
+	const replies = d.replies;
+
+	const status = selectBox('Where it stands', fbVocab.statuses.map((x) => [x.id, x.label]), i.kind === 'idea' || i.kind === 'other' ? 'review' : 'done', () => {}, 'Where it stands');
+	const isPublic = element('input', { type: 'checkbox' });
+	isPublic.checked = i.kind === 'idea' || i.kind === 'other';
+	const reply = element('textarea', { rows: '3', maxlength: '800', placeholder: 'Reply from us (public, and in the email)', 'aria-label': 'Reply', 'data-fb-reply': '' });
+	const tell = element('input', { type: 'checkbox', checked: true });
+	const mail = element('div', { class: 'fb-a-mailbox' });
+	let tags = [...i.tags];
+	const busy = element('div', { 'aria-live': 'polite' });
+
+	const go = async (change, done) => {
+		busy.replaceChildren(notice('Working…', 'info'));
+		try {
+			if (change.merge) await api('feedback', { body: { action: 'merge', ref: i.ref, into: change.merge, tell: tell.checked } });
+			else await fbSave(i.ref, { tags, tell: tell.checked, ...change });
+			toast(done, 'good');
+			refreshBadges();
+			await reload();
+		} catch (error) {
+			if (error.code !== 'auth') busy.replaceChildren(notice(error.message));
+		}
+	};
+	const publish = () => go({ status: status.value === 'done' || status.value === 'declined' ? 'review' : status.value || 'review', public: true, reply: reply.value }, 'On the board.');
+	const fixed = () => go({ status: 'done', public: false, reply: reply.value || replies.find((r) => r.id === 'fixed')?.text || '' }, 'Marked fixed.');
+	const decline = () => go({ status: 'declined', public: isPublic.checked, reply: reply.value || replies.find((r) => r.id === 'declined')?.text || '' }, 'Marked not doing.');
+	const save = () => go({ status: status.value || 'review', public: isPublic.checked, reply: reply.value }, 'Saved.');
+	const merge = () => {
+		const top = i.duplicates?.[0];
+		if (!top) return toast('No likely repeat to merge into.', 'error');
+		if (window.confirm(`Merge into ${top.ref}, "${top.title}"?`)) go({ merge: top.ref }, `Merged into ${top.ref}.`);
+	};
+
+	if (fbKeys) document.removeEventListener('keydown', fbKeys);
+	fbKeys = (event) => {
+		if (!document.body.contains(reply)) { document.removeEventListener('keydown', fbKeys); fbKeys = null; return; }
+		const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName);
+		if (typing || event.ctrlKey || event.metaKey || event.altKey || !drawer.hidden || document.querySelector('dialog[open]')) return;
+		const k = event.key.toLowerCase();
+		const run = { j: () => { fbInboxAt = Math.min(queue.length - 1, fbInboxAt + 1); reload(false); }, k: () => { fbInboxAt = Math.max(0, fbInboxAt - 1); reload(false); }, p: publish, f: fixed, d: decline, m: merge, r: () => reply.focus(), o: () => fbOpen(i.ref), '?': () => help.toggleAttribute('hidden') }[k];
+		if (run) { event.preventDefault(); run(); }
+	};
+	document.addEventListener('keydown', fbKeys);
+
+	const help = element('p', { class: 'fb-a-keys', hidden: true }, [
+		...[['J', 'next'], ['K', 'previous'], ['P', 'publish'], ['F', 'fixed'], ['D', 'not doing'], ['M', 'merge into the repeat'], ['R', 'reply'], ['O', 'open'], ['?', 'these keys']].flatMap(([key, what]) => [element('kbd', { text: key }), ` ${what}  `]),
+	]);
+
+	const queueList = element('ol', { class: 'fb-a-queue' }, queue.map((q, n) => element('li', {}, [element('button', {
+		type: 'button', class: 'fb-a-queue-row', ...(n === fbInboxAt ? { 'aria-current': 'true' } : {}),
+		onclick: () => { fbInboxAt = n; reload(false); },
+	}, [
+		element('span', { class: 'admin-row-top' }, [fbKindChip(q.kind), q.duplicates?.length ? chip('Repeat?', 'warn') : null, Date.now() - Date.parse(q.created_at) > fbVocab.staleDays * 86400000 ? chip(fbAge(q.created_at), 'bad') : element('small', { text: fbAge(q.created_at) })]),
+		element('strong', { text: q.title }),
+	])])));
+
+	const pane = element('article', { class: 'fb-a-pane' }, [
+		element('div', { class: 'admin-row-top' }, [fbKindChip(i.kind), element('span', { class: 'admin-ref', text: `${i.ref} · ${fbInboxAt + 1} of ${queue.length}` })]),
+		element('h3', { class: 'fb-a-title', text: i.title }),
+		element('p', { class: 'fb-a-details', text: i.details }),
+		element('dl', { class: 'admin-facts' }, [
+			fact('Page', i.page ? element('a', { href: i.page, target: '_blank', rel: 'noopener', text: `${i.page}${i.page_views ? ` · ${fmt.int(i.page_views)} views in 28 days` : ''}` }) : ''),
+			fact('Device', i.device),
+			fact('Email', i.contact_email ? 'Left one, to hear back' : 'None left'),
+			fact('Sent', `${when(i.created_at)} (${fbAge(i.created_at)})`),
+		]),
+		i.duplicates?.length ? element('div', { class: 'fb-a-dupes' }, [
+			element('b', { text: 'Possibly a repeat of' }),
+			...i.duplicates.map((x) => element('div', { class: 'fb-a-dupe' }, [
+				element('a', { href: `#feedback=${x.ref}`, text: `${x.ref} · ${x.title}` }),
+				element('small', { text: `${Math.round(x.likeness * 100)}% alike · ${fbStatus(x.status)}` }),
+				element('button', { type: 'button', class: 'admin-button', text: 'Merge into it', onclick: () => go({ merge: x.ref }, `Merged into ${x.ref}.`) }),
+			])),
+		]) : null,
+		fbReplyChips(replies, reply, status),
+		reply,
+		element('div', { class: 'fb-a-pair' }, [
+			element('label', {}, [element('span', { text: 'Where it stands' }), status]),
+			element('label', { class: 'admin-check' }, [isPublic, element('span', { text: 'On the public board' })]),
+			i.contact_email ? element('label', { class: 'admin-check' }, [tell, element('span', { text: 'Email the reader' })]) : null,
+		]),
+		fbTagPicker(i.tags, (t) => { tags = t; }),
+		element('div', { class: 'fb-a-bar' }, [
+			element('button', { type: 'button', class: 'admin-button is-primary', text: 'Publish  P', onclick: publish }),
+			element('button', { type: 'button', class: 'admin-button is-good', text: 'Fixed  F', onclick: fixed }),
+			element('button', { type: 'button', class: 'admin-button', text: 'Save', onclick: save }),
+			element('button', { type: 'button', class: 'admin-button is-bad', text: 'Not doing  D', onclick: decline }),
+			i.contact_email ? element('button', { type: 'button', class: 'admin-button', text: 'Preview email', onclick: () => fbPreview(i.ref, status.value || 'review', reply.value, mail).catch((e) => mail.replaceChildren(notice(e.message))) }) : null,
+			element('button', { type: 'button', class: 'admin-button', text: 'Open  O', onclick: () => fbOpen(i.ref) }),
+		]),
+		mail,
+		busy,
+	]);
+
+	return [
+		element('p', { class: 'admin-hint' }, ['Oldest first, so nothing waits. Publish ideas worth backing; mark problems fixed without publishing. ', element('button', { type: 'button', class: 'fb-a-link', text: 'Keys', onclick: () => help.toggleAttribute('hidden') })]),
+		help,
+		element('div', { class: 'fb-a-inbox' }, [queueList, pane]),
+	];
+}
+
+// --- ideas: the list, filters, bulk -------------------------------------------------------------
+
+function drawIdeas(d, reload) {
+	const rows = fbFiltered(d.items);
+	const box = (name, label, blank, options) => selectBox(label, options, fbFilter[name], (v) => { fbFilter[name] = v; reload(false); }, blank);
+	const text = element('input', { type: 'search', value: fbFilter.text, placeholder: 'Search titles, details, pages, refs', 'aria-label': 'Search' });
+	text.addEventListener('input', () => { fbFilter.text = text.value; clearTimeout(text.t); text.t = setTimeout(() => { reload(false); requestAnimationFrame(() => { const t = document.querySelector('.fb-a-filters input[type=search]'); t?.focus(); t?.setSelectionRange(t.value.length, t.value.length); }); }, 250); });
+
+	const filters = element('div', { class: 'fb-a-filters' }, [
+		text,
+		box('status', 'Status', 'Every status', [['open', 'Open'], ...['new', ...fbVocab.statuses.map((x) => x.id), 'merged'].map((x) => [x, fbStatus(x)])]),
+		box('kind', 'Kind', 'Every kind', fbVocab.kinds.map((k) => [k.id, k.short])),
+		box('tag', 'Tag', 'Any tag', fbVocab.tags.map((t) => [t.id, t.label])),
+		box('horizon', 'Roadmap', 'Any roadmap', [...fbVocab.horizons.map((h) => [h.id, h.label]), ['none', 'Not on it']]),
+		box('scored', 'Score', 'Scored or not', [['yes', 'Scored'], ['no', 'Not scored']]),
+		box('public', 'Board', 'Public or not', [['yes', 'On the board'], ['no', 'Private']]),
+		box('sort', 'Sort', 'Sort: score', [['votes', 'Sort: votes'], ['rising', 'Sort: rising this week'], ['reach', 'Sort: reach'], ['newest', 'Sort: newest'], ['waiting', 'Sort: longest in its status']]),
+	]);
+
+	const saved = element('div', { class: 'fb-a-saved' }, [
+		element('span', { class: 'fb-a-scale-label', text: 'Saved filters' }),
+		...d.filters.map((f) => element('span', { class: 'fb-a-saved-chip' }, [
+			element('button', { type: 'button', text: f.name, onclick: () => { fbFilter = { ...fbFilter, status: '', kind: '', tag: '', horizon: '', text: '', scored: '', public: '', ...f.q }; reload(false); } }),
+			element('button', { type: 'button', class: 'fb-a-x', 'aria-label': `Delete the filter ${f.name}`, text: '×', onclick: async () => { const filters = d.filters.filter((x) => x.id !== f.id); await api('feedback', { body: { action: 'filters', filters } }); reload(); } }),
+		])),
+		element('button', { type: 'button', class: 'fb-a-link', text: '+ Save this filter', onclick: async () => {
+			const name = window.prompt('A name for this filter');
+			if (!name) return;
+			const q = Object.fromEntries(Object.entries(fbFilter).filter(([, v]) => v));
+			try { await api('feedback', { body: { action: 'filters', filters: [...d.filters, { id: `f${Date.now().toString(36)}`, name, q }] } }); toast('Filter saved.', 'good'); reload(); } catch (e) { toast(e.message, 'error'); }
+		} }),
+	]);
+
+	const tell = element('input', { type: 'checkbox', checked: true });
+	const bulk = (op, extra = {}) => async () => {
+		if (!fbPicked.size) return;
+		try {
+			const r = await api('feedback', { body: { action: 'bulk', refs: [...fbPicked], op, tell: tell.checked, ...extra } });
+			toast(`${r.changed} changed${r.skipped.length ? `, ${r.skipped.length} skipped` : ''}.`, r.skipped.length ? 'error' : 'good');
+			if (r.skipped.length) console.warn('Skipped:', r.skipped);
+			fbPicked.clear();
+			refreshBadges();
+			reload();
+		} catch (e) { toast(e.message, 'error'); }
+	};
+	const bulkStatus = selectBox('Set status', fbVocab.statuses.map((s) => [s.id, s.label]), '', (v) => { if (v) bulk('status', { status: v })(); }, 'Set status…');
+	const bulkHorizon = selectBox('Roadmap', [...fbVocab.horizons.map((h) => [h.id, h.label]), ['-', 'Off the roadmap']], '', (v) => { if (v) bulk('horizon', { horizon: v === '-' ? '' : v })(); }, 'Roadmap…');
+	const bulkTag = selectBox('Add tag', fbVocab.tags.map((t) => [t.id, t.label]), '', (v) => { if (v) bulk('tag', { tag: v })(); }, 'Add tag…');
+	const bulkUntag = selectBox('Remove tag', fbVocab.tags.map((t) => [t.id, t.label]), '', (v) => { if (v) bulk('untag', { tag: v })(); }, 'Remove tag…');
+	const bar = element('div', { class: 'fb-a-bulk' }, [
+		element('strong', { text: `${fbPicked.size} chosen` }),
+		element('button', { type: 'button', class: 'admin-button', text: 'Publish', onclick: bulk('publish') }),
+		element('button', { type: 'button', class: 'admin-button', text: 'Make private', onclick: bulk('unpublish') }),
+		bulkStatus, bulkHorizon, bulkTag, bulkUntag,
+		element('label', { class: 'admin-check' }, [tell, element('span', { text: 'Email readers' })]),
+		element('button', { type: 'button', class: 'fb-a-link', text: 'Clear', onclick: () => { fbPicked.clear(); reload(false); } }),
+	]);
+	bar.hidden = !fbPicked.size;
+
+	const all = element('input', { type: 'checkbox', 'aria-label': 'Choose every row shown' });
+	all.checked = rows.length > 0 && rows.every((r) => fbPicked.has(r.ref));
+	all.addEventListener('change', () => { for (const r of rows) all.checked ? fbPicked.add(r.ref) : fbPicked.delete(r.ref); reload(false); });
+
+	const csv = () => {
+		const cols = ['ref', 'kind', 'status', 'public', 'title', 'details', 'page', 'tags', 'votes', 'rising', 'reach', 'impact', 'confidence', 'effort', 'score', 'horizon', 'target', 'reply', 'created_at', 'status_at'];
+		const cell = (v) => `"${String(Array.isArray(v) ? v.join(' ') : v ?? '').replace(/"/g, '""')}"`;
+		const link = element('a', { href: URL.createObjectURL(new Blob([[cols.join(','), ...rows.map((r) => cols.map((c) => cell(r[c])).join(','))].join('\r\n')], { type: 'text/csv' })), download: 'feedback.csv' });
+		link.click();
+		setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+	};
+
+	const table = element('div', { class: 'fb-a-table', role: 'table', 'aria-label': 'Ideas and feedback' }, [
+		element('div', { class: 'fb-a-tr is-head', role: 'row' }, [
+			element('span', { role: 'columnheader' }, [all]),
+			...['Score', 'Item', 'Votes', 'Reach', 'Effort', 'Roadmap', 'In status'].map((h) => element('span', { role: 'columnheader', text: h })),
+		]),
+		...rows.map((i) => {
+			const pick = element('input', { type: 'checkbox', 'aria-label': `Choose ${i.ref}` });
+			pick.checked = fbPicked.has(i.ref);
+			pick.addEventListener('change', () => { pick.checked ? fbPicked.add(i.ref) : fbPicked.delete(i.ref); bar.hidden = !fbPicked.size; bar.querySelector('strong').textContent = `${fbPicked.size} chosen`; });
+			return element('div', { class: 'fb-a-tr', role: 'row' }, [
+				element('span', { role: 'cell' }, [pick]),
+				element('span', { role: 'cell', 'data-label': 'Score' }, [fbScore(i)]),
+				element('span', { role: 'cell', class: 'fb-a-item' }, [
+					element('a', { href: `#feedback=${i.ref}`, text: i.title }),
+					element('span', { class: 'admin-row-top' }, [fbKindChip(i.kind), fbChip(i.status), i.public && !i.merged_into ? chip('Board', 'good') : null, ...i.tags.slice(0, 3).map((t) => element('span', { class: 'fb-a-tagchip', text: fbTag(t) })), element('span', { class: 'admin-ref', text: i.ref })]),
+				]),
+				element('span', { role: 'cell', 'data-label': 'Votes' }, [String(i.votes), i.rising ? element('small', { class: 'fb-a-up', text: ` +${i.rising}` }) : null]),
+				element('span', { role: 'cell', 'data-label': 'Reach', text: String(i.reach) }),
+				element('span', { role: 'cell', 'data-label': 'Effort', text: fbScaleLabel('effort', i.effort) || '–' }),
+				element('span', { role: 'cell', 'data-label': 'Roadmap', text: [fbHorizon(i.horizon), fbMonth(i.target)].filter(Boolean).join(' · ') || '–' }),
+				element('span', { role: 'cell', 'data-label': 'In status', text: fbAge(i.status_at) }),
+			]);
+		}),
+	]);
+
+	return [
+		filters,
+		saved,
+		bar,
+		element('p', { class: 'fb-a-count' }, [`${rows.length} of ${d.items.length}`, ' · ', element('button', { type: 'button', class: 'fb-a-link', text: 'Download as CSV', onclick: csv })]),
+		rows.length ? table : empty('Nothing matches these filters.'),
+	];
+}
+
+// --- board: the status columns -------------------------------------------------------------------
+
+async function fbMove(i, change, reload) {
+	const moving = change.status && change.status !== i.status;
+	let tell = false;
+	if (moving && i.contact_email && change.status !== 'new') tell = window.confirm(`Email the reader that "${i.title}" is now ${fbStatus(change.status)}?\n\nOK to email, Cancel to move it quietly.`);
+	try {
+		await fbSave(i.ref, { ...change, tell });
+		toast(moving ? `Now ${fbStatus(change.status)}.` : 'Moved.', 'good');
+		refreshBadges();
+		reload();
+	} catch (e) { toast(e.message, 'error'); }
+}
+
+function fbCard(i, reload, { moveTo, field }) {
+	const move = selectBox('Move to', moveTo, '', (v) => { if (v) fbMove(i, { [field]: v === '-' ? '' : v }, reload); }, 'Move to…');
+	move.classList.add('fb-a-move');
+	const card = element('li', { class: 'fb-a-card', draggable: 'true', 'data-ref': i.ref }, [
+		element('div', { class: 'fb-a-card-top' }, [fbScore(i), fbKindChip(i.kind), i.public ? null : element('small', { class: 'fb-a-private', text: 'Private' })]),
+		element('a', { href: `#feedback=${i.ref}`, class: 'fb-a-card-title', text: i.title }),
+		element('div', { class: 'fb-a-card-meta' }, [
+			`${i.votes} vote${i.votes === 1 ? '' : 's'}`,
+			i.rising ? element('span', { class: 'fb-a-up', text: ` +${i.rising}` }) : null,
+			i.target ? ` · ${fbMonth(i.target)}` : '',
+			...i.tags.slice(0, 2).map((t) => element('span', { class: 'fb-a-tagchip', text: fbTag(t) })),
+		]),
+		move,
+	]);
+	card.addEventListener('dragstart', (event) => { event.dataTransfer.setData('text/plain', i.ref); card.classList.add('is-dragging'); });
+	card.addEventListener('dragend', () => card.classList.remove('is-dragging'));
+	return card;
+}
+
+function fbColumns(columns, items, reload, field, moveTo) {
+	return element('div', { class: 'fb-a-columns', style: `--cols:${columns.length}` }, columns.map(([id, label, rows]) => {
+		const col = element('section', { class: 'fb-a-col', 'data-col': id }, [
+			element('h3', {}, [label, element('span', { text: String(rows.length) })]),
+			rows.length ? element('ol', { class: 'fb-a-cards' }, rows.map((i) => fbCard(i, reload, { moveTo: moveTo.filter(([v]) => v !== id && !(id === '' && v === '-')), field }))) : element('p', { class: 'admin-empty', text: 'Nothing here.' }),
+		]);
+		col.addEventListener('dragover', (event) => { event.preventDefault(); col.classList.add('is-over'); });
+		col.addEventListener('dragleave', () => col.classList.remove('is-over'));
+		col.addEventListener('drop', (event) => {
+			event.preventDefault();
+			col.classList.remove('is-over');
+			const i = items.find((x) => x.ref === event.dataTransfer.getData('text/plain'));
+			const to = id === '' ? '' : id;
+			if (i && (i[field] || '') !== to) fbMove(i, { [field]: to }, reload);
+		});
+		return col;
+	}));
+}
+
+function drawBoard(d, reload) {
+	const items = d.items.filter((i) => i.status !== 'merged');
+	const sort = (a, b) => (b.score ?? -1) - (a.score ?? -1) || b.votes - a.votes;
+	const cols = ['new', 'review', 'planned', 'progress', 'done', 'declined'].map((s) => {
+		let rows = items.filter((i) => i.status === s).sort(sort);
+		if (s === 'done' || s === 'declined') rows = rows.sort((a, b) => String(b.status_at).localeCompare(String(a.status_at))).slice(0, 12);
+		return [s, fbStatus(s), rows];
+	});
+	return [
+		element('p', { class: 'admin-hint', text: 'Drag a card to another column, or use its menu. Each column is sorted by score; Done and Not doing show the latest twelve. You are asked before a reader is emailed.' }),
+		fbColumns(cols, items, reload, 'status', cols.map(([id, label]) => [id, label])),
+	];
+}
+
+// --- matrix: value against effort -------------------------------------------------------------------
+
+function drawMatrix(d, reload) {
+	const open = d.items.filter((i) => ['review', 'planned', 'progress'].includes(i.status));
+	const scored = open.filter((i) => i.score !== null);
+	const unscored = open.filter((i) => i.score === null && i.kind !== 'bug').sort((a, b) => b.reach - a.reach);
+	const W = 640;
+	const H = 380;
+	const pad = { l: 48, r: 16, t: 16, b: 40 };
+	const efforts = fbVocab.effort.map((e) => e.value);
+	const xOf = (e) => pad.l + ((efforts.indexOf(e) + 0.5) / efforts.length) * (W - pad.l - pad.r);
+	const maxV = Math.max(1, ...scored.map((i) => i.value));
+	const yOf = (v) => H - pad.b - (Math.sqrt(v) / Math.sqrt(maxV)) * (H - pad.t - pad.b - 10);
+	const values = scored.map((i) => i.value).sort((a, b) => a - b);
+	const midV = values.length ? values[Math.floor(values.length / 2)] : maxV / 2;
+	const midX = (xOf(efforts[1]) + xOf(efforts[2])) / 2;
+	const ns = 'http://www.w3.org/2000/svg';
+	const svg = (tag, attrs = {}, kids = []) => {
+		const n = document.createElementNS(ns, tag);
+		for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+		n.append(...kids);
+		return n;
+	};
+	const label = (x, y, text, anchor = 'start') => svg('text', { x, y, 'text-anchor': anchor, class: 'fb-m-quad' }, [text]);
+	// Dots at the same effort and close in value are spread sideways.
+	const placed = [];
+	const dots = scored.sort((a, b) => b.value - a.value).map((i) => {
+		let x = xOf(i.effort);
+		const y = yOf(i.value);
+		let n = 0;
+		while (placed.some((p) => Math.abs(p.x - x) < 14 && Math.abs(p.y - y) < 14) && n < 8) { n++; x = xOf(i.effort) + (n % 2 ? 1 : -1) * Math.ceil(n / 2) * 15; }
+		placed.push({ x, y });
+		const a = svg('a', { href: `#feedback=${i.ref}`, class: `fb-m-dot is-${i.status}`, 'aria-label': `${i.title}: score ${i.score}, value ${i.value}, effort ${fbScaleLabel('effort', i.effort)}` }, [
+			svg('title', {}, [`${i.ref} · ${i.title}\nScore ${i.score} · value ${i.value} · ${fbScaleLabel('effort', i.effort)} · ${fbStatus(i.status)}`]),
+			svg('circle', { cx: x, cy: y, r: 7 }),
+		]);
+		return a;
+	});
+	const chart = svg('svg', { viewBox: `0 0 ${W} ${H}`, class: 'fb-m', role: 'group', 'aria-label': 'Value against effort' }, [
+		svg('rect', { x: pad.l, y: pad.t, width: midX - pad.l, height: yOf(midV) - pad.t, class: 'fb-m-win' }),
+		svg('line', { x1: midX, x2: midX, y1: pad.t, y2: H - pad.b, class: 'fb-m-mid' }),
+		svg('line', { x1: pad.l, x2: W - pad.r, y1: yOf(midV), y2: yOf(midV), class: 'fb-m-mid' }),
+		svg('line', { x1: pad.l, x2: W - pad.r, y1: H - pad.b, y2: H - pad.b, class: 'fb-m-axis' }),
+		label(pad.l + 6, pad.t + 14, 'Quick wins'),
+		label(W - pad.r - 6, pad.t + 14, 'Big bets', 'end'),
+		label(pad.l + 6, H - pad.b - 8, 'Fill-ins'),
+		label(W - pad.r - 6, H - pad.b - 8, 'Time sinks', 'end'),
+		...efforts.map((e) => svg('text', { x: xOf(e), y: H - pad.b + 16, 'text-anchor': 'middle', class: 'fb-m-tick' }, [fbScaleLabel('effort', e)])),
+		svg('text', { x: W / 2, y: H - 4, 'text-anchor': 'middle', class: 'fb-m-axis-label' }, ['Effort →']),
+		svg('text', { x: 14, y: H / 2, transform: `rotate(-90 14 ${H / 2})`, 'text-anchor': 'middle', class: 'fb-m-axis-label' }, ['Value: reach × impact × confidence →']),
+		...dots,
+	]);
+
+	const scoreRow = (i) => {
+		let impact = i.impact;
+		let effort = i.effort;
+		let confidence = i.confidence;
+		const saveIt = async () => {
+			if (!impact || !effort) return;
+			try { await fbSave(i.ref, { impact, effort, confidence: confidence || 0.8 }); toast(`Scored ${i.ref}.`, 'good'); reload(); } catch (e) { toast(e.message, 'error'); }
+		};
+		return element('li', { class: 'fb-a-scorerow' }, [
+			element('div', {}, [element('a', { href: `#feedback=${i.ref}`, text: i.title }), element('small', { text: ` · reach ${i.reach}${i.page_views ? `, page ${fmt.int(i.page_views)} views` : ''} · ${i.votes} vote${i.votes === 1 ? '' : 's'}` })]),
+			fbScalePicker('Impact', 'impact', impact, (v) => { impact = v; saveIt(); }),
+			fbScalePicker('Confidence', 'confidence', confidence, (v) => { confidence = v; if (impact && effort) saveIt(); }),
+			fbScalePicker('Effort', 'effort', effort, (v) => { effort = v; saveIt(); }),
+		]);
+	};
+
+	return [
+		element('p', { class: 'admin-hint', text: 'Every open idea with a score, by how much it is worth and how much work it is. Top left is where to start. Value is reach (whoever asked, the votes, the repeats and the page\'s traffic) times impact and confidence; the score divides that by effort.' }),
+		scored.length ? element('figure', { class: 'fb-m-wrap' }, [chart, element('figcaption', { class: 'admin-hint', text: `${scored.length} scored. The shaded corner is the quick wins: above the middle value, and two days' work or less.` })]) : empty('Nothing is scored yet. Score some below.'),
+		section(`Not scored yet${unscored.length ? ` (${unscored.length})` : ''}`, [
+			unscored.length ? element('ol', { class: 'fb-a-scorelist' }, unscored.slice(0, 30).map(scoreRow)) : empty('Every open idea has a score.'),
+			d.traffic_at ? null : element('p', { class: 'admin-hint', text: 'Page traffic counts in reach once Google Analytics is connected.' }),
+		]),
+		scored.length ? section('By score', [list([...scored].sort((a, b) => b.score - a.score).slice(0, 15), (i) => element('li', {}, [element('a', { class: 'admin-row', href: `#feedback=${i.ref}` }, [element('span', { class: 'admin-row-top' }, [fbScore(i), fbChip(i.status), element('span', { class: 'admin-ref', text: i.ref })]), element('strong', { text: i.title }), element('span', { class: 'admin-row-meta', text: `reach ${i.reach} · ${fbScaleLabel('impact', i.impact)} impact · ${fbScaleLabel('confidence', i.confidence || 0.8)} · ${fbScaleLabel('effort', i.effort)}` })])]), '')]) : null,
+	];
+}
+
+// --- roadmap ---------------------------------------------------------------------------------------
+
+function drawRoadmap(d, reload) {
+	const items = d.items.filter((i) => ['review', 'planned', 'progress'].includes(i.status));
+	const sort = (a, b) => String(a.target || '9999').localeCompare(String(b.target || '9999')) || (b.score ?? -1) - (a.score ?? -1);
+	const cols = [
+		...fbVocab.horizons.map((h) => [h.id, h.label, items.filter((i) => i.horizon === h.id).sort(sort)]),
+		['', 'Not on the roadmap', items.filter((i) => !i.horizon).sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || b.votes - a.votes)],
+	];
+	const shipped = d.items.filter((i) => i.status === 'done').sort((a, b) => String(b.status_at).localeCompare(String(a.status_at))).slice(0, 6);
+	return [
+		element('p', { class: 'admin-hint', text: 'Now is being built; Next comes after; Later is wanted but waits. Putting an idea under review on the roadmap makes it Planned. The public board shows Next and Later on planned ideas, never a month.' }),
+		fbColumns(cols, items, reload, 'horizon', [...fbVocab.horizons.map((h) => [h.id, h.label]), ['-', 'Off the roadmap']]),
+		section('Recently shipped', [shipped.length ? list(shipped, (i) => element('li', {}, [element('a', { class: 'admin-row', href: `#feedback=${i.ref}` }, [element('strong', { text: i.title }), element('span', { class: 'admin-row-meta', text: [shortDay(i.status_at), i.shipped?.note, i.shipped?.url].filter(Boolean).join(' · ') })])]), '') : empty('Nothing shipped yet.')]),
+	];
+}
+
+// --- insights ---------------------------------------------------------------------------------------
+
+function drawInsights(d) {
+	const s = d.insights;
+	const hours = (h) => (h === null ? '–' : h < 48 ? `${fmt.pos(h)} h` : `${fmt.pos(h / 24)} days`);
+	return [
+		element('div', { class: 'kpis' }, [
+			kpi('Received, 4 weeks', s.received4, { previous: s.received4_before }),
+			kpi('Votes this week', s.votes7, { previous: s.votes7_before }),
+			kpi('First response, median', s.first_response_hours ?? 0, { format: () => hours(s.first_response_hours), note: 'From sent in to first moved, published or answered' }),
+			kpi('Sent in to done, median', s.done_days ?? 0, { format: () => (s.done_days === null ? '–' : `${fmt.pos(s.done_days)} days`) }),
+			kpi('Taken on', s.acceptance ?? 0, { format: () => (s.acceptance === null ? '–' : `${s.acceptance}%`), note: 'Of readers\' items decided: planned, in progress or done, against not doing' }),
+			kpi('Unread over a week', s.stale, { invert: true }),
+		]),
+		section('What came in, each week', [
+			columns(s.weeks.map((w) => ({ label: shortDay(w.week), value: w.total })), { shares: false, empty: 'Nothing has come in yet.' }),
+			element('p', { class: 'admin-hint', text: `Last 12 weeks. Of the last four: ${fbVocab.kinds.map((k) => `${s.weeks.slice(8).reduce((a, w) => a + (w[k.id] || 0), 0)} ${k.short.toLowerCase()}`).join(', ')}.` }),
+		]),
+		element('div', { class: 'fb-a-two' }, [
+			section('Pages with the most problems', [barList(s.problem_pages.map((p) => ({ label: p.page, value: p.n, href: p.page })), { empty: 'No open problem names a page.' }), element('p', { class: 'admin-hint', text: 'Open bugs and corrections, with repeats merged in. A list of guides to fix.' })]),
+			section('Rising this week', [barList(s.rising.map((r) => ({ label: r.title, value: r.rising, href: `#feedback=${r.ref}` })), { empty: 'No new votes this week.' })]),
+			section('Open, by tag', [barList(s.tags.map((t) => ({ label: fbTag(t.id), value: t.n })), { empty: 'Nothing open is tagged.' })]),
+			section('Recently shipped', [s.shipped.length ? list(s.shipped, (x) => element('li', {}, [element('a', { class: 'admin-row', href: `#feedback=${x.ref}` }, [element('strong', { text: x.title }), element('span', { class: 'admin-row-meta', text: [shortDay(x.at), x.note].filter(Boolean).join(' · ') })])]), '') : empty('Nothing shipped yet.')]),
+		]),
+	];
+}
+
+// --- saved replies ------------------------------------------------------------------------------------
+
+function drawReplies(d, reload) {
+	const rows = d.replies.map((r) => ({ ...r }));
+	const holder = element('ol', { class: 'fb-a-replylist' });
+	const drawRows = () => holder.replaceChildren(...rows.map((r, n) => {
+		const name = element('input', { type: 'text', value: r.label, maxlength: '40', 'aria-label': 'Name' });
+		const text = element('textarea', { rows: '2', maxlength: '800', 'aria-label': 'Reply' });
+		text.value = r.text;
+		const status = selectBox('Moves it to', fbVocab.statuses.map((s) => [s.id, s.label]), r.status, (v) => { r.status = v; }, 'Leaves the status');
+		name.addEventListener('input', () => { r.label = name.value; });
+		text.addEventListener('input', () => { r.text = text.value; });
+		return element('li', { class: 'admin-form' }, [
+			element('div', { class: 'fb-a-pair' }, [element('label', {}, [element('span', { text: 'Name' }), name]), element('label', {}, [element('span', { text: 'Moves it to' }), status])]),
+			text,
+			element('button', { type: 'button', class: 'fb-a-link', text: 'Remove', onclick: () => { rows.splice(n, 1); drawRows(); } }),
+		]);
+	}));
+	drawRows();
+	return [
+		element('p', { class: 'admin-hint', text: 'One tap in the inbox or the drawer puts a reply in the box, and sets the status it names. Edit the words there before saving if the case needs it.' }),
+		holder,
+		element('div', { class: 'admin-actions' }, [
+			element('button', { type: 'button', class: 'admin-button', text: 'Add a reply', onclick: () => { rows.push({ id: `r${Date.now().toString(36)}`, label: '', text: '', status: '' }); drawRows(); } }),
+		]),
+		actions([{ label: 'Save replies', tone: 'primary', done: 'Saved.', run: () => api('feedback', { body: { action: 'replies', replies: rows } }) }], { onDone: (x) => { if (x) reload(); } }),
+	];
+}
+
+// --- one item, in the drawer -------------------------------------------------------------------------
+
+async function showFeedbackItem(ref) {
+	const draw = (data) => {
+		const { item: f, merged, duplicates, related, others, replies } = data;
+		fbVocab = { ...fbVocab, ...data.vocab };
+		const redraw = (next) => {
+			if (next?.deleted) { closeDetail(); history.replaceState(null, '', '#feedback'); drawMain('feedback'); return; }
+			if (next?.item) {
+				if (next.item.ref !== f.ref) { location.hash = `#feedback=${next.item.ref}`; return; }
+				panel.replaceChildren(...draw(next).filter(Boolean));
+				fbData = null;
+			}
+		};
+		const quick = async (change, done = 'Saved.') => {
+			try { redraw(await fbSave(f.ref, { tell: false, ...change })); toast(done, 'good'); } catch (e) { toast(e.message, 'error'); }
+		};
+		const open = f.status !== 'merged';
+
+		// Deciding.
+		const status = selectBox('Where it stands', [['new', 'New, unread (private)'], ...fbVocab.statuses.map((x) => [x.id, x.label])], open ? f.status : '', () => {}, 'Choose');
+		const isPublic = element('input', { type: 'checkbox' });
+		isPublic.checked = f.public;
+		const reply = element('textarea', { rows: '3', maxlength: '800', placeholder: 'What we are doing about it, in a line or two. Shown on the board and in the email.', 'aria-label': 'Public reply' });
+		reply.value = f.reply;
+		const tell = element('input', { type: 'checkbox', checked: true });
+		const mail = element('div', { class: 'fb-a-mailbox' });
+
+		// Words.
+		const kind = selectBox('Kind', fbVocab.kinds.map((k) => [k.id, k.label]), f.kind, () => {}, 'Kind');
+		const title = element('input', { type: 'text', maxlength: '100', value: f.title, 'aria-label': 'Title' });
+		const details = element('textarea', { rows: '5', maxlength: '1500', 'aria-label': 'Details', 'data-clarity-mask': 'true' });
+		details.value = f.details;
+
+		// Roadmap.
+		const horizon = selectBox('Roadmap', fbVocab.horizons.map((h) => [h.id, h.label]), f.horizon, () => {}, 'Not on the roadmap');
+		const target = element('input', { type: 'month', value: f.target, 'aria-label': 'Target month' });
+
+		// Shipping.
+		const shipNote = element('input', { type: 'text', maxlength: '300', value: f.shipped?.note || '', placeholder: 'What shipped, in a line (public)' });
+		const shipUrl = element('input', { type: 'text', maxlength: '200', value: f.shipped?.url || '', placeholder: '/guides/... or a GitHub commit' });
+
+		const noteBox = element('textarea', { rows: '2', maxlength: '1000', placeholder: 'A note for yourself: what you checked, who you asked, what is blocking it.', 'aria-label': 'Add a note', 'data-clarity-mask': 'true' });
+		const into = selectBox('Merge into', others.map((o) => [o.ref, `${o.ref} · ${o.title}`]), '', () => {}, 'Choose the item it repeats');
+		const relate = selectBox('Related to', others.filter((o) => !f.related.includes(o.ref)).map((o) => [o.ref, `${o.ref} · ${o.title}`]), '', () => {}, 'Choose an item');
+		const confirmBox = element('input', { type: 'text', placeholder: f.ref, 'aria-label': 'Type the reference to delete', autocomplete: 'off' });
+
+		const pagePts = f.reach - 1 - f.votes - f.merged_count;
+		const ICONS = { received: '↓', status: '→', email: '✉', note: '✎', reply: '❝', publish: '◉', merge: '⇢', link: '⇄', ship: '✓', edit: '·', roadmap: '◇' };
+
+		return [
+			section('', [
+				element('div', { class: 'admin-row-top' }, [fbKindChip(f.kind), fbChip(f.status), f.public && !f.merged_into ? chip('On the board', 'good') : chip('Private', 'muted'), f.horizon ? chip(fbHorizon(f.horizon)) : null, element('span', { class: 'admin-ref', text: f.ref })]),
+				element('h2', { class: 'admin-title', text: f.title }),
+				element('p', { class: 'fb-a-details', text: f.details }),
+				element('dl', { class: 'admin-facts' }, [
+					fact('Page', f.page ? element('a', { href: f.page, target: '_blank', rel: 'noopener', text: f.page }) : ''),
+					fact('Device', f.device),
+					fact('Email', f.contact_email ? element('a', { href: `mailto:${f.contact_email}?subject=${encodeURIComponent(`Your feedback: ${f.title}`)}`, text: f.contact_email }) : ''),
+					fact('From', f.source === 'owner' ? 'You' : 'A reader'),
+					fact('Sent', `${when(f.created_at)} (${fbAge(f.created_at)})`),
+					f.merged_into ? fact('Merged into', element('a', { href: `#feedback=${f.merged_into}`, text: f.merged_into })) : null,
+				]),
+			]),
+
+			open ? section('Score', [
+				element('div', { class: 'fb-a-scorebox' }, [
+					element('div', { class: 'fb-a-bigscore' }, [element('strong', { text: f.score === null ? '–' : String(f.score) }), element('span', { text: f.score === null ? 'Set impact and effort' : 'score' })]),
+					element('dl', { class: 'fb-a-reach' }, [
+						fact('Reach', String(f.reach)),
+						fact(f.source === 'owner' ? 'You, asking' : 'The reader who sent it', '1'),
+						fact('Votes', String(f.votes)),
+						f.merged_count ? fact('Repeats merged in', String(f.merged_count)) : null,
+						f.page ? fact('Its page', `${pagePts} (${fmt.int(f.page_views)} views in 28 days)`) : null,
+						f.value !== null ? fact('Value', String(f.value)) : null,
+					]),
+				]),
+				fbScalePicker('Impact', 'impact', f.impact, (v) => quick({ impact: v }, 'Impact set.')),
+				fbScalePicker('Confidence', 'confidence', f.confidence, (v) => quick({ confidence: v }, 'Confidence set.')),
+				fbScalePicker('Effort', 'effort', f.effort, (v) => quick({ effort: v }, 'Effort set.')),
+				element('p', { class: 'admin-hint', text: 'Score = reach × impact × confidence ÷ effort. Confidence counts as fairly sure until set.' }),
+			]) : null,
+
+			open ? section('Decide', [
+				element('div', { class: 'admin-form' }, [
+					fbReplyChips(replies, reply, status),
+					element('label', {}, [element('span', { text: 'Reply from us (public)' }), reply]),
+					element('div', { class: 'fb-a-pair' }, [
+						element('label', {}, [element('span', { text: 'Where it stands' }), status]),
+						element('label', { class: 'admin-check' }, [isPublic, element('span', { text: 'On the public board' })]),
+						f.contact_email ? element('label', { class: 'admin-check' }, [tell, element('span', { text: 'Email the reader if it moves' })]) : null,
+					]),
+					element('div', {}, [element('span', { class: 'fb-a-scale-label', text: 'Tags' }), fbTagPicker(f.tags, (tags) => quick({ tags }, 'Tags saved.'))]),
+					element('div', { class: 'admin-actions' }, [
+						f.contact_email ? element('button', { type: 'button', class: 'admin-button', text: 'Preview the email', onclick: () => fbPreview(f.ref, status.value || f.status, reply.value, mail).catch((e) => mail.replaceChildren(notice(e.message))) }) : null,
+					]),
+					mail,
+					element('p', { class: 'admin-hint', text: 'Published words are checked like a reader\'s: no long numbers or email addresses.' }),
+					actions([{ label: 'Save', tone: 'primary', done: 'Saved.', run: () => fbSave(f.ref, { status: status.value || f.status, public: isPublic.checked, reply: reply.value, tell: tell.checked }) }], { onDone: redraw }),
+				]),
+			]) : null,
+
+			open ? section('Roadmap', [
+				element('div', { class: 'fb-a-pair' }, [
+					element('label', {}, [element('span', { text: 'When' }), horizon]),
+					element('label', {}, [element('span', { text: 'Target month (private)' }), target]),
+				]),
+				actions([{ label: 'Save roadmap', done: 'Roadmap saved.', run: () => fbSave(f.ref, { horizon: horizon.value, target: target.value, tell: tell.checked }) }], { onDone: redraw }),
+			]) : null,
+
+			open ? section(f.status === 'done' ? 'What shipped' : 'Ship it', [
+				element('div', { class: 'admin-form' }, [
+					element('label', {}, [element('span', { text: 'What shipped (public, on the board)' }), shipNote]),
+					element('label', {}, [element('span', { text: 'Where' }), shipUrl]),
+					actions([{ label: f.status === 'done' ? 'Save' : 'Mark it shipped', tone: f.status === 'done' ? '' : 'good', done: 'Shipped.', run: () => api('feedback', { body: { action: 'ship', ref: f.ref, note: shipNote.value, url: shipUrl.value, tell: tell.checked } }) }], { onDone: redraw }),
+				]),
+			]) : null,
+
+			duplicates.length ? section('Possibly repeats', [list(duplicates, (x) => element('li', { class: 'fb-a-dupe' }, [
+				element('a', { href: `#feedback=${x.ref}`, text: `${x.ref} · ${x.title}` }),
+				element('small', { text: `${Math.round(x.likeness * 100)}% alike · ${fbStatus(x.status)}` }),
+				element('button', { type: 'button', class: 'admin-button', text: 'Merge this into it', onclick: async () => { if (!window.confirm(`Merge ${f.ref} into ${x.ref}?`)) return; try { redraw(await api('feedback', { body: { action: 'merge', ref: f.ref, into: x.ref, tell: tell.checked } })); toast('Merged.', 'good'); } catch (e) { toast(e.message, 'error'); } } }),
+			]), '')]) : null,
+
+			merged.length ? section(`Repeats merged in (${merged.length})`, [list(merged, (m) => element('li', {}, [element('a', { class: 'admin-row', href: `#feedback=${m.ref}` }, [element('strong', { text: m.title }), element('span', { class: 'admin-row-meta', text: `${m.ref} · ${fbKind(m.kind)} · ${fbAge(m.created_at)} ago` })])]), '')]) : null,
+
+			section('Related', [
+				related.length ? list(related, (r) => element('li', { class: 'fb-a-dupe' }, [
+					element('a', { href: `#feedback=${r.ref}`, text: `${r.ref} · ${r.title}` }),
+					element('small', { text: fbStatus(r.status) }),
+					element('button', { type: 'button', class: 'fb-a-link', text: 'Unlink', onclick: async () => { try { redraw(await api('feedback', { body: { action: 'unlink', ref: f.ref, other: r.ref } })); } catch (e) { toast(e.message, 'error'); } } }),
+				]), '') : null,
+				element('div', { class: 'fb-a-pair' }, [relate, element('button', { type: 'button', class: 'admin-button', text: 'Link', onclick: async () => { if (!relate.value) return; try { redraw(await api('feedback', { body: { action: 'link', ref: f.ref, other: relate.value } })); } catch (e) { toast(e.message, 'error'); } } })]),
+				open && others.length ? element('details', { class: 'admin-fold' }, [
+					element('summary', { text: 'Merge into another' }),
+					element('p', { class: 'admin-hint', text: 'Its votes move to the other, it leaves the board, and the reader is told where it went.' }),
+					into,
+					actions([{ label: 'Merge', confirm: 'Merge this into the one chosen?', done: 'Merged.', run: () => { if (!into.value) throw new Error('Choose the item it repeats.'); return api('feedback', { body: { action: 'merge', ref: f.ref, into: into.value, tell: tell.checked } }); } }], { onDone: redraw }),
+				]) : null,
+			]),
+
+			section('Activity', [
+				element('div', { class: 'admin-form' }, [
+					noteBox,
+					actions([{ label: 'Add note', done: 'Note added.', run: () => api('feedback', { body: { action: 'note', ref: f.ref, text: noteBox.value } }) }], { onDone: redraw }),
+				]),
+				f.activity.length ? element('ol', { class: 'fb-a-thread' }, [...f.activity].reverse().map((a) => element('li', { 'data-type': a.type }, [
+					element('span', { class: 'fb-a-thread-icon', 'aria-hidden': 'true', text: ICONS[a.type] || '·' }),
+					element('div', {}, [element('p', { text: a.text }), element('small', { text: when(a.at) })]),
+				]))) : empty('Nothing yet.'),
+				f.note ? element('p', { class: 'admin-quote', text: `Earlier note: ${f.note}` }) : null,
+			]),
+
+			open ? section('Edit the words', [
+				element('div', { class: 'admin-form' }, [
+					element('label', {}, [element('span', { text: 'Kind' }), kind]),
+					element('label', {}, [element('span', { text: 'Title' }), title]),
+					element('label', {}, [element('span', { text: 'What it is' }), details]),
+					actions([{ label: 'Save the words', done: 'Saved.', run: () => fbSave(f.ref, { kind: kind.value, title: title.value, details: details.value, tell: false }) }], { onDone: redraw }),
+				]),
+			]) : null,
+
+			section('Remove', [
+				actions([
+					f.contact_email && { label: 'Erase their email', tone: 'bad', confirm: 'Erase the email on this feedback? This cannot be undone.', done: 'Erased.', run: () => api('feedback', { body: { action: 'erase', ref: f.ref } }) },
+				], { onDone: redraw }),
+				element('details', { class: 'admin-fold' }, [
+					element('summary', { text: 'Delete it for good' }),
+					element('p', { class: 'admin-hint', text: `Type ${f.ref} to delete it and its votes.` }),
+					confirmBox,
+					actions([{ label: 'Delete', tone: 'bad', done: 'Deleted.', run: () => api('feedback', { body: { action: 'delete', ref: f.ref, confirm: confirmBox.value } }) }], { onDone: redraw }),
+				]),
+			]),
+		];
+	};
+	return draw(await api('feedback-item', { params: { ref } }));
+}
+
 // --- settings: the notice and lost and found ----------------------------------------------------------
 
 // --- Nairobi Pulse: questions, and every count behind the map ------------------------------------
@@ -3023,6 +3853,7 @@ const ACTION_LABELS = {
 	'news.tags': 'Changed the tags on', 'news.delete': 'Erased a subscriber', 'news.settings': 'Changed newsletter settings:',
 	'news.create': 'Wrote the issue', 'news.update': 'Edited the issue', 'news.test': 'Sent a test of', 'news.start': 'Started sending',
 	'news.sent': 'Finished sending', 'news.stop': 'Stopped sending', 'news.discard': 'Discarded the issue',
+	'feedback.add': 'Put on the board', 'feedback.save': 'Updated feedback', 'feedback.merge': 'Merged feedback', 'feedback.erase': 'Erased the email on feedback', 'feedback.delete': 'Deleted feedback', 'feedback.bulk': 'Changed feedback in bulk', 'feedback.ship': 'Shipped an idea', 'feedback.replies': 'Saved feedback replies',
 	'donation.add': 'Recorded a donation', 'donation.edit': 'Changed a donation record', 'donation.delete': 'Deleted a donation record',
 };
 
@@ -3032,6 +3863,7 @@ const LOG_AREAS = [
 	['events', 'Events', ['event', 'submission']],
 	['pulse', 'Pulse', ['pulse']],
 	['newsletter', 'Newsletter', ['news']],
+	['feedback', 'Feedback', ['feedback']],
 	['site', 'Settings, goals, donations', ['settings', 'goals', 'donation', 'donations', 'notice']],
 ];
 const logArea = (action) => {
@@ -3046,6 +3878,7 @@ function logLink(e) {
 	if (a.startsWith('event.')) return element('a', { href: '#events', text: e.target });
 	if (a.startsWith('submission.')) return element('a', { href: `#submission=${e.target}`, text: e.target });
 	if (a.startsWith('settings.') || a.startsWith('donation.')) return null;
+	if (a.startsWith('feedback.') && !['feedback.delete', 'feedback.bulk', 'feedback.replies'].includes(a)) return element('a', { href: `#feedback=${e.target}`, text: e.target });
 	return element('span', { text: e.target });
 }
 
@@ -3194,6 +4027,7 @@ const ROUTES = {
 	calendar: showCalendar,
 	donations: showDonations,
 	events: showEvents,
+	feedback: showFeedback,
 	pulse: showPulse,
 	newsletter: showNewsletter,
 	settings: showSettings,
@@ -3211,7 +4045,7 @@ let livePoll = null;
 const parse = () => {
 	const hash = decodeURIComponent(location.hash.slice(1));
 	const [name, arg] = hash.includes('=') ? hash.split(/=(.*)/s) : [hash || 'overview', undefined];
-	if (['item', 'place', 'submission', 'question', 'subscriber', 'campaign'].includes(name)) return { detail: name, arg, tab: mainTab || { item: 'listings', place: 'places', submission: 'events', question: 'pulse', subscriber: 'newsletter', campaign: 'newsletter' }[name] };
+	if (['item', 'place', 'submission', 'question', 'subscriber', 'campaign', 'feedback'].includes(name) && (name !== 'feedback' || arg)) return { detail: name, arg, tab: mainTab || { feedback: 'feedback', item: 'listings', place: 'places', submission: 'events', question: 'pulse', subscriber: 'newsletter', campaign: 'newsletter' }[name] };
 	return { tab: ROUTES[name] ? name : 'overview', arg };
 };
 
@@ -3278,13 +4112,13 @@ let drawerReturn = null;
 
 async function openDetail(kind, arg) {
 	drawerReturn = drawerReturn || document.activeElement;
-	$('[data-drawer-title]').textContent = { item: `Listing ${arg}`, place: 'Place', submission: 'Event sent in', question: arg === 'new' ? 'A new question' : 'Question', subscriber: 'Subscriber', campaign: arg === 'new' ? 'A new issue' : 'Issue' }[kind];
+	$('[data-drawer-title]').textContent = { item: `Listing ${arg}`, place: 'Place', submission: 'Event sent in', question: arg === 'new' ? 'A new question' : 'Question', subscriber: 'Subscriber', campaign: arg === 'new' ? 'A new issue' : 'Issue', feedback: `Feedback ${arg}` }[kind];
 	panel.replaceChildren(skeleton());
 	drawer.hidden = false;
 	requestAnimationFrame(() => drawer.classList.add('is-open'));
 	document.documentElement.classList.add('aa-locked');
 	try {
-		const parts = await ({ item: showItem, place: showPlace, submission: showSubmission, question: showPulseQuestion, subscriber: showSubscriber, campaign: showCampaign }[kind])(arg);
+		const parts = await ({ item: showItem, place: showPlace, submission: showSubmission, question: showPulseQuestion, subscriber: showSubscriber, campaign: showCampaign, feedback: showFeedbackItem }[kind])(arg);
 		panel.replaceChildren(...[].concat(parts).filter(Boolean));
 		$('[data-drawer-close]').focus();
 	} catch (error) {
@@ -3457,11 +4291,12 @@ async function refreshBadges() {
 			places: c.pending || 0,
 			reports: o.flagged.length,
 			events: c.eventsPending || 0,
+			feedback: c.feedbackNew || 0,
 		};
-		// The phone's tab bar carries Events and Lost & found, so More has none of its own.
+		// The phone's tab bar carries Events and Lost & found; the rest is under More.
 		n.lostfound = n.places + n.reports;
-		n.more = 0;
-		const all = n.events + n.lostfound;
+		n.more = n.feedback;
+		const all = n.events + n.lostfound + n.feedback;
 		const set = (key, value) => { for (const b of $$(`[data-badge="${key}"]`)) { b.hidden = !value; b.textContent = value > 99 ? '99+' : String(value); } };
 		for (const [key, value] of Object.entries(n)) set(key, value);
 		waiting = all;

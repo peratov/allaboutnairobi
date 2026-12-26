@@ -30,6 +30,10 @@
 	{% endif %}
 	<p>
 		Always confirm fees and requirements at the office before you pay.
+		{%- if FEEDBACK_LIVE %}
+		Something wrong or out of date? <a href="{{ SITE_URL }}/feedback/new?kind={{ 'bug' if entry.rating_slug.startswith('tools/') else 'content' }}&amp;page=/{{ entry.rating_slug }}" rel="nofollow">Report a problem with this page</a>, or <a href="{{ SITE_URL }}/feedback">suggest an idea</a>.
+		{%- else %}
 		Something wrong? <a href="{{ SITE_URL }}/contact">Report an error</a>.
+		{%- endif %}
 	</p>
 </div>

@@ -1,0 +1,160 @@
+{% extends "_layout.html" %}
+{% set page_styles = ['feedback'] %}
+{# Indexable only once it is live - see FEEDBACK_LIVE in ursus_config.py. #}
+{% if FEEDBACK_LIVE %}{% set canonical_path = "/feedback" %}{% else %}{% set page_robots = "noindex, follow" %}{% endif %}
+{% set metatitle = "Ideas and fixes for All About Nairobi" %}
+{% set metadescription = "What readers have asked All About Nairobi for, and where each stands: under review, planned, in progress or done. Suggest a guide or report a problem." %}
+
+{#
+	The public board. The hero, the filters and the roadmap's lanes are drawn
+	here; the items come from /api/lost-found?r=feedback-board (one cached
+	document) and board.mjs lists, filters, sorts and counts them in the
+	browser. An item opens in a sheet at #idea=<ref>, which is the link to
+	share; #roadmap opens the roadmap.
+#}
+
+{% block main %}
+	{% set lanes = [
+		('review', 'Ideas waiting for a decision. Back the ones you want.'),
+		('planned', 'Decided, and waiting their turn.'),
+		('progress', 'Being built or written now.'),
+		('done', 'On the site. Tap one to see it.'),
+	] %}
+	<main id="main" google-side-rail-overlap="false" class="wide-column fb-page" aria-label="Main page">
+		<section class="fb-hero">
+			<div class="fb-hero-text">
+				<p class="fb-pill">Ideas and fixes</p>
+				<h1>Help build All About Nairobi</h1>
+				<p class="fb-lede">Tell us what is broken, what is out of date, or what the site should do next. A person reads every one, and what we take on goes up here with where it stands.</p>
+				<div class="fb-hero-actions">
+					<a class="fb-primary" href="{{ SITE_URL }}/feedback/new">Send an idea</a>
+					<a class="fb-secondary" href="{{ SITE_URL }}/feedback/new?kind=bug">Report a problem</a>
+				</div>
+				<dl class="fb-stats">
+					<div><dt>Open ideas</dt><dd data-fb-stat="open">&nbsp;</dd></div>
+					<div><dt>Votes</dt><dd data-fb-stat="votes">&nbsp;</dd></div>
+					<div><dt>Shipped</dt><dd data-fb-stat="done">&nbsp;</dd></div>
+				</dl>
+			</div>
+			{# Where things stand: the statuses explained, counted, and a way into each. #}
+			<nav class="fb-flow" aria-label="Where things stand">
+				<p class="fb-flow-title">Where things stand</p>
+				<ol>
+					{%- for id, words in lanes %}
+					{%- set st = (FEEDBACK.statuses | selectattr('id', 'equalto', id) | first) %}
+					<li data-status="{{ id }}">
+						<a href="#board" data-fb-goto="{{ id }}">
+							<span class="fb-flow-dot" aria-hidden="true"></span>
+							<span class="fb-flow-words"><b>{{ st.label }}</b><span>{{ words }}</span></span>
+							<span class="fb-flow-n" data-fb-n="{{ id }}"></span>
+						</a>
+					</li>
+					{%- endfor %}
+				</ol>
+			</nav>
+		</section>
+
+		<section class="fb-board" id="board" data-feedback-board aria-labelledby="fb-board-title">
+			<div class="fb-board-head">
+				<h2 id="fb-board-title">The board</h2>
+				<div class="fb-views" role="tablist" aria-label="View">
+					<button type="button" role="tab" id="fb-view-ideas" aria-controls="fb-ideas" aria-selected="true" data-fb-view="ideas">Ideas</button>
+					<button type="button" role="tab" id="fb-view-roadmap" aria-controls="fb-roadmap" aria-selected="false" data-fb-view="roadmap">Roadmap</button>
+				</div>
+			</div>
+
+			<div class="fb-tools">
+				<label class="fb-search">
+					<span class="visually-hidden">Search the board</span>
+					<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+					<input type="search" placeholder="Search ideas and fixes" autocomplete="off" data-fb-q data-clarity-mask="true">
+				</label>
+				<label class="fb-select">
+					<span class="visually-hidden">Kind</span>
+					<select data-fb-kind>
+						<option value="">Every kind</option>
+						{%- for k in FEEDBACK.kinds %}
+						<option value="{{ k.id }}">{{ k.short }}</option>
+						{%- endfor %}
+					</select>
+				</label>
+				<label class="fb-select" data-fb-sortbox>
+					<span class="visually-hidden">Sort</span>
+					<select data-fb-sort>
+						<option value="votes">Most wanted</option>
+						<option value="new">Newest</option>
+						<option value="moved">Recently moved</option>
+					</select>
+				</label>
+			</div>
+
+			<div class="fb-layout">
+				<div class="fb-ideas" id="fb-ideas" role="tabpanel" aria-labelledby="fb-view-ideas" data-fb-panel="ideas">
+					<div class="fb-status-filter" role="group" aria-label="Where it stands" data-fb-statuses>
+						<button type="button" aria-pressed="true" data-status="open">Open <span data-fb-n="open"></span></button>
+						{%- for id, words in lanes %}
+						{%- set st = (FEEDBACK.statuses | selectattr('id', 'equalto', id) | first) %}
+						<button type="button" aria-pressed="false" data-status="{{ id }}"><i aria-hidden="true"></i>{{ st.label }} <span data-fb-n="{{ id }}"></span></button>
+						{%- endfor %}
+					</div>
+					<p class="fb-count" data-fb-count aria-live="polite">&nbsp;</p>
+					{# Three grey cards hold the list's height until it arrives. #}
+					<ul class="fb-list" data-fb-list>
+						<li class="fb-skel"></li><li class="fb-skel"></li><li class="fb-skel"></li>
+					</ul>
+					<details class="fb-declined" data-fb-declined hidden>
+						<summary>Not doing <span data-fb-n="declined"></span></summary>
+						<p class="fb-muted">Things we have decided against, and why.</p>
+						<ul class="fb-list" data-fb-list-declined></ul>
+					</details>
+				</div>
+
+				<div class="fb-roadmap" id="fb-roadmap" role="tabpanel" aria-labelledby="fb-view-roadmap" data-fb-panel="roadmap" hidden>
+					{%- for id, title, words in [
+						('now', 'Now', 'Being built or written.'),
+						('next', 'Next', 'Planned, coming after what is being built.'),
+						('later', 'Later', 'Planned, waiting its turn.'),
+						('shipped', 'Shipped', 'Done and on the site.'),
+					] %}
+					<section class="fb-lane fb-lane-{{ id }}" aria-labelledby="fb-lane-{{ id }}">
+						<h3 id="fb-lane-{{ id }}"><span class="fb-flow-dot" aria-hidden="true"></span>{{ title }} <span class="fb-lane-n" data-fb-lane-n="{{ id }}"></span></h3>
+						<p class="fb-muted">{{ words }}</p>
+						<ul class="fb-lane-list" data-fb-lane="{{ id }}"></ul>
+					</section>
+					{%- endfor %}
+				</div>
+
+				<aside class="fb-aside" aria-label="About the board">
+					<div class="fb-cta">
+						<b>Not on the board?</b>
+						<p>Send it. A person reads it, usually within a few days.</p>
+						<a class="fb-primary" href="{{ SITE_URL }}/feedback/new">Send an idea</a>
+						<a class="fb-cta-link" href="{{ SITE_URL }}/feedback/new?kind=content">A guide is out of date ➞</a>
+						<p class="fb-mine" data-fb-mine hidden></p>
+					</div>
+					<div class="fb-recent" data-fb-shipped hidden>
+						<b>Recently shipped</b>
+						<ol></ol>
+					</div>
+					<ol class="fb-how" aria-label="How it works">
+						<li><b>You send it.</b> An idea, a problem, or a guide that has gone out of date.</li>
+						<li><b>We read it.</b> Ideas go on the board for others to back. Problems are fixed, mostly without fuss.</li>
+						{% if FEEDBACK_EMAIL %}<li><b>You hear back.</b> Leave an email and we write when it moves.</li>{% else %}<li><b>You see it move.</b> The board says where each one stands, and why.</li>{% endif %}
+					</ol>
+				</aside>
+			</div>
+
+			<noscript><p class="fb-muted">The board needs JavaScript. You can still <a href="{{ SITE_URL }}/contact">write to us</a>.</p></noscript>
+		</section>
+
+		<section class="fb-foot">
+			<h2>What happens to what you send</h2>
+			<ul>
+				<li><b>Nothing goes up until a person has read it.</b> We may shorten or tidy the words{% if FEEDBACK_EMAIL %}, and we never publish your email{% endif %}.</li>
+				<li><b>Problems and corrections stay private</b> unless they are worth others seeing. Most are simply fixed.</li>
+				<li><b>One vote per phone or computer</b>, with no account. It is a way to see what matters most, not an election.</li>
+				<li>{% if FEEDBACK_EMAIL %}<b>Your email</b>, if you leave one, is only for telling you when your item moves, and is deleted {{ FEEDBACK.limits.keepEmailDays }} days after it is done.{% else %}<b>No name, email or account</b> is asked for.{% endif %} <a href="{{ SITE_URL }}/terms#feedback">More in the terms</a>.</li>
+			</ul>
+		</section>
+	</main>
+{% endblock %}

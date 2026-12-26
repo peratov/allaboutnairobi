@@ -143,7 +143,7 @@
 		{% endif %}
 		<article class="section is-later">
 			{% include "_blocks/eventsNav.html" %}
-			<p class="tool-note">Running something? <a href="{{ SITE_URL }}/events/submit">List it here, free</a>. Something wrong on this page? <a href="{{ SITE_URL }}/contact" rel="nofollow">Tell us</a>.</p>
+			<p class="tool-note">Running something? <a href="{{ SITE_URL }}/events/submit">List it here, free</a>. Something wrong on this page? <a href="{{ SITE_URL }}/{{ 'feedback/new?kind=content&amp;page=' ~ event.path if FEEDBACK_LIVE else 'contact' }}" rel="nofollow">Tell us</a>.</p>
 		</article>
 	</main>
 {% endblock %}

@@ -102,6 +102,11 @@ description = "Fetch the pictures organisers publish for their events, for /even
 dir = "frontend"
 run = "../.venv/Scripts/python.exe scripts/build_event_pictures.py"
 
+[tasks.check-feedback]
+description = "The feedback board end to end: sending, publishing, statuses, votes, merging, the seed, the daily job, the admin, on both stores (needs Node)"
+dir = "frontend"
+run = "node scripts/check_feedback.mjs"
+
 [tasks.check-donations]
 description = "The admin's Donations view: what a record must be, adding, changing and deleting on both stores, the totals, and that only the owner gets in (needs Node)"
 dir = "frontend"

@@ -142,6 +142,18 @@ export function traffic(env, days, fresh) {
 	});
 }
 
+/** Every page's views in 28 days, for how many readers a piece of feedback reaches. */
+export function pageViewList(env) {
+	return cached('page-views', false, async () => {
+		const report = await ga(env, 'runReport', {
+			dateRanges: [{ startDate: '28daysAgo', endDate: 'yesterday' }],
+			dimensions: [{ name: 'pagePath' }], metrics: [{ name: 'screenPageViews' }],
+			orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }], limit: 2000,
+		});
+		return { pages: rowsOf(report).map((r) => ({ path: r.d[0], views: r.m[0] })) };
+	});
+}
+
 /** Who is on the site in the last 30 minutes. Kept 30 seconds, for polling. */
 export function live(env) {
 	return cached('live', false, async () => {

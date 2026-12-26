@@ -20,6 +20,7 @@ import { action as donationAction, view as donationView } from './donations.mjs'
 import { CATEGORIES as EVENT_CATEGORIES, applyChange, commitCalendar, commitFile, readCalendar, validEvent } from './events.mjs';
 import { pulseRoutes } from '../_pulse/admin.mjs';
 import { newsRoutes } from '../_news/admin.mjs';
+import { feedbackRoutes } from '../_feedback/admin.mjs';
 import { goalsAction, goalsView } from './goals.mjs';
 import { promptSettings, vocab as pulseVocab } from '../_pulse/handlers.mjs';
 import { summary as promptSummary } from '../_prompts/handlers.mjs';
@@ -117,7 +118,7 @@ export const routes = {
 
 	async overview({ store }) {
 		const week = daysAgo(7);
-		const [open, expired, returned, hidden, pending, active, itemsWeek, claimsWeek, recent, waiting, flagged, eventsPending] = await Promise.all([
+		const [open, expired, returned, hidden, pending, active, itemsWeek, claimsWeek, recent, waiting, flagged, eventsPending, feedbackNew, feedbackStale] = await Promise.all([
 			store.count('lf_items', live()),
 			store.count('lf_items', [['status', 'eq', 'open'], ['expires_at', 'lte', nowIso()]]),
 			store.count('lf_items', [['status', 'eq', 'returned']]),
@@ -130,9 +131,12 @@ export const routes = {
 			store.select('lf_places', { filters: [['status', 'eq', 'pending']], order: ['created_at', 'desc'], limit: 10 }),
 			store.select('lf_items', { filters: [['flags', 'gt', 0], ['status', 'neq', 'closed']], order: ['created_at', 'desc'], limit: 10 }),
 			store.count('ev_submissions', [['status', 'eq', 'pending']]),
+			// A count that fails must not take the overview with it.
+			store.count('fb_items', [['status', 'eq', 'new']]).catch(() => 0),
+			store.count('fb_items', [['status', 'eq', 'new'], ['created_at', 'lt', daysAgo(7)]]).catch(() => 0),
 		]);
 		return {
-			counts: { open, expired, returned, hidden, pending, active, itemsWeek, claimsWeek, eventsPending },
+			counts: { open, expired, returned, hidden, pending, active, itemsWeek, claimsWeek, eventsPending, feedbackNew, feedbackStale },
 			recent: await itemViews(store, recent),
 			pending: waiting.map((p) => pick(p, PLACE_FIELDS)),
 			flagged: await itemViews(store, flagged),
@@ -627,3 +631,7 @@ routes.donationAction = async ({ store, body }) => {
 	if (done.error) throw new HttpError(done.missing ? 404 : 400, done.error, done.missing ? 'missing' : 'invalid');
 	return done;
 };
+
+// The feedback board: what readers sent, publishing, status and replies. See
+// ../_feedback/admin.mjs.
+Object.assign(routes, feedbackRoutes);

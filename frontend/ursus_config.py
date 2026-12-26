@@ -692,6 +692,18 @@ ctx["PULSE_DISTRICTS"] = {
     for c in _constituencies
 }
 
+# The feedback board, at /feedback: readers report bugs, suggest features and
+# correct guides; the owner publishes what goes on the board and moves it
+# through under review, planned, in progress and done. The API rides on
+# /api/lost-found. FEEDBACK_LIVE=0 at build time closes it: the pages stay but
+# are noindex, and the guides point to /contact again.
+ctx["FEEDBACK_LIVE"] = env_str("FEEDBACK_LIVE", "1") == "1"
+ctx["FEEDBACK"] = _vocab("_feedback/vocab.mjs")
+# Whether the site can send email, by the same test the function makes
+# (emailer() in api/_lostfound/http.mjs). Until it can, the form does not ask
+# for an address it could never write to. Only a yes or no reaches the pages.
+ctx["FEEDBACK_EMAIL"] = bool(env_str("RESEND_API_KEY") and env_str("LOSTFOUND_FROM"))
+
 # The site's own newsletter list (api/news.mjs, sending through Resend, managed
 # in the admin). A build-time switch like LOSTFOUND_LIVE; while it is off, the
 # NEWSLETTER_ACTION / mailto: sign-up is used instead.

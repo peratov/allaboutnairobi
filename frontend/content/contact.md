@@ -17,6 +17,10 @@ Email **[{{ CONTACT_EMAIL }}](mailto:{{ CONTACT_EMAIL }})**. Please include:
 - what it should say
 - where you got that, if there is a source or you saw it yourself
 
+Or use [the feedback form](/feedback/new), which asks for the same
+things a step at a time. What readers have asked for, and where each idea
+stands, is on [the board](/feedback).
+
 You do not need to be polite about it. A blunt correction is worth more than a
 diplomatic one.
 

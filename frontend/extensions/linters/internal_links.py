@@ -39,6 +39,9 @@ TEMPLATE_PAGES = {
     "seasons",
     # Nairobi Pulse: a template page driven by /api/pulse.
     "pulse",
+    # The feedback board and its form: template pages driven by /api/lost-found.
+    "feedback",
+    "feedback/new",
     # Lost and found: template pages driven by /api/lost-found.
     "lost-and-found",
     "lost-and-found/report",
