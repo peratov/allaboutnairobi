@@ -3,7 +3,7 @@ title: Dentists and eye care in Nairobi
 short_title: Dentists and eye care
 description: Finding a dentist, optician or eye doctor in Nairobi - checking they are registered, what to expect, what insurance covers, and keeping costs down.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Dental and eye care in Nairobi range from large hospital departments to
@@ -92,6 +92,21 @@ Go the same day for sudden loss of sight, flashes and a shower of new floaters, 
 ## Buying glasses
 
 Ask for your prescription **and** your pupil distance in writing. Then compare the lens alone, the coating and the frame as separate prices.
+
+## If you're afraid of the dentist
+
+Many adults are, and dentists know it. Say so when you book, and ask for the first appointment of the day so there's no wait. Agree on a sign, such as a raised hand, that means stop. Ask for the gel before the injection, and for each step to be explained or, if you prefer, not explained. Start with a check-up and a cleaning only.
+
+## Braces
+
+- Take two opinions, one of them from an orthodontist, a dentist with extra training in moving teeth.
+- Ask for the total for the whole treatment, including the monthly visits, broken brackets and the retainer.
+- Ask how long it will take, and what happens if you move away.
+- Avoid "fashion braces" fitted in a salon or by a street operator. They can loosen healthy teeth and cause infection.
+
+## Everyday care that saves the most
+
+Brush twice a day with fluoride toothpaste and spit without rinsing. Keep soda and sweet tea to mealtimes. For the eyes, wear sunglasses in strong sun, and goggles for welding, grinding and slashing grass.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Life insurance and education policies in Kenya explained
 short_title: Life insurance
 description: How life insurance works in Kenya - term, whole life and endowment policies, education policies, last expense cover, insurance relief, and what to check.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Life insurance pays out when someone dies - and some policies also pay out as
@@ -73,6 +73,24 @@ Many employers insure staff for two to four times their yearly pay. It normally 
 ## Before you cancel a savings policy
 
 Ask for three figures in writing: the surrender value today, the value if you stop paying but leave it in place ("paid-up"), and the value at maturity. Cancelling in the first few years can return next to nothing. Sometimes keeping it paid-up and putting new savings elsewhere is the least bad choice.
+
+## Term cover or an education policy: a sum
+
+You can put aside KES 5,000 a month for 15 years. These are illustrations, not quotes:
+
+| | Education policy | Term cover and a fund |
+| --- | --- | --- |
+| Goes to cover and charges | Part of every premium, more in the early years | Say KES 1,000 for the cover |
+| Goes to savings | The rest | KES 4,000 |
+| If you stop in year 2 | Little or nothing back | Savings are all yours |
+| If you die in year 3 | Pays as the policy says | The cover pays, and the savings remain |
+| Needs discipline from you | Less | More |
+
+If you know that you'd raid the fund, the policy's strictness has a value. If not, the second column usually leaves more.
+
+## At the claim
+
+The family needs the death certificate, the policy number, their IDs and bank details, and the insurer's form. Keep beneficiaries up to date, with full names and ID numbers. Money left to a child under 18 goes through a guardian or trustee, so name one.
 
 ## Next
 

@@ -67,6 +67,27 @@ Ambulance on **{{ AMBULANCE_NUMBER }}** (free), Red Cross on **{{ RED_CROSS_EMER
 
 Source: [Kenyans.co.ke on the Rironi to Naivasha opening](https://www.kenyans.co.ke/news/129777-rironi-naivasha-highway-section-be-opened-december-20-ps-kiptoo-announces).
 
+## A day's plan: Nairobi to Kisumu
+
+About 350 kilometres. Times are an example for a normal weekday:
+
+| Time | |
+| --- | --- |
+| 5.15 | Leave, with a full tank |
+| 8.00 | Nakuru. Breakfast, 40 minutes, change driver. |
+| 10.45 | Kericho. Walk, tea, toilet. |
+| 13.00 | Kisumu, before the afternoon storms |
+
+Before Christmas and Easter, add three hours. Tell someone at each end your route, and send a message from every stop.
+
+## With children, elders or a full car
+
+- Stop every 90 minutes for them, not every two hours.
+- Sick bags, wet wipes and a change of clothes go in the front, not the boot.
+- Put heavy bags low and against the seat. Nothing loose on the back shelf.
+- With five people and luggage the car brakes later and overtakes slower. Leave more room for both.
+- Don't let anyone hold a baby on their lap. A car seat belongs on the trip upcountry above all others.
+
 ## Next
 
 - [Breakdowns and towing](/guides/car-breakdowns-and-towing-in-nairobi)

@@ -3,7 +3,7 @@ title: Places of worship in Nairobi
 short_title: Places of worship
 description: Finding a place of worship in Nairobi - churches, mosques, Hindu and Sikh temples and a synagogue - with landmark buildings and visiting etiquette.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Faith is central to life for most Kenyans, and Nairobi has places of worship
@@ -88,6 +88,16 @@ You may be asked to stand and say your name. A smile and "Good morning, I'm visi
 ## Practical things
 
 Friday around 1pm the streets by Jamia Mosque fill, so plan around it. On Sunday mornings parking near big churches is full from eight. Christmas, Easter, Eid and Diwali are the best days to be invited by a neighbour, and to accept.
+
+## Talking about faith with others
+
+You'll probably be asked which church you go to, often in the first conversation. It's friendly, like asking which team you support. You can answer briefly and ask back. If you don't practise any religion, "I'm not a churchgoer, but tell me about yours" usually works better than a debate. At work, meetings may open with a prayer; sit quietly if it isn't yours.
+
+In a mixed family or office, small things matter: ask Muslim guests about halal food, don't plan a lunch meeting in Ramadan, and don't hold an exam on Diwali.
+
+## Help that places of worship offer
+
+You don't always have to be a member. Many run food banks, counselling, clinics, youth football, nurseries, funeral support, language classes and groups for widows or new parents. When you're new or in trouble, ask at the office on a weekday morning. If you have something to give, such as an hour of tutoring, ask there as well.
 
 ## Next
 

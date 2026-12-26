@@ -3,7 +3,7 @@ title: Working remotely from Nairobi
 short_title: Remote work
 description: The Class N digital nomad permit, internet and power backup, coworking spaces, time zones and tax - what remote workers need to know about Nairobi.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi works well as a remote-work base: good fibre in the main areas, a
@@ -86,6 +86,25 @@ In the northern summer, the first three move an hour earlier.
 ## Not going stir-crazy
 
 Working alone in a flat is the part newcomers find hardest. Book a coworking desk for one or two days a week, join a run or a football group, and keep one lunch a week with someone outside work. See [Coworking spaces](/guides/coworking-spaces-in-nairobi). Cafés are fine for email, but buy something every couple of hours, and don't take calls on the speaker.
+
+## What it costs a month: an example
+
+| | KES |
+| --- | --- |
+| Fibre, 40 Mbps | 4,500 |
+| Data on a second network | 1,500 |
+| Coworking, six day passes | 9,000 |
+| Coffee and lunches out | 6,000 |
+| **Total** | **21,000** |
+
+Add a one-off KES 8,000 or so for a small UPS, and a proper chair. Your back will notice the kitchen stool by the second month.
+
+## Common questions
+
+- **Which area is best?** One where fibre from two companies reaches the building. Westlands, Kilimani, Lavington and Kileleshwa are the safest bets.
+- **Can I work from a café in Diani for a week?** Yes, if you test the connection on the first morning and keep a data bundle.
+- **Is it safe to carry a laptop?** In a plain bag, by ride-hailing, yes. Don't open it on a matatu.
+- **My employer wants a fixed address.** Give the lease. A hotel won't do for most payroll teams.
 
 ## Next
 

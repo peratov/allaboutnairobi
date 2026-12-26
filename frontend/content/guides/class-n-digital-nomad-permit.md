@@ -3,7 +3,7 @@ title: Kenya's Class N digital nomad permit, step by step
 short_title: Digital nomad permit
 description: How to get Kenya's Class N digital nomad permit - who qualifies, the income requirement, documents, fees, applying on eFNS, and what you cannot do on it.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya's **Class N permit** lets foreign remote workers live in Kenya while
@@ -91,6 +91,27 @@ An officer has a few minutes for your file. Help them:
 3. Get a KRA PIN, which banks and landlords ask for.
 4. Open an account and register your SIM in your own name.
 5. Write down every day you are in Kenya. You will need the count for tax.
+
+## The cost of a year, roughly
+
+Using the reported fees, and an exchange rate of KES 130 to the dollar as an example:
+
+| | US$ | KES |
+| --- | --- | --- |
+| Processing | 200 | 26,000 |
+| Permit for a year | 1,000 | 130,000 |
+| Police clearance and copies, say | 80 | 10,400 |
+| **Total** | **1,280** | **166,400** |
+
+Health insurance comes on top. Spread over twelve months it's about US$107. If you plan to stay only four months, that's a lot for each month, so compare it with a shorter visit that involves no work.
+
+## Reasons that applications stall
+
+- Income that changes every month, with no letter to explain it.
+- A contract that has expired, or that names an office where you must be present.
+- Bank statements in a language other than English, without a translation.
+- Police clearance older than six months.
+- A visitor's stay that ends before the decision comes. Apply early, and don't overstay while you wait.
 
 ## Next
 

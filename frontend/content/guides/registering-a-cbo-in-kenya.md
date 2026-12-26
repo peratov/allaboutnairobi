@@ -85,6 +85,30 @@ Sources: [Community Groups Registration Act](https://judy.legal/legislation/akn/
 [an FAQ booklet on the Act](https://cff.or.ke/wp-content/uploads/2024/02/CGR-Act-FAQs-booklet.pdf);
 [Citizen Digital on the court ruling](https://citizen.digital/article/high-court-declares-community-groups-registration-act-unconstitutional-n389933).
 
+## The first meeting: an agenda you can use
+
+1. Why we're here, in two minutes
+2. The name, by a show of hands
+3. Three aims, written on a big sheet
+4. The monthly contribution, and the date
+5. Election: chair, secretary, treasurer, one person at a time
+6. Who will go to the office, and by when
+7. Read the decisions aloud. Everyone signs.
+
+An hour and a half is enough. Tea helps.
+
+## Keeping it honest
+
+- Two people count cash, and both sign.
+- Read out the balance at every meeting, with the bank statement on the table.
+- Change officials when the constitution says so, even good ones.
+- Keep a photo of each page of the book on a second phone.
+- Relatives shouldn't hold two of the three offices.
+
+## When it's time to stop
+
+Groups end, and that's no shame. Hold a meeting, pay what you owe, deal with the money and the chairs as the constitution says, close the account, and tell the social development office. Groups that just fade away leave somebody holding a bank account and suspicion.
+
 ## Next
 
 - [Chamas](/guides/chamas-in-kenya)

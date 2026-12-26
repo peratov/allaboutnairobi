@@ -3,7 +3,7 @@ title: Sport and fitness in Nairobi
 short_title: Sport and fitness
 description: Running, cycling, gyms, golf, rugby, football and swimming in Nairobi - where to go, how the altitude affects you, and staying safe outdoors.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya's athletes are famous for a reason, and Nairobi has an active sporting
@@ -91,6 +91,27 @@ Ask in your estate's group for football on Sunday morning. For tennis, squash, s
 ## When to stop
 
 Chest pain, fainting, or breath that doesn't return after five minutes of rest needs a doctor the same day. If you're over 40, or have high blood pressure or diabetes, get a check first. See [Health checks](/guides/health-checks-and-screening-in-nairobi).
+
+## What it costs: three ways to keep fit
+
+| | A month (KES) |
+| --- | --- |
+| Running in the estate, a rope and a mat at home | 0, after about 2,000 for the kit |
+| Forest entry twice a week, with a running group | About 1,500 |
+| Neighbourhood gym | 2,500 to 4,000 |
+| Mall gym with a pool and classes | 8,000 and up |
+
+These are rough guides. Good running shoes matter more than any of it: buy new ones, in the late afternoon when feet are a little larger, and replace them after about 700 km.
+
+## Exercise for people who hate exercise
+
+- Get off the matatu two stops early.
+- Take the stairs at work, down first, then up.
+- Dance in the kitchen for three songs.
+- Garden, wash the car, or play with the children for half an hour.
+- Walk with a friend instead of sitting with one.
+
+The aim for adults is about 150 minutes a week of moving fast enough to breathe harder. Ten minutes at a time counts.
 
 ## More
 

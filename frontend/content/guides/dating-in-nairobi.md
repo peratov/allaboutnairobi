@@ -66,6 +66,20 @@ Test **together**. It's free, quick and strangely romantic. See [HIV testing and
 
 Introductions, *ruracio*, church or the registrar: read [Dowry and customary marriage](/guides/dowry-and-customary-marriage-in-kenya) and [Getting married in Kenya](/guides/getting-married-in-kenya). Then talk about [money](/guides/joint-bank-accounts-in-kenya) before you talk about cakes.
 
+## Messages you can borrow
+
+- **Suggesting a first date:** "Coffee on Saturday at 11, at the Hub? My treat. I've got to leave at half past twelve."
+- **To a friend, before you go:** "Meeting Brian from the app at Java, Valley Arcade, 11am. Here's his picture. I'll text by 1. If I don't, ring me."
+- **Not interested:** "Thanks for a nice morning. I don't feel a spark, but I wish you well."
+- **Moving too fast:** "I'm enjoying this, and I'd like to go slower."
+- **Asked for money:** "I don't send money to people I'm dating."
+
+No answer for four days is an answer. Don't send a fifth message.
+
+## Signs of somebody good
+
+They turn up when they said. They're kind to the waiter. They ask you questions and remember the replies. They have old friends, and you get to meet them. They take "no" without sulking. After two months you're sleeping well, and your phone isn't making you anxious.
+
 ## Next
 
 - [Making friends](/guides/making-friends-in-nairobi)

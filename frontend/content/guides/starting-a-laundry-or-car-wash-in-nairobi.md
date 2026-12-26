@@ -72,6 +72,26 @@ Many car washes sit on **road reserve**. Ask to see the title or lease, or you'l
 
 Sit across the road from a competitor, for a whole Saturday and a Tuesday. **Count** customers, and guess the takings. Then put your figures into the [business viability checker](/tools/business-viability-checker). If it needs 40 cars a day and the other one gets 25, you know.
 
+## What a load really costs
+
+An example for 7 kilos, washed and dried:
+
+| | KES |
+| --- | --- |
+| Water | 10 |
+| Power and gas | 70 |
+| Soap | 35 |
+| Wages | 90 |
+| Rent, a share | 60 |
+| Machine wear and repairs | 40 |
+| **Total** | **305** |
+
+At KES 90 a kilo you'd charge 630, and make about 325. With 6 loads a day it works. With 2, the wages and rent have to be shared between fewer loads, and the same wash costs you far more.
+
+## The same sum for a car wash
+
+If a wash is KES 300, the worker gets 100, and water, soap and power take 50, then each car leaves 150. Rent of KES 45,000 a month needs 300 cars, or about 12 a day, before you've earned anything. Tea and samosas count, so put them on the sheet as well.
+
 ## Next
 
 - [Laundry and dry cleaning](/guides/laundry-and-dry-cleaning-in-nairobi)

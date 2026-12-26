@@ -77,6 +77,29 @@ Many people in Kenya pass every class and never graduate, because of the **thesi
 
 Try one free online course from a known university in the subject. If you finish it in a busy month, you'll probably finish a master's. If you drop it in week two, you have saved a lot of money.
 
+## Will it pay for itself?
+
+An example for a course that costs KES 450,000 in fees and 90,000 in books, fares and data:
+
+| Extra pay a month, after tax | Months to earn back 540,000 |
+| --- | --- |
+| KES 12,000 | 45 |
+| KES 20,000 | 27 |
+| KES 30,000 | 18 |
+
+Count from the day the raise starts, not from the day you enrol. If nobody can tell you what the raise would be, that's an answer too. Learning for its own sake is a fine reason, as long as you're not borrowing for it.
+
+## A week you can keep up
+
+| | Hours |
+| --- | --- |
+| Classes | 6 |
+| Reading | 4 |
+| Assignments | 4 |
+| **Total** | **14** |
+
+That's two evenings and most of Saturday, for two years. Write it into your calendar for the next month and live as if you'd already started. If it breaks by week two, look for a slower course.
+
 ## Next
 
 - [Recognising qualifications](/guides/recognition-of-foreign-qualifications-in-kenya)

@@ -3,7 +3,7 @@ title: Buying wholesale in Nairobi - Nyamakima to Eastleigh
 short_title: Buying wholesale
 description: Where to buy in bulk in Nairobi - cereals at Nyamakima, clothes and household goods in Eastleigh, mitumba at Gikomba, stationery downtown - and how.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Whether you are stocking a shop, feeding a big family or buying for a
@@ -81,6 +81,27 @@ After a few months of steady buying, a wholesaler may give you goods on a week's
 ## In Eastleigh
 
 Shops may show one sample and keep the stock elsewhere. Pay when the goods are in front of you and counted. On Friday around midday many close for prayers.
+
+## Buying as a group
+
+Five households or a small chama can buy like a shop:
+
+1. Agree a short list: rice, beans, sugar, oil, soap, tissue.
+2. Everyone pays *before* the trip, to one person who shares the statement.
+3. Two people go, and photograph the receipts.
+4. Share out the same day with a kitchen scale.
+5. Add the transport to each share. The two who went pay a little less.
+
+## Storing it
+
+- Keep sacks off the floor on a plank, and away from the wall.
+- Move grain to dry drums or buckets with tight lids. Weevils arrive with the sack.
+- Write the date on each container and finish the old one first.
+- Buy only what you'll use in about two months. Mice and mould eat the discount.
+
+## If the goods are bad
+
+Go back the same day with the receipt and the open sack. Most sellers will change it to keep a buyer. After a week, or without a receipt, you're asking for a favour.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: How money market fund interest works in Kenya
 short_title: How MMF interest works
 description: How Kenyan money market funds calculate interest - units, daily accrual, effective annual yield, compounding, fees and withholding tax - with a worked example.
 date_created: 2026-11-10
+date_updated: 2026-12-26
 ---
 
 Your money market fund app shows a balance that creeps up every day, a
@@ -95,6 +96,24 @@ Check that:
 
 If something does not add up, ask the fund in writing. Complaints the fund
 does not resolve can go to the **Capital Markets Authority**.
+
+## Why your first month looks small
+
+Three things confuse new investors:
+
+- **The day you start.** Money sent on a Friday evening may only be counted from Monday. Look for the fund's cut-off time.
+- **The credit date.** Interest builds every day but may only be *added* on the last day of the month. Until then the app may show it on a separate line.
+- **The tax.** The advertised rate is before {{ INTEREST_WHT_RATE|percent }}% is taken.
+
+So KES 10,000 put in on the 20th might show about KES 25 on the 31st. That isn't a mistake: multiply it out over a full year before you judge.
+
+## Comparing two funds fairly
+
+1. Use the *effective annual* yield for both, from the same week.
+2. Look at the average over twelve months, not the best day.
+3. Take off any withdrawal fee for the way you'll really use it.
+4. Check how fast money comes back: same day, or three working days?
+5. On KES 50,000, a difference of half a per cent is about KES 250 a year before tax. A fund that answers the phone may be worth more than that.
 
 ## Next
 

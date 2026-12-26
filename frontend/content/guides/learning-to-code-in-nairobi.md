@@ -3,7 +3,7 @@ title: Learning to code in Nairobi - bootcamps and free courses
 short_title: Learning to code
 description: Ways to learn software development or data skills in Nairobi - paid bootcamps, free programmes, university and TVET courses, communities, and choosing well.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is one of Africa's biggest tech hubs, and there are many ways to
@@ -82,6 +82,27 @@ Junior jobs are fewer than graduates. The ones who get in tend to have three fin
 ## Before you sign with a bootcamp
 
 Ask what you owe if you drop out in week three, whether a lender is involved, and what "placement" means. A three-month unpaid internship shouldn't count as a job.
+
+## What it costs: three routes
+
+| | Money | Time |
+| --- | --- | --- |
+| Self-study | Internet and a used laptop, about KES 40,000 | 9 to 18 months, evenings |
+| Sponsored programme | Internet, transport, sometimes a small fee | 6 to 12 months, many hours a week |
+| Bootcamp | Six figures, plus living costs without a salary | 4 to 8 months, full time |
+
+These are rough guides. The hidden cost of a bootcamp is the income you give up, so count it.
+
+## A portfolio that gets a reply
+
+Three projects are enough, if each has:
+
+1. a link that opens on a phone
+2. a problem that a real person had
+3. a page explaining what you built and what you'd do better
+4. code that someone else can read
+
+Ideas from Nairobi: a chama ledger with an M-Pesa statement import, a price tracker for a mama mboga, a queue for a clinic, a map of water points. Ask the person to use it for two weeks. "Used daily by a shop in Umoja" beats any certificate.
 
 ## Next
 

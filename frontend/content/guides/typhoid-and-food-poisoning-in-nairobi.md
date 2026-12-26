@@ -64,6 +64,22 @@ If several people who ate the same thing fall ill, report it to the **county pub
 Sources: [WHO Africa on the 2025 vaccination campaign](https://www.afro.who.int/node/22070);
 [Gavi on the typhoid vaccine in Kenya](https://www.gavi.org/vaccineswork/how-kenyas-new-typhoid-vaccine-rolled-out-heart-most-risk-communities).
 
+## How much to drink
+
+After each loose stool, on top of normal drinks:
+
+| Who | ORS |
+| --- | --- |
+| Child under 2 | 50 to 100 ml, by spoon or cup |
+| Child of 2 to 10 | 100 to 200 ml |
+| Older children and adults | As much as they want, at least a glass |
+
+If they vomit, wait ten minutes and start again, one spoonful at a time. Make a fresh litre each day and throw away what's left.
+
+## Getting back to normal
+
+Eat small meals as soon as you're hungry, with no need to starve. Skip alcohol, very fatty food and strong coffee for a couple of days. Milk may upset you for a week. Stay off work with food, small children or patients until 48 hours after the last bad stool. If your stomach is still wrong after two weeks, or you're losing weight, ask for a stool test, because parasites such as giardia are common and easily treated.
+
 ## Next
 
 - [Pharmacies and medicines](/guides/pharmacies-and-medicines-in-nairobi)

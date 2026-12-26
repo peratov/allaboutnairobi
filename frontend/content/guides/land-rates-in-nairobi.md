@@ -3,7 +3,7 @@ title: Land rates in Nairobi - how they work and how to pay
 short_title: Land rates
 description: Nairobi land rates explained - the rate on unimproved site value, the 2019 valuation roll, paying, arrears, and the rates clearance you need to sell.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 If you own land or a house in Nairobi, you owe **land rates** to Nairobi City
@@ -84,6 +84,20 @@ People often pay one and think they have paid all. A buyer's advocate checks the
 ## Buying land with old arrears
 
 Ask for a rates statement at the offer stage, not on completion day. If the seller can't pay the arrears first, the agreement can say that your advocate pays the county directly out of the price. That way the clearance certificate is certain, and the seller still gets what is left.
+
+## What arrears grow into
+
+Suppose rates are KES {{ (10000000 * NAIROBI_LAND_RATE / 100)|shillings }} a year and nobody pays for five years. The principal alone is KES {{ (50000000 * NAIROBI_LAND_RATE / 100)|shillings }}, and penalties are added on top every month. Owners often discover it only when they want to sell or to build, and have to find the full sum within days. If you've inherited a plot, ask for the statement this week, not when a buyer appears.
+
+## A small yearly routine
+
+1. Look up the bill in January. Counties often give a discount or a penalty-free period for early payment.
+2. Check the name, plot number and size on it.
+3. Pay before the end of March, and download the receipt.
+4. Save it in the same folder as the title and last year's receipt.
+5. If you live abroad, give one person this job by name.
+
+If you've bought recently, ask for the county's record to be changed to your name. The bill, and any waiver, follow the name on file.
 
 ## Next
 

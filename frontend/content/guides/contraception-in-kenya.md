@@ -74,6 +74,28 @@ Condoms and vasectomy are yours. A vasectomy takes 20 minutes, is done under loc
 
 *This page is general information. A nurse or doctor can match a method to your health.*
 
+## If you miss a pill
+
+For the ordinary combined pill:
+
+| | Do this |
+| --- | --- |
+| One missed, less than two days since the last | Take it now, even if that's two in a day. You're still covered. |
+| Two or more missed | Take one now, leave the others, and use condoms for seven days |
+| You vomited within about three hours | Take another |
+
+The mini-pill has a much shorter margin, sometimes only three hours. Read the leaflet of your own brand, or ask a pharmacist. If you had sex in those days, ask about emergency contraception.
+
+If you miss pills most months, it's not your fault, but it is a sign: a method you don't have to remember will suit you better.
+
+## What to ask the nurse
+
+1. Which methods do you have here today?
+2. What will it do to my periods?
+3. When does it start to work?
+4. How do I stop, and who takes it out?
+5. What will I pay, now and later?
+
 ## Next
 
 - [HIV and sexual health](/guides/hiv-testing-and-sexual-health-in-nairobi)

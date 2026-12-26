@@ -63,6 +63,27 @@ Meet new people in public first. Watch out for those who are your best friend in
 
 Being lonely for some months after a move is normal. If you're not sleeping, not eating or can't see a point, that's something else, and it can be helped. Befrienders Kenya is on **0722 178 177**. See [Mental health support](/guides/therapy-and-mental-health-in-nairobi).
 
+## Your first six weeks
+
+| Week | Do this |
+| --- | --- |
+| 1 | Learn three neighbours' names. Join one weekly group. |
+| 2 | Go again. Stay for the tea afterwards. |
+| 3 | Add a second group, something quieter |
+| 4 | Ask one person for a coffee, with a day and a place |
+| 5 | Go to a birthday, church event or match you're half dreading |
+| 6 | Invite four people to something simple |
+
+Then carry on with the things you liked and drop the rest.
+
+## Messages that get a yes
+
+- "Four of us are walking in Karura on Saturday at 8, and there's space in the car. Coming?"
+- "You mentioned that book. I've finished it. Shall we swap over lunch on Thursday?"
+- "I'm cooking too much on Sunday. Come at one, and bring nothing."
+
+Each has a day, a time and an easy way out. "We should hang out" has none of those.
+
 ## Next
 
 - [First weeks](/guides/your-first-weeks-in-nairobi)

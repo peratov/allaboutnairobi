@@ -74,6 +74,24 @@ Many schools sell **refresher lessons** by the hour, in your car or theirs. They
 
 Source: [The Star on the court order](https://www.the-star.co.ke/news/2026-06-06-court-suspends-ntsa-pesa-print-smart-driving-licence-deal).
 
+## Twenty-four hours of practice, planned
+
+| Hours | What to work on |
+| --- | --- |
+| 1 to 4 | Empty ground: starting, stopping, steering, reversing |
+| 5 to 8 | Quiet estate roads, junctions, bumps |
+| 9 to 12 | Hills, parking, three-point turns |
+| 13 to 16 | Main roads outside rush hour, changing lanes |
+| 17 to 20 | Roundabouts and town traffic |
+| 21 to 22 | Rain or dusk, with the instructor |
+| 23 to 24 | Mock test, with no help |
+
+Show it to the school and ask which hours their package covers. Buy the missing ones, perhaps from the same instructor.
+
+## If you fail
+
+Plenty of good drivers did. Ask what you failed on, and write it down before you leave. Practise that one thing for three hours, then book again. Don't pay for the whole course a second time: ask for a price for the retest and the car only.
+
 ## Next
 
 - [Driving licence](/guides/getting-a-kenyan-driving-licence)

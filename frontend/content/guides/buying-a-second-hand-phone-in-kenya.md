@@ -63,6 +63,26 @@ Update it, set a screen lock, turn on **Find My Device**, write down the IMEI an
 
 For new phones and laptops, see [Buying a phone or laptop](/guides/buying-a-phone-or-laptop-in-nairobi). For paying in bits, see [Phones on credit](/guides/buying-a-phone-on-credit-in-kenya).
 
+## New or used, for the same money
+
+An example with KES 20,000 to spend:
+
+| | New budget phone | Two-year-old flagship |
+| --- | --- | --- |
+| Camera, screen | Fair | Very good |
+| Battery | New | Plan to replace it |
+| Updates left | Perhaps two years | Check. It may be one or two. |
+| Warranty | A year | Days or weeks |
+| Risk | Low | You carry it |
+
+If you'd be in trouble without a phone for a week, buy the new one. If you like a good camera and know a repairer, buy the used one, and keep about KES 3,000 back for a battery.
+
+## A receipt between two people
+
+> 9 February 2027. I, [name, ID], sold a Samsung [model], IMEI [number], to [name, ID] for KES 18,000. It is mine, it is paid for and it is not locked. If this is untrue I will refund the money.
+
+Both sign, and both take a photo of it.
+
 ## Next
 
 - [Buying a phone or laptop](/guides/buying-a-phone-or-laptop-in-nairobi)

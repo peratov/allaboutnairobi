@@ -3,7 +3,7 @@ title: Culture and etiquette in Kenya
 short_title: Culture and etiquette
 description: Greetings, respect for elders, time, dress, photographs, religion and the everyday courtesies that make life in Nairobi easier - plus the plastic bag ban.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is cosmopolitan and relaxed, and nobody expects newcomers to know
@@ -86,6 +86,28 @@ elections; follow the other person's lead.
 ## When there is a death
 
 Say **"pole"** straight away, and call or visit if you know the family. Work and social plans give way to funerals, which are often held upcountry. See [Funerals in Kenya](/guides/funerals-in-kenya).
+
+## Small phrases that open doors
+
+| Say | When |
+| --- | --- |
+| Shikamoo | To someone much older. The answer is *marahaba*. |
+| Hodi! | At an open door, before you go in |
+| Karibu | Welcome. Also "help yourself", if someone is eating. |
+| Pole | Sorry for your trouble, large or small |
+| Pole na kazi | To someone who is working hard |
+| Asante, nimeshiba | Thank you, I'm full |
+
+## Mistakes that newcomers make
+
+- Taking "yes" as agreement when it only means "I've heard you".
+- Eating at a desk without offering any.
+- Filling every silence. It's fine to sit quietly together.
+- Handing something over with the left hand, which some people find rude.
+- Joking about tribes, even when Kenyan friends do.
+- Hugging or holding hands with a partner in public in conservative areas.
+
+If you get it wrong, a smile and "pole" is nearly always enough. People notice that you're trying.
 
 ## Next
 

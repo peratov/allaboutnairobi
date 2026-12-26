@@ -69,6 +69,27 @@ One good piece a week, same day. Answer every comment. Each month look at the be
 Sources: [Nation on YouTube's new thresholds](https://nation.africa/kenya/life-and-style/youtube-tightens-rules-for-kenyan-creators-chasing-online-money-5556794);
 [KFCB on filming licences](https://www.kfcb.go.ke/).
 
+## Your first paid job, on paper
+
+A brand offers KES 30,000 for two videos:
+
+| | KES |
+| --- | --- |
+| Agreed price | 30,000 |
+| Withholding tax taken by the brand | - {{ (30000 * WHT_PROFESSIONAL_RESIDENT / 100)|int|shillings }} |
+| Transport and props | - 3,500 |
+| Editor | - 4,000 |
+| Data | - 1,500 |
+| **In your hand** | **{{ (30000 - 30000 * WHT_PROFESSIONAL_RESIDENT / 100 - 9000)|int|shillings }}** |
+
+If it took 25 hours, divide by 25. Ask for the withholding certificate, because you can count that tax when you file your return.
+
+## A message to a brand
+
+> Hello, I make short videos on cooking for one on a small budget. 6,200 people follow me, mostly in Nairobi, and a normal video gets 3,000 to 5,000 views. I already use your cooking oil. Could I show you an idea for two videos in March? My rate card is attached.
+
+Send it to a person, not to "info@". Try small firms first, since they answer.
+
 ## Next
 
 - [Freelancing](/guides/freelancing-in-kenya)

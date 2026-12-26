@@ -3,7 +3,7 @@ title: Starting a mitumba business in Nairobi
 short_title: Mitumba business
 description: How to start selling second-hand clothes in Nairobi - buying bales at Gikomba, grading, where and how to sell (stalls, online, door to door), costs and risks.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 [[Mitumba]] - second-hand clothes and shoes, mostly imported in bales - is
@@ -85,6 +85,24 @@ Take KES 3,000 to Gikomba at six in the morning, and pick thirty pieces by hand 
 ## Mistakes in the first year
 
 Lending stock to friends, mixing sales money with food money, keeping what doesn't sell for months instead of clearing it at KES 50, and buying five kinds of clothes at once.
+
+## A week in the life of a small seller
+
+| Day | Work |
+| --- | --- |
+| Monday | Count what's left, wash and mend |
+| Tuesday | Gikomba by 6am, pick 40 pieces |
+| Wednesday | Iron, photograph, measure, post |
+| Thursday | Answer messages, send riders |
+| Friday | Estate stall from 4pm |
+| Saturday | The best day. Stall from morning. |
+| Sunday | Rest, and do the book |
+
+It's physical work with early mornings. If you have a job, begin with Tuesday, Wednesday and Saturday only.
+
+## What sells when
+
+Jackets and jumpers from May to August. School shoes and bags in the first week of January, and before each term. Dresses and shirts before Easter and Christmas. Cotton and shorts from December to March. Buy a month ahead, when others aren't looking for it. Keep one box of good pieces out of season, no more: money hanging on a rail can't buy the next bale.
 
 ## Next
 

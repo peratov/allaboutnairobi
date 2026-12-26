@@ -3,7 +3,7 @@ title: Where to buy car parts in Nairobi
 short_title: Car parts
 description: Buying spare parts in Nairobi - Kirinyaga Road and Grogan, Industrial Area dealers, genuine and ex-Japan parts, and avoiding fakes and overcharging.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most cars in Nairobi are Japanese imports, and the city has a huge trade in
@@ -83,6 +83,23 @@ Many brands let you check a code on the box by phone. Do it at the counter.
 ## Is it stolen?
 
 Side mirrors, lights and control units are stolen to order. If someone offers to "find" one like yours by tomorrow, it may be from a car parked nearby, and you could be in trouble for having it. Engrave your own number plate on mirrors and glass.
+
+## Which parts, new or used?
+
+| Part | Buy |
+| --- | --- |
+| Brake pads, discs, hoses | New, a known brand |
+| Tyres | New. Check the date code on the side. |
+| Timing belt, water pump | New, and change them together |
+| Oil and air filters | New, from a shop you trust |
+| Doors, bonnet, lights, mirrors | Used from Japan is fine |
+| Alternator, starter motor | Used and tested, or yours rebuilt |
+| Battery | New, with a warranty card and the date |
+| Shock absorbers | New. Used ones are often as worn as yours. |
+
+## A morning on Kirinyaga Road
+
+Go on a weekday before eleven, with your mechanic or a friend. Leave the car in a proper car park and not with the first person who waves. Ask three shops for the same part number. Pay the shop's till, not the tout who brought you. If you have it fitted there, stay with the car, keep the old part, and drive round the block before you pay for the work.
 
 ## Next
 

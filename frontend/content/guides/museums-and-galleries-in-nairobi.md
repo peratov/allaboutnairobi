@@ -3,7 +3,7 @@ title: Museums and art galleries in Nairobi
 short_title: Museums and galleries
 description: Nairobi's museums and galleries - the National Museum, Nairobi Gallery, Karen Blixen, the Railway Museum, the Archives, Bomas and contemporary art.
 date_created: 2026-11-14
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Nairobi's museums tell the story of Kenya - from the earliest humans to
@@ -80,6 +80,18 @@ You don't need to be rich: prints and small works by young artists cost about as
 4. Anything old or sacred, such as grave posts (*vigango*), shouldn't be bought or taken out of the country at all.
 
 Paintings copied for tourists are sold as "original" at some markets. They're fine as souvenirs, at a souvenir's price.
+
+## With children
+
+Turn the visit into a hunt. Give each child five things to find: an animal with horns, a drum, something older than Grandma, the smallest object, a colour they like. Stop after an hour, while they still want more. The railway carriages and the snakes are the usual favourites. Paint or draw something you saw when you get home.
+
+## Going to an opening
+
+Gallery openings are friendlier than they look. Go at the start time, when the artist is free to talk. You don't need an invitation unless the notice says so, nor any special clothes. "What were you thinking about when you made this?" is a perfectly good question. Nobody expects you to buy.
+
+## If you're short of money
+
+Citizens pay the lowest rates, and the National Archives charge very little. Commercial galleries are free every day. So are the murals: walk along the walls of the arts centres and look up on Ngong Road and in the CBD.
 
 ## Next
 

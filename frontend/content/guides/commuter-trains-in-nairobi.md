@@ -3,7 +3,7 @@ title: Commuter trains in Nairobi - routes, tickets and tips
 short_title: Commuter trains
 description: Using Nairobi's commuter rail - lines to Ruiru, Embakasi, Syokimau, Kikuyu and Limuru, tickets, timetables, the SGR link, and when the train beats the road.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya Railways runs **commuter trains** from **Nairobi Central Station** to
@@ -79,6 +79,22 @@ Have a matatu route in mind for the evening when the train doesn't come.
 Kenya Railways stops the service at holidays, for repairs and during unrest. Over Christmas 2026 it suspended the Limuru, Lukenya, Ruiru, Syokimau and Embakasi trains **from 21 December to 4 January 2027**. It announces this on its social media, often a few days before. Look on Sunday evening for the week ahead.
 
 Sources: [Kenya Railways on commuter fares](https://krc.co.ke/ncr-passenger-train/), [Kenyans.co.ke on the holiday suspension](https://kenyans.co.ke/news/130437-kenya-railways-suspends-train-services-limuru-ruiru-and-3-other-stations)
+
+## Train, matatu or car: one month
+
+For someone living near a station and working in town, 22 days. The matatu and car figures are examples:
+
+| | A month (KES) |
+| --- | --- |
+| Train at KES {{ TRAIN_FARE_SYOKIMAU }} each way | {{ (TRAIN_FARE_SYOKIMAU * 44)|shillings }} |
+| Matatu at KES 100 each way | 4,400 |
+| Car: fuel 400 a day, parking 300 a day | 15,400 |
+
+Many people mix them: train in the morning, when being on time matters, and a matatu home when they're ready.
+
+## Choosing a home near the line
+
+If you're moving and plan to use the train, visit the station at 6am on a working day. Check that the train really stops there, that the path is lit and walked by others, and that a matatu stage is close for the days without trains. Agents like to say "near the railway station" about places where few trains stop. Homes right beside the track shake and are noisy early, so stand in the bedroom when a train passes.
 
 ## Next
 

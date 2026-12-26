@@ -3,7 +3,7 @@ title: How to invest on the Nairobi Securities Exchange
 short_title: Investing on the NSE
 description: How to buy shares on the Nairobi Securities Exchange - opening a CDS account with a stockbroker, placing orders, fees, dividends and tax, and the risks.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 The **Nairobi Securities Exchange (NSE)** lists around 60 companies, including
@@ -89,6 +89,21 @@ Some brokers also have a minimum commission, which takes a bigger bite from very
 A company announces a **book closure date**. You must be on the register by then, and trades take three working days to settle, so buying the day before is too late. The price often drops by about the size of the dividend afterwards, so there is no free money in buying just for the payment.
 
 Source: [Business Daily on single-share trading](https://www.businessdailyafrica.com/bd/markets/capital-markets/nse-drops-minimum-100-shares-trading-rule-6194908)
+
+## A first year, slowly
+
+- **Month 1:** open the account, and buy nothing. Follow five companies you use as a customer.
+- **Month 2:** read one annual report. The chair's letter and the cash flow page tell you most of it.
+- **Month 3:** buy a small amount of one or two.
+- **After that:** add a fixed sum every three months, whatever the news says. Small, frequent orders lose too much in fees.
+- **Month 12:** compare your total, dividends included, with a money market fund. Be honest about which one let you sleep.
+
+## Common questions
+
+- **What if my broker closes?** The shares are in your CDS account, not the broker's. You can move them to another broker.
+- **Can I buy foreign shares?** Not on the NSE. Some licensed brokers offer access. Check the licence and the fees for changing currency.
+- **Can I buy for my child?** Yes, an adult can hold an account for a minor.
+- **Is capital gains tax due on listed shares?** Sales on the NSE have been exempt. Check the current Finance Act before a large sale.
 
 ## Next
 

@@ -71,6 +71,29 @@ A good teacher in a modest school beats a famous curriculum with a bored one. Se
 
 Source: [Tutopiya, quoting KUCCPS](https://www.tutopiya.com/blog/country-guides/cbc-vs-igcse-vs-a-level-kenya/).
 
+## Thirteen years, added up
+
+If fees go up 6% a year, thirteen years cost nearly nineteen times the first year:
+
+| First year | All thirteen |
+| --- | --- |
+| KES 100,000 | About 1.9 million |
+| KES 300,000 | About 5.7 million |
+| KES 800,000 | About 15 million |
+| KES 1,500,000 | About 28 million |
+
+For two children, double it. If the last column makes you go quiet, look at the row above.
+
+## Questions to ask an "international" school
+
+1. Which exam board are you registered with, and may I see the certificate?
+2. How many pupils sat the final exams last year, and what did all of them get?
+3. How many teachers left in the last twelve months?
+4. Where did last year's leavers go, by name of university?
+5. Is Kiswahili taught, and up to which year?
+
+A good school answers in five minutes. A weak one shows you the swimming pool.
+
 ## Next
 
 - [School system](/guides/kenyas-school-system-explained)

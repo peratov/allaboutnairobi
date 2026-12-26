@@ -73,6 +73,23 @@ Fuel, oil every 2,000 kilometres or so, tyres, chain, insurance, parking, SACCO 
 Sources: [Kenyans.co.ke on the boda register](https://www.kenyans.co.ke/news/130432-ntsa-begins-boda-registration-licensing-programme-ahead-2027-deadline);
 [Nairobi City County on its boda boda rules](https://nairobi.go.ke/nairobi-city-county-moves-to-streamline-boda-boda-sector-with-new-regulations).
 
+## Cash or credit: the real difference
+
+An example for a bike that costs KES 180,000 in cash:
+
+| | KES |
+| --- | --- |
+| Deposit | 30,000 |
+| 480 a day for 540 days | 259,200 |
+| **Total on credit** | **289,200** |
+| **More than cash** | **109,200** |
+
+If you can save for six months and borrow the rest from a SACCO, you may keep most of that last line.
+
+## A rider's week
+
+Suppose you bring in KES 1,500 a day for six days: 9,000. Take off fuel (2,100), the daily payment (3,360 for seven days), service and tyres (600), and stage and SACCO fees (300). That leaves about KES 2,640. When the loan is finished it's 6,000. So the bike has to last well beyond the loan, and that's why the oil change you skipped costs more than the one you paid for.
+
 ## Next
 
 - [Boda bodas](/guides/boda-bodas-in-nairobi)

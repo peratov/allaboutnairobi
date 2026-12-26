@@ -65,6 +65,27 @@ A Sunday drive takes half of a weekday's time. Going home from a rooftop, leave 
 
 They open monthly and are crowded for six weeks, then settle, or vanish. Read the **latest** reviews, and look at pictures by customers, not by the restaurant. If the only photographs are of a neon sign and a flower wall, eat first.
 
+## What it costs for four
+
+Example prices for adults, with one drink each:
+
+| | Each | Four (KES) |
+| --- | --- | --- |
+| *Choma* place at noon | 1,200 | 4,800 |
+| Café or garden | 1,800 | 7,200 |
+| Hotel buffet | 4,500 | 18,000 |
+| Rooftop: two drinks and a snack | 2,500 | 10,000 |
+
+Check whether children pay half, and from which age.
+
+## A Sunday, end to end
+
+Walk in Karura at eight, while it's cool. Brunch at eleven in Gigiri or Westlands. Home for a sleep. Out again at five by taxi, a drink with the sunset, and soup somewhere downstairs at half past seven. You'll be in bed by ten and the week will start well.
+
+## If somebody's in a wheelchair
+
+Ring and ask about steps, the lift and the toilet door. "It's fine" isn't an answer. Ask for a photo of the entrance. The larger hotels are usually the safest choice, and many rooftops have a last flight of stairs after the lift.
+
 ## Next
 
 - [Food and eating out](/guides/kenyan-food-and-eating-out)

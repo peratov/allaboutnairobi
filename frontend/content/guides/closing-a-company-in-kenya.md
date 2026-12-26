@@ -77,6 +77,26 @@ Keep tax and staff records for at least **five to seven years**, in a box or a c
 
 Source: [Rödl on striking off a Kenyan company](https://roedl.com/insights/deregistration-company-kenya-beneficial-ownership-information-registrar).
 
+## How long it takes: an example
+
+| Month | A small company with no debts |
+| --- | --- |
+| 1 | Tell staff, customers and landlord. Stop orders. |
+| 2 | Collect what you're owed. Pay suppliers and final dues. |
+| 3 | File every return. Ask KRA to cancel the obligations. |
+| 4 | Bring annual returns up to date. Directors' resolution. |
+| 5 | Empty and close the bank account. Apply for striking off. |
+| 6 to 9 | Gazette notice, waiting for objections |
+| 9 or later | Dissolved. Save the letter. |
+
+An untidy company takes longer, mostly because of old returns.
+
+## A note to customers
+
+> After eight good years we're closing on 30 April. Orders placed before 31 March will be delivered. If you've paid a deposit, we'll contact you by 10 April. Warranties: please write to this address until December. Thank you for your trust.
+
+Say it early and plainly. Your name goes with you into whatever you do next.
+
 ## Next
 
 - [Company annual returns](/guides/company-annual-returns)

@@ -3,7 +3,7 @@ title: Getting married in Kenya
 short_title: Getting married
 description: The five kinds of marriage under Kenyan law, how a civil marriage works on eCitizen, the documents foreigners need, and registering a customary marriage.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenyan law recognises five kinds of marriage under the Marriage Act 2014:
@@ -88,6 +88,23 @@ It matters. Someone in a customary marriage with another wife can't have a civil
 ## "Come we stay"
 
 Living together for years doesn't make you married by itself. A court can sometimes **presume** a marriage from long life together, but it's slow, uncertain and often argued at a funeral. If you regard each other as married, register it.
+
+## A timetable for a civil wedding
+
+| When | What |
+| --- | --- |
+| Two months before | Compare every name on every document. Ask the embassy, if one of you is foreign. |
+| Six weeks before | Apply on eCitizen, and give notice |
+| {{ MARRIAGE_NOTICE_DAYS }} days after that | The notice period ends. Book the ceremony. |
+| The week before | Remind the witnesses about their original IDs |
+| The day | Arrive early. The ceremony itself takes minutes. |
+| The week after | Order extra certified copies of the certificate |
+
+You can hold the party on another day. Many couples sign quietly on a Thursday and celebrate on the Saturday.
+
+## Talk about these before the day
+
+Debts and loans each of you has. How much goes to parents, and who decides. Children, and when. Whose name is on the land. Which faith, if any, at home. What happens if one of you is offered a job abroad. None of it is romantic, but couples say it's easier in the month before the wedding than in the year after.
 
 ## Next
 

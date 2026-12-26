@@ -3,7 +3,7 @@ title: Online shopping in Kenya safely
 short_title: Online shopping
 description: How online shopping works in Kenya - marketplaces, supermarket and food delivery, paying safely, returns, buying from abroad, and avoiding social media scams.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Online shopping has taken off in Nairobi, from groceries and takeaway to
@@ -86,6 +86,19 @@ When in doubt, pay on delivery or buy from an established shop.
 ## Big sales
 
 Prices are sometimes raised in October to be "cut" in November. Note the price of anything you want a month before Black Friday. For electronics, compare the exact model number, since a cheaper version with the same name may have half the memory.
+
+## Selling something yourself
+
+- Photograph it in daylight, with the fault shown. It saves arguments.
+- Write the exact model, age and reason for selling.
+- Meet in a busy place in the day, such as a mall entrance or a bank, not at your home.
+- Wait for the money to show in *your* M-Pesa balance. Don't trust the buyer's message.
+- Reset a phone or laptop, and remove your accounts, before you hand it over.
+- Ignore anyone who offers more than you asked and wants you to pay "the courier".
+
+## Shopping list for a cheaper month
+
+Before you press "buy", ask: did I want this yesterday? Leave it in the basket overnight. Compare the price with delivery included against a shop you pass anyway. Turn off the app's notifications, which are written to make you buy at 9pm. For groceries, a weekly order with one delivery fee beats four small ones, and you don't pick up the biscuits by the till.
 
 ## Next
 

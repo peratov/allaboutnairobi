@@ -201,3 +201,10 @@ the same day. About 210 guides are 600 to 699 words.
 
 The new parts are general guidance. Example budgets and prices are illustrations
 and labelled so; they are not survey figures and need no yearly update.
+
+## Guides of 600 to 699 words (26 December 2026)
+
+The 212 guides in this range, 140 live and 72 scheduled, each got one to three new
+sections: worked budgets, decision tables, timetables, sample messages and common
+questions. All are now above 715 words. `kenyan-national-honours` was left alone
+again, as a reference list. Figures in the examples are illustrations, as before.

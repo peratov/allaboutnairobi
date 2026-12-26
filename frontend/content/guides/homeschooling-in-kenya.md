@@ -3,7 +3,7 @@ title: "Homeschooling in Kenya - is it legal?"
 short_title: Homeschooling
 description: Homeschooling in Kenya explained - why its legal status is unclear, the Basic Education Act's school duty, how families homeschool anyway, curricula and exams.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A growing number of families in Nairobi teach their children at home,
@@ -77,6 +77,25 @@ Two to four hours of focused work is enough for a primary child, since there's n
 ## Is it working?
 
 Test your child against a school's past papers twice a year. If they've fallen behind in reading or maths, are often alone, or you're both exhausted, a small school or a tutor pod may be better than going on.
+
+## What it costs in a year
+
+For one primary-age child, as an example:
+
+| | KES |
+| --- | --- |
+| Online school or curriculum | 120,000 |
+| Books, printing, art materials | 25,000 |
+| Better internet, a used laptop | 60,000 |
+| Sport, music, swimming | 40,000 |
+| A tutor, two hours a week | 60,000 |
+| **Total** | **305,000** |
+
+Add the largest cost, which isn't on the list: the income of the parent who stays home. You can do it for far less with library books and a parents' group, or for much more with a full British online school.
+
+## Ending well
+
+Plan the way back before you begin. Which exam will your child sit, and in which year? Will the university or college you have in mind accept it? A child who has followed the Kenyan curriculum can go back to a local school most easily. One who has followed IGCSE will probably need to finish it. Write the answer down and look at it every January.
 
 ## Next
 

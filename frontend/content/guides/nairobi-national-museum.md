@@ -62,6 +62,32 @@ Yes. The lighting is uneven, and a few labels are older than the visitors. But t
 Sources: [National Museums of Kenya, 2026 admission fees](https://museums.or.ke/wp-content/uploads/2026/04/Revision-of-NMK-admission-fees-2026-Website.pdf);
 [Kenyans.co.ke on the Turkana Boy move](https://www.kenyans.co.ke/news/129450-felix-koskei-confirms-uhuru-gardens-site-turkana-boy-exhibit-new-changes).
 
+## Two hours, room by room
+
+| Minutes | |
+| --- | --- |
+| 0 to 10 | Ticket, statue of Leakey, toilets |
+| 10 to 50 | The human story and the skulls |
+| 50 to 70 | Mammals, with Ahmed |
+| 70 to 85 | Birds: choose one wall |
+| 85 to 105 | Cycles of Life and the history rooms |
+| 105 to 120 | Joy Adamson's paintings, and the shop |
+
+With only one hour, do the first two and the mammals.
+
+## A treasure hunt for children
+
+Give each child a pencil and this list:
+
+1. The animal with the longest tusks
+2. A bird that's smaller than your thumb
+3. A tool made of stone
+4. Something a baby would wear
+5. The oldest thing in the building
+6. A snake that you've now decided to avoid
+
+The first with all six chooses the ice cream. It keeps a seven-year-old going for an hour and a half, and the adults usually join in.
+
 ## Next
 
 - [Museums and galleries](/guides/museums-and-galleries-in-nairobi)

@@ -3,7 +3,7 @@ title: Wilson Airport guide - safari and domestic flights
 short_title: Wilson Airport
 description: Flying from Nairobi's Wilson Airport - safari and domestic flights to the Mara, Lamu and beyond, the 15 kg soft-bag rule, getting there, and check-in.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 **Wilson Airport**, off Langata Road about five kilometres from the CBD, is
@@ -83,6 +83,20 @@ You may sit beside the pilot. Seats aren't always numbered, and staff may move p
 ## Coming back
 
 Airstrips have no departure hall. Your camp drives you there and waits. Tell the airline if you have a JKIA flight the same day, and leave a wide gap.
+
+## Which airport is my flight from?
+
+Look at the ticket, because the same airline can use both. The code for Wilson is **WIL**, and for JKIA it's **NBO**. Then check:
+
+- the name of the airline's own building at Wilson, as there are several gates along Langata Road
+- the check-in time, which can be 45 minutes or an hour
+- the weight limit printed on the ticket, not the one a friend remembers
+
+If you go to the wrong airport, call the airline at once. The two are about 30 minutes apart on a good day, and an hour or more on a bad one.
+
+## If the flight is cancelled
+
+Weather and mechanical checks do cancel small planes, and you want them to. Ask for the next seat, tell your camp by phone so that the driver doesn't wait, and ask who pays for a night in the city. Travel insurance usually needs a letter from the airline stating the reason, so get one before you leave the desk.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Changing money in Nairobi - forex bureaus, ATMs and rates
 short_title: Changing money
 description: The best ways to get Kenyan shillings in Nairobi - ATMs, licensed forex bureaus, banks and apps - comparing rates, notes that are refused, and scams.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 The Kenyan shilling (KES) is the only currency used for everyday payments in
@@ -80,6 +80,26 @@ Less than you think. Once you have a local line and [M-Pesa](/guides/mpesa-and-m
 ## Large amounts
 
 Carrying **US$ 10,000 or more** in or out must be declared at customs. Bureaus and banks ask for ID and, above certain sums, where the money came from. For a house deposit or a car, a bank transfer with a rate agreed beforehand is safer and usually better. Ask for the "corporate" or "negotiated" rate. They have one.
+
+## Which way for you?
+
+| You are | Usually best |
+| --- | --- |
+| A tourist for two weeks | One or two larger ATM withdrawals, cards in hotels and malls |
+| On safari | Pay the company by transfer, carry shillings for tips |
+| Moving here | A transfer app until you have a bank account |
+| Paid in dollars | A dollar account, changed when the rate suits you |
+| Flying home with shillings | A bureau in town the day before |
+
+## At the counter
+
+1. Ask, "How many shillings will I get for 200 dollars, after everything?"
+2. Hand over the notes one by one, and count aloud.
+3. Watch the count, then count again yourself before moving away from the glass.
+4. Check a few of the large notes for the thread and watermark.
+5. Put the money away there, not on the pavement.
+
+Don't tell the taxi driver what you changed. If the bureau asks for your passport, that's normal: they must record who you are.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Sectional titles - owning a flat in Kenya
 short_title: Sectional titles
 description: What a sectional title is, how it differs from the old long lease, converting a block under the 2020 Act, the owners' corporation and service charge.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Buying a flat in Nairobi used to mean buying a **long lease** - often 99 or
@@ -83,6 +83,23 @@ The quota also decides voting power on some questions, and your share if the bui
 ## When a neighbour doesn't pay
 
 Unpaid charges put the whole building at risk, because the guards and the lift contract still have to be paid. The corporation can charge interest and claim the debt. What it should not do is cut off water or lock someone out without legal advice. When you **buy**, ask for a letter confirming that the seller has paid up to date.
+
+## If your block hasn't converted: what owners can do
+
+1. Find out who holds the mother title. Search it.
+2. Write to the developer or management company, together, asking for a date and a budget.
+3. Call a meeting of owners, take minutes, and choose three people to follow it up.
+4. Get quotes from a surveyor for the sectional plan and an advocate for the block. Shared by thirty flats, it's far cheaper than doing it alone.
+5. Collect each owner's lease, ID and PIN in one go. Missing papers cause most of the delay.
+6. If the developer refuses, take joint advice about the Environment and Land Court.
+
+An old lease is still a valid right. But a flat with its own title is easier to sell and to borrow against, so buyers offer more for it.
+
+## Common questions
+
+- **Can I knock down a wall?** Not one that carries weight, or that touches a common area, without permission.
+- **Who fixes a leak from upstairs?** The flat above if it's their pipe, the corporation if it's a shared one.
+- **Can a tenant vote?** Normally only owners do.
 
 ## Next
 

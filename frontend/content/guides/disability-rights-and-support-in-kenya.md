@@ -3,7 +3,7 @@ title: Disability rights in Kenya - NCPWD and tax relief
 short_title: Disability rights and support
 description: Registering with the National Council for Persons with Disabilities, the income tax exemption, cash transfers, work rights, education and getting around.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya's Constitution protects the rights of persons with disabilities to
@@ -95,6 +95,21 @@ Name the barrier, the change and the cost. Most changes are small: a ground-floo
 ## If you're a parent
 
 Early help matters most. If your child isn't sitting by nine months, walking by eighteen or using words by two, ask for an assessment now and not "when they start school". Parents' groups for autism, cerebral palsy, Down's syndrome and deafness in Nairobi know which clinics and schools are good, and will tell you frankly.
+
+## Being asked rude questions
+
+You don't owe strangers your medical history. A few answers that work: "I'd rather talk about the job." "Please speak to me, not to my sister." "Ask before you push the chair." If a school, bank or employer refuses you because of a disability, ask for the reason and the person's name, in writing. Then complain to NCPWD, or get free legal advice.
+
+## For businesses that want to do better
+
+- Lay a ramp at the one step by the door. It helps deliveries and prams as well.
+- Keep one table with space for a wheelchair.
+- Train staff to ask, "How can I help?" and then to listen.
+- Put the menu and prices online, where a screen reader can read them.
+- Say on your Google listing whether there's a step, a lift and a usable toilet.
+- Look at the person, not at the helper or interpreter.
+
+Most of these cost almost nothing, and customers who are treated well come back with their families.
 
 ## Next
 

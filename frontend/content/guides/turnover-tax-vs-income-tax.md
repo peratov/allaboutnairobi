@@ -3,7 +3,7 @@ title: Turnover tax vs income tax in Kenya - which is cheaper?
 short_title: Turnover tax vs income tax
 description: How Kenya's turnover tax compares with ordinary income tax for small businesses and sole traders, with worked examples, and how to switch between them.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Small businesses in Kenya with sales between KES
@@ -97,6 +97,30 @@ If KES 250,000 of sales leaves KES 40,000, your margin is 16%. Do it for three m
 - **"I made a loss, so I owe nothing."** Under turnover tax, you do.
 - **"I will switch when it suits me."** Choose, notify KRA, and stay consistent for the year.
 - **"Turnover tax covers my rent income."** It doesn't. Residential rent has its own tax. See [Being a landlord](/guides/being-a-landlord-in-kenya).
+
+## Two shops, one year
+
+Both sell KES 3,000,000 of goods:
+
+| | Wairimu's grocery | Otieno's phone repairs |
+| --- | --- | --- |
+| Cost of goods and parts | 2,450,000 | 900,000 |
+| Rent, wages, power | 300,000 | 700,000 |
+| Profit | 250,000 | 1,400,000 |
+| Turnover tax | {{ (3000000 * TURNOVER_TAX_RATE / 100)|shillings }} | {{ (3000000 * TURNOVER_TAX_RATE / 100)|shillings }} |
+| Income tax | None: relief covers it | Far more than that |
+| Better off with | Income tax | Turnover tax |
+
+Wairimu must keep every eTIMS invoice to prove her costs. Otieno files a simple return every month.
+
+## A monthly habit for either
+
+1. On the last day, download the till and bank statements.
+2. Write total sales and total costs on one line.
+3. Move the tax to a separate account.
+4. File by the 20th for turnover tax, even if sales were nil.
+
+Twenty minutes a month avoids the penalty, and shows you which months are weak.
 
 ## Next
 

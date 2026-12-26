@@ -3,7 +3,7 @@ title: Importing a car to Kenya
 short_title: Importing a car
 description: Importing a used car into Kenya - the age limit, inspection, shipping to Mombasa, KRA duty, clearing and NTSA registration, and when buying locally is simpler.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most cars on Kenyan roads were imported used, mainly from Japan and the UK.
@@ -81,6 +81,27 @@ Pay the exporter's **company** account, never a person or a new account "because
 ## Buying from a yard
 
 Ask for the import papers, a test drive on a rough road, and an inspection by your own mechanic. "Just arrived" cars have sometimes been here two years with the mileage turned back. Match the wear on the pedals and seat with the number on the dial.
+
+## The whole bill: what to put in your sum
+
+Use the calculator for the taxes, and ask for a quote for each of the others:
+
+| Line | Who you pay |
+| --- | --- |
+| Price of the car | Exporter |
+| Inspection, freight and marine insurance | Exporter, usually in one price |
+| Duty, excise, VAT, levies | KRA |
+| Port and shipping line charges | Through the clearing agent |
+| Agent's fee | Clearing agent |
+| Number plates and logbook | NTSA |
+| Transport to Nairobi | Carrier, or fuel and a driver |
+| First service, tyres, battery | Your garage |
+
+Then add 10% for the exchange rate moving while the ship is at sea.
+
+## The first week with the car
+
+Change the oil, filters and coolant, whatever the seller says. Japanese cars often come with summer coolant and tyres that are old though they look new: the four-digit code on the side gives the week and year they were made. Get it insured *before* it leaves the port. Check that the chassis number on the logbook matches the car, digit by digit.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Tax on crypto in Kenya
 short_title: Crypto tax
 description: How crypto is taxed in Kenya since the Digital Asset Tax was repealed - excise on platform fees, income tax on trading and crypto pay, records to keep.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya's crypto tax rules changed in 2025. The headline tax most people heard
@@ -73,6 +73,26 @@ If you trade as a business, your losing trades come off your winning ones, provi
 ## A simple record
 
 One sheet, one line for each deal: date, what, how many, value in shillings, fee, platform, reason. Take the shilling value from the platform on that day and keep a screenshot. Ten minutes a month saves days when the return is due.
+
+## A worked year for someone who trades
+
+Brian's records for the year, in shillings:
+
+| | KES |
+| --- | --- |
+| Sold for | 1,840,000 |
+| What those coins cost him | - 1,560,000 |
+| Platform and M-Pesa fees | - 32,000 |
+| Internet and a course he can't show was for this | Not counted |
+| **Profit** | **248,000** |
+
+He also has a salary. The KES 248,000 is added on top, so it's taxed at the highest rate he already pays. If that's 30%, he owes about KES 74,400. He should have been putting it aside after each good month.
+
+## Common questions
+
+- **I swapped one coin for another. Does that count?** Treat it as a sale at that day's shilling value, and record it.
+- **I was given coins as a gift.** Write down who, when and the value.
+- **I haven't declared earlier years.** Come forward before KRA asks. Penalties are usually lighter, and there are times when KRA offers relief.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: How to do a land search on Ardhisasa in Kenya
 short_title: Land search on Ardhisasa
 description: Step by step - running an official land search on Ardhisasa for Nairobi property, what the result tells you, and the red flags that should stop a sale.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A **land search** is the first check before you buy land, a house or an
@@ -80,6 +80,25 @@ A clean search is necessary but does not prove everything. Also:
 ## Timing
 
 A search is a snapshot of one day. Do one before the offer, one before you sign, and one on the morning the money moves. At this price, three searches are the cheapest protection you can buy.
+
+## Match these, line by line
+
+Put the search, the title copy and the seller's ID side by side:
+
+- the name, spelled the same in all three
+- the ID number
+- the parcel number, digit by digit
+- the size, in hectares. One acre is about 0.405 ha, so an "eighth" is about 0.05.
+- the type of ownership: one person, joint owners or a company
+- the date on the title, which shouldn't be last month for "family land since 1980"
+
+Joint owners must all sign. For a company, search the company register as well, to see who may sell. If the land is matrimonial property, the spouse's consent is needed.
+
+## Common questions
+
+- **Will the owner know that I searched?** The system may notify them, and that's a good thing for owners.
+- **Can I search by the owner's name?** No. You need the parcel number.
+- **The seller gave me a search. Is that enough?** No. Do your own. A PDF is easy to change.
 
 ## Next
 

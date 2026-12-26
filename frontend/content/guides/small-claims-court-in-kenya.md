@@ -3,7 +3,7 @@ title: The Small Claims Court in Kenya
 short_title: Small Claims Court
 description: How to use Kenya's Small Claims Court for claims up to KES 1 million - what it hears, filing a claim yourself, the 60-day timeline, hearings and getting paid.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 If someone owes you money - a client who will not pay, a landlord keeping
@@ -98,6 +98,20 @@ Guides published in 2026 put the filing fee between about KES 200 and KES 1,000,
 A judgment against someone with no job, no bank account and no address is only paper. Find out where they work, bank or trade before you file. If they offer to pay in instalments, have the court record it, so that you can enforce it if they stop.
 
 Source: [The Kenya Times on how the court works](https://thekenyatimes.com/explainers/how-small-claims-court-works-filing-process-cases-covered-and-step-by-step-guide/)
+
+## If someone files against you
+
+1. Don't ignore it. If you don't answer, the court can decide without you.
+2. Read the date by which you must reply, usually within a couple of weeks. Count from the day you were served.
+3. File your response: what you accept, what you don't, and why. Attach your papers.
+4. If they owe *you* money from the same deal, say so. It can be heard at the same time.
+5. If the claim is right but you can't pay it all, offer instalments you can keep.
+
+## Would it be worth it? Three cases
+
+- **A deposit of KES 40,000, with a lease and photos.** Yes. The papers do most of the work.
+- **KES 6,000 to a stranger from Instagram whose number is now off.** Probably not. Report the fraud instead, because you have nobody to serve.
+- **KES 300,000 lent to a friend by M-Pesa, with messages promising to repay.** Yes, but try a mediator or an elder first. A judgment won't save the friendship, and an agreement might.
 
 ## Next
 

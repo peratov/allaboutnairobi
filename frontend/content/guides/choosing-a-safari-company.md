@@ -3,7 +3,7 @@ title: How to choose a safari company in Kenya
 short_title: Choosing a safari company
 description: How to choose a safari operator in Kenya - licences and memberships to check, comparing quotes, vehicles, what's included, paying safely, and red flags.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya has hundreds of safari companies, from one-vehicle operators to large
@@ -86,6 +86,19 @@ Compare how quickly and how fully each one answers. It is a good guide to how th
 ## On the trip
 
 If the driver chases a cheetah, blocks its path or leaves the track for a photo, you can ask them to stop. Drivers often do it because they think guests want it. See [Tipping in Kenya](/guides/tipping-in-kenya) for what to give at the end.
+
+## If the trip isn't what you paid for
+
+1. Tell the guide the same day, calmly, and call the office. A wrong camp or a broken vehicle can often be fixed on the spot.
+2. Photograph what's wrong, and note the time.
+3. Ask for a decision by message: a refund for the lost drive, or an extra one.
+4. Back home, write to the company with your itinerary and photos.
+5. If it's a KATO member, use KATO's complaints process. You can also complain to the TRA.
+6. If you paid by card, ask your bank about a chargeback. There's a time limit.
+
+## Going as a resident
+
+Kenyan citizens and residents pay much lower park fees, so make sure the quote uses that rate, and carry the ID or alien card that proves it. Local tour groups run shared weekend trips to Nakuru, Amboseli and the Mara for much less than the packages aimed at visitors. The same checks apply: a licence, a named camp, and a paybill in the company's name.
 
 ## Next
 

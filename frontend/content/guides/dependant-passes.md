@@ -3,7 +3,7 @@ title: Dependant passes for spouses and children in Kenya
 short_title: Dependant passes
 description: How foreign spouses and children get a dependant's pass in Kenya - who qualifies, the fees, the documents, applying on eFNS, and whether dependants can work.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A **dependant's pass** lets a foreign spouse, child or other dependant live in
@@ -98,6 +98,25 @@ The passes end with it. When a job finishes, the whole family's status is affect
 3. Apply for the new status before the old one runs out.
 
 A few weeks without a valid pass can mean a fine and questions at the airport. See [Leaving Kenya](/guides/leaving-kenya).
+
+## A timetable for a family move
+
+| When | What |
+| --- | --- |
+| 3 months before | Order certified copies of marriage and birth certificates. Get translations. |
+| 2 months before | The employer files the work permit |
+| As soon as it's approved | File the passes, one for each person |
+| On arrival | Keep the entry stamp dates in one place |
+| Weeks 1 to 4 | Endorse the passports, and register the adults |
+
+The family often arrives as visitors while the passes are being processed. Ask the employer's agent whether that will work in your case, and how long the visit lasts, so nobody overstays.
+
+## Common questions
+
+- **My spouse wants to run a small business from home.** That's work, and needs its own permit.
+- **We're separating.** The pass rests on the marriage. Get advice before the divorce is final, above all if you have children in school here.
+- **Can my mother come for six months?** A visitor's stay, extended, may be simpler than a pass.
+- **Who cancels the passes when we go?** You do, or the employer. Ask for proof.
 
 ## Next
 

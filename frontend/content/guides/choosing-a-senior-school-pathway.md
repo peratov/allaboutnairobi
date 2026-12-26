@@ -70,6 +70,23 @@ Senior school also leads to **technical colleges**, where many students earn soo
 
 Source: [The Star on what Grade 10 students take](https://www.the-star.co.ke/news/2025-12-18-what-your-child-will-study-in-grade-10).
 
+## Three children, three choices
+
+- **Amani** likes taking radios apart, and is average at English. STEM, with physics and a technical subject, at a school with a real workshop. University or a polytechnic are both open.
+- **Zuhura** argues well, reads all night and dislikes laboratories. Social sciences, with literature and history. She keeps mathematics going because business and economics may ask for it.
+- **Kiptoo** runs for the county and loves biology. Sports science, with biology and one other science, so that coaching, physiotherapy or teaching stay possible.
+
+None of them had to know the job at the end.
+
+## A page to fill in together
+
+1. Three subjects they enjoy, and three where they do well. Circle the ones in both lists.
+2. Two pathways that use them.
+3. Four schools that teach those combinations, with the distance and the yearly cost.
+4. One worry each, from the parent and from the child.
+
+Do it over a week and not in one evening. Then fill in the online form on a quiet morning, and take a screenshot of what you sent.
+
 ## Next
 
 - [Senior school and Grade 10](/guides/senior-school-and-grade-10-placement)

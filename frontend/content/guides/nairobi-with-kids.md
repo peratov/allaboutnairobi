@@ -3,7 +3,7 @@ title: Nairobi with kids
 short_title: With kids
 description: Family life in Nairobi - wildlife and outdoor places children love, childcare and nannies, health, and practical tips for getting around with children.
 date_created: 2026-09-23
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Nairobi is an easy city to raise children in, if you plan around the traffic.
@@ -91,6 +91,24 @@ children's hour, a cooking session at home, or the museum.
 People often hire a garden, a tent and a bouncy castle, and invite the whole
 class with their parents. A small picnic in the Arboretum or Karura is just as
 welcome. Ask about the charge for groups first.
+
+## What a family Saturday costs
+
+Two adults and two children, residents, as an example:
+
+| | Cheap | Bigger |
+| --- | --- | --- |
+| Place | The Arboretum | Elephants and giraffes |
+| Entry | 200 | 4,000 |
+| Lunch | Picnic, 600 | Garden restaurant, 5,000 |
+| Transport | Matatu, 400 | Ride-hailing, 3,000 |
+| **Total (KES)** | **1,200** | **12,000** |
+
+Children often remember the monkeys at the picnic better.
+
+## Meeting other families
+
+Moving here with small children can be lonely at first. Try the playground at the same hour every week, story time at a library or bookshop, a church or mosque children's group, swimming lessons, or the parents' WhatsApp group in your building. Ask, "Would you like to come to Karura on Sunday?" The first invitation is the hard one. For teenagers, a sports club or scouts works better than anything their parents arrange.
 
 ## Next
 

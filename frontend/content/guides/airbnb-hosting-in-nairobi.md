@@ -3,7 +3,7 @@ title: Airbnb and short-term rentals in Nairobi
 short_title: Airbnb in Nairobi
 description: Staying in or running a short-term rental in Nairobi - what guests should check, and hosts' rules on registration, the tourism levy, tax and building consent.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi has thousands of short-term rentals, from studios in Kilimani to
@@ -89,6 +89,22 @@ So half-full earns **less** than a tenant would. It takes about 18 nights to mat
 ## Problems with guests
 
 Take the platform's payment and a copy of the ID your building asks for. State the number of guests and that parties aren't allowed. Don't install **cameras inside**: it breaks platform rules and the law on privacy. An outside camera must be declared. If you fear for someone in the flat, call the police, not the group chat.
+
+## Before the first guest
+
+Sleep in the flat yourself for one night. You'll find the light that buzzes, the missing bottle opener and the neighbour's rooster. Then put these on one printed page:
+
+- Wi-Fi name and password
+- how the shower, the tokens and the gas work
+- where the rubbish goes, and on which day
+- the guard's number, yours, and the nearest hospital
+- quiet hours, and what the building doesn't allow
+
+## Running it if you don't live nearby
+
+You need two people you trust: one who cleans and one who can be there within half an hour when a lock jams. Pay the cleaner for each turn-round, and ask for a short video of every room afterwards. A management company does all this for a share of the takings. Ask for the share, what it covers, who holds the money, and how you end the contract.
+
+Keep a record of every booking, fee and repair from the first day. You'll need it for the levy, for tax, and to see whether the flat earns anything at all.
 
 ## Next
 

@@ -69,6 +69,25 @@ Then see [Studying abroad](/guides/studying-abroad-from-kenya) and [Applying for
 Sources: [IELTS on the move to computer](https://ielts.org/news-and-insights/updates-to-ielts-test-delivery);
 [ETS on the 2026 TOEFL](https://www.ets.org/toefl/institutions/ibt/upcoming-updates-jan-2026.html).
 
+## Asking for a waiver
+
+> Dear Admissions,
+> I have an offer for MSc Public Health (ID 123456). I completed all my schooling and my degree in English, with a B+ in KCSE English. My university can confirm this in writing. Could you accept that in place of an IELTS score? If not, please tell me the exact test and the lowest score for each part.
+
+Send it before you book. If they say yes, ask whether the visa office will accept the same thing.
+
+## A plan for the essay
+
+With 40 minutes:
+
+| Minutes | |
+| --- | --- |
+| 5 | Underline what's asked. Write your answer in one sentence, and two reasons. |
+| 30 | Introduction, one paragraph for each reason with an example, conclusion |
+| 5 | Check verbs, plurals, articles and full stops |
+
+Write about 260 to 280 words. Longer essays have more mistakes and no more marks. Learn whole topics such as cities, health and schools, and not model answers, because examiners recognise those.
+
 ## Next
 
 - [Studying abroad](/guides/studying-abroad-from-kenya)

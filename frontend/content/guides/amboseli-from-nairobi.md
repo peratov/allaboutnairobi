@@ -62,6 +62,28 @@ To go with a company, read [Choosing a safari company](/guides/choosing-a-safari
 Sources: [The Standard on the court order over KWS fees](https://www.standardmedia.co.ke/courts/article/2001530987/court-bars-kws-from-charging-new-conservation-rates);
 [The Star on the court order](https://the-star.co.ke/counties/rift-valley/2026-07-13-court-halts-kajiado-takeover-of-amboseli-national-park).
 
+## Two nights, hour by hour
+
+| | |
+| --- | --- |
+| **Day 1** | Leave Nairobi at 7. Lunch at camp. Game drive from 4 until dusk. |
+| **Day 2** | At the gate by 6 for the mountain and the elephants. Rest at midday. Observation Hill late in the afternoon. |
+| **Day 3** | Early drive or a walk in a conservancy. Leave by 11, home by 4. |
+
+If you sleep outside the park, plan which days you need to go in, because each one means another fee.
+
+## Sharing the cost
+
+The vehicle is the big fixed expense. An example at KES 15,000 a day for a van with driver and fuel, for three days:
+
+| People | Each |
+| --- | --- |
+| 2 | 22,500 |
+| 4 | 11,250 |
+| 6 | 7,500 |
+
+Fees, beds and food come on top for each person. Three couples travelling together often pay less than one couple on a "budget" tour, and they choose when to stop.
+
 ## Next
 
 <!-- release: guides/tsavo-from-nairobi.md -->

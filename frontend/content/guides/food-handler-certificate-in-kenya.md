@@ -76,6 +76,21 @@ Some counties and big customers also want a short **food safety course**. It is 
 
 It isn't required by law at home, but many families pay for a yearly check-up for a cook or nanny. Ask, offer to pay, and keep the results private. See [Hiring household staff](/guides/hiring-household-staff).
 
+## A wall chart for six staff
+
+| Name | Tested | Expires | Book the next test |
+| --- | --- | --- | --- |
+| Three of the team | January | July | Mid-June |
+| The other three | April | October | Mid-September |
+
+Hang it where the staff can see it, and keep copies of every card in one file by the till. When the inspector comes, the file is the first thing you hand over.
+
+## Common questions
+
+- **Who pays?** Agree it when you hire. Many owners pay, because one closed day costs more than all the tests.
+- **A new cook starts tomorrow. Can they work without it?** Not with food. Let them clean, serve drinks in bottles or learn the till until the result is in.
+- **My certificate is from another county.** Ask the public health office where you now work whether they accept it, before an inspector asks you.
+
 ## Next
 
 - [Starting a food business](/guides/starting-a-food-business-in-nairobi)

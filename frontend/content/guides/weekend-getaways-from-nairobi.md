@@ -3,7 +3,7 @@ title: Weekend getaways from Nairobi
 short_title: Weekend getaways
 description: The best weekend trips from Nairobi - Lake Naivasha, Nanyuki and Mount Kenya, Amboseli, the coast at Diani and Watamu, and more - with how to get there.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is a good base for weekends away: lakes, mountains, wildlife and the
@@ -91,6 +91,24 @@ The Naivasha and Thika roads fill up from about 3pm on Sunday, and on the last d
 - "Full board" means three meals. "Half board" means two. In remote places there is nowhere else to eat.
 - Ask about hot water hours and phone signal if you need to work.
 - Pay a deposit by till or card, and get the cancellation terms in writing.
+
+## What two nights cost: an example
+
+For two residents sharing a car, with a mid-range place to stay:
+
+| | Naivasha | Nanyuki | Diani by air |
+| --- | --- | --- | --- |
+| Transport | 5,000 | 9,000 | 30,000 |
+| Two nights, breakfast | 16,000 | 18,000 | 22,000 |
+| Meals | 7,000 | 7,000 | 10,000 |
+| Entry, boat or guide | 6,000 | 10,000 | 5,000 |
+| **Total (KES)** | **34,000** | **44,000** | **67,000** |
+
+Camping, a self-catering cottage shared by three couples, or going from Sunday to Tuesday can halve it.
+
+## A Friday bag that's always ready
+
+A torch, phone cable, first aid kit, sun cream, repellent, a warm top, swimwear, a corkscrew, wet wipes, a pack of cards, rain jackets, and coffee you like. Add ID and proof of residence. Then a free weekend needs only a phone call. Before you leave, check the tyres and wipers, and turn off the gas and water at home.
 
 ## Next
 

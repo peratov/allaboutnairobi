@@ -3,7 +3,7 @@ title: Moving house in Nairobi - movers, costs and a checklist
 short_title: Moving house
 description: Moving within Nairobi - hiring movers or a lorry, what affects the cost, getting your deposit back, and a checklist for the old home and the new one.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most people in Nairobi move every year or two. A local move is simple if you
@@ -85,6 +85,26 @@ Before the first box goes in, run the taps, flush the toilets, test the shower a
 ## Gas and gates
 
 Movers may refuse full gas cylinders in a closed lorry. Turn the valve off, and carry it upright in an open pickup. Ask both buildings whether they need a gate pass or a letter from the landlord before furniture can leave. Many do.
+
+## What a move costs: an example
+
+A two-bedroom flat from South B to Ruaka, mid-month:
+
+| | KES |
+| --- | --- |
+| Lorry and four loaders | 12,000 |
+| Cartons, tape, bubble wrap | 2,000 |
+| Someone to take down beds and the TV | 1,500 |
+| Lunch and water for the team | 1,000 |
+| Cleaning both places | 2,500 |
+| Internet relocation | 1,500 |
+| **Total** | **20,500** |
+
+On the last Saturday of the month, expect a good deal more, if you can find a lorry.
+
+## With children and pets
+
+Leave them with someone on the day if you can. Pack a child's room last and set it up first, with the same sheets. Let them carry one box of their own. Keep a cat in one closed room at the new place for several days before it goes outside. Walk a dog around the new streets on a lead, and put your current number on its collar before the move.
 
 ## Next
 

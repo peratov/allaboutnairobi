@@ -3,7 +3,7 @@ title: Small business ideas in Nairobi
 short_title: Small business ideas
 description: Common small businesses in Nairobi - food, retail, services and online - with the licences each needs, questions to answer first, and costs people forget.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is full of small businesses, from market stalls to online shops. The
@@ -98,6 +98,22 @@ Now stand by the place you want to rent, and count who walks past with a drink i
 ## Why they close
 
 Not usually a bad product. Rent that was too high, money mixed with the household's, credit to customers who don't pay, and a second branch in the first year. Decide on the day you open what loss would make you stop, and tell someone the figure.
+
+## What you can start with what you have
+
+| You have | Try |
+| --- | --- |
+| KES 5,000 and a free Saturday | Boiled eggs and smokies, picked mitumba, car washing at an estate |
+| KES 30,000 | Baking to order, a mobile salon kit, cleaning with your own machine |
+| KES 150,000 | A small kiosk with stock, tents for hire, a second-hand printer and laptop |
+| A skill and a phone | Tutoring, design, repairs, translation, bookkeeping |
+| A yard or a spare room | Kitchen garden seedlings, storage, a sewing corner |
+
+These are starting points and not promises. Permits, deposits and three months of slow sales come on top.
+
+## Your first twenty customers
+
+Tell the estate group in two sentences: what, how much, when. Give the first five people a fair price, not a free one, and ask each for a sentence you can share. Answer messages within the hour. Deliver when you said you would, even when it rains. In the first month, being reliable is worth more than any advertisement, since most of the competition isn't.
 
 ## Next
 

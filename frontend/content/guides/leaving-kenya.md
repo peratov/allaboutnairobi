@@ -3,7 +3,7 @@ title: Leaving Kenya - a checklist
 short_title: Leaving Kenya
 description: What to sort out before you move away from Nairobi - notice and deposit, bills, tax, NSSF, bank accounts and M-Pesa, your car, permits and pets.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Leaving is easier with a month's head start. Work through this in roughly this
@@ -76,3 +76,19 @@ For a house worker or driver, work out: salary to the last day, notice, untaken 
 ## If you own something here
 
 Give a trusted person or advocate a **limited** power of attorney, for named tasks only. See [Managing things from afar](/guides/kenyans-abroad-managing-things-from-afar).
+
+## Getting the deposit back
+
+Landlords keep deposits most often because nobody agreed on the condition of the flat. So:
+
+1. Find the photos from the day you moved in.
+2. Clean, fill holes, and repaint if the lease says so. Ask what colour first.
+3. Walk through together a week before you go, and list what's left to do.
+4. Get the amount and date by message: "We agree KES 55,000 will be sent by 10 June."
+5. Leave a Kenyan account or a friend's number for the payment.
+
+Don't simply stop paying the last month's rent unless the landlord agrees in writing. See [Tenant rights](/guides/tenant-rights-in-kenya).
+
+## A folder to carry by hand
+
+Passports and permits, birth and marriage certificates, school reports, vaccination cards, medical records, the KRA PIN certificate and last returns, employer's letter, police clearance, NSSF number, and the insurance no-claims letter for your car. Scan it all as well. Shipped boxes can take three months, and these are what you'll be asked for in week one.

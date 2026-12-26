@@ -3,7 +3,7 @@ title: Checking the SIM cards registered in your name in Kenya
 short_title: SIMs in your name
 description: How to see which phone numbers are registered to your ID on Safaricom, Airtel and Telkom, remove lines you don't recognise, and protect yourself from SIM fraud.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Every SIM card in Kenya must be registered to an ID. Fraudsters sometimes
@@ -84,6 +84,23 @@ stop a line when a worker leaves.
 Nobody should be able to look up your lines from your ID number. If someone claims to, they are
 selling data unlawfully or lying. You can complain to the Data Protection Commissioner. See
 [Your data protection rights](/guides/your-data-protection-rights-in-kenya).
+
+## If your SIM has been swapped
+
+Minutes matter. The usual sign is a phone that shows no service in a place where it always works.
+
+1. From another phone, call your network and ask them to block the line.
+2. Call your bank and ask them to stop mobile and card payments.
+3. Go to the network's shop with your ID, and get your number back on a new SIM.
+4. Change the PINs for M-Pesa and mobile banking, then your email password.
+5. Report it at a police station, and keep the OB number.
+6. Ask for statements for that day, and dispute each payment in writing.
+
+Tell your family and your chama as well. The thief may be asking them for money in your name.
+
+## Lines you don't use any more
+
+A number you abandon can be given to someone else after a time. Before that happens, take it off your bank, KRA, eCitizen, email and social media. Otherwise a stranger may receive your one-time codes.
 
 ## Next
 

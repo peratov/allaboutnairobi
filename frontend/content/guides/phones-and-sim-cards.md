@@ -3,7 +3,7 @@ title: Phones, SIM cards and mobile data in Kenya
 short_title: Phones and SIM cards
 description: Getting a Kenyan SIM, choosing between Safaricom, Airtel and Telkom, data bundles, eSIMs, roaming, and what to do if your phone is stolen.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Your phone number is your identity in Kenya. It is how you pay with
@@ -94,3 +94,13 @@ These prices are only an example. The big bundle is the cheapest if you finish i
 ## Going away for months?
 
 Ask the network how long a line can stay unused, leave some airtime on it, and make a small paid transaction regularly.
+
+## Three people, three set-ups
+
+- **A visitor for ten days:** an eSIM or a Safaricom SIM from the airport, one weekly bundle, M-Pesa registered with the passport. Leave your home SIM in for bank codes, with roaming data off.
+- **A new resident:** Safaricom for M-Pesa, a second line for data, both in your own name. Change the registration when your alien card arrives.
+- **A student on a tight budget:** compare night and weekend bundles, download on campus Wi-Fi, and keep calls inside one network with your friends.
+
+## When the network is bad at home
+
+Walk around the flat with a call open and find the best corner. Switch the phone from 4G to 3G or back. Turn on Wi-Fi calling if your phone and network have it. Ask the neighbours which network works before you sign a lease, because thick stone walls and tall blocks matter more than the coverage map. If it has suddenly got worse, report it with the place and time.

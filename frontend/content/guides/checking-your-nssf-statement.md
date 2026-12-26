@@ -3,7 +3,7 @@ title: How to check your NSSF statement in Kenya and claim benefits
 short_title: NSSF statement and benefits
 description: How to check your NSSF contributions online, fix missing months, pay as a self-employed member, and claim retirement and other NSSF benefits.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 The [[NSSF]] (National Social Security Fund) is Kenya's national pension
@@ -89,6 +89,19 @@ Update who gets the money when you marry, divorce or have a child. It's the part
 ## Tier I and Tier II
 
 Contributions are in two parts. Your employer may send the second to an approved private pension instead. If your NSSF figure looks too small, ask HR about this first.
+
+## What it could be worth
+
+NSSF is a savings scheme, so the pension depends on what went in. As an example, KES 2,000 a month from you and the same from your employer is KES 48,000 a year. Over 25 years that is KES 1.2 million paid in, before any interest. Interest over that time can easily add as much again, but nobody can promise the rate.
+
+That sounds like a lot until you divide it. KES 2.4 million over 20 years of retirement is KES 10,000 a month, and prices will have risen. For most people NSSF is the floor. A private pension, a SACCO or a house goes on top. See [Pensions in Kenya](/guides/pensions-in-kenya).
+
+## When you change jobs
+
+- Give the new employer your existing number. Don't register again.
+- Download the statement in your last week, while payroll still answers your emails.
+- Look again three months later, for the new employer's first payments.
+- Working abroad? You can keep paying as a voluntary member, or leave the money there to earn interest.
 
 ## Next
 

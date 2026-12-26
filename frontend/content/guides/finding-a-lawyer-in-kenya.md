@@ -3,7 +3,7 @@ title: Finding a lawyer in Kenya and checking they're real
 short_title: Finding a lawyer
 description: How to find and check an advocate in Kenya - the LSK practising certificate search, choosing a lawyer, fees and engagement letters, client money, complaints.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 For land deals, contracts, court cases, wills and many official papers you
@@ -97,6 +97,23 @@ In a sale, the seller's advocate may offer to "act for both and save money". Don
 ## Keeping control
 
 Ask for a copy of everything filed. Look up your case number on the Judiciary's e-filing system yourself. Get a message after every court date. If there's silence for two months, write; if you change advocates, you're entitled to your file once fees are settled.
+
+## What will it cost?
+
+Ask which of these ways the advocate charges, and get a ceiling:
+
+- **A fixed fee**, common for a will, an affidavit or a company matter.
+- **A share of the value**, as in land sales, set by the Remuneration Order.
+- **By stage**, for a court case: filing, each hearing, judgment.
+- **By the hour**, mostly larger firms.
+
+A share of what you win, with nothing if you lose, isn't allowed for Kenyan court cases. Then ask what comes on top: court filing fees, searches, transport, valuers and VAT.
+
+## An email to begin with
+
+> *"I'm buying a two-bedroom flat in Kilimani for about KES 9 million. I need an advocate for the buyer. What is your fee, what other costs should I expect, how long does it usually take, and who in your office would do the work?"*
+
+Send the same words to three firms. The one that answers clearly within two days is usually the one that will call you back later, too.
 
 ## Next
 

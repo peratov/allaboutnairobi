@@ -70,6 +70,21 @@ A counsellor or a family mediator can help before and after. See [Mediation in K
 
 Doctors order them for inherited illnesses, such as [sickle cell disease](/guides/sickle-cell-disease-in-kenya), or in some cancers. "Ancestry" kits bought online are a hobby. Read what they do with your data first.
 
+## Reading the report
+
+- **Names, dates and sample numbers** should match your form. Check these first.
+- **A table of markers** shows two numbers for each person. In a true parent and child, one of the numbers matches at each marker.
+- **One mismatch** can be a natural change. The laboratory should explain it and test more markers.
+- **The conclusion** says either "excluded" or gives a probability of 99.9% or more.
+
+Tell the laboratory if the possible fathers are brothers, or father and son. Close relatives share a lot of DNA, and the test has to be planned for it.
+
+## A message to compare prices
+
+> Hello. I need a paternity test for one child and one man. Please tell me the total price, whether it can be used in court, who takes the samples, how many markers you test, and how many days it takes. Are you accredited?
+
+Be careful of anyone who offers a result in an hour, or who asks which answer you would like.
+
 ## Next
 
 - [Custody and maintenance](/guides/child-custody-and-maintenance-in-kenya)

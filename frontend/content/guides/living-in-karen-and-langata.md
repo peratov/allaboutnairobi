@@ -3,7 +3,7 @@ title: Living in Karen and Lang'ata, Nairobi
 short_title: Karen and Lang'ata
 description: What it is like to live in Karen and Lang'ata - houses with big gardens, rents, schools, wildlife on the doorstep, commutes and who each area suits.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Karen and Lang'ata lie on Nairobi's south-western edge, beside Nairobi
@@ -101,6 +101,21 @@ Drive to work at 6.45am on a school day. Karen's roads are narrow, with several 
 ## How people live here, by the census
 
 {% with guide_slug="living-in-karen-and-langata" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
+
+## A trial weekend
+
+Before you move from a flat in town, rent a cottage here for two nights and live normally. Buy milk after dark. Order supper and see how long it takes. Leave for work on Monday from there. Listen: frogs, dogs, church, small aircraft from Wilson. Some people sleep better than they have in years, and others feel cut off by Sunday lunch.
+
+## Renting a cottage on someone's plot
+
+It's a common way to live in Karen for less. Before you agree, settle:
+
+- a separate meter for power, or how the bill is split
+- who pays for water in a dry month
+- the gate at night, guests and parking
+- whose dogs run in the garden, and whether they know you
+- what happens to you if the main house is sold
+- a written lease. Friendly landlords forget what was said.
 
 ## Next
 

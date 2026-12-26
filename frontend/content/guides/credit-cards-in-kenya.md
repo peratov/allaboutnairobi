@@ -3,7 +3,7 @@ title: Credit cards in Kenya - how they work and alternatives
 short_title: Credit cards
 description: How credit cards work in Kenya - who issues them, interest and fees, paying online and abroad, virtual cards linked to M-Pesa, and building a credit record.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Credit cards are much less common in Kenya than in many countries - M-Pesa and
@@ -86,6 +86,23 @@ bank to move it to a loan, which is normally cheaper.
 Block the card in the app first, and then call. Report a charge you don't recognise in
 writing at once, since there is a time limit to dispute it. Ask for the **chargeback** form.
 If the bank won't help, see [Complaining about a bank](/guides/complaining-about-a-bank-in-kenya).
+
+## Card, debit card or M-Pesa?
+
+| For this | Use |
+| --- | --- |
+| Everyday shopping | M-Pesa or a debit card |
+| A hotel or car hire deposit | A credit card. The hold doesn't take your own cash. |
+| A foreign website you don't know | A virtual card with a small limit |
+| An airline ticket | A credit card, for the right to dispute it |
+| School fees or rent | A bank transfer. Card fees add up. |
+| An emergency abroad | A credit card, with a second card kept elsewhere |
+
+## Setting your limit
+
+The bank may offer three times your salary. Ask for about one month's take-home pay, or less. A lower limit caps what a thief can spend, and what you can owe. You can raise it for a big trip and bring it down afterwards. If the bank raises it without asking, you're allowed to say no.
+
+When you stop using a card, clear it, close it in writing, and ask for a letter. A forgotten yearly fee can grow into a bad mark at the credit bureau.
 
 ## Next
 

@@ -3,6 +3,7 @@ title: Working in Kenya - your rights under the Employment Act
 short_title: Working in Kenya
 description: Contracts, leave, notice, overtime, the Nairobi minimum wage and what to do when things go wrong - for employees and employers of domestic staff.
 date_created: 2026-09-22
+date_updated: 2026-12-26
 ---
 
 The Employment Act 2007 sets the floor for every job in Kenya. A contract can
@@ -92,6 +93,22 @@ their employer:
 
 You need a work permit before you start. See
 [Moving to Nairobi](/guides/moving-to-nairobi#if-you-are-coming-to-work).
+
+## Leave, worked out
+
+You started on 1 March and leave on 30 September: seven months. With {{ ANNUAL_LEAVE_DAYS }} days a year, you've earned 21 ÷ 12 × 7, about 12 days. If you've taken 5, you're owed 7 days' pay when you go. An employer can't wipe out leave you've earned simply because you're leaving, though the contract may limit how much you carry from year to year.
+
+## Keep your own file
+
+Every worker should have, at home or in email:
+
+- the signed contract and any letter that changed it
+- all payslips, or M-Pesa messages if there aren't any
+- leave forms, with dates
+- warnings, and your replies
+- the P9 for each year
+
+Most disputes are decided by who has the paper. If you were never given a contract, write down when you began, what you do, the hours and the pay, and send it to your manager: "I'd like to confirm that...". If nobody corrects it, it's evidence.
 
 ## Next
 

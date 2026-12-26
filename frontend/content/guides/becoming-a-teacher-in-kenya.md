@@ -69,6 +69,32 @@ Sources: [The Standard on the new entry rules](https://standardmedia.co.ke/educa
 [Nation on teachers who were locked out](https://nation.africa/kenya/news/education/new-tsc-rules-take-effect-open-window-for-teachers-who-were-locked-out-5688958);
 [Pulse on the six education laws of December 2026](https://www.pulse.co.ke/story/what-six-education-laws-signed-by-ruto-change-for-parents-teachers-students-and-schools-2026120912442650727).
 
+## Six years, honestly
+
+An example of how it can go:
+
+| Year | |
+| --- | --- |
+| 1 to 3 | Diploma, with teaching practice |
+| 4 | TSC number. A board of management post near home, with tuition in the evenings. |
+| 5 | Intern post in another county, on a stipend |
+| 6 | Back in a private school, applying at each round |
+
+Some get a permanent post sooner, above all in the sciences, and others wait longer. Plan a second income that you can stop.
+
+## The demonstration lesson
+
+Private schools often ask for one. In 20 minutes:
+
+1. Write one aim on the board that a child could repeat.
+2. Start with a question or an object, not a definition.
+3. Let the children do something for half of the time.
+4. Learn three names and use them.
+5. Check at the end who has understood.
+6. Finish on time.
+
+The head is watching the children's faces, not your handwriting.
+
 ## Next
 
 - [Special needs education](/guides/special-needs-education-in-kenya)

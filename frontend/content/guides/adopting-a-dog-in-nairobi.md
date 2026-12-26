@@ -81,6 +81,33 @@ Tell the shelter you got it from. Early. Leaving a dog at a gate in Kitengela is
 
 Source: [Nairobi City County Dog Control and Welfare Act](https://kenya.eregulations.org/media/NairobiCityCountyDogControlandWelfareAct_2015.pdf).
 
+## A year in shillings: an example
+
+For a healthy, medium-sized dog:
+
+| | KES |
+| --- | --- |
+| Food, 3,000 a month | 36,000 |
+| Vaccines, deworming, licence | 8,000 |
+| Tick and flea protection | 12,000 |
+| Ten nights with a sitter | 10,000 |
+| Put aside for illness | 12,000 |
+| **Total** | **78,000** |
+| **A month** | **6,500** |
+
+A large dog can cost half as much again. The first year adds a bed, a lead, bowls and perhaps neutering.
+
+## The visit to the shelter
+
+1. Go in old clothes, in the morning, with the whole family.
+2. Ask the staff which dog *they* would choose for you.
+3. Walk it alone, away from the others.
+4. See how it is with a bowl of food, a stranger and a child.
+5. Go home and sleep on it.
+6. Visit the same dog again.
+
+If one member of the family isn't sure, wait. The right dog is worth another month.
+
 ## Next
 
 - [Pets](/guides/pets-in-nairobi)

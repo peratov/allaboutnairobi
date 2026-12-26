@@ -3,7 +3,7 @@ title: Government jobs in Kenya - how to find and apply for them
 short_title: Government jobs
 description: How to find and apply for jobs in Kenya's civil service, Nairobi County, teaching, the police and state corporations - documents needed, and scams.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Government jobs are sought after in Kenya for their security, pension and
@@ -89,6 +89,16 @@ Three lines decide most applications:
 ## At the interview
 
 Bring originals of everything you uploaded. Panels usually score each candidate on the same questions, so answer in full even if it seems obvious. Expect one on the body's mandate, one on national values in Article 10 of the Constitution, and one on a problem you solved. Boards must also think about gender, county and disability balance, so mention a disability if you want it considered.
+
+## Where to look every week
+
+Spend twenty minutes every Monday on the same short list: the PSC portal, your county's public service board, the websites of three state corporations that hire people with your training, and the weekly *MyGov* newspaper supplement, where many public notices appear. Keep a table with the post, the number, the closing date and what you sent. After six months it will show you which grades actually shortlist you.
+
+## If you aren't shortlisted
+
+You may ask why. Write to the board, quote the vacancy number, and ask which requirement you didn't meet. If you believe that the process was unfair, for example that someone without the qualifications was appointed, you can appeal to the PSC on county decisions, or complain to the Ombudsman.
+
+Take a contract or an internship while you wait. A year inside, with a good report, helps more than another certificate.
 
 ## Next
 

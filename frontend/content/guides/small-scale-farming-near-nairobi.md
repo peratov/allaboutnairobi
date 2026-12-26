@@ -61,6 +61,29 @@ Animals and commercial growing may be restricted in town. See [Nairobi county se
 
 One crop, small, one full season, with a notebook. Then the same again, twice the size, if the notebook says so. For animals, see [Poultry](/guides/starting-a-poultry-farm-near-nairobi) and [Dairy](/guides/dairy-farming-near-nairobi).
 
+## One crop, three prices
+
+An example for an eighth of an acre of *sukuma wiki*, with costs of KES 40,000 for seedlings, manure, labour, water and transport, and 1,500 kilos sold:
+
+| Price a kilo | You receive | You keep |
+| --- | --- | --- |
+| KES 40, in the dry months | 60,000 | 20,000 |
+| KES 27 | 40,500 | 500 |
+| KES 15, when everyone has it | 22,500 | - 17,500 |
+
+The same field and the same work. The price decides, so plant for the months when it's scarce, and that means water.
+
+## Questions for the buyer
+
+1. How many kilos, on which days?
+2. What do you reject?
+3. What did you pay in April, and in January?
+4. When do you pay: now, Friday, next month?
+5. Who pays for transport?
+6. If I bring good stuff for six weeks, will you still take it in week seven?
+
+Write down the answers, and ring them again a week before you harvest.
+
 ## Next
 
 - [Poultry farming](/guides/starting-a-poultry-farm-near-nairobi)

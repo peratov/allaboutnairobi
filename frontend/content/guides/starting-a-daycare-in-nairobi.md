@@ -75,6 +75,34 @@ Start with six children. Run it well for a term. Then grow.
 
 Source: [Nairobi City County on the draft childcare regulations](https://nairobi.go.ke/notice-public-participation-proposed-framework-pre-primary-teacher-management-proposed-nairobi-city-county-childcare-facilities-regulations-2025).
 
+## Working out the fee: an example
+
+A daycare with 16 places:
+
+| A month | KES |
+| --- | --- |
+| Rent | 45,000 |
+| Three staff at 18,000 | 54,000 |
+| Food | 20,000 |
+| Water, power, cleaning, nappies | 10,000 |
+| Insurance and licences, a month's share | 5,000 |
+| Repairs and toys | 6,000 |
+| **Total** | **140,000** |
+
+70% of 16 is about 11 children, so the lowest fee is about KES 12,700. When it's full you'd have some KES 63,000 left, and that has to pay you, replace staff who are ill and cover August.
+
+## A day that works
+
+| Time | |
+| --- | --- |
+| 7.00 | Arrivals, quick health check at the door |
+| 8.00 | Breakfast |
+| 9.00 | Songs, blocks, outside |
+| 11.30 | Lunch, wash |
+| 12.30 | Sleep, with someone always in the room |
+| 15.00 | Snack, stories, outside |
+| 17.00 | Going home, by the signed list |
+
 ## Next
 
 - [Daycare and preschool](/guides/daycare-and-preschool-in-nairobi)

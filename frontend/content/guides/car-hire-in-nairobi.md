@@ -3,7 +3,7 @@ title: Car hire in Nairobi - self-drive or with a driver
 short_title: Car hire
 description: How to hire a car in Nairobi - self-drive vs a car with driver, what you need, what it costs, insurance and deposits, 4x4s for safaris, and what to check.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Car hire is widely available in Nairobi, from international brands at JKIA
@@ -95,6 +95,19 @@ The headline was "7,000 a day". The real cost is nearly double. Many hires inclu
 ## If you break down or crash
 
 Move to safety, put out the triangles, and phone the hire company **before** any mechanic or tow truck touches the car. After a crash, take photos and get a police abstract. Without it, the insurance may not pay and you could be charged for everything. See [After a car accident](/guides/after-a-car-accident-in-kenya).
+
+## Checking the company
+
+- Ask for the business name, and pay into that name.
+- See the car, or a video with today's date, before you send a deposit.
+- Ask whose name is on the logbook, and whether the insurance covers cars for hire. Private cover may not pay out for a hired car.
+- Read what others say about getting the deposit *back*. That's where trouble shows.
+
+A small deposit is normal. The full price by M-Pesa to a personal number, for a car you've never seen, is how people get cheated.
+
+## Police stops in a hired car
+
+You need your licence, the hire agreement and proof of insurance, so photograph them all. If you're fined for something you did, it's yours. If it's a dead light or bald tyre, call the hire company at once and let them speak to the officer. When you return the car, ask whether any fine is showing against it, because some arrive weeks later. See [Traffic offences and fines](/guides/traffic-offences-and-fines-in-kenya).
 
 ## Next
 

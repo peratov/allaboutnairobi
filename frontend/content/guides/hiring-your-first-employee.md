@@ -3,7 +3,7 @@ title: Hiring your first employee in Kenya
 short_title: Hiring your first employee
 description: What a small business must do to hire its first employee in Kenya - registering as an employer, the contract, payroll deductions, deadlines and insurance.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Taking on your first employee turns a business into an employer, with
@@ -93,6 +93,20 @@ Try a fixed project, a part-time contract or an outside service first if the wor
 1. Signed contract, copies of ID, KRA PIN, NSSF and SHA numbers, bank details and next of kin.
 2. One page saying what a good first month looks like.
 3. A short talk every Friday during probation. Write down problems as they happen, not on the last day.
+
+## Choosing the right person
+
+1. Write down the three things they'll do every week. Hire for those.
+2. Ask everyone the same five questions, and take notes.
+3. Give a short, paid task that looks like the real work.
+4. Phone the last two employers yourself. Ask, "Would you take them back?"
+5. Check the ID and the certificates that matter.
+
+Don't ask about pregnancy, tribe, religion or HIV status. It's discrimination, and it tells you nothing about the work.
+
+## When it isn't working out
+
+Say so early, privately and with examples. Set out in writing what must change and by when, then meet again. If you still have to end it, follow the contract's notice, give the person a chance to answer with a colleague present, and pay what's due: days worked, unused leave and notice. A dismissal without a hearing can cost you months of salary in court, even when you were right about the work. See [Dismissal and redundancy](/guides/dismissal-and-redundancy-in-kenya).
 
 ## Next
 

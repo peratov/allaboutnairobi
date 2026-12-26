@@ -3,7 +3,7 @@ title: Is crypto legal in Kenya? The law in 2026
 short_title: Crypto and the law
 description: Crypto in Kenya under the VASP Act 2025 - what is legal, who regulates exchanges and wallets, how to check a licence, and how it is taxed.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya is one of Africa's biggest crypto markets, and for years it had no law
@@ -81,6 +81,18 @@ Download your exchange history every few months. A spreadsheet is enough.
 ## Telling your family
 
 If you die, nobody can reset your wallet. Leave a sealed note with your will saying that you own crypto, where, and how a trusted person can find the recovery phrase. Never put the phrase itself in the will, because a will becomes a court document that others can read. See [Making a will](/guides/making-a-will-in-kenya).
+
+## Common questions
+
+- **Can my bank close my account over crypto?** Banks set their own risk rules. Since the law came in, some are more open than others. Ask yours in writing.
+- **Can a shop accept crypto?** It may agree to, but the price and its tax records must still be in shillings.
+- **Is mining legal?** Owning a machine isn't an offence. Power costs usually make it a loss at Kenyan tariffs.
+- **Can I advertise a coin or start one?** That's likely to need a licence. Ask the CMA before you take a shilling from anyone.
+- **Is an exchange abroad allowed to serve me?** It's meant to be licensed here if it targets Kenyans. Check the CMA's list, since that is still changing.
+
+## What the law doesn't do
+
+It doesn't protect you from a falling price, a mistake with an address, a lost phrase or a coin that turns out to be worthless. A licence means that a regulator has checked the business. It says nothing about whether the coin is a good idea.
 
 ## Next
 

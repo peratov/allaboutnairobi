@@ -3,7 +3,7 @@ title: Logbook loans in Kenya and their risks
 short_title: Logbook loans
 description: How logbook loans work in Kenya - borrowing against your car, joint registration with NTSA, the real cost, checking the lender is licensed, and repossession.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A **logbook loan** lets you borrow against a car you own. The lender holds
@@ -84,6 +84,20 @@ The difference is about KES 114,000 before tracker, valuation and legal fees.
 ## Selling the car to get out
 
 Often the best way out is to sell the car yourself, with the lender's written agreement. A private buyer pays more than an auction. The buyer pays the lender directly, the lender releases the logbook, and you keep what is left. Do it at the first missed payment, not the third.
+
+## If they've taken the car
+
+1. Ask for the paperwork: the auctioneer's name and licence, the notice, the amount claimed.
+2. Remove your belongings, and list what stays, such as the radio or spare wheel. Photograph the car.
+3. Ask in writing how much stops the sale, and by what date.
+4. Check the figure: the arrears, the auctioneer's fee and storage. Storage grows every day, so act that day.
+5. If notice wasn't given, or the amount is wrong, see an advocate about stopping the sale.
+
+After an auction, ask for the sale price in writing. Anything above what you owed is yours.
+
+## Is the car worth saving?
+
+A car worth KES 500,000 with KES 400,000 still to pay, and falling in value by KES 6,000 a month, may be better sold today. If you need it to earn, such as a taxi, work out what it brings in after fuel and repairs. If that's less than the instalment, the loan is eating you.
 
 ## Next
 

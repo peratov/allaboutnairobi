@@ -3,7 +3,7 @@ title: Water in Nairobi homes - tanks, boreholes and rationing
 short_title: Water tanks and boreholes
 description: Coping with water rationing in Nairobi - storage tanks, pumps, bowsers, boreholes and their permits, safe drinking water, and what to ask before renting.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Mains water in much of Nairobi does not flow every day. The city's water
@@ -94,6 +94,28 @@ Never climb into a closed tank alone. The air can be bad.
 - Look at a glassful first. Cloudy or smelly water can ruin a clean tank.
 - Buy with neighbours. A full 10,000-litre load is cheaper per litre.
 - Treat all of it as unsafe to drink until it is boiled or filtered.
+
+## Living on 50 litres a day
+
+When the taps have been dry for a week, two people can manage on this:
+
+| Use | Litres |
+| --- | --- |
+| Drinking and cooking | 8 |
+| Washing with a basin | 20 |
+| Dishes, two basins | 8 |
+| Flushing twice with used water | 0 extra |
+| Clothes, a few pieces | 10 |
+| Hands, teeth | 4 |
+
+Keep the water from washing and rinsing in a bucket by the toilet. Don't store drinking water in containers that ever held chemicals.
+
+## When the bill seems wrong
+
+1. Read the meter tonight and again in the morning, with no taps used. If it moved, there's a leak.
+2. Put a little food colouring in the toilet tank. Colour in the bowl after ten minutes means the valve leaks, and it can lose hundreds of litres a day.
+3. Compare the number on the bill with the meter. "Estimated" bills can be corrected.
+4. Send the water company a dated photo, and keep the reference.
 
 ## Next
 

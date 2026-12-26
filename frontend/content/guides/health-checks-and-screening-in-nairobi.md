@@ -3,7 +3,7 @@ title: Health checks and screening in Nairobi
 short_title: Health checks
 description: Where to get a check-up in Nairobi, the screening tests adults should consider - blood pressure, diabetes, cancer - and what SHA and insurance cover.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 High blood pressure and diabetes are rising fast in Kenya, and many people
@@ -80,6 +80,21 @@ A long list of blood tests on a healthy person often finds small oddities that l
 ## Your numbers, in general
 
 Blood pressure under **120/80** is ideal, and 140/90 or more on several days needs a doctor. Fasting sugar under about **5.6 mmol/L** is normal, and 7.0 or more on two tests suggests diabetes. Write results in one notebook with dates. The trend tells a doctor more than any single test.
+
+## A sensible check for about KES 3,000
+
+If you're paying yourself and feel well, ask a clinic to price just these: consultation, blood pressure, weight and waist, fasting sugar or HbA1c, cholesterol, kidney function and a urine dipstick. Get prices from two laboratories, because the same test can cost twice as much a street away. Add an HIV test free at a public facility, and screening that fits your age.
+
+## Bring this to the appointment
+
+- illnesses in parents, brothers and sisters, with the age they began
+- every medicine, herb and supplement
+- how much you smoke and drink, honestly
+- the one thing that worries you. Say it first, not with your hand on the door.
+
+## When something is found
+
+Ask what it's called, how sure they are, what happens if you do nothing, and when to come back. Get the results on paper. Don't start a lifetime of tablets from a screening tent: see a doctor in a clinic, who will repeat the test.
 
 ## Next
 

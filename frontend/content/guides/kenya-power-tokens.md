@@ -3,7 +3,7 @@ title: "Kenya Power: buying tokens, checking a bill, fixing errors"
 short_title: Kenya Power tokens
 description: Buying KPLC tokens by M-Pesa, getting back a token that never came, checking and paying a postpaid bill, meter errors, and reporting a blackout.
 date_created: 2026-09-28
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 Most Nairobi flats have a **prepaid meter**: you buy electricity
@@ -94,6 +94,31 @@ inverters, see [Setting up your home](/guides/setting-up-your-home).
   Tampering and illegal connections are criminal offences.
 - **Kenya Power will not ask** for payment to a personal number or for your
   M-Pesa PIN.
+
+## Where do the units go?
+
+Appliances differ hugely. A rough guide for a small flat:
+
+| Appliance | Units it uses |
+| --- | --- |
+| Instant shower, 10 minutes | About 0.8 |
+| Kettle, one litre | About 0.1 |
+| Iron, half an hour | About 0.5 |
+| Fridge, a whole day | About 1 |
+| TV, 4 hours | About 0.3 |
+| LED bulb, 5 hours | About 0.04 |
+| Phone charge | Almost nothing |
+
+Two people taking ten-minute hot showers every day use nearly 50 units a month on that alone.
+
+## Find a leak in ten minutes
+
+1. Switch everything off at the wall, including the fridge.
+2. Look at the meter. The light should stop blinking.
+3. If it still blinks, something is drawing power. Turn off the breakers one at a time until it stops.
+4. That's the circuit to check. It might be a water heater left on, or a neighbour's wire joined to yours.
+
+If it blinks with your main switch off, tell the landlord and Kenya Power in writing.
 
 ## Next
 

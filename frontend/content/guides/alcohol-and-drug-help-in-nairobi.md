@@ -71,6 +71,29 @@ Most people slip at least once. It is part of getting better. Call someone the s
 
 Many employers would rather help than fire. Ask HR in confidence about an assistance programme, and get a doctor's letter. Being drunk **at work** is still a disciplinary matter.
 
+## What to say when you ring
+
+You don't need to prepare a speech. Any of these will do:
+
+- "I think I drink too much, and I don't know where to start."
+- "My brother is using something, and we're frightened."
+- "I stopped for three weeks and I've started again."
+
+They'll ask what, how much, how often and whether anyone is in danger. You needn't give your name.
+
+## The first two weeks
+
+1. See a doctor before you stop, if you drink every day.
+2. Tell one person who'll answer at 9pm.
+3. Take the bottles, numbers and apps out of the house and the phone.
+4. Change the road home if it passes the bar.
+5. Eat regularly, and drink water. Hunger feels like craving.
+6. When the urge comes, wait 20 minutes and move about. It rises and falls like a wave.
+7. Go to a meeting in the first week, even if you only listen.
+8. Give your payday money to someone you trust, and ask for it back in parts.
+
+Bad sleep and a short temper are normal for a while, and pass.
+
 ## Next
 
 - [Therapy and mental health](/guides/therapy-and-mental-health-in-nairobi)

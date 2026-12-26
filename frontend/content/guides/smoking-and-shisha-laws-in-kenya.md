@@ -3,7 +3,7 @@ title: Smoking, vaping and shisha laws in Kenya
 short_title: Smoking and shisha laws
 description: Where you can and can't smoke in Nairobi, the court fight over shisha, vaping and nicotine pouches, tobacco age limits, the penalties, and help to quit.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya has strict tobacco laws. Smoking in public places is banned, the **shisha
@@ -93,6 +93,21 @@ At KES 400 a day, a year is KES 146,000. That's a term's fees.
 
 Sources: [The Standard on the shisha ruling](https://www.standardmedia.co.ke/national/article/2001553943/high-court-declares-shisha-ban-unconstitutional);
 [allAfrica on the tobacco bill](https://allafrica.com/stories/202612010082.html).
+
+## Smoke in your flat
+
+If a neighbour's smoke comes into your home, start with a friendly word: many don't know. Ask whether they could use the other balcony. Seal gaps around pipes and under the door, and run the kitchen fan. If that fails, look at the building's rules and write to the management. If you're the smoker, a closed window doesn't stop it: smoke travels through shafts and sockets. Go down to the open air, away from the children's play area, and take the ends with you.
+
+## Teenagers and vapes
+
+A vape can look like a pen or a USB stick and smell of fruit. Many contain a lot of nicotine, and a young brain gets hooked quickly. If you find one:
+
+1. Wait until you're calm.
+2. Ask, "What do you like about it?" and listen.
+3. Say what you know and what worries you, in two sentences.
+4. Agree on a plan to stop, and offer help from a doctor or counsellor.
+
+Searching the bag every day teaches hiding. Your own habit will be mentioned, so be ready with an honest answer.
 
 ## Next
 

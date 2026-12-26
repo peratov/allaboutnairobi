@@ -3,7 +3,7 @@ title: Cancer screening and treatment in Nairobi
 short_title: Cancer care
 description: Facing cancer in Nairobi - screening and early signs, where to get diagnosis and treatment, what SHA's cancer package covers, help with costs, and support.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Cancer is one of the leading causes of death in Kenya, and many cases are
@@ -96,6 +96,22 @@ Herbs, "detox", prayer camps and clinics abroad that promise 100% take the most 
 ## For the family
 
 Give jobs, not advice: one person drives, one cooks on Tuesdays, one answers calls. Ask what *they* want to know, and don't hide the diagnosis from the person who has it.
+
+## During treatment: when to call the hospital
+
+Ask your team for a number that is answered at night. Call or go in the same day for:
+
+- a fever or shivering during chemotherapy, even if you feel fairly well. It's an emergency, because the body has little defence against infection.
+- bleeding that doesn't stop, or new bruises everywhere
+- vomiting that keeps water from staying down
+- sudden back pain with weak or numb legs
+- shortness of breath, or a swollen, painful leg
+
+Don't wait for the next clinic, and don't take a tablet for the fever and go back to bed.
+
+## Work, school and daily life
+
+Many people work through part of their treatment. Tell your employer what you can still do and which days you'll miss, and ask for a letter from the doctor. Sick leave is a right: see [Working in Kenya](/guides/working-in-kenya). Plan the week around the bad days, which often follow each session. Eat what you can manage, little and often. Keep one ordinary pleasure in every week that has nothing to do with hospitals.
 
 ## Next
 

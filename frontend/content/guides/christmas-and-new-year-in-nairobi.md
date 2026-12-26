@@ -3,7 +3,7 @@ title: Christmas and New Year in Nairobi - the city in December
 short_title: Christmas and New Year
 description: December in Nairobi - Jamhuri Day, the upcountry exodus, booking travel early, what's open, church, Christmas food, New Year's Eve, and staying safe.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 December changes Nairobi. Schools close, offices wind down, and from mid-month
@@ -93,6 +93,23 @@ It's usual to give something to the guard, cleaner, house worker, caretaker and 
 Take December's pay, and before you spend anything put aside **January's rent, fees, uniforms and fare**. What's left is for Christmas. It feels mean on the 20th and brilliant on 10 January, when half the office is living on tea.
 
 Source: [Kenyans.co.ke on the commuter train suspension](https://kenyans.co.ke/news/130437-kenya-railways-suspends-train-services-limuru-ruiru-and-3-other-stations)
+
+## Leaving the house empty
+
+Do this the evening before, not with the taxi at the gate:
+
+- Turn off the gas at the cylinder and the water at the mains.
+- Unplug everything except the fridge. Empty that too, if you're away for more than two weeks.
+- Take out the rubbish and any food that will smell.
+- Lock the windows upstairs as well.
+- Give one neighbour a key, your number and your dates.
+- Tell the guard who, if anyone, may come in.
+
+Post the holiday photos when you're back.
+
+## Alone at Christmas
+
+Many people in the city are: visitors, students, nurses, guards, and people with nowhere they want to go. Churches welcome strangers that morning, and several hotels serve lunch without needing a group. Invite the others in your building who stayed. A pot of pilau and six plastic chairs is a party. If the day is hard for you, plan one phone call and one walk, and tell someone how you are.
 
 ## Next
 

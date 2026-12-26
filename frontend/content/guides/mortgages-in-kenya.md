@@ -3,7 +3,7 @@ title: Mortgages in Kenya - rates, deposits and KMRC home loans
 short_title: Mortgages
 description: How mortgages work in Kenya - bank and SACCO rates, KMRC-backed affordable home loans, deposits, fees, applying, and diaspora mortgages.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Only a small share of Kenyan homes are bought with a mortgage, mainly because
@@ -86,6 +86,18 @@ Interest on a loan to buy, build or improve the home you live in is deducted fro
 Central Bank survey figures put the average mortgage rate at 13.5% in 2025, with loans anywhere from 7.5% to 19.6%. That gap is the reason to get three written offers.
 
 Source: [PwC on Kenyan tax deductions](https://taxsummaries.pwc.com/Kenya/Individual/Deductions)
+
+## If you fall behind
+
+1. Tell the bank before you miss a payment, not after two.
+2. Ask in writing for what you need: a longer term, interest only for six months, or a pause.
+3. If the bank can't agree, ask for time to sell the house yourself. A private sale almost always brings more than an auction.
+4. Read every notice. The law gives you a fixed time after each one, and the bank must value the property before it sells.
+5. See an advocate early if notices were skipped or the figures look wrong.
+
+## Rent or buy? A quick test
+
+Take the flat you'd buy at KES 8 million. Multiply by the mortgage rate, say 13%: that's about KES 1,040,000 a year, or KES 87,000 a month in interest on the full price. If you can rent the same flat for KES 45,000, buying costs you far more each month in the early years. You're betting that prices will rise, or paying for the security of owning. Both can be good reasons. Just know which one is yours.
 
 ## Next
 

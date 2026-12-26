@@ -3,7 +3,7 @@ title: The alien card - registering as a foreign resident in Kenya
 short_title: Alien card
 description: When foreigners living in Kenya must register for the foreigner certificate (alien card), how to apply on the eFNS portal, documents, biometrics and renewals.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Foreign nationals who live in Kenya get a **foreigner certificate** - widely
@@ -86,6 +86,18 @@ Keep the application receipt with your passport. It shows that you registered in
 - **Change of employer:** a Class D permit is tied to the employer, so a new job means a new permit and a new card.
 - **Children** under 18 don't need the card, but they do need a valid pass.
 - **Carry a photo** of the card, and leave the original at home unless you are going to an office that needs it.
+
+## Common questions
+
+- **I'm staying two months. Do I need it?** No. It's for people who live here for more than {{ ALIEN_REGISTRATION_DAYS }} days.
+- **Does it let me work?** No. The permit does that. The card only shows who you are and that you're registered.
+- **Can I fly with it?** Within Kenya, airlines usually accept it, but carry your passport the first time. For travel abroad you need the passport and the permit.
+- **Can I vote with it?** No. Voting is for citizens.
+- **Is it the same as a Maisha Card?** No. The Maisha Card is the national ID for Kenyan citizens.
+
+## A note for employers and landlords
+
+If you ask a foreign employee or tenant for papers, ask to see the permit as well as the card, and note both expiry dates. Remind them three months ahead. A renewal that starts late can leave someone unable to work for weeks. Store the copies safely, because they are personal data.
 
 ## Next
 

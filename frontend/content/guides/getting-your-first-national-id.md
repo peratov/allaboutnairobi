@@ -3,7 +3,7 @@ title: Getting your first national ID (Maisha Card) at 18
 short_title: First national ID
 description: How young Kenyans get their first ID - now the Maisha Card - at 18 - documents, the chief's letter, the registration office, fingerprints and collection.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 At **18**, every Kenyan citizen should register for a national ID. First-time
@@ -88,6 +88,19 @@ money. Photograph the waiting card.
 The waiting card is not an ID for a bank or M-Pesa. If you need to travel or sit an exam, use
 your birth certificate and school ID. If nothing comes after two months, go back with the slip
 and ask them to trace it.
+
+## A plan for a student in Form Four or Grade 12
+
+- **The term you turn 18:** find your birth certificate, and check the spelling against your school records.
+- **The first holiday after your birthday:** see the chief, then the registration office. Go early in the week.
+- **Before exams and placement:** have the waiting card at least. HELB, universities and KUCCPS ask for an ID number.
+- **When the card comes:** get your KRA PIN and your own phone line, in that order.
+
+Registration teams sometimes visit schools and chiefs' camps. Ask the principal if one is planned.
+
+## Now that you have an ID
+
+You can be asked for it, and it can be misused. Don't lend it to a friend for a SIM card or a loan. Don't send a photo of it to someone offering a job. Don't guarantee a loan as a favour: if they don't pay, you do. Keep a photo of both sides in your email, and carry the card only when you need it.
 
 ## Next
 

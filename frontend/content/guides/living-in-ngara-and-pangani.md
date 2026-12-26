@@ -3,7 +3,7 @@ title: Living in Ngara and Pangani, Nairobi
 short_title: Living in Ngara and Pangani
 description: What it is like to live in Ngara and Pangani, just north of Nairobi's CBD - rents, new apartment blocks, walking to town, safety, markets and daily life.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 **Ngara** and **Pangani** sit just north of the CBD, between the city centre,
@@ -103,6 +103,27 @@ close, so check the noise and the exhaust on the side that faces them.
 ## How people live here, by the census
 
 {% with guide_slug="living-in-ngara-and-pangani" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
+
+## Two rents, one budget
+
+An example for a one-bedroom and a job in the CBD:
+
+| | Ngara | Kasarani |
+| --- | --- | --- |
+| Rent | 30,000 | 18,000 |
+| Fares, 22 days | 0, on foot | 6,600 |
+| Late rides home | 1,500 | 5,000 |
+| **Month** | **31,500** | **29,600** |
+| Time on the road each day | 40 minutes | 2 to 3 hours |
+
+The money is nearly the same. What you're buying is about 40 hours a month.
+
+## Before you sign, go twice
+
+1. On a weekday at 7pm: walk from the stage to the gate. Are other people walking there?
+2. On a Sunday morning: listen from inside the bedroom, with the windows shut. How many loudspeakers?
+
+Ask a tenant how often the lift stops, on which days water comes, and whether the agent answers after the deposit is paid.
 
 ## Next
 

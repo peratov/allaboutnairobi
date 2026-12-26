@@ -3,7 +3,7 @@ title: Nyama choma in Nairobi - how to order it
 short_title: Nyama choma
 description: A guide to nyama choma in Nairobi - goat or beef, ordering by the kilo, kachumbari and ugali, local joints and famous names, and eating it the Kenyan way.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 [[Nyama choma]] - "roasted meat" in Swahili - is Nairobi's favourite way to
@@ -82,6 +82,30 @@ Meat inspected by the county has a **stamp** on it, so look. Choose a busy place
 ## Manners
 
 Wash hands first. Eat with the right hand, share from the board, leave the good ribs for your guests, and let the person who invited you pay once without a fight. You can return it next time.
+
+## What it costs for four: an example
+
+Prices differ a lot between an estate joint and a famous restaurant:
+
+| | KES |
+| --- | --- |
+| Goat, 2 kg at 1,000 | 2,000 |
+| Two ugali, greens, kachumbari | 500 |
+| Eight sodas or waters | 640 |
+| Tip | 200 |
+| **Total** | **3,340** |
+
+That's about KES 835 each. Ask whether roasting is included in the price per kilo.
+
+## Doing it at home
+
+1. Buy goat ribs and leg the same morning. Ask for it in large pieces.
+2. Salt it, and nothing else. A little lemon is allowed.
+3. Light the charcoal 40 minutes early. Cook over grey embers, never flames.
+4. Turn it often, for an hour or more. Move it to the side if fat catches fire.
+5. Rest it for ten minutes, then chop it on a board with rough salt.
+
+Do it outside. A *jiko* on a closed balcony or indoors fills the house with carbon monoxide.
 
 ## Next
 

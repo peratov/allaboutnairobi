@@ -82,6 +82,24 @@ Read it aloud once. Then have a friend read it for mistakes, and call the number
 
 You should never have to **pay** to be shortlisted, interviewed or "processed". Anyone who asks is running a scam. See [Finding a job](/guides/finding-a-job-in-nairobi) for where real jobs are advertised.
 
+## A short example
+
+> **Achieng Mwangi**
+> 07xx xxx xxx, achieng.mwangi@example.com, Nairobi
+>
+> **Profile.** Accounts assistant with two years in retail. Good at reconciling M-Pesa and bank records. Looking for a role in a larger finance team.
+>
+> **Accounts assistant, a supermarket in Kasarani, 2024 to now**
+> Match till, M-Pesa and bank figures daily for three branches.
+> Cut unexplained differences from about ten a week to two.
+> Prepare papers for monthly VAT returns.
+>
+> **Education.** Diploma in Accountancy, 2023. KCSE, B-, 2020.
+>
+> **Skills.** Excel, QuickBooks, Kiswahili, English.
+
+Notice what's there: a job, a number, a result. The name and details are made up, so use the shape and not the words.
+
 ## Next
 
 - [Finding a job](/guides/finding-a-job-in-nairobi)

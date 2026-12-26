@@ -3,7 +3,7 @@ title: How Kenya is governed
 short_title: How Kenya is governed
 description: A plain guide to Kenya's government - the President, Parliament, the courts, the 47 counties, Nairobi City County, and how elections work.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Knowing who is responsible for what makes it much easier to get things done,
@@ -91,6 +91,23 @@ People often take a drain to the chief and an ID to the MCA, and lose a week.
 ## You have a right to be asked
 
 The Constitution requires **public participation** before a budget, a tax or a county law is passed. Notices are in the newspapers and on county pages, often at short notice. You can speak or send a page. The big protests of June 2024 ended with a Finance Bill withdrawn, but quieter comments change clauses every year. Under the **Access to Information Act** you may also ask any public office for a document, and it should answer within 21 days.
+
+## Getting something fixed: an example
+
+The streetlight at your gate has been dark for three months.
+
+1. Note the pole number, the place and the date it failed. Take a photo.
+2. Report it to the county, and write down the reference number.
+3. After two weeks, send the same details to the ward administrator and the MCA.
+4. Ask nine neighbours to send the same message, with the same reference.
+5. Raise it at the next public meeting on the county budget. Ask what the ward was given for lighting this year.
+6. Still dark? Write to the Ombudsman, with your dates.
+
+Most things are solved at step three or four. Anger on social media works sometimes. A reference number and nine neighbours work more often.
+
+## Where to read things for yourself
+
+*Kenya Law* has the Constitution, Acts and judgments, free. *Hansard* records what was said in Parliament. The Controller of Budget reports on what each county really spent. The Auditor-General says what couldn't be explained. They're dull, and much more useful than a rumour.
 
 ## Next
 

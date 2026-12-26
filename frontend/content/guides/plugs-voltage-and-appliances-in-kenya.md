@@ -3,7 +3,7 @@ title: Plugs, voltage and appliances in Kenya
 short_title: Plugs and voltage
 description: Kenya uses UK-style three-pin plugs at 240 volts - what that means for your devices, adapters and converters, power surges, and buying appliances in Nairobi.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya uses the same plugs and voltage as the UK. If you are visiting or
@@ -93,6 +93,25 @@ You'll see people push a two-pin plug in with a pen in the top hole. Don't. It g
 3. Wait **five minutes**, then switch on one at a time.
 
 The surge comes in the first seconds. If lights glow very bright or dim for more than a moment, switch off the main and report it to Kenya Power on 97771.
+
+## Extension leads: how much is too much?
+
+A Kenyan socket and plug are made for 13 amps, about 3,000 watts. Add up what's on the lead:
+
+| Appliance | Watts |
+| --- | --- |
+| Kettle | 2,000 to 2,400 |
+| Iron | 1,200 to 2,000 |
+| Microwave | 1,200 |
+| Heater | 1,500 to 2,000 |
+| Fridge | 100 to 200 |
+| TV, laptop, router together | About 200 |
+
+A kettle and an iron together are already too much. Laptops and chargers are no problem. If a plug or lead feels hot, stop using it. Unroll a coiled lead fully before you connect a heater, and don't run one under a carpet.
+
+## The fuse in the plug
+
+British-style plugs have a small fuse inside. If one appliance dies but the socket works with another, change the fuse first: 3 amps for a lamp, 13 for a kettle. Supermarkets sell them for a few shillings. A fuse that blows twice means that the appliance is faulty.
 
 ## Next
 

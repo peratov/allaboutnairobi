@@ -3,7 +3,7 @@ title: Street food in Nairobi - what to try
 short_title: Street food
 description: Nairobi's best street food - mutura, smokie pasua, mahindi choma, mayai pasua, bhajia, mshikaki and fruit with chilli - where to find it and how to eat safely.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Some of Nairobi's best food costs little and is sold from a roadside grill,
@@ -82,6 +82,27 @@ You will be full for less than the price of one main course in a mall. Pick a li
 ## Diets and allergies
 
 Mutura contains blood and offal. Smokies are usually beef or chicken, but ask if you avoid pork. Oil is shared between fish, meat and potatoes, so strict vegetarians should stick to maize, fruit, nuts and chapati. Groundnuts are everywhere, and stalls can't promise their food is free of them. See [Vegetarian food in Nairobi](/guides/vegetarian-food-in-nairobi).
+
+## What KES 200 buys
+
+An example from an estate stage, as prices differ by area:
+
+| | KES |
+| --- | --- |
+| Boiled egg with kachumbari | 30 |
+| Smokie | 40 |
+| Two bhajia portions, shared | 50 |
+| Roast maize, half | 30 |
+| Mandazi and tea | 40 |
+| **Total** | **190** |
+
+## If your stomach objects
+
+It happens to everyone at some point. Sip water with oral rehydration salts, sold in any chemist for a few shillings. Eat plain rice, bananas or dry bread when you're hungry again. Most cases pass in a day or two. See a doctor for blood, a high fever, signs of dehydration, or if it lasts more than three days, and sooner for a baby, a pregnant woman or an older person. Don't take antibiotics left over from last time.
+
+## Being a good customer
+
+Pay before you eat if it's busy, have small money ready, and don't photograph the seller without asking. Give back the stick and the bowl. Come twice and you'll be a regular.
 
 ## Next
 

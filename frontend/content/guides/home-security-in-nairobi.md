@@ -3,7 +3,7 @@ title: Home security in Nairobi - guards and alarms
 short_title: Home security
 description: How Nairobi homes are secured - guards, alarm and response companies, CCTV, electric fencing and everyday habits - and how to choose a security company.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most homes in Nairobi's middle- and upper-income areas have layers of
@@ -86,6 +86,24 @@ If you rent, ask the landlord in writing to pay for the first three, since they 
 ## Going away
 
 Tell one neighbour and the guard, but not social media. Ask someone to move the bins and open the curtains. Leave a light on a timer, stop deliveries, and lock ladders and garden tools away, since they are the usual way in. Check that your [contents insurance](/guides/home-and-contents-insurance-in-kenya) still covers a house that is empty for more than 30 days. Many policies don't.
+
+## What a sensible budget looks like
+
+For a small house with no estate guard, as an example:
+
+| | Once | A month |
+| --- | --- | --- |
+| Deadlock and stronger door | 12,000 | |
+| Two sensor lights | 5,000 | |
+| Alarm, two panic buttons | 35,000 | 4,000 |
+| Night guard, shared by three houses | | 9,000 |
+| **Total** | **52,000** | **13,000** |
+
+Sharing makes the biggest difference. One guard for a close of six houses costs each a few thousand, and neighbours who know one another are the best alarm there is.
+
+## New staff and workmen
+
+Take a copy of the ID and a reference before the first day. Don't give a full set of keys in the first month. When someone leaves, change the lock and the alarm code the same evening, however friendly the goodbye. If a workman asks who lives here, when you travel or where the safe is, stop the job.
 
 ## Next
 

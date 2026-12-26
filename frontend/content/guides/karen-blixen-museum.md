@@ -62,6 +62,23 @@ On weekday mornings you may have it to yourself. Tour groups come at about eleve
 
 Source: [National Museums of Kenya, 2026 admission fees](https://museums.or.ke/wp-content/uploads/2026/04/Revision-of-NMK-admission-fees-2026-Website.pdf).
 
+## A day in Karen, in the right order
+
+| Time | |
+| --- | --- |
+| 8.30 | The museum, before the groups |
+| 10.00 | Drive towards the elephant orphanage |
+| 11.00 | Elephant orphanage, for its one public hour. Book ahead. |
+| 12.30 | Lunch in Karen |
+| 14.00 | Giraffe Centre |
+| 15.30 | Kazuri Beads on a weekday, or tea in a garden |
+
+Doing it in another order usually means missing the elephants. Keep one driver for the day, and agree the price and the waiting time first.
+
+## Is it worth it?
+
+Yes, if you've read the book, seen the film, or like old houses and gardens. If you haven't, and you have only one day in Nairobi, see the elephants and the National Museum first. Children under ten tend to be done in twenty minutes, though the lawn is good for running. People who use a wheelchair should ring ahead and ask about the steps to the house.
+
 ## Next
 
 - [Museums and galleries](/guides/museums-and-galleries-in-nairobi)

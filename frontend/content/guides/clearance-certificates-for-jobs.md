@@ -3,7 +3,7 @@ title: Clearance certificates for jobs in Kenya
 short_title: Job clearance certificates
 description: The five clearances Kenyan employers and public jobs ask for - what each one is, where to get it and how long it takes, so you are ready for an offer.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Government jobs, county appointments and many private employers ask for a set
@@ -86,6 +86,20 @@ advert or offer letter.
 ## A listing is not the end
 
 A CRB report shows your whole history, not only defaults. An employer can ask why a loan went bad, and a short honest answer with proof of payment usually helps. You can see your own report before anyone else does. See [Checking your CRB status](/guides/checking-your-crb-status).
+
+## What it costs
+
+Budget for the paid ones before you start. Good conduct is KES {{ GOOD_CONDUCT_FEE|shillings }}, the tax certificate is free, and HELB and the credit bureau each charge a fee shown on their own sites. Add transport for the fingerprints, printing, and the commissioner for oaths. If you've been out of work, ask the employer which ones they need *before* an offer and which can wait until after it. Many only want all five from the person they've chosen.
+
+## A sentence for when one is late
+
+> *"I applied for my certificate of good conduct on 4 March, and my receipt is attached. I will send the certificate on the day it is issued."*
+
+Most employers accept proof that you've applied. Send it with the other documents, and don't wait in silence.
+
+## Fake certificates
+
+Never buy one from a "contact". They can be checked online in a minute, a false document is a crime, and people have lost public jobs over one years later. A slow real one beats a fast fake.
 
 ## Next
 

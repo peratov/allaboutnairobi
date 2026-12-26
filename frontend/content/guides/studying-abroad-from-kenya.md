@@ -3,7 +3,7 @@ title: Studying abroad from Kenya - scholarships and visas
 short_title: Studying abroad
 description: How Kenyan students apply to study abroad - choosing a country and course, scholarships, certificates, student visas, proof of funds, and agents.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Every year thousands of Kenyans go abroad to study - for undergraduate
@@ -92,6 +92,21 @@ Families often plan for tuition and are caught out by the rest. Write down each 
 ## Before you leave Nairobi
 
 Get certified copies of your certificates and birth certificate, renew your passport if it has under two years left, and see a dentist, which is often expensive abroad. Keep your Safaricom line alive on roaming so that bank and eCitizen codes still reach you.
+
+## If the visa is refused
+
+Read the letter twice. It names the reason, and the usual ones are:
+
+- **Money** that appeared in the account just before you applied, or that nobody explained. Show where it came from.
+- **Papers** missing or not translated. Send them.
+- **Doubt that you'll study**, because the course doesn't follow from what you did before. Explain the plan in one page.
+- **A false document**, sometimes added by an agent. This can bar you for years.
+
+Tell the university at once and ask to defer. Apply again only when you've fixed the reason named. Sending the same file twice gets the same answer.
+
+## A free alternative worth pricing
+
+Some countries, such as Germany and Norway in part, charge low or no tuition at public universities for certain students, though rules differ and change. You still have to prove living costs. A Kenyan degree followed by a funded master's abroad is another route: scholarships are more common at that level, and you'd go at 24 with work experience, not at 18 with a loan.
 
 ## Next
 

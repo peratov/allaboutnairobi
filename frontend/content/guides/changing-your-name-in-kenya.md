@@ -3,7 +3,7 @@ title: Changing your name in Kenya by deed poll
 short_title: Changing your name
 description: How to change your name legally in Kenya - the deed poll, registration and the Kenya Gazette, updating your ID, passport, KRA and bank accounts.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 People change their names for many reasons: marriage, divorce, religion, or
@@ -83,6 +83,23 @@ Think about certificates that **won't** change: your KCSE and degree will keep t
 ## For a child
 
 Both parents should agree. If one is absent or refuses, a court decides by what's best for the child, not the parent's feelings. Adding a father's name to a birth certificate is a different process, with its own form and his consent or a court order.
+
+## While you're between two names
+
+For some months, half of your papers will say one thing and half another. It's normal, and a small folder solves most of it:
+
+- the deed poll and the Gazette page
+- both IDs, old (a copy) and new
+- a one-line letter: "Jane Wanjiru Kamau, formerly Jane Atieno Kamau, ID number …"
+
+Send that letter to your employer, your school's alumni office and your insurer on the same day, so they have it before a problem comes up. Ask your bank how long it will accept payments in the old name.
+
+## Common questions
+
+- **Can I choose any name?** Nearly. Expect a refusal for a title, or a name meant to deceive.
+- **Does it wipe my debts or my record?** No. It's gazetted partly to stop that.
+- **Can I go back?** Yes, with a new deed poll, new fees and a new round of offices.
+- **Do I need an advocate?** Most people use one, because a badly drafted deed is returned. Ask for the total, including the Gazette fee.
 
 ## Next
 

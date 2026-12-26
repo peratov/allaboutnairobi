@@ -72,6 +72,26 @@ Keep paying the old, undisputed rent while you fight. Falling into arrears loses
 
 When you have the keys, change the locks, and get your [business permit](/guides/nairobi-business-permit) and [insurance](/guides/business-insurance-in-kenya) before the stock.
 
+## The true rent: an example
+
+A stall advertised at KES 40,000 a month, going up 10% a year, before any VAT:
+
+| Over three years | KES |
+| --- | --- |
+| Rent | 1,588,800 |
+| Service charge, 5,000 a month | 180,000 |
+| Goodwill | 200,000 |
+| Fit-out | 150,000 |
+| Lawyer, stamp duty | 25,000 |
+| **Total** | **2,143,800** |
+| **A month** | **59,550** |
+
+So the KES 40,000 shop costs nearly 60,000. Divide by 26 trading days, and you need almost KES 2,300 of *profit* each day before you've paid yourself.
+
+## Count the feet first
+
+Stand outside for an hour at 10am, 1pm and 6pm, on a Tuesday and on a Saturday. Count who passes, who looks and who goes into the shop next door. Ask the neighbours how January was. If the last three tenants left within a year, find one and ask why.
+
 ## Next
 
 - [Nairobi business permit](/guides/nairobi-business-permit)

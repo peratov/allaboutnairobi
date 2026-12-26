@@ -3,7 +3,7 @@ title: Betting in Kenya - the law, the tax and the risks
 short_title: Betting and gambling
 description: Sports betting in Kenya - age and licensing rules, taxes on stakes and winnings, the real odds, warning signs of problem gambling, and where to get help.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Sports betting is hugely popular in Kenya, especially among young people,
@@ -94,6 +94,19 @@ Ask M-Pesa for a statement and mark everything that went to a betting paybill an
 If you slip, begin again the same day. If you've thought of ending your life over debt, call {{ RED_CROSS_EMERGENCY }} or go to a hospital: the debt can be dealt with.
 
 Sources: [EY on the Finance Act 2026](https://globaltaxnews.ey.com/news/2026-1445), [EY on the Finance Act 2025](https://globaltaxnews.ey.com/news/2025-1498)
+
+## If it's someone you love
+
+Pick a calm moment, not the hour after a loss. Say what you've seen, without a lecture: "The rent was short twice, and I'm worried." Then:
+
+- Don't pay the debt in cash. If you help, pay the landlord or the school directly.
+- Protect shared money. Move the rent and fees to an account with your name on it.
+- Offer to sit with them while they close the betting accounts.
+- Look after yourself. You didn't cause it, and you can't stop it for them.
+
+## Teenagers and betting
+
+Nobody under 18 may bet, but many use a parent's or an older friend's line. Check your own M-Pesa statement for paybills you don't know, and keep your PIN private. Explain the sum above with real matches: write down ten "sure" tips on a Friday, and count on Sunday how many were right. It teaches more than a warning does.
 
 ## Next
 

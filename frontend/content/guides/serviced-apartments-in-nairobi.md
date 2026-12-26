@@ -3,7 +3,7 @@ title: Serviced apartments in Nairobi and their cost
 short_title: Serviced apartments
 description: Serviced apartments in Nairobi for a first month or a long stay - the best areas, what they cost compared with hotels and flats, and what to check.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A **serviced apartment** is a furnished flat with hotel-like services:
@@ -90,6 +90,26 @@ Hot water in the shower, water pressure at seven, Wi-Fi in the **bedroom**, nois
 ## For a company booking
 
 Get a proper eTIMS invoice in the company's name, and settle who pays for guests, laundry and an early departure.
+
+## Which area for which stay?
+
+| You're here for | Look in |
+| --- | --- |
+| Meetings in several places | Westlands or Kilimani |
+| The UN or an embassy | Gigiri, Runda, Rosslyn |
+| Hospital treatment | Upper Hill or Parklands |
+| A family holiday | Karen or Lavington |
+| A project at the airport or Industrial Area | South B, South C or along Mombasa Road |
+
+Being ten minutes from your work beats having a better pool.
+
+## Before you hand back the keys
+
+1. Ask for the final bill the day before, and check the extras: laundry, power above the limit, airport car.
+2. Walk through the flat with someone from the desk, and film it.
+3. Check the safe, the shower, the sockets for chargers, and under the bed.
+4. Ask when the deposit comes back, and to which account.
+5. If you liked it, ask for the "returning guest" rate in writing. It's usually lower than any website's.
 
 ## Next
 

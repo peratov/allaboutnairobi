@@ -3,7 +3,7 @@ title: How to register for SHA in Kenya and check your status
 short_title: Registering for SHA
 description: Step by step - registering for SHA by *147# or online, adding family, what you pay if you are self-employed, and checking you are covered.
 date_created: 2026-09-28
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 The [[SHA]] (Social Health Authority) replaced NHIF in October 2024. Every
@@ -95,6 +95,21 @@ service. Ask the hospital what SHA will pay before a planned procedure. See
 [Healthcare in Nairobi](/guides/healthcare-in-nairobi).
 
 Sources: [The Kenya Times on paying SHA by M-Pesa, July 2026](https://thekenyatimes.com/latest-kenya-times-news/how-to-pay-your-sha-contributions-via-m-pesa/); [Faidi HR on the SHA paybill](https://faidihr.com/blog/sha-paybill).
+
+## Fixing the common problems
+
+| What you see | What to try |
+| --- | --- |
+| "Name doesn't match" | Type the first name on the ID, not the one people call you |
+| No code arrives | Use the line registered to that ID. Check for full message storage. |
+| "Already registered" | Someone, perhaps an employer, did it before. Reset the PIN on \*147#. |
+| Employer pays, but you're inactive | Send HR a screenshot and ask for the payment receipt |
+| Child doesn't appear | Check the birth certificate number, then a Huduma Centre |
+| Spouse is on two records | Decide who's the main member, and ask SHA to correct the other |
+
+## Do it for your parents
+
+Sit beside them with both phones. Use their ID and *their* number, and write the PIN on paper in their Bible or drawer. Do the means test truthfully with them, because the monthly sum depends on it. Then dial \*147# together once so they know how to check. Put a reminder in your own phone for the renewal, as cover stops when the payment does.
 
 ## Next
 

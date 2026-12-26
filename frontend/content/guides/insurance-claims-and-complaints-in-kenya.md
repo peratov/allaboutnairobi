@@ -3,7 +3,7 @@ title: Making an insurance claim in Kenya, and complaining
 short_title: Insurance claims
 description: Making an insurance claim in Kenya, what to do when it is refused, complaining to the IRA, and the Policyholders Compensation Fund if an insurer fails.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most insurance disputes in Kenya come down to three things: a claim reported
@@ -78,6 +78,26 @@ Send it by email to the claims team and the complaints address, and keep one thr
 ## Before you sign the discharge form
 
 Signing usually means that you accept the amount in **full and final** settlement. If you disagree, don't sign. Ask how the figure was reached, get your own quote or valuation, and send it. You can also write "accepted without prejudice" and ask for the undisputed part first, though the insurer may refuse.
+
+## Which papers, for which claim
+
+| Claim | You'll be asked for |
+| --- | --- |
+| Stolen phone or laptop | Police abstract, receipt, IMEI or serial number |
+| Burglary | Abstract, photos of the forced door, list with values |
+| Car crash | Abstract, licence, logbook, photos, claim form |
+| Hospital bill | Itemised invoice, receipts, doctor's report |
+| Flood at home | Photos before cleaning, repair quotes |
+| Death | Certificate, burial permit, IDs, policy |
+
+## Do this today, before you need it
+
+1. Film a slow walk through your house, opening cupboards. It takes five minutes and proves what you owned.
+2. Email yourself the receipts and serial numbers of the ten most expensive things.
+3. Save the insurer's claims line and your policy number in your phone.
+4. Find the time limit for reporting in your policy, and write it on the front page.
+
+Never add an item that wasn't there. One false line can sink a true claim, and it's fraud.
 
 ## Next
 

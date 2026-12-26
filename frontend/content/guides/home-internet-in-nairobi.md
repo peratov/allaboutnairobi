@@ -3,7 +3,7 @@ title: Home internet in Nairobi - fibre, 5G and Starlink compared
 short_title: Home internet
 description: How to choose home internet in Nairobi - fibre providers, 5G and 4G routers, Starlink, what plans cost, and what to check before you sign up.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most of Nairobi's apartment areas have **fibre** to the building, and prices
@@ -86,6 +86,24 @@ Most homes are happy with 20 to 40 Mbps. Paying for 100 doesn't help if the rout
 ## Moving or cancelling
 
 Ask before you sign whether you own the router, how much notice they want, and what a relocation costs. Book the move two weeks ahead. Hand the router back and get a receipt, or you may be billed for it.
+
+## Fibre, 5G or Starlink: a first-year sum
+
+An example, with your own prices to be filled in:
+
+| | Start | A month | First year |
+| --- | --- | --- | --- |
+| Fibre, 20 Mbps | 0 | 3,500 | 42,000 |
+| 5G router | 5,000 | 4,000 | 53,000 |
+| Starlink | 30,000 | 6,500 | 108,000 |
+
+Starlink makes sense where nothing else reaches you, not as a faster version of fibre. In a flat it's often impossible, as the dish needs a clear view of the sky.
+
+## Sharing with a neighbour
+
+Two small flats can share one plan if the owner agrees, but many contracts forbid it, and the person whose name is on the bill answers for what's done with it. Turn on the guest network, set a separate password, and agree who calls when it's down.
+
+Change the router's default password on the first day. Half of the "slow internet" in a block is somebody else on your Wi-Fi.
 
 ## Next
 

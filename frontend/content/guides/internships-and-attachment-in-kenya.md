@@ -75,6 +75,26 @@ Then on to [Finding a job in Nairobi](/guides/finding-a-job-in-nairobi), with so
 Sources: [The Star on the July 2026 round](https://the-star.co.ke/news/2026-07-28-state-announces-vacancies-and-internship-openings);
 [The Standard on the larger programme](https://www.standardmedia.co.ke/nairobi/article/2001563119/psc-sets-new-rule-for-50000-public-service-internships).
 
+## What it costs you to work for nothing
+
+An example for twelve weeks, five days a week:
+
+| | KES |
+| --- | --- |
+| Fares, 200 a day | 12,000 |
+| Lunch, 150 a day | 9,000 |
+| Two shirts, shoes | 4,000 |
+| Data and printing | 3,000 |
+| **Total** | **28,000** |
+
+Tell your family this number in January, not in May. A place you can walk to, or one that gives lunch, may be better than a famous name across town.
+
+## If it goes badly
+
+- **You only make tea.** Ask for one task: "Could I sit with Peter on Tuesdays and Thursdays?"
+- **Nobody supervises you.** Tell your college's coordinator in the second week, not the tenth.
+- **Someone makes you uncomfortable.** Write it down, tell the college, and leave if you must. No logbook is worth it.
+
 ## Next
 
 - [Finding a job](/guides/finding-a-job-in-nairobi)

@@ -69,6 +69,25 @@ Work it out: kilometres a month × what you pay for fuel now, against units × y
 Sources: [Citizen Digital on the charging tariff](https://citizen.digital/article/kenya-rewrites-ev-charging-tariff-amid-surge-in-electric-mobility-n390659);
 [tech-ish, state of electric vehicles 2026](https://tech-ish.com/state-of-kenyan-tech-2026/electric-vehicles/).
 
+## A worked comparison
+
+For a car doing 1,000 kilometres a month, with example prices of KES 180 a litre and KES 28 a unit:
+
+| | Petrol | Electric |
+| --- | --- | --- |
+| Use | 80 litres | 150 units |
+| Cost a month | 14,400 | 4,200 |
+| Saved a month | | 10,200 |
+| Saved in a year | | 122,400 |
+
+If the electric car costs KES 600,000 more, that takes about five years to earn back, or a little less with cheaper servicing. At 3,000 kilometres a month it's under two. Put in today's prices, and what your own car really uses.
+
+## Safety and common questions
+
+- **Can I drive it in the rain?** Yes. Deep floods are as bad for it as for any car.
+- **Is charging overnight safe?** With a proper socket and sound wiring, yes. Never use a thin extension lead, and stop if the plug gets hot.
+- **What if I run out?** It needs a flatbed and a charger. Don't let it go under 15%.
+
 ## Next
 
 <!-- release: guides/buying-a-motorbike-in-kenya.md -->

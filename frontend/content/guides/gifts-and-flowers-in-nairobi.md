@@ -73,6 +73,28 @@ Or pay the shop near them by M-Pesa. Their neighbour can carry it over.
 
 *Kitenge* cloth makes the loveliest wrapping there is, and they can use it. Buy a metre in Ngara. See [Fabric and tailors](/guides/fabric-and-tailors-in-nairobi).
 
+## What to give, by budget
+
+| About | Idea |
+| --- | --- |
+| KES 500 | A bunch of roses, or bread, sugar and fruit for a home visit |
+| KES 1,000 | A bag of good Kenyan coffee and a card |
+| KES 2,500 | A kikoy or a small *kiondo* |
+| KES 5,000 | A leather purse, or an arranged bouquet delivered |
+| KES 10,000 | A dinner for two, or a weekend shared with friends |
+
+Prices are rough, and markets are open to a friendly discussion.
+
+## A few words for the card
+
+- **Birthday:** *Heri ya siku ya kuzaliwa*
+- **Thank you:** *Asante sana kwa kila kitu* (thank you for everything)
+- **Wedding:** *Hongera, na maisha marefu pamoja* (congratulations, and a long life together)
+- **Illness:** *Ugua pole* (get well soon)
+- **Loss:** *Pole sana kwa msiba* (I'm so sorry for your loss)
+
+Write one line of your own underneath. It's what they'll keep.
+
 ## Next
 
 - [Maasai Market](/guides/maasai-market-and-souvenirs-in-nairobi)

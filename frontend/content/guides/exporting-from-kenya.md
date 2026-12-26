@@ -90,6 +90,34 @@ Going the other way? See [Importing goods into Kenya](/guides/importing-goods-in
 
 Source: [Nation on the AGOA extension](https://nation.africa/kenya/news/trump-saves-thousands-of-kenyan-jobs-as-agoa-extended-to-2028-5584620).
 
+## A quote for 200 baskets
+
+An example, sent by air:
+
+| | KES |
+| --- | --- |
+| 200 baskets at 900 | 180,000 |
+| Packing | 14,000 |
+| Transport in Kenya | 6,000 |
+| Papers and agent | 15,000 |
+| Air freight | 110,000 |
+| Bank charges | 5,000 |
+| Spoiled or rejected, 5% | 9,000 |
+| **Cost** | **339,000** |
+| Profit, 20% | 67,800 |
+| **Price for all** | **406,800** |
+| **Price for each** | **2,034** |
+
+A basket that costs 900 at the workshop costs the shop in Berlin more than twice that before its own tax and margin. By sea the freight falls a lot, but it takes weeks.
+
+## Before you quote, ask the buyer
+
+1. Which size, colour and label, with a photo?
+2. By which date, and to which address?
+3. Who pays freight, duty and insurance?
+4. How do you check quality, and what happens to rejected ones?
+5. Will you order again if these sell?
+
 ## Next
 
 - [Importing goods](/guides/importing-goods-into-kenya)

@@ -3,7 +3,7 @@ title: IVF and fertility treatment in Nairobi
 short_title: Fertility and IVF
 description: Trying for a baby in Nairobi - when to seek help, fertility tests for both partners, treatments from medication to IVF, choosing a clinic, insurance and costs.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Difficulty conceiving is common and affects men and women alike. Nairobi
@@ -87,6 +87,20 @@ Ask: is that for **each cycle started**, or each transfer? Is it a positive test
 ## At home
 
 Much of the pressure comes from relatives, and falls on the woman even when tests say otherwise. Decide together who knows, and one sentence to end the questions. Agree, too, how many cycles you'd try before you stop or look at adoption.
+
+## Before you spend on treatment
+
+Give yourselves three good months first, unless age or a known problem makes waiting unwise:
+
+- Have sex every two or three days through the cycle. You don't need to find the exact day.
+- Start folic acid, 400 micrograms a day, now.
+- He should avoid hot baths, tight cycling shorts, smoking, and testosterone or gym "boosters", which can stop sperm altogether.
+- Both of you: less alcohol, and a check of the medicines you take.
+- Skip the herbal "womb cleansers". They can cause infection.
+
+## Miscarriage
+
+It's common, about one known pregnancy in six, and it's almost never caused by something you did. After two or three in a row, ask for tests on both of you. Heavy bleeding, severe pain or a fever needs a hospital the same day. Take time off if you can, and let someone cook. Grief for a pregnancy that nobody else saw is real.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Laundry and dry cleaning in Nairobi
 short_title: Laundry and dry cleaning
 description: How Nairobi gets its washing done - mama fua by the day, washing machines, laundromats, pick-up laundry apps, dry cleaners, drying in the rains, and ironing.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most Nairobi homes don't have a tumble dryer, and many don't have a washing
@@ -92,6 +92,26 @@ Test on a hidden spot first. Don't iron over a stain.
 - Check everything the day it comes back. Shops usually refuse claims after a day or two.
 
 Bleach (*Jik*) turns coloured clothes patchy and yellows some white synthetics. Tell a new mama fua where you want it used.
+
+## Which costs least?
+
+An example for two people, about 12 kg a week:
+
+| | A month (KES) |
+| --- | --- |
+| Mama fua, once a week at 700, plus soap | 3,300 |
+| Laundry service at 100 a kilo | 4,800 |
+| Own machine: power, water, soap | 900, plus the machine |
+
+A KES 35,000 machine pays for itself in about fifteen months against a mama fua. Many people do both: the machine for sheets and towels, and a person for shirts, jeans and ironing. If you buy one, think about the woman who has worked for you, and offer her other hours.
+
+## Making clothes last here
+
+- Dry colours inside out and in the shade. The sun at this height fades them fast.
+- Wash dark and light separately, especially new kitenge.
+- Clean the machine's filter every month. Dust and red soil collect there.
+- Leave the door open afterwards, or it starts to smell.
+- Store wool with a cedar block or in a closed bag. Moths love June.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Eating well and healthily in Nairobi
 short_title: Eating well
 description: Eating healthily in Nairobi - markets and the mama mboga, Kenyan dishes that are good for you, washing produce, drinking water and cooking cheaply.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is a good place to eat well cheaply. Vegetables, fruit, beans and
@@ -93,6 +93,28 @@ Soak beans and maize overnight, and drain the water. They cook in about half the
 - One spoon of cooking fat instead of three. Measure it for a week and you will see.
 
 If you have diabetes, high blood pressure or kidney disease, your diet needs its own advice. See [Diabetes and high blood pressure](/guides/diabetes-and-high-blood-pressure-in-nairobi).
+
+## What it costs to eat well
+
+An example of one day for one adult, cooking at home with market prices:
+
+| Meal | KES |
+| --- | --- |
+| Tea with milk, two pieces of nduma, a banana | 60 |
+| Githeri from the big pot, with avocado | 70 |
+| Orange or groundnuts | 20 |
+| Ugali, sukuma wiki, two eggs | 90 |
+| **The day** | **240** |
+
+A soda, two mandazi and a plate of chips from a kiosk cost about the same, and leave you hungry by four o'clock.
+
+## Children who won't eat vegetables
+
+- Cook the greens *into* something: beans, an omelette, mashed potato (*mukimo* does exactly that).
+- Offer a new food many times, in tiny amounts, with no shouting. Ten tries is normal.
+- Let them pick one vegetable at the stall.
+- Eat it yourself, at the same table.
+- Don't use sweets as the reward.
 
 ## Next
 

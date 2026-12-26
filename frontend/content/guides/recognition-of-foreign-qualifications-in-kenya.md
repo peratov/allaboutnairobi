@@ -77,6 +77,19 @@ If you hire, you can check a KCSE or a degree with the issuer, with the person's
 Sources: [CUE's guidelines on recognition](https://imis.cue.or.ke/RecognitionAndEquationforQualifications/Guidelines);
 [Pulse on the six education laws of December 2026](https://www.pulse.co.ke/story/what-six-education-laws-signed-by-ruto-change-for-parents-teachers-students-and-schools-2026120912442650727).
 
+## An email to your old university
+
+Send it before you apply, so they expect the question:
+
+> Dear Registrar,
+> I graduated in July 2022 (BSc Economics, student number 1234567). I'm applying for recognition of my degree in Kenya, and the authority there will write to you to confirm it. I agree to you sharing my dates of study, award and transcript with them. Could you tell me which address they should use, and how long a reply usually takes?
+
+Attach a copy of your ID. Then pass the address they give you to the office in Nairobi.
+
+## While you wait
+
+Tell the employer you've applied, and send them the receipt. Many accept proof of application for a start date, with the letter to follow. Keep the original certificate at home and hand over certified copies only. When the letter comes, scan it at once and save it in two places, because you'll be asked for it with every new job.
+
 ## Next
 
 - [Authenticating documents](/guides/authenticating-documents-for-use-abroad)

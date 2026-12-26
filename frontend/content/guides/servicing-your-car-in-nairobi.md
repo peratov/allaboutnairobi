@@ -75,6 +75,26 @@ They need a yearly NTSA [inspection](/guides/motor-vehicle-inspection-in-kenya).
 
 Source: [The Star on the suspended inspections](https://the-star.co.ke/news/2026-07-01-court-suspends-mandatory-private-vehicle-inspections).
 
+## Reading an estimate
+
+An example for a ten-year-old saloon:
+
+| Line | KES | Ask |
+| --- | --- | --- |
+| Oil, 4 litres | 4,800 | Which grade? May I bring my own? |
+| Oil filter | 900 | Original or copy? |
+| Air filter | 1,500 | Show me the old one |
+| Front brake pads | 4,500 | How many millimetres are left? |
+| "Engine flush" | 3,000 | Why? Most cars don't need it |
+| Labour | 3,500 | For all of it? |
+| **Total** | **18,200** | |
+
+Without the flush it's 15,200. Asking politely about each line saves more than haggling over the total.
+
+## Keep a car book
+
+One page a year in a notebook or phone: date, kilometres, what was done, what was paid, and the garage. It tells you when the belt is due, catches a mechanic who charges twice for the same part, and adds to the price when you sell.
+
 ## Next
 
 - [Car parts](/guides/where-to-buy-car-parts-in-nairobi)

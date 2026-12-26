@@ -3,7 +3,7 @@ title: Parks, forests and green spaces in Nairobi
 short_title: Parks and green spaces
 description: Nairobi's best green spaces - Karura Forest, the Arboretum, City Park, Ngong Road Forest, Oloolua and Uhuru Park - for walks, runs, cycling and picnics.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 For a crowded city, Nairobi has a surprising amount of green - forests with
@@ -96,6 +96,19 @@ Go in from Limuru Road, pick up a map or photograph the board, and follow the nu
 ## Picnics and parties
 
 Large groups, tents, music and professional photo shoots usually need a booking and a separate fee. Ask the office a week ahead. Glass, alcohol and fires are often banned. Carry a bag for your rubbish, because bins attract monkeys.
+
+## Go regularly, for nearly nothing
+
+A family that visits a forest every Sunday can spend a lot at the gate. Ask about an annual pass, which often pays for itself after ten or twelve visits. Come by matatu and save the parking fee. Weekday lunchtimes in the Arboretum cost little, and half an hour under trees does more for a bad day than another coffee.
+
+## Look closer
+
+- **Sykes' monkeys** are dark and shy, and live high up. **Vervets** are pale with black faces, and will steal lunch.
+- **Turacos** look green until they fly, and then the wings are bright red.
+- The large fig trees, *mugumo*, are sacred to many Kikuyu people. Don't climb or carve them.
+- In Karura, look for *suni*, an antelope the size of a hare.
+
+Friends of Karura and other groups welcome volunteers for tree planting and clean-ups. It's one of the easiest ways to meet people who love the city.
 
 ## Next
 

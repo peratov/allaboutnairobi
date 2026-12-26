@@ -3,7 +3,7 @@ title: Working abroad from Kenya without fake agents
 short_title: Working abroad
 description: How Kenyans can find genuine jobs abroad - agencies licensed by the National Employment Authority, contracts, the Gulf, and avoiding fake job offers.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Many Kenyans work abroad - in the Gulf, Europe, North America and
@@ -92,6 +92,20 @@ Take a salary worth KES 45,000 with food and housing. If you borrowed KES 150,00
 ## Leave these with your family
 
 Copies of your passport, visa and contract, the employer's and agency's phone numbers, the embassy's number, and an agreed weekly call. Choose a phrase that means "I am not safe". Open a [SACCO](/guides/saccos-in-nairobi) or savings account in your **own** name before you leave, so that money sent home builds something for your return.
+
+## Checking an agency in fifteen minutes
+
+1. Find it on the NEA register. The name must match exactly, as thieves add "Ltd" or change one letter.
+2. Ring the number on the register, not the one on the poster.
+3. Ask for the employer's name and country, then look the employer up.
+4. Search the agency's name with "complaints" and with "Kenyans in" the country.
+5. Ask for two people it sent last year, and speak to them.
+
+If anything is hidden, go to another one. There are hundreds.
+
+## If you're in trouble abroad
+
+Contact the Kenyan embassy, and message your family with your address, the employer's name and what's happened. Keep photos of your passport, contract and unpaid days in an email account, not only on the phone. If you're in danger, call the local police first. At home, your family can report to the NEA, the State Department for Diaspora Affairs and the DCI's anti-trafficking unit. The agency that sent you has a legal duty to help. Going home without the last salary is hard, but staying with someone who hurts you is worse.
 
 ## Next
 

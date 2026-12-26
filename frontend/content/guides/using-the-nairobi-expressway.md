@@ -3,7 +3,7 @@ title: Using the Nairobi Expressway - route, tolls and how to pay
 short_title: The Nairobi Expressway
 description: How the Nairobi Expressway works - the route from JKIA to Westlands, entry and exit points, toll charges, paying by cash, card, M-Pesa or tag, and the rules.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 The **Nairobi Expressway** is an elevated toll road that runs above Mombasa
@@ -86,6 +86,27 @@ Suppose it saves you 50 minutes at rush hour for KES 410. That is about KES 490 
 - **Speeding on the empty stretch.** The cameras don't get tired.
 
 Source: [The Kenya Times on Expressway tolls](https://thekenyatimes.com/business/nairobi-expressway-2026-toll-charges-and-how-to-pay/)
+
+## A trip to the airport, both ways
+
+From Kilimani for a flight at 8pm on a Friday. Times are examples:
+
+| | Below | Expressway |
+| --- | --- | --- |
+| Leave home | 3pm | 4pm |
+| To the entry | - | 20 to 30 minutes |
+| On the way | 90 minutes to over 2 hours | About 20 minutes |
+| Extra cost | None | The toll |
+
+The entrance is where time is lost. Look at a live map for the road *to* the toll station, not only the expressway itself. Coming home at 11pm, take the road below and save the toll.
+
+## If you're a passenger
+
+Say which way you want before the car moves, and agree that you'll pay the toll. Ask to see the amount on the board or the receipt. On an app, check at the end that it was added once and not twice.
+
+## When it's closed
+
+Races, state visits, repairs and accidents can close all or part of it, sometimes at short notice. Check on the morning of a flight and keep an extra hour.
 
 ## Next
 

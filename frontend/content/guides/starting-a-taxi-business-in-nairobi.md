@@ -79,6 +79,27 @@ The car loses value with each trip. Put aside something from every week for the 
 
 Source: [Kenyans.co.ke on the commission ruling](https://www.kenyans.co.ke/news/126753-high-court-blocks-enforcement-18-commission-cap-ride-hailing-platforms).
 
+## One week, filled in
+
+An example for a driver paying off a small car, working 60 hours:
+
+| | KES |
+| --- | --- |
+| Fares | 24,000 |
+| Commission, say 18% | - 4,300 |
+| Fuel | - 7,000 |
+| Data, washing, parking | - 900 |
+| Service, tyres, insurance | - 2,300 |
+| Car loan | - 5,000 |
+| **Yours** | **4,500** |
+| **An hour** | **75** |
+
+When the loan ends it's KES 9,500, or about 158 an hour. Cutting empty driving by a fifth would add more than working another ten hours, so watch where you wait.
+
+## Looking after the driver
+
+Sitting for twelve hours ruins backs, and sleepy drivers crash. Get out every two hours, drink water, and stop when your eyes sting. Take one whole day off every week. Pay SHA and NSSF yourself, since nobody does it for you.
+
 ## Next
 
 - [PSV badge](/guides/psv-badge-in-kenya)

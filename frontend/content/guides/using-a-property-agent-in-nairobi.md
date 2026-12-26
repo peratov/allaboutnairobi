@@ -3,7 +3,7 @@ title: Using a property agent in Nairobi
 short_title: Property agents
 description: How estate agents work in Nairobi - checking registration with the EARB, commission, viewing fees, and avoiding fake agents and deposit scams.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Agents find tenants for landlords, flats for tenants, and buyers for
@@ -83,6 +83,22 @@ Then ask for the building's name, the floor and a video before you travel. If an
 ## When something goes wrong
 
 Write to the agency's principal first. If the agent is registered, complain to the Estate Agents Registration Board with your receipts and messages. If money was taken for a flat that did not exist, it is fraud, so [report it to the police](/guides/reporting-a-crime-and-lost-documents) as well.
+
+## A Saturday of viewings
+
+Three or four flats are enough for one day. For each:
+
+1. Run a tap, flush, and try the shower.
+2. Check your phone's signal in the bedroom.
+3. Ask the guard or a tenant about water and noise while the agent is busy.
+4. Photograph the meter, the ceiling and the view.
+5. Write one line before the next one, because they blur together by lunch.
+
+Ask the agent to send the total monthly cost in writing: rent, service charge, water, parking. "Plus service charge" can add a fifth.
+
+## Working without one
+
+You don't have to use an agent. Choose two streets, walk them on a weekday morning, and ask the guards, "Kuna nyumba ya kupanga hapa?" (Is there a place to rent here?). Many good flats have only a small board on the gate. You save the fee, and hear at once what the block is like. Then ask for the owner or the management company, and check who has the right to let it.
 
 ## Next
 

@@ -87,6 +87,22 @@ Sources: [Oxford Human Rights Hub on the 2016 ruling](https://ohrh.law.ox.ac.uk/
 [the Births and Deaths (Late Registration) Rules](https://new.kenyalaw.org/akn/ke/act/ln/1971/154/eng@2024-10-01);
 [Business Radar on the eCitizen steps](https://businessradar.co.ke/ecitizen-late-birth-registration/).
 
+## Two examples
+
+**Baraka, aged 9, born at home in Kitui.** He needs an assessment number for school. His mother has the clinic card, a baptism card and a letter from the assistant chief. She applies for Kitui, not Nairobi, and travels once with everything in a folder.
+
+**Mama Njeri, aged 58, who needs a passport.** She has an ID, a marriage certificate and an old school leaving certificate, each with a slightly different name. She swears an affidavit that they're all hers, and has the registration made to match the ID.
+
+## Before you travel to the office
+
+- Ring first, and ask which days they do late registration.
+- Photograph every page.
+- Take originals and two copies of each.
+- Write one line on every paper: whose it is, and what it proves.
+- Ask your oldest relative who knew about the birth to be reachable by phone that morning.
+
+If they turn you away, ask what's missing, in writing, with the officer's name.
+
 ## Next
 
 - [Birth certificates](/guides/getting-a-birth-certificate)

@@ -3,7 +3,7 @@ title: Registering an NGO, CBO or self-help group in Kenya
 short_title: Registering an NGO
 description: How to set up a non-profit in Kenya - public benefit organisations under the PBO Act, community-based and self-help groups, societies, trusts and compliance.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 If you want to run a charity, community project or advocacy group, there
@@ -95,6 +95,27 @@ Write down the answers before you see a lawyer:
 Search for groups already doing the same work in the same place. Joining one, or running your project under its registration for a year, costs less and shows you what the paperwork is like.
 
 Source: [Cliffe Dekker Hofmeyr on the extended transition](https://www.cliffedekkerhofmeyr.com/en/news/publications/2026/Kenya/Corporate-Commercial/corporate-commercial-alert-1-july-transition-to-the-pbo-act-framework-and-extension-of-the-transition-period)
+
+## A first-year calendar
+
+| Month | Do this |
+| --- | --- |
+| 1 | Open the account with two signatories. Start a cash book. |
+| 2 | Agree three aims you can measure, such as "60 girls stay in school until December" |
+| 3 | First board meeting, with minutes signed |
+| 6 | Half-year report to members, one page, with money in and out |
+| 9 | Ask an outside person to look through the receipts |
+| 12 | Annual return, accounts, general meeting |
+
+## Raising money honestly
+
+- Say what a gift does: "KES 2,500 buys a uniform and shoes."
+- Pay everything into the group's account, never a founder's M-Pesa.
+- Send each donor a receipt and, later, one photo or story, with permission.
+- Don't publish the names or faces of children in difficulty.
+- Tell donors what went wrong as well. They give again to people they trust.
+
+A public collection in the street or online might need permission. Ask the county and your regulator first.
 
 ## Next
 

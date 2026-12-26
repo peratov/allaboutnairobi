@@ -3,7 +3,7 @@ title: Boda bodas in Nairobi - fares, safety and the rules
 short_title: Boda bodas
 description: Using motorbike taxis in Nairobi - agreeing a fare, booking on apps, helmets and safety, the county rules and the CBD, and what to do after an accident.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A [[boda boda]] - a motorbike taxi - is the fastest way through Nairobi's
@@ -92,6 +92,22 @@ If not, take the next one. Riders are used to it.
 With a small baby, with a large load, after drinking, in a skirt that stops you sitting astride, or on a highway with lorries. For parcels, send it by app, take a photo of the rider's plate, and don't send anything you couldn't bear to lose.
 
 Source: [Citizen Digital on NTSA's 2025 figures](https://www.citizen.digital/news/ntsa-reports-spike-in-road-fatalities-as-2025-death-toll-hits-4458-n374206)
+
+## App or stage?
+
+| | App | Stage |
+| --- | --- | --- |
+| Price | Known before you go | Agreed by talking |
+| Record of the trip | Yes, in the app | None, unless you note the plate |
+| Rider | Might not know your lane | Knows every gate |
+| Rain and rush hour | Price goes up | Price goes up |
+| Best for | Trips across town, and at night | Stage to home |
+
+On an app, check that the plate and the face match. If they don't, cancel. Don't agree to "cancel and pay cash": you lose the record and the insurance that may come with it.
+
+## Sending children by boda
+
+Many families do it, and it's one of the most dangerous rides there is. If you have no other way, use one rider you know, one child at a time, with a helmet that fits the child, and never three on a seat. Agree that the rider hands the child to a named adult at the gate. A shared school van or an older neighbour walking a group of children is safer.
 
 ## Next
 

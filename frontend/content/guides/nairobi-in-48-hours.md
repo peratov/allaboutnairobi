@@ -3,7 +3,7 @@ title: Nairobi in 48 hours - a first-timer's itinerary
 short_title: Nairobi in 48 hours
 description: A two-day plan for first-time visitors to Nairobi - a morning game drive, baby elephants and giraffes, the city centre, Karura Forest, food and a night out.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Two days is enough to see why Nairobi is unlike any other capital: wildlife
@@ -92,6 +92,32 @@ The park is still good, though some tracks close to saloon cars. Swap the forest
 ## With children or limited mobility
 
 The giraffe platform has steps, and the elephant visit means standing for about an hour. Ask both about seating. A half-day park drive suits almost everyone. See [Nairobi with kids](/guides/nairobi-with-kids).
+
+## What two days cost: an example
+
+For one adult visitor who isn't a resident, mid-range, without the hotel:
+
+| | US$ |
+| --- | --- |
+| Shared morning game drive | 60 |
+| National park fee | {{ NNP_FEE_NONRESIDENT_USD }} |
+| Elephants and giraffes | 40 |
+| Karura, museum and snake park | 25 |
+| Rides, two days | 40 |
+| Meals and drinks | 80 |
+
+Ask for current prices, as entry fees change most years. Residents and citizens pay far less at nearly every gate.
+
+## Where to stay for this plan
+
+Karen or Lang'ata makes day one easy, and Westlands makes day two easy. Kilimani sits between them. If you can change hotels, sleep in Karen the first night and Westlands the second: it saves two crossings of the city.
+
+## Book in this order
+
+1. The elephants, since the public hour is limited.
+2. The game drive.
+3. The table for Friday or Saturday night.
+4. Everything else on the day.
 
 ## Next
 

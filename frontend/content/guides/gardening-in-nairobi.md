@@ -74,6 +74,30 @@ Many homes have someone one or two days a week. Agree the days, tasks and pay, a
 
 You need **permission** from the county for many trees, even your own. Ask first. If a neighbour's branches come over, talk. See [Noise and neighbours](/guides/noise-and-neighbours-in-nairobi).
 
+## A sack garden for KES 750
+
+| | KES |
+| --- | --- |
+| A strong sack | 100 |
+| Manure, one bag | 300 |
+| Soil, if you have none | 200 |
+| 30 seedlings at 5 | 150 |
+| Stones and a tin without a bottom | 0 |
+| **Total** | **750** |
+
+Stand the tin in the middle, fill it with stones and pack the soil and manure mixture around it. Pull the tin up, and go on in layers to the top. Water through the stones. Cut small holes in the sides, and push one seedling in each.
+
+## What happens when
+
+| Weeks | |
+| --- | --- |
+| 1 to 2 | Shade in the afternoon, water every day |
+| 3 to 5 | A little manure tea, check under the leaves for aphids |
+| 6 to 8 | First picking: two outer leaves from each plant |
+| Up to 8 months | Pick every week, then start again with fresh soil |
+
+One sack gives a couple of meals a week. Three keep a small family in greens.
+
 ## Next
 
 - [Small-scale farming](/guides/small-scale-farming-near-nairobi)

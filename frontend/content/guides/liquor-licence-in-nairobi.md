@@ -77,6 +77,34 @@ Stock walks out of bars. Count **bottles and tills every night**, buy only from 
 Sources: [Kenyans.co.ke on the alcohol bill](https://www.kenyans.co.ke/news/129185-parliament-bill-proposes-drinking-age-21-ksh2-levy);
 [The Standard on the Nairobi bill](https://www.standardmedia.co.ke/sports/amp/business/2001541499/new-nairobi-bill-to-regulate-sale-of-alcohol).
 
+## A weekday in a small bar
+
+Example takings for one evening:
+
+| | KES |
+| --- | --- |
+| Sales | 30,000 |
+| Drinks sold, at cost | - 20,000 |
+| Two staff and a guard | - 3,000 |
+| Rent, a day's share | - 2,500 |
+| Power, water, music, cleaning | - 1,000 |
+| Licences and permits, a day's share | - 500 |
+| Breakages and losses | - 500 |
+| **Left** | **2,500** |
+
+Friday and Saturday have to carry the rest. If two crates walk out of the back door, the whole evening is gone.
+
+## Rules for the staff
+
+Print these behind the bar:
+
+1. No ID, no drink.
+2. Nobody who's already drunk gets another.
+3. Water is free.
+4. We ring a taxi, and we keep the car keys if they agree.
+5. Last orders are half an hour before we close.
+6. Inspectors are greeted, shown the licence, and given a chair. Nothing else.
+
 ## Next
 
 - [Alcohol laws](/guides/alcohol-laws-in-kenya)

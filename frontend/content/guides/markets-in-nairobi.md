@@ -3,7 +3,7 @@ title: Nairobi's markets, from Marikiti to Toi
 short_title: Markets in Nairobi
 description: Nairobi's main markets - Wakulima for fresh produce, Gikomba and Toi for mitumba, City Market, Kariokor, Eastleigh and the Maasai Market - with tips.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Supermarkets are everywhere, but much of Nairobi still shops in its markets,
@@ -91,6 +91,27 @@ Find one near your gate and stay with her. She'll chop your *sukuma*, keep the g
 ## Fires
 
 Gikomba and Toi have burned many times. Notice the way out, and don't leave stock you can't afford to lose overnight.
+
+## A morning in Marikiti for a family
+
+An example of a week's shopping for four, bought at 7am with KES 1,500:
+
+| | KES |
+| --- | --- |
+| Potatoes, 5 kg | 300 |
+| Tomatoes, 3 kg | 200 |
+| Onions, 2 kg | 200 |
+| Cabbage, two | 100 |
+| Sukuma, spinach, managu | 150 |
+| Bananas and mangoes | 300 |
+| Dhania, ginger, lemons | 100 |
+| Someone to carry it | 150 |
+
+Prices change every week with the season and the rain. Go with a neighbour and split the sacks.
+
+## Buying mitumba well
+
+Look at the armpits, knees, collar and zip, in daylight. Pull the seams gently. Check the label for the fabric, not the size: sizes from different countries mean nothing. Wear thin clothes so that you can try things over them. Wash everything in hot water before you wear it, or hang it in full sun if it can't be washed hot.
 
 ## Next
 

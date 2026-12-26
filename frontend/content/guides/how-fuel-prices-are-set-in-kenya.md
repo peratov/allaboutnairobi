@@ -3,7 +3,7 @@ title: How fuel prices are set in Kenya by EPRA
 short_title: How fuel prices are set
 description: Why petrol, diesel and kerosene prices in Kenya change on the 15th of each month - EPRA's review, the taxes and levies in a litre, and what moves the price.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya does not leave fuel prices entirely to the market. The **Energy and
@@ -92,6 +92,22 @@ EPRA works from cargoes that landed in the weeks before. If oil jumps today, you
 4. If your 45-litre tank takes 50, the pump is wrong. Tell EPRA.
 
 Fuel mixed with kerosene is rarer since the taxes were made similar, but a sudden knock or smoke after filling is worth reporting. Keep a sample.
+
+## What a rise means for your month
+
+Suppose petrol goes up by KES 10 a litre, and you drive 25 km each working day in a car that does 12 km a litre:
+
+- 25 km × 22 days is 550 km, or about 46 litres
+- 46 × 10 is KES 460 more a month
+
+A matatu carrying 33 people burns far more, but shares it out. If its costs go up by KES 1,000 a day over 400 passengers, that's KES 2.50 each, though the fare often rises by 10. Fares rarely come down as quickly as they went up.
+
+## Common questions
+
+- **Is petrol cheaper in another estate?** The cap is the same all over the city. A few stations sell a little below it.
+- **Is super-premium worth it?** Only if your car's manual asks for it.
+- **Why is diesel sometimes treated more gently?** Lorries, buses and farms run on it, so its price reaches everyone's food.
+- **Does the price in the news include VAT?** Yes. The published maximum is what you pay at the pump.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Driving in Nairobi
 short_title: Driving
 description: Licences for newcomers, insurance, traffic police and the rules of the road, parking, and buying a car in Kenya.
 date_created: 2026-09-22
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya drives on the **left**. Nairobi driving is assertive, roundabouts are
@@ -91,6 +91,19 @@ Heavy rain hides potholes and open drains. Slow down, keep to the crown of the r
 ## Keep in the car
 
 Two triangles, a jack and spare wheel, a first aid kit, a fire extinguisher, a torch, water, a phone charger and your insurer's number. The first few are also what police most often ask to see.
+
+## Learning the city as a new driver
+
+1. **Week one:** Sunday morning, before ten. Drive your route to work and back, twice.
+2. **Week two:** the same, on a weekday at 11am.
+3. **Week three:** rush hour, with someone who drives here every day beside you.
+4. Then try the CBD, a multi-storey car park, and the airport road at night.
+
+Put an "L" or "P" sign up if you feel nervous. People hoot anyway.
+
+## What a car costs you in a month
+
+As an example, for a small car and 25 km a day: fuel KES 9,000, parking KES 4,000, insurance KES 4,000, servicing and tyres KES 4,000, washing KES 1,000. That is KES 22,000, before repairs or a loan. If you drive mostly alone to an office on a matatu route, ride-hailing twice a week and a matatu on the other days may cost half as much.
 
 ## Next
 

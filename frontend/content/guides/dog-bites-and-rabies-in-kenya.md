@@ -61,6 +61,26 @@ If the dog is yours: vaccinate it **every year** from three months old. It is th
 
 People who work with animals, and children living far from a hospital, can be vaccinated **before** any bite. Ask your doctor.
 
+## Your dates, worked out
+
+If you get the first injection on Monday 1 March, with the usual plan:
+
+| Dose | Day | Date |
+| --- | --- | --- |
+| 1 | 0 | Monday 1 March |
+| 2 | 3 | Thursday 4 March |
+| 3 | 7 | Monday 8 March |
+| 4 | 14 | Monday 15 March |
+
+Some clinics use another schedule, so follow the card they give you. If you miss a date, go the next day and don't start waiting for the "right" one. Travelling? Any hospital with the vaccine can carry on from your card.
+
+## Common questions
+
+- **It was weeks ago, and I did nothing.** Go now. It's still worth it as long as you have no signs.
+- **It was my own puppy.** Puppies can have rabies too. See a doctor.
+- **It was only a scratch from a cat.** If it broke the skin, wash it and go.
+- **Is it fourteen injections in the stomach?** No. That was long ago. It's a few in the arm.
+
 ## Next
 
 - [Pets](/guides/pets-in-nairobi)

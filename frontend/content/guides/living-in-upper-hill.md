@@ -3,7 +3,7 @@ title: Living in Upper Hill, Nairobi
 short_title: Living in Upper Hill
 description: What it is like to live in Upper Hill, Nairobi's office and hospital district - rents, serviced flats, walking to work, safety, quiet weekends and who it suits.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 **Upper Hill** sits on the ridge south-west of the CBD. It is mainly a
@@ -102,6 +102,14 @@ approval on each side, and when it finishes.
 ## How people live here, by the census
 
 {% with guide_slug="living-in-upper-hill" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
+
+## What the short walk is worth
+
+If a flat in Upper Hill costs KES 20,000 a month more than one in South C, but you no longer spend KES 9,000 on rides and an hour and a half a day in traffic, you're paying KES 11,000 for about 33 hours. That's KES 330 an hour. Do the same sum with your own numbers. For some people it's a bargain, and for others the pool in South C wins.
+
+## With children
+
+There are few playgrounds and few other children on the pavements. The Arboretum and Uhuru Park are the garden, so check the walk to them with a pushchair. Schools and nurseries are mostly in Kilimani, Hurlingham and along Ngong Road. Families who like it here often have one small child and two jobs nearby, and move on when the second arrives.
 
 ## Next
 

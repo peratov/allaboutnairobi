@@ -3,7 +3,7 @@ title: Diabetes and high blood pressure care in Nairobi
 short_title: Diabetes and blood pressure
 description: Getting checked for diabetes and high blood pressure in Nairobi, where to get treatment and medicines, what SHA covers, and living well with them.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Diabetes and high blood pressure (hypertension) are increasingly common in
@@ -84,6 +84,21 @@ If someone on insulin or tablets becomes shaky, sweaty, confused or strangely an
 ## Tablets cost money every month
 
 Tell the doctor what you can pay. Most first-line medicines have a cheap generic, and a public clinic may have them. Halving the dose to make them last is how strokes happen. If you feel dizzy or cough, ask to change; don't stop.
+
+## Feet: two minutes every night
+
+Diabetes can numb the feet, so a small wound goes unnoticed and becomes serious. Every evening:
+
+- Look at the top, the sole and between the toes. Use a mirror, or ask someone.
+- Wash and dry well, especially between the toes. Put cream on dry skin, but not between them.
+- Cut nails straight across.
+- Shake out your shoes before you put them on, and don't walk barefoot, even at home.
+
+See a nurse the same day for a cut that is red, wet, smelly or not better in two days. Don't cut corns yourself or soak feet in hot water.
+
+## Fasting for Ramadan or church
+
+Talk to the clinic a month before. Some people can fast safely with a change in doses, and others shouldn't, such as those on several insulin injections, pregnant women, or anyone with recent low sugars. If your sugar falls below 4 mmol/L while you're fasting, break the fast. Faith leaders agree that health comes first.
 
 ## Next
 

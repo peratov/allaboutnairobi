@@ -3,7 +3,7 @@ title: Buying and selling crypto in Kenya with M-Pesa
 short_title: Buying crypto
 description: How Kenyans buy and sell crypto - exchanges, P2P trades paid by M-Pesa, wallets and stablecoins - and the risks of frozen accounts and fake payments.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most Kenyans buy crypto with **M-Pesa** or a bank transfer, either through an
@@ -85,6 +85,18 @@ You are down about **KES 700, or 3.5%,** before anything has happened. Small, fr
 - Never let anyone "help" by sharing your screen.
 - Decide beforehand at what price you will sell, both up and down.
 - Don't show balances to friends, in person or online.
+
+## If something goes wrong
+
+- **The other person says they paid, but nothing came.** Don't release. Open a dispute in the platform's own chat and upload your statement.
+- **You paid and they won't release.** Don't cancel the order. Send the M-Pesa code in the trade chat, and open a dispute.
+- **Your account was entered.** Change the password from another device, end all sessions, freeze withdrawals, then secure your email.
+- **Coins went to the wrong address.** Nobody can reverse it. Anyone who offers to "recover" it for a fee is a second thief.
+- **Your bank froze the account.** Go in with your ID and the trade records, and ask what they need in writing.
+
+## Records for KRA
+
+For each trade keep the date, the amount in shillings, the rate, the fee and a screenshot. A simple sheet is enough, and it's nearly impossible to rebuild after a year when an exchange has closed. See [Tax on crypto in Kenya](/guides/tax-on-crypto-in-kenya).
 
 ## Next
 

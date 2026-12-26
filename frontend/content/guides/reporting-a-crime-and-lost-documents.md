@@ -3,7 +3,7 @@ title: Reporting a crime and replacing lost documents in Kenya
 short_title: Crime and lost documents
 description: How to report a crime at a Kenyan police station, what an OB number and police abstract are, and how to replace a lost ID, passport, phone or bank card.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Whether it is a stolen phone or a lost ID, the first step is almost always the
@@ -85,6 +85,14 @@ Ask for the name and number of the **investigating officer**, and call weekly. I
 ## If you find someone's ID
 
 Hand it in at a police station or Huduma Centre. Posting a photo of it online gives fraudsters the number.
+
+## After you've reported: looking after yourself
+
+It's normal to be jumpy, angry or tired for some weeks after a robbery or attack. Tell people what helps: a lift home, someone to sleep over, or simply no more questions. See a doctor for injuries that seemed small at the time. If you still can't sleep or go out after a month, talk to a counsellor. See [Therapy and mental health](/guides/therapy-and-mental-health-in-nairobi).
+
+## If you're asked to identify a suspect or go to court
+
+Say only what you saw. "I'm not sure" is an acceptable answer, and a wrong certainty can ruin someone's life. You may ask to see your earlier statement before you give evidence, and for the hearing date by phone. Courts often postpone, so call the investigating officer the day before. If you've been threatened, tell the prosecutor: there's a Witness Protection Agency for serious cases. Never take part in mob justice. Call the police, and keep back.
 
 ## Next
 

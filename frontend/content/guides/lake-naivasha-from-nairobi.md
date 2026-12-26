@@ -67,6 +67,29 @@ Coming home, leave **before 3pm or after 8pm** on a Sunday, or on Monday morning
 Sources: [Kenyans.co.ke on the Rironi to Naivasha opening](https://www.kenyans.co.ke/news/129777-rironi-naivasha-highway-section-be-opened-december-20-ps-kiptoo-announces);
 [Nation on the 2027 rally calendar](https://www.nation.africa/kenya/sports/motorsports/safari-rally-included-in-wrc-2027-calendar-5624838).
 
+## What a day for four costs
+
+An example with one car, before any park fees:
+
+| | KES |
+| --- | --- |
+| Fuel | 4,500 |
+| Boat for an hour | 4,000 |
+| Lunch for four | 6,000 |
+| Snacks, parking, tips | 1,500 |
+| **Total** | **16,000** |
+| **Each** | **4,000** |
+
+Take a picnic and it falls to about KES 2,800 each.
+
+## With small children
+
+Skip the bikes. Crescent Island in the morning, lunch on a lawn, and then home during their nap is a full day for a four-year-old. Bring life jackets in their size if you own them, since boats often have only adult ones. Hold hands near the water at any hour, and keep them close at lodges that are open to the shore.
+
+## If it rains all day
+
+Drive to a hotel with a fire, have a long lunch, and leave before dark. The boat isn't safe in a storm: wind gets up fast on the lake in the afternoon.
+
 ## Next
 
 - [Hell's Gate](/guides/hells-gate-from-nairobi)

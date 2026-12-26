@@ -73,6 +73,28 @@ If cost, shame or a rude nurse stopped you once, try another clinic. There are m
 
 Sources: [WHO Africa on Kenya's launch](https://afro.who.int/pt/node/22860); [Citizen Digital on the rollout](https://www.citizen.digital/news/govt-launches-national-roll-out-of-hiv-prevention-drug-lenacapavir-n378180).
 
+## What to say at the desk
+
+You don't have to explain in the corridor. These are enough:
+
+- "I need PEP. It happened last night." Say when, because it moves you up the queue.
+- "I'd like to talk to someone about PrEP, in private."
+- "Please don't call my name out loud."
+
+If the person at the desk doesn't know what PEP is, ask for the clinical officer or the CCC.
+
+## Keeping to the tablets
+
+| | Do this |
+| --- | --- |
+| You forgot today's | Take it when you remember. Never two together to catch up. |
+| You missed several days | Ring the clinic. With PEP, do it the same day. |
+| You feel sick | Take it with food, at bedtime |
+| You're travelling | Carry it in hand luggage, with the clinic's note |
+| You want to stop PrEP | Ask how long to go on after the last risk |
+
+Set an alarm with a dull name, such as "vitamins", if you share a phone or a room.
+
 ## Next
 
 - [HIV and sexual health](/guides/hiv-testing-and-sexual-health-in-nairobi)

@@ -71,6 +71,25 @@ People hide TB because it is linked with HIV and poverty. Judges, footballers an
 
 *General information. Your clinic's advice comes first.*
 
+## Six months, step by step
+
+| When | |
+| --- | --- |
+| Week 1 | Tablets start. Family checked. Sleep alone, windows open. |
+| Weeks 2 to 4 | You feel better. The clinic says when you can go back to work. |
+| Month 2 | Another sputum test. Usually fewer kinds of tablet from here. |
+| Months 3 to 5 | The boring part, when people stop. Don't. |
+| Month 6 | Last test, and a note that you've finished |
+
+Forms of TB in the bones or brain, and resistant TB, take longer.
+
+## Common questions
+
+- **I missed a day.** Take the next dose at the usual time, not two together, and tell the clinic. If it's more than a day or two, go in.
+- **Can I breastfeed?** Yes. Wear a mask while you do for the first weeks, and ask about the baby's own check.
+- **Can I get it again?** Yes, so go for a test if a cough comes back.
+- **Do I pay for anything?** The test and tablets are free. Some hospitals charge for X-rays or a card, so ask first.
+
 ## Next
 
 - [HIV and sexual health](/guides/hiv-testing-and-sexual-health-in-nairobi)

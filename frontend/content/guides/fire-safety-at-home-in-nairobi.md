@@ -3,7 +3,7 @@ title: Fire safety at home in Nairobi
 short_title: Fire safety at home
 description: Preventing fires at home in Nairobi - cooking gas cylinders, electrical safety and surges, candles and jikos, extinguishers, escape plans and what to do.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 House fires in Nairobi are often caused by **cooking gas**, **faulty
@@ -89,6 +89,18 @@ To use an extinguisher: **pull** the pin, **aim** at the base, **squeeze**, and 
 ## Burns
 
 Hold the burn under cool running water for 20 minutes, remove rings and loose clothing, and cover it with clean cling film or cloth. Don't use toothpaste, butter, egg or ice. Go to hospital for burns to the face, hands or joints, any burn larger than the person's palm, and any burn on a small child.
+
+## In a tall building
+
+- Learn where the stairs are, and count the doors between yours and them. In smoke you'll be feeling for them.
+- Never use the lift in a fire.
+- If the stairs are full of smoke, stay in. Shut the door, put wet towels along the bottom, go to a window and wave something bright.
+- Ask the management when the hose reels and extinguishers were last serviced. The date is on the tag.
+- Bicycles, sofas and gas cylinders on the landing block everyone's way out. Raise it at the next meeting.
+
+## When the fire engine can't get in
+
+In crowded estates, narrow lanes and parked cars stop fire engines, so neighbours are the first to arrive. Agree on a signal, know who has a ladder and a long hose, and switch off power at the pole box only if a trained person is there. Send one person to the main road to guide the engine in. Those minutes count more than anything else.
 
 ## Next
 

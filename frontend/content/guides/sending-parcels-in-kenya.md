@@ -3,7 +3,7 @@ title: Sending parcels in Kenya - couriers and buses
 short_title: Sending parcels
 description: How to send a parcel or documents within Kenya and abroad from Nairobi - couriers, Posta, bus and matatu parcel services, boda deliveries, and tips.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Sending something [[upcountry]], across Nairobi or abroad is easy once you
@@ -89,6 +89,19 @@ Complain in writing the same week, with the receipt and proof of value. Companie
 what they pay, unless you declared more. Licensed couriers answer to the Communications Authority,
 which takes complaints. For a real loss, the [Small Claims Court](/guides/small-claims-court-in-kenya)
 is quick.
+
+## Packing so it survives
+
+- Wrap each thing alone, then fill the gaps. If it rattles, it will break.
+- Put bottles in two plastic bags, upright, away from clothes.
+- For documents, use card on both sides and a plastic sleeve inside the envelope.
+- Take the battery out of anything that could switch on.
+- Tape the bottom of the box twice. Most of them fail there.
+- Put a second label *inside*, with both phone numbers.
+
+## What you can't or shouldn't send
+
+Cash, gas cylinders, petrol, chemicals, live animals without a permit, wildlife products, weapons, and medicines without a prescription. Buses often refuse meat and fish unless they're frozen and sealed. For anything going abroad, lithium batteries, seeds, plants, honey, meat and skins are the usual problems. Look at the list of the country it's going to, not only Kenya's. A false customs form can cost the receiver a fine.
 
 ## Next
 

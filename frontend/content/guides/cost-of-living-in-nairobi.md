@@ -3,7 +3,7 @@ title: What living in Nairobi costs
 short_title: Cost of living
 description: Where the money goes in Nairobi - rent, food, transport, utilities, school fees and the costs people forget - with two rough monthly budgets.
 date_created: 2026-09-22
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi can be cheap or very expensive, and the difference is mostly three
@@ -94,6 +94,25 @@ The figures are illustrations, but the lesson holds. Rent and transport decide a
 ## January
 
 Fees, rent, uniforms and the cost of Christmas all arrive together, and December salaries are often paid early. Set aside a little each month from July, and pay school costs from that.
+
+## Moving in: the first month costs more
+
+For an unfurnished one-bedroom at KES 30,000, as an example:
+
+| | KES |
+| --- | --- |
+| First month's rent | 30,000 |
+| Deposit, one month | 30,000 |
+| Water and power deposits | 5,000 |
+| Bed, mattress, cooker, small fridge | 65,000 |
+| Moving, curtains, kitchen things | 20,000 |
+| **Total** | **150,000** |
+
+That's five months' rent before the second month begins. A furnished room or a shared flat for the first three months gives you time to find second-hand furniture and to learn which side of town you want.
+
+## Prices that surprise people
+
+Cheap for a newcomer: vegetables, haircuts, tailoring, cleaning help, phone data. Expensive: cheese, wine, cars, imported cereal, good electronics, private schools. If you live mostly on the first list, Nairobi is affordable.
 
 ## Next
 

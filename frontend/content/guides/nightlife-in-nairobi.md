@@ -3,7 +3,7 @@ title: Nightlife in Nairobi
 short_title: Nightlife
 description: Where Nairobi goes out, how a night out works, the rules on drinking and driving, and how to stay safe getting home.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi goes out a lot, and late. Weekends start on Thursday for many people,
@@ -83,6 +83,26 @@ you type your PIN.
 Sex between men is a crime in Kenya, and public affection can bring trouble.
 There are friendly places, but they don't advertise. Ask people you trust, and be
 careful with dating apps: thieves and blackmailers use them.
+
+## What a night out costs
+
+An example for one person in Westlands on a Friday:
+
+| | KES |
+| --- | --- |
+| Ride there | 500 |
+| Dinner | 1,800 |
+| Three beers | 1,200 |
+| Club entry | 1,000 |
+| Water, tips, late snack | 600 |
+| Ride home | 700 |
+| **Total** | **5,800** |
+
+In a local bar in the estates, the same evening with *nyama choma* can cost a third of that. Beer costs two or three times as much in a club as in a local.
+
+## Places to go without drinking
+
+Plenty of Nairobians don't drink. Try poetry and storytelling nights, stand-up comedy, live jazz in restaurants, board game cafés, open-air cinema, late dessert places, bowling, or a concert at the Alliance Française. Order a *dawa* without the vodka, or a passion juice, and nobody will ask. If they do, "I'm driving" ends the conversation.
 
 ## Next
 

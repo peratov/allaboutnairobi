@@ -3,7 +3,7 @@ title: Business loans in Kenya - where small businesses can borrow
 short_title: Business loans
 description: Where a small business in Kenya can borrow - bank SME loans, SACCOs, government funds, the Hustler Fund and asset finance - and what lenders ask for.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most small businesses in Nairobi start on savings, family money and the
@@ -83,6 +83,27 @@ Take your worst month in the last twelve, not the average. After stock, rent and
 - Is your **home** on the paper? Think hard. A business can be started again.
 
 If you can't pay, go to the lender *before* the date. Most will reschedule for someone who comes early.
+
+## Matching the loan to the need
+
+| You need | Look at first |
+| --- | --- |
+| A week's stock, sold fast | Supplier credit, then a small mobile loan |
+| Stock for December | A SACCO loan or a bank overdraft |
+| A fridge, oven or motorbike | Asset finance |
+| To deliver on a signed order | LPO financing |
+| To start, with no records yet | Savings, a chama, a youth or women's fund |
+| To cover losses every month | No loan. Fix the prices or the costs. |
+
+## Loan offers to walk away from
+
+- a fee "to release the loan", paid to a personal number
+- a lender who won't show a CBK licence
+- an app that asks to read your contacts and photos
+- a blank form for you to sign, "we'll fill in the rest"
+- a promise of approval before anyone has looked at your business
+
+A real lender takes its fees from the loan, or shows them on an invoice in its own name. It never needs your M-Pesa PIN.
 
 ## Next
 

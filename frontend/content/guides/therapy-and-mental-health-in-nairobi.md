@@ -3,7 +3,7 @@ title: Therapy and mental health support in Nairobi
 short_title: Therapy and mental health
 description: Finding mental health support in Nairobi - counsellors, psychologists and psychiatrists, costs, insurance and SHA, online options, and help in a crisis.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Mental health support in Nairobi has grown quickly, with private counsellors,
@@ -90,6 +90,22 @@ Ask for a trainee supervised by a qualified therapist, a group, or a shorter ses
 ## Helping someone else
 
 Say what you've seen: "You haven't been out for two weeks, and I'm worried". Listen more than you advise. Ask directly about suicide; asking doesn't plant the idea. If the answer is yes, stay with them, move medicines and pesticides out of reach, and go to a hospital together. Attempting suicide is an illness to treat: in 2025 the High Court found the law that punished it unconstitutional.
+
+## What therapy might cost
+
+If a session is KES 3,500, weekly for eight weeks is KES 28,000. Many people then move to every two weeks or once a month. Before you start, ask your insurer three questions: do I need a referral, how many sessions are covered, and which therapists are on your list? Your employer isn't told what you talk about.
+
+## Between sessions
+
+Small things that have good evidence behind them:
+
+- Get up at the same time every day, and get outside within an hour of it.
+- Move for half an hour on most days.
+- Drink less. Alcohol lifts for an hour and lowers for two days.
+- Write the worry down, with one thing you could do tomorrow.
+- See one person face to face each week.
+
+None of it replaces treatment for a serious illness. If you've been given medicine, don't stop it because you feel well: ask the doctor how to come off it.
 
 ## Next
 

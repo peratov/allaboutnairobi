@@ -75,6 +75,31 @@ Most stop in month four. Pay for a term, tell a friend, and book an exam date. N
 Sources: [German embassy in Nairobi](https://nairobi.diplo.de/ke-en/service/visa-entry/2631298-2631298);
 [Make it in Germany on nursing](https://www.make-it-in-germany.com/en/looking-for-foreign-professionals/entry-employment/visa-requirements/nursing-professionals).
 
+## A year to A2: what it asks of you
+
+| Each week | Hours |
+| --- | --- |
+| Two classes | 3 |
+| Homework | 1 |
+| Ten minutes of words a day | 1 |
+| A film, song or podcast | 1 |
+| **A week** | **6** |
+| **In 40 weeks** | **240** |
+
+That's enough for A2 with some to spare. Add the course fees for four terms, two books, the exam and your fares, and compare it with a tutor who comes to you.
+
+## Your first hundred words
+
+Don't start with the textbook's "the pen is on the table". Start with your own life:
+
+- who's in your family and what they do
+- what you eat, buy and pay
+- where you go, by what, and at what time
+- how you feel, and what hurts
+- please, slowly, again, I don't understand, how do you say...
+
+Say them aloud to the mirror. By week three, order something in the language, even if you point.
+
 ## Next
 
 - [Swahili basics](/guides/swahili-for-daily-life)

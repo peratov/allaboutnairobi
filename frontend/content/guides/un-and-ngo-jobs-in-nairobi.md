@@ -3,7 +3,7 @@ title: How to get a UN or NGO job in Nairobi
 short_title: UN and NGO jobs
 description: How UN and NGO recruitment works in Nairobi - the kinds of posts, where vacancies are advertised, national vs international roles, applications and interviews.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is one of the United Nations' four main headquarters, and hosts the
@@ -94,6 +94,23 @@ A master's degree helps for professional posts, but two years in the field often
 ## What the contract means
 
 A lot of posts depend on a project's money, and many were cut in 2025 when donors reduced aid. Ask when funding ends. Compare pay with what's *missing*: a consultant gets no leave, pension or medical cover, and pays their own tax.
+
+## A plan for six months
+
+| Month | Do this |
+| --- | --- |
+| 1 | Fill in your profiles on four career sites. Set alerts. |
+| 2 | Write your six examples. Have someone in the sector read them. |
+| 3 | Apply for two or three posts a week that you truly match |
+| 4 | Do a free course in a gap that keeps appearing, such as Excel, safeguarding or data |
+| 5 | Volunteer or consult for a local group with a real output |
+| 6 | Review: which grades got a test or an interview? Aim there. |
+
+## At the interview
+
+Expect a panel, often on video, with the same questions for all: a time you worked with difficult people, met a deadline, made a mistake. Speak for about two minutes on each, and give the result. Say "I", not "we". Take notes of the question so that you answer it.
+
+If you aren't chosen, ask to stay on the roster. People are often called from one a year later, for a post that was never advertised.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Parking in Nairobi - fees, seasonal tickets, clamping
 short_title: Parking in Nairobi
 description: How street parking works in Nairobi - paying Nairobi County by phone, seasonal parking, weekends, clamping and towing, and parking at malls and offices.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Street parking in the CBD and other busy parts of Nairobi is run by
@@ -93,6 +93,18 @@ Set that against a matatu or the commuter train, or parking outside the centre a
 - Multi-storey car parks in the CBD and Westlands are rarely full on the top floors.
 - Churches, clubs and hotels near busy areas sell day parking. Ask the guard.
 - Take a photo of the pillar number. Malls look the same on every level.
+
+## Daily or seasonal? Do the sum
+
+Take the current daily fee, multiply it by the days you'll really park on the street, and compare. If the fee were KES 300 and you came to town on 12 days in a month, that's KES 3,600. If the monthly ticket costs more than that, pay daily. Count honestly: take out leave, public holidays, days at home and days you use the office car park. People who buy a yearly ticket in January often work from home by March.
+
+## A few habits that save trouble
+
+- Save your number plate in the phone's keyboard shortcuts, so you never mistype it.
+- Pay before you leave the car, and check the message for the plate and the zone.
+- Reverse in, so you can leave quickly and see who's behind you.
+- Fold in the mirrors, and choose the spot by the guard, not the one in the shade.
+- Don't leave a child or a dog in the car, even for five minutes with the window down.
 
 ## Next
 

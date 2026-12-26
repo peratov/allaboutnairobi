@@ -3,7 +3,7 @@ title: Alcohol laws in Kenya - drinking age and bar hours
 short_title: Alcohol laws
 description: Kenya's alcohol rules in plain English - the drinking age, when bars may sell, drinking in public, drink-driving checks, and fake or illicit drinks.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya's **Alcoholic Drinks Control Act 2010** - often called the "Mututho
@@ -79,6 +79,18 @@ Licences come from the **sub-county liquor committee**, and neighbours can objec
 ## Changes to watch
 
 A national policy in 2025 proposed raising the drinking age to 21 and limiting sales in supermarkets and by delivery. A policy isn't law. Check whether Parliament has acted before you rely on it.
+
+## Common questions
+
+- **Can I carry alcohol in a car?** Yes, closed and in the boot is best. An open bottle at a police check invites questions, even if only the passenger was drinking.
+- **Can I bring my own bottle to a restaurant?** Ask first. Many charge a corkage fee, and some don't allow it.
+- **Can shops deliver drinks?** Many do. The rider should check the age of the person at the door.
+- **Does a foreign visitor follow the same rules?** Yes, including the drinking age and the alcoblow.
+- **Is home brew legal?** Traditional drinks may be made for family ceremonies in some places, but selling them needs a licence. Never drink something if nobody can tell you who made it.
+
+## When a drink may be poisoned
+
+Blurred vision, a bad headache, vomiting or trouble breathing some hours after drinking can mean methanol. Don't let the person sleep it off. Take them to hospital at once, bring the bottle, and warn everyone who shared it.
 
 ## Next
 

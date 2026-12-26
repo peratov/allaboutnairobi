@@ -66,6 +66,22 @@ Give the school a **written plan**, an inhaler with a name on it and a spacer. T
 
 *General information. Agree your own plan with a doctor.*
 
+## A plan to put on the fridge
+
+Fill it in with your doctor:
+
+| | How it is | What I do |
+| --- | --- | --- |
+| Green | No cough at night, I can run | Preventer every day |
+| Amber | Coughing at night, blue inhaler most days, a cold coming | Follow the step-up my doctor wrote, and ring the clinic this week |
+| Red | Can't finish a sentence, blue inhaler isn't helping | Blue inhaler through a spacer, and hospital now |
+
+Add two phone numbers, the names of the inhalers, and where the spare one is.
+
+## Are you using it properly?
+
+Many people aren't, and get half the dose. Shake it, breathe out, close your lips round it, press *as you begin* to breathe in slowly, then hold for ten seconds. Wait half a minute before the second puff. Rinse your mouth after the preventer. A spacer makes it much easier, for adults as well. Ask the pharmacist to watch you once. Check the number of doses left before each trip.
+
 ## Next
 
 - [Air quality](/guides/air-quality-in-nairobi)

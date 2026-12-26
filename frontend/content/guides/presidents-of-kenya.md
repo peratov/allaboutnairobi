@@ -62,6 +62,23 @@ Deputy president for nine years. He won narrowly over Raila Odinga in August 202
 
 For the city's own story, read [History of Nairobi](/guides/history-of-nairobi).
 
+## Names you'll meet in Nairobi
+
+| Name | What it is |
+| --- | --- |
+| Jomo Kenyatta International Airport, KICC, Kenyatta Avenue, Kenyatta National Hospital | Named after the first president |
+| Moi Avenue, Moi University (in Eldoret) | Named after the second |
+| Nyayo Stadium, Nyayo House | From Moi's motto, "footsteps" |
+| Uhuru Highway, Uhuru Park, Uhuru Gardens | *Uhuru* means freedom. They're older than Uhuru Kenyatta's presidency. |
+
+The banknotes introduced in 2019 have no portraits. They show the KICC, with Kenyatta's statue in front.
+
+## Three things people get wrong
+
+- **"Kenyatta was the first leader at independence, as president."** He was prime minister in 1963. Kenya became a republic with a president a year later.
+- **"The two Kenyattas are the same."** Jomo was the father, and Uhuru the son.
+- **"Raila Odinga was president."** He was prime minister, and ran for president five times.
+
 ## Next
 
 - [How Kenya is governed](/guides/how-kenya-is-governed)

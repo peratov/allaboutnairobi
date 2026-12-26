@@ -3,7 +3,7 @@ title: PAYE, NSSF, SHIF and the Housing Levy in Kenya
 short_title: PAYE and taxes
 description: How Kenyan payroll deductions work in 2026 - PAYE bands, personal relief, NSSF, SHIF and the Housing Levy - with a worked example and filing your return.
 date_created: 2026-09-22
-date_updated: 2026-12-22
+date_updated: 2026-12-26
 ---
 
 Four things come off a Kenyan salary before it reaches you: pension, health
@@ -119,6 +119,15 @@ relying on them.
 You count as tax resident if you have a permanent home in Kenya, or spend 183
 days or more here in a year. Non-residents are taxed only on Kenyan income and
 get no personal relief.
+
+## Check your own payslip in three minutes
+
+1. Multiply gross pay by {{ SHIF_RATE|percent }}% and by {{ HOUSING_LEVY_RATE|percent }}%. Those two lines should match to the shilling.
+2. NSSF is {{ NSSF_RATE|percent }}% of gross, and never more than KES {{ NSSF_MAX_EMPLOYEE|shillings }}.
+3. Take all three from gross. That's the pay that gets taxed.
+4. Is personal relief of KES {{ PERSONAL_RELIEF_MONTHLY|shillings }} shown?
+
+If a line is off, ask payroll which figure they used. Allowances for housing and transport normally count as gross pay.
 
 ## Next
 

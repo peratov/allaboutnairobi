@@ -85,6 +85,35 @@ A pencil, a sweet, a sticker, a balloon. Or one small plant each. Nobody has eve
 
 At the end, one tired child, one slice of cake, and you with your feet up. It was a good party.
 
+## A party for KES 20,000
+
+Twelve children and their parents, at home:
+
+| | KES |
+| --- | --- |
+| Small bouncy castle, chairs | 8,000 |
+| Pilau, sausages, fruit, juice | 5,000 |
+| Cake | 2,000 |
+| Face painter for an hour and a half | 3,000 |
+| Paper bags, balloons | 1,000 |
+| Something you forgot | 1,000 |
+| **Total** | **20,000** |
+
+Without the castle and the painter it's KES 9,000, and four-year-olds won't complain.
+
+## Two hours, planned
+
+| Time | |
+| --- | --- |
+| 10.00 | They arrive. Drawing at a table while others come. |
+| 10.30 | Running games, castle in turns |
+| 11.10 | Food, sitting down |
+| 11.35 | Cake and song |
+| 11.45 | Quiet game or story |
+| 12.00 | Bags, shoes, goodbye |
+
+Bring out the cake before the end, because somebody always leaves early.
+
 ## Next
 
 - [With kids](/guides/nairobi-with-kids)

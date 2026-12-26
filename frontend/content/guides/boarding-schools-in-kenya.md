@@ -74,6 +74,22 @@ The first two days they'll sleep and eat. Don't open the report book at the door
 Sources: [Nation on the boarding plan being dropped](https://nation.africa/kenya/news/education/ministry-drops-plan-to-abolish-boarding-schools-4090092);
 [Capital FM on the gazetted senior school fees](https://www.capitalfm.co.ke/news/2026/02/kenya-senior-school-fees-gazette-2026).
 
+## Questions your child should ask
+
+Children notice other things than parents do. On the visit, let yours ask a pupil without an adult nearby:
+
+- What's the food like on a Wednesday?
+- What happens after lights out?
+- Who do you go to when you're sad?
+- What do older pupils make the new ones do?
+- What's the best thing here?
+
+Compare notes in the car. If your child's face fell at one of the answers, talk about that one.
+
+## If you live far away
+
+Name a guardian in the same town, with a letter to the school: who may visit, sign out and decide in an emergency. Give the school two numbers that are answered at night. Ask for one planned call every week, at a fixed time, so the child isn't waiting in a queue in tears. Send a little pocket money often, not a lot at once. And book the half-term journey early, with someone to meet them, because buses that weekend are full.
+
 ## Next
 
 - [Senior school and Grade 10](/guides/senior-school-and-grade-10-placement)

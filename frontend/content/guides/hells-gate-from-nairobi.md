@@ -75,6 +75,35 @@ Yes, from about eight on their own bike. Younger ones can be driven round. Under
 Sources: [The Standard on the court order over KWS fees](https://www.standardmedia.co.ke/courts/article/2001530987/court-bars-kws-from-charging-new-conservation-rates);
 [Citizen Digital on the gorge closure](https://citizen.digital/article/hell-gates-devils-kitchen-to-be-closed-during-el-nino-rains-n393578).
 
+## What a day costs: an example
+
+For two people by matatu, without the park fee, which depends on your category:
+
+| | KES |
+| --- | --- |
+| Shuttle to Naivasha and back, two people | 2,000 |
+| Matatu along the lake, both ways | 400 |
+| Two bikes for the day | 2,000 |
+| Lunch and water from a supermarket | 1,200 |
+| Boda to the gate, tips | 600 |
+| **Total** | **6,200** |
+
+By car you'd swap the first two lines for fuel. The hot pool is extra.
+
+## A plan for the day
+
+| Time | |
+| --- | --- |
+| 6.00 | Leave Nairobi |
+| 8.30 | Collect bikes, test them, enter |
+| 9.00 | Ride in, with stops for the animals |
+| 11.00 | Picnic and a look at Central Tower |
+| 12.30 | Ride back slowly |
+| 14.00 | Hot pool, or lunch by the lake |
+| 16.00 | Head home |
+
+Turn round when half your water is gone, wherever you are.
+
 ## Next
 
 - [Lake Naivasha](/guides/lake-naivasha-from-nairobi)

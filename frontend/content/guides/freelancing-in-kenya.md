@@ -3,7 +3,7 @@ title: Freelancing in Kenya
 short_title: Freelancing
 description: Working for yourself in Kenya - registering, invoicing through eTIMS, withholding tax from Kenyan clients, getting paid from abroad, and your own NSSF and SHIF.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi has a large freelance workforce - designers, developers, writers,
@@ -85,6 +85,25 @@ Open a second account. Each time a client pays, move a quarter of it there the s
 - Remind them three days **before** it is due. Accounts teams like it.
 - At 14 days late, phone. At 30 days, stop work and send a demand letter.
 - For sums up to the court's limit, use the [Small Claims Court](/guides/small-claims-court-in-kenya).
+
+## Finding the first three clients
+
+1. List twenty people who already know your work: former bosses, classmates, suppliers. Tell each one exactly what you do, in one sentence.
+2. Do one small job very well, and ask for two lines you can quote.
+3. Show three finished pieces, not twenty. If you have none, make one for an imaginary client.
+4. Go where clients are, such as a trade association breakfast, not only where other freelancers are.
+5. Ask every happy client, "Who else should I talk to?"
+
+## What to put in a one-page agreement
+
+- what you'll deliver, and what is *not* included
+- how many rounds of changes, and the price of another
+- the dates, for both sides: "I need your photos by the 5th"
+- the fee, the deposit, and when the rest is due
+- who owns the work, and from when. Usually it's from full payment.
+- how either side can stop
+
+Send it as an email and ask for the reply "I agree". That's enough for most jobs.
 
 ## Next
 

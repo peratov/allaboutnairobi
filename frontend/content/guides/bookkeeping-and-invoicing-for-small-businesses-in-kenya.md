@@ -82,6 +82,30 @@ For the first year's set-up, for VAT, payroll and the annual return, a good book
 
 Look at the [VAT calculator](/tools/vat-calculator) and [turnover tax calculator](/tools/turnover-tax-calculator) for the tax side.
 
+## One month on one page
+
+A small shop's March, as an example:
+
+| | KES |
+| --- | --- |
+| Sales | 142,000 |
+| Stock sold, at cost | - 78,000 |
+| Rent | - 15,000 |
+| Helper | - 14,000 |
+| Fares, data, bags | - 6,000 |
+| Set aside for tax | - 4,000 |
+| **Profit** | **25,000** |
+| Taken home by the owner | 30,000 |
+| **Short by** | **5,000** |
+
+The shop makes money, and it's still shrinking, because the owner takes more than it earns. Without the page they'd only notice when the shelves looked thin.
+
+## A reminder that works
+
+> Hello Mercy, invoice 014 for KES 18,500 was due on Friday. Could you tell me which day this week it'll be paid? The till number is on the invoice. Thank you.
+
+It asks for a day, not for a favour. If the day passes, ring in the morning and mention the date they gave you.
+
 ## Next
 
 - [eTIMS explained](/guides/etims-for-small-businesses)

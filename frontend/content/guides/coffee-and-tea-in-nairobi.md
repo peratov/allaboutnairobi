@@ -3,7 +3,7 @@ title: Coffee and tea in Nairobi - cafés and chai
 short_title: Coffee and tea
 description: Kenyan coffee and tea in Nairobi - how Kenyans drink chai, the café scene, buying good Kenyan beans and loose tea, coffee farm visits near Nairobi, and gifts.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya grows some of the world's most prized coffee and is one of the
@@ -77,6 +77,22 @@ A teabag in hot water with milk on the side has its own name, "English tea". If 
 ## Reading a bag of beans
 
 Look for the roast date, the county or washing station, and the grade. AA describes the **size** of the bean, not the taste, so a well roasted AB can be better and cheaper. Drink beans within about six weeks of roasting, and keep them in a closed tin away from light, not in the fridge.
+
+## Making good coffee at home
+
+You don't need a machine. For one large mug with a French press or a simple cloth or paper filter:
+
+1. Boil the water, then let it stand for half a minute.
+2. Use about 15 g of coffee, or two heaped tablespoons, to 250 ml of water.
+3. Pour a little on first and wait until it bubbles. That shows the coffee is fresh.
+4. Pour in the rest. With a press, wait four minutes.
+5. Taste it before adding sugar. Good Kenyan coffee has its own sweetness.
+
+If it's bitter, grind coarser or wait less. If it's sour and thin, grind finer or use more.
+
+## Working from a café
+
+Buy something every couple of hours, and don't hold a table for four at lunchtime. Ask for the Wi-Fi password and a seat near a socket before you order. Bring headphones and a charged battery for power cuts. Take calls outside, and don't leave the laptop with a stranger while you go to the toilet.
 
 ## Next
 

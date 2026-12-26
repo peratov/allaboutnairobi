@@ -66,6 +66,21 @@ Many autistic children wander, and love water. Fit high locks, put a phone numbe
 
 Source: [KRA on the draft tax exemption rules](https://www.kra.go.ke/news-center/public-notices/2414-income-tax-persons-with-disabilities).
 
+## Twenty minutes at home
+
+You don't need special toys. Try this once a day, on the floor, with the television off:
+
+1. **Five minutes:** do what your child is doing, next to them. If they line up spoons, line up spoons.
+2. **Five minutes:** say one word for each thing. "Spoon. Big spoon."
+3. **Five minutes:** stop and wait in the middle of a game they like. Any look, sound or reach counts as asking.
+4. **Five minutes:** one daily skill, such as putting on a sock. You do most of it, and they do the last bit.
+
+Write down one thing that worked. Show the notes to the therapist.
+
+## A page for new teachers and relatives
+
+Put these on one sheet: what they love, what upsets them, how they show pain, how they ask for the toilet, what calms them, what they must not eat, and two phone numbers. It saves you from explaining the same things in a noisy corridor.
+
 ## Next
 
 - [Disability rights and support](/guides/disability-rights-and-support-in-kenya)

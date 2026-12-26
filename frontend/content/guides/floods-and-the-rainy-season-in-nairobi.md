@@ -3,7 +3,7 @@ title: Floods and the rainy season in Nairobi - staying safe
 short_title: Floods and rainy season
 description: Staying safe in Nairobi's rains - when the rainy seasons come, flood warnings, driving and walking in floods, protecting your home, and health risks.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi has two rainy seasons, and heavy downpours can flood roads, estates
@@ -100,6 +100,17 @@ IDs and certificates in a sealed bag, a torch, a power bank, medicines for a wee
 ## Afterwards
 
 Photograph damage before you clean. Wear boots and gloves, throw away food that got wet, and scrub with bleach. Have an electrician look before you switch on. Boil water until the county says otherwise.
+
+## Work and school on a flood day
+
+- Look at the road before you leave, not the sky. Ask a colleague who lives further along.
+- Message your manager early with a photo. Offer to work from home or to come in at ten.
+- If children are at school when it floods, they're usually safer staying there than in a van on the road. Agree now with the school on who may collect them.
+- Carry a change of socks and a plastic bag for your phone.
+
+## Your landlord and the leak
+
+A roof that leaks or a drain that backs up is normally the landlord's to repair. Send photos the same day, with the date, and ask for a repair by a named day. Move your things, since the landlord may not be liable for them. If the rooms can't be lived in, ask for a rent reduction in writing and keep paying the rest. See [Tenant rights](/guides/tenant-rights-in-kenya).
 
 ## Next
 

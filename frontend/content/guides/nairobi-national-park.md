@@ -3,7 +3,7 @@ title: Nairobi National Park - tickets, fees and how to visit
 short_title: Nairobi National Park
 description: How to visit Nairobi National Park - 2026 KWS fees, paying online, gates and opening hours, self-drive or a tour, and what you can see.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi National Park is the only national park in the world on the edge of a
@@ -88,6 +88,23 @@ orphanage** at the Main Gate, or the **Giraffe Centre** in Karen. See
 ## What it is not
 
 This is a real park with wild animals, but it isn't the Mara. Expect distant planes, a railway bridge across the southern part, and mornings when the lions stay hidden. Go for the rhinos, the birds and the sight of giraffes in front of tower blocks. If you see lions as well, it is a very good day. People who have only one free day in Kenya rarely regret it.
+
+## Which way to go? An example for two residents
+
+| | You need | Good for |
+| --- | --- | --- |
+| Your own car | A picnic, a map, patience | Staying as long as you like |
+| A hired 4x4 with a driver | A booking a day ahead | Rainy months, first-timers |
+| A shared tour van | An early pickup | One person alone |
+| The KWS shuttle | Ask at the gate about times | The lowest cost |
+
+## If you get stuck or break down
+
+Stay in the car. Call the gate or the KWS number printed on your receipt, and give the number of the nearest junction post. Wave down another vehicle, and don't get out to push where the grass is long. Keep half a tank of fuel, a charged phone and water for everyone.
+
+## Good manners in the park
+
+Stay on the track, at 40 km/h or less. Switch off the engine near animals, and keep voices and music down. Leave a cat some room, and don't block its path to a hunt. If five cars are already there, wait your turn or come back.
 
 ## Next
 

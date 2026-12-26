@@ -71,6 +71,21 @@ Insurers often **cover** a second opinion, and may demand one before an expensiv
 
 Hospitals may **not keep a patient, or a body, for an unpaid bill**. Courts have said so many times. Get help from [free legal aid](/guides/free-legal-aid-in-kenya).
 
+## Asking for your records
+
+> To the Medical Records Office
+> I was a patient from 3 to 9 February (file number 12345). Please give me copies of my discharge summary, all laboratory and pathology results, and my scans on a disc. A copy of my ID is attached. I'll pay the copying fee. Could you tell me when to collect them?
+
+Keep a copy with the date, and the name of whoever took it.
+
+## Telling your first doctor
+
+You can say it plainly: "Before I agree, I'd like another specialist to look at this. Could you write a short summary for them?" Nearly every doctor will. One who gets angry has told you something useful.
+
+## How long can you wait?
+
+Ask exactly that: "Is it safe to wait two weeks?" For many planned operations the answer is yes. For some cancers a few days matter, so ring round and take the first good appointment, not the most famous name.
+
 ## Next
 
 - [Hospitals in Nairobi](/guides/hospitals-in-nairobi)

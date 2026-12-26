@@ -3,7 +3,7 @@ title: Attending a Kenyan wedding - what to give and wear
 short_title: Attending a wedding
 description: A guest's guide to weddings in Kenya - committee meetings and contributions, ruracio and other ceremonies, what to wear, gifts, timing and the reception.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenyan weddings are big, joyful and often long - and guests are part of
@@ -83,6 +83,28 @@ There's no fixed sum. It depends on how close you are, what you earn, and whethe
 ## If you're a foreigner
 
 You may be pulled up to dance, put at the front or asked to say a few words. Say "Asanteni sana, hongera kwa maharusi" (thank you, congratulations to the couple), and sit down to applause. Let elders be served before you, eat what's on your plate, and don't wear white.
+
+## What it might cost you
+
+An example for a workmate's Saturday wedding outside town:
+
+| | KES |
+| --- | --- |
+| Gift or contribution | 3,000 |
+| Shared transport | 1,000 |
+| Snack, water, small tips | 500 |
+| Shoes cleaned after the garden | 200 |
+| **Total** | **4,700** |
+
+In December you might be invited to four. Choose the ones that matter, send something small to the rest, and say so early.
+
+## If you can't go
+
+Reply as soon as you know, because they're paying for each plate. Send your gift before the day with a warm message, and ask to see the photos. "Pole, I'll be travelling, but I'm with you" is enough. You don't have to explain further.
+
+## Children
+
+Church and garden weddings usually welcome them. For an evening party or a hotel dinner, ask. Bring a snack, a hat and something quiet to do during the speeches, and sit near the edge.
 
 ## Next
 

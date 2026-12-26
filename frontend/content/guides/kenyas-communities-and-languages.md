@@ -79,6 +79,30 @@ At the same time, millions of families in Nairobi are mixed, and children answer
 
 Source: Kenya National Bureau of Statistics, 2019 Kenya Population and Housing Census, volume IV.
 
+## Thank you, in seven
+
+| Language | Thank you |
+| --- | --- |
+| Swahili | *Asante sana* |
+| Kikuyu | *Nĩ wega mũno* |
+| Luo | *Erokamano* |
+| Kalenjin | *Kongoi* |
+| Kisii | *Mbuya mono* |
+| Maasai | *Ashe oleng* |
+| Somali | *Mahadsanid* |
+
+Spelling and sound change from one area to the next, so ask somebody to say it for you twice.
+
+## Questions people enjoy
+
+- What do you eat at home at Christmas?
+- Who taught you your mother tongue?
+- What's the proper way to greet your grandmother?
+- Which word can't be translated?
+- What did your name mean to the person who gave it?
+
+They open longer and warmer conversations than "Which tribe are you?", and you'll be asked the same in return. Have your answers ready, with a photograph of your own village or street.
+
 ## Next
 
 - [Kenyan names](/guides/kenyan-names-and-naming-customs)

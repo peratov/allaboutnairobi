@@ -3,7 +3,7 @@ title: Crypto and investment scams in Kenya, and how to spot them
 short_title: Investment scams
 description: The crypto, forex and investment-club scams that cost Kenyans billions - pyramid schemes, fake platforms, Telegram signals - and how to check.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Every few years a scheme promising easy returns sweeps through Kenyan
@@ -83,6 +83,24 @@ The payout at step 2 is the bait, not the proof.
 ## Talking to someone who is in one
 
 Telling them they are a fool makes them defend it. Ask questions instead: "Could you take out everything today, as a test?" "Who holds the licence?" If they try to withdraw it all and can't, they will see it for themselves. If they brought in friends, encourage them to warn those people quickly. It limits the harm, and it matters if the police ask later.
+
+## Messages to be suspicious of
+
+> *"Hi, is this Anne? Sorry, wrong number! You seem kind. What do you do?"*
+
+> *"Work from home, like YouTube videos, earn KES 3,000 daily. First task is free."*
+
+> *"Your wallet has 0.8 BTC waiting. Pay the gas fee to release it."*
+
+> *"Pastor has approved this for members only. Don't discuss it outside."*
+
+The wrong number becomes a friend, the first task pays, and the wallet always needs one more fee. Don't answer, even to joke: a reply shows that the line is live.
+
+## A rule for groups and families
+
+Agree that nobody invests more than KES 5,000 in anything new until two others have looked at it and slept on it. Put it in the chama's constitution. Scams depend on speed and secrecy, and this removes both.
+
+Older parents with a lump sum, such as a pension or land money, are favourite targets. Offer to go with them to the bank.
 
 ## Next
 

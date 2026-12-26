@@ -3,7 +3,7 @@ title: HIV testing, PrEP and sexual health in Nairobi
 short_title: HIV and sexual health
 description: Where to get confidential HIV testing, PrEP and PEP, STI treatment, contraception and help after sexual violence in Nairobi - much of it free.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Sexual health services in Nairobi are widely available, confidential, and
@@ -94,6 +94,20 @@ You will be asked about partners and protection. Staff ask everyone, and honest 
 ## Telling a partner
 
 Clinics can help with this, including testing you together. If telling them could put you in danger, say so to the counsellor first. See [Domestic violence and protection orders](/guides/domestic-violence-and-protection-orders-in-kenya).
+
+## If the test is positive
+
+1. A second, different test confirms it the same day. Wait for that.
+2. Treatment usually starts that day or that week. It's free, and one tablet a day for most people.
+3. Side effects such as odd dreams or nausea mostly fade in a few weeks. Tell the clinic; don't stop.
+4. After about six months, ask for the viral load result. "Undetectable" means you won't pass it on through sex.
+5. Choose one person to tell first, someone who can keep it to themselves.
+
+You can work, marry, and have children without HIV. Employers can't demand a test.
+
+## Collecting medicine without everyone knowing
+
+Ask for three or six months at a time, once you're stable. Many clinics have fast-track collection, and some let you collect from a pharmacy or a group. You can move your file to another facility: ask for a transfer letter, and don't just disappear. Put the tablets in a plain container, with a daily alarm that says something else.
 
 ## Next
 

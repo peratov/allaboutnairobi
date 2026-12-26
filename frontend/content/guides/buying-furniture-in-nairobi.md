@@ -3,7 +3,7 @@ title: Where to buy furniture in Nairobi
 short_title: Buying furniture
 description: Where to buy furniture in Nairobi - roadside workshops, Gikomba and Kariokor, showrooms and malls, second-hand furniture - and checking quality before you pay.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Furnishing a home in Nairobi can be cheap or very expensive, depending on
@@ -75,6 +75,22 @@ A three-seater often won't turn on a narrow staircase. Ask the maker for removab
 ## Reasonable complaints
 
 Wood moves as it dries, so a drawer that sticks in the first month is normal, and a good maker will plane it. A leg that wobbles, a frame that creaks or a seat that sags within three months is poor work. Agree at the start that they will come back once at no charge, and hold on to the last few thousand shillings until you have sat on it for a day.
+
+## What to buy first
+
+If you're starting with an empty flat, don't furnish it in one weekend. Live there a while, and buy in this order:
+
+1. A good mattress. You use it eight hours a day.
+2. A cooker, two pans and a table you can also work at.
+3. A bed frame and somewhere to hang clothes.
+4. Curtains, if people can see in.
+5. The sofa, last. By then you know the room.
+
+A used wardrobe or table for the first year is no shame, and you can sell it for almost what you paid.
+
+## Buying second-hand safely
+
+Ask why they're selling, and see it in daylight. Turn it over, open every drawer, and press the back panel for damp. Shine a light into the seams of anything with fabric, since bed bugs travel in sofas. Go with someone, pay when it's on the pickup and not before, and carry a screwdriver to take off the legs. Leave a wooden piece in the sun for a day before it goes in the bedroom.
 
 ## Next
 

@@ -67,6 +67,19 @@ Ask what [SHA](/guides/registering-for-sha) covers at your hospital, and check i
 
 *General information only. Follow your own clinic's plan.*
 
+## A letter for the school
+
+> Dear Mr Kiprono,
+> Our daughter Akinyi, Grade 4, has sickle cell disease. She needs to drink water in class and to go to the toilet when she asks. Please let her wear a jumper and hat, and stay in when it's cold or wet. She shouldn't be made to run as a punishment.
+> If she has a fever, chest pain, sudden weakness or strong pain, call us at once on 07xx, and take her to the hospital if we don't answer. Don't wait until the end of the day.
+> We'll send her clinic letter, and collect work when she's away.
+
+Hand it over in person at the start of each year, since the teachers change.
+
+## A bag by the door
+
+The clinic letter and card, a list of medicines, pain tablets, a thermometer, a water bottle, a blanket, a charger, some cash and a book. Crises often begin at night, and nobody packs well at 2am.
+
 ## Next
 
 - [Donating blood](/guides/donating-blood-in-nairobi)

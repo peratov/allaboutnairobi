@@ -3,7 +3,7 @@ title: REITs in Kenya - property investing for less
 short_title: REITs
 description: How real estate investment trusts work in Kenya - income and development REITs, those on the NSE, buying units, the risks, and REITs vs a plot.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A **real estate investment trust (REIT)** pools investors' money to own or
@@ -85,6 +85,26 @@ Read the trustee's and the auditor's pages too. That is where polite warnings ap
 ## Who might it suit?
 
 Someone who has an emergency fund, won't need the money for at least five years, and wants a small share of their savings in property. It suits you less if you may have to sell in a hurry, or if your home and your job already depend on property. Keep it as one part of a mix, and take advice from a [licensed](/guides/checking-a-financial-firm-is-licensed-in-kenya) adviser.
+
+## A flat to let, or units in a REIT?
+
+You have KES 4 million. An illustration:
+
+| | A flat | REIT units |
+| --- | --- | --- |
+| Rent or payout in a year | 300,000 | 280,000 |
+| Service charge, repairs, empty months | - 75,000 | Already taken off |
+| **Income** | **225,000** | **280,000** |
+| Costs to buy | About 6%: stamp duty, advocate | About 2% |
+| Your time | Tenants, leaks, arrears | An hour a year |
+| Selling | Months | Days to months, if there are buyers |
+| Can you use a mortgage? | Yes | Rarely |
+
+A flat gives control, and may rise in value faster in a good street. The units spread the risk over many tenants. Neither is a savings account.
+
+## What happens if the REIT closes?
+
+It has happened that a REIT left the main market. Investors were offered a price or moved to a less active board. Before you buy, ask your broker where the units trade, who may buy them, and how the last investor who wanted to sell got out.
 
 ## Next
 

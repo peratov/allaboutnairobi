@@ -3,7 +3,7 @@ title: Lamu from Nairobi - getting there and staying
 short_title: Lamu
 description: Planning a trip to Lamu from Nairobi - flying to Manda, Lamu Old Town's Swahili architecture, Shela beach, dhow trips, the cultural festival, dress and safety.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 **Lamu** is a slow, car-free island on Kenya's northern coast, with one of
@@ -83,6 +83,25 @@ Settle all of this on land: the price for the **boat** and not each person, how 
 ## What to pack
 
 A scarf or *kikoi* to cover up, sandals you can take off easily, a torch for dark lanes, mosquito repellent and any malaria tablets, sun cream that won't harm coral, and cash. There are few ATMs, and they run out. Keep to the wall when you hear "**Punda!**": there's a donkey behind you.
+
+## What it costs: an example
+
+For two people sharing, three nights, outside the festival:
+
+| | KES |
+| --- | --- |
+| Flights for two | 40,000 |
+| Guest house, 3 nights | 18,000 |
+| Food and juice | 12,000 |
+| A day on a dhow, shared | 6,000 |
+| Boats, guide, museum | 5,000 |
+| **Total** | **81,000** |
+
+Flights make up half. Book several weeks ahead, and compare JKIA with Wilson. Small planes have a strict luggage limit, often 15 kg in a soft bag.
+
+## When not to go
+
+From roughly April to June it rains, the sea is rough, and some guest houses close. During Ramadan the town is quiet by day and lively at night. It can be a lovely time to visit if you don't mind few open restaurants at lunch. From December to March the wind is steady and it's busy. The dhow races and *Maulidi*, the celebration of the Prophet's birthday, fill every room, and Maulidi moves with the Islamic calendar.
 
 ## Next
 

@@ -68,6 +68,28 @@ Not sure about health work? Compare with [other technical courses](/guides/tvet-
 
 Source: [KUCCPS advert for the March 2026 KMTC intake](https://kuccps.net/sites/default/files/2026-01/KMTC-MARCH%202026%20INTAKE%20-%20FULL%20ADVERT.pdf).
 
+## A year's budget to fill in
+
+Take the tuition from the fee structure for your own intake, then add the rest. These figures are only an example:
+
+| | KES a year |
+| --- | --- |
+| Tuition and college charges | From the fee structure |
+| Room, ten months at 4,000 | 40,000 |
+| Food, ten months at 7,000 | 70,000 |
+| Uniform, shoes, equipment | 12,000 |
+| Fares to placements | 15,000 |
+| **Apart from tuition** | **137,000** |
+
+The living costs are often as big as the fees, and no loan covers all of it.
+
+## If you don't get in
+
+- Apply again with a less popular campus or course.
+- Look at a certificate in the same field, then upgrade to the diploma later.
+- Ask the professional council for its list of approved colleges, and compare two of them.
+- Repeat KCSE only if one subject stands between you and the course, and you know why you missed it.
+
 ## Next
 
 - [Applying for HELB](/guides/applying-for-a-helb-loan)

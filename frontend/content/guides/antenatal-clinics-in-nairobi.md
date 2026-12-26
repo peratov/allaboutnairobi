@@ -73,6 +73,24 @@ One in several women feels low or very anxious during pregnancy or after. It is 
 Sources: [LSTM on eight antenatal contacts in Kenya](https://lstmed.ac.uk/news/eight-and-more-antenatal-care-contacts-in-pregnancy-is-it-feasible/);
 [Ministry of Health on the 2026 tariffs](https://health.go.ke/node/2432).
 
+## A plan by month
+
+| Weeks | Do this |
+| --- | --- |
+| Up to 12 | First visit, blood tests, folic acid |
+| 13 to 20 | Visits, detailed scan from 18 weeks, tell your employer |
+| 21 to 28 | Diabetes test, visit two hospitals, ask prices |
+| 29 to 34 | Choose where you'll give birth, check SHA, start the bag |
+| 35 to 40 | Clinic more often, bag by the door, a driver who answers at night |
+
+## Small things that help
+
+- Take the iron tablet with an orange or a mango, and not with tea or milk. Dark stools are normal.
+- Get to know your baby's pattern of movement from about 28 weeks. A change matters more than a number.
+- Sleep on your side in the last three months.
+- Write questions in the back of the booklet, as you'll forget them in the queue.
+- Bring your partner to one visit at least, so they hear the danger signs from the nurse and not from you.
+
 ## Next
 
 - [Giving birth in Nairobi](/guides/giving-birth-in-nairobi)

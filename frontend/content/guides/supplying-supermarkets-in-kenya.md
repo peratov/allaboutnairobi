@@ -68,6 +68,26 @@ Vegetables, eggs and fruit are usually bought through **consolidators** or direc
 
 Ask why. It is normally price, packaging or proof. Fix one, and go back in six months. Meanwhile schools, offices, hotels and exports may be better customers, with fewer games.
 
+## One jar, worked backwards
+
+An example for a jar on the shelf at KES 300:
+
+| | KES |
+| --- | --- |
+| Shelf price | 300 |
+| VAT inside it | - 41 |
+| The shop's margin, 25% of the rest | - 65 |
+| Delivery | - 12 |
+| Returns and damage | - 10 |
+| Offers and tastings | - 10 |
+| **What reaches you** | **162** |
+
+If the jar costs you KES 120 to make, you keep 42, and that has to pay for rent, wages and tax.
+
+## The cash you need to wait
+
+Suppose you deliver 1,000 jars a month and are paid after 60 days. You've spent KES 120,000 in the first month, another 120,000 in the second and more in the third before the first payment lands. That's about KES 360,000 of your own money, sitting on somebody else's shelf. Don't accept the order until you know where it's coming from.
+
 ## Next
 
 - [KEBS mark](/guides/kebs-mark-and-product-certification-in-kenya)

@@ -74,6 +74,20 @@ Boots and long trousers, stay on the path, do not lift stones, and zip up the te
 
 Source: [The Standard on the snakebite ruling](https://www.standardmedia.co.ke/business/amp/national/article/2001520564/bitten-but-not-covered-man-loses-sh2m-in-snakebite-court-battle).
 
+## What to say on the phone
+
+> We have a snake bite. A man, 34, bitten on the left foot at 4.20pm. It's swelling, and he is awake and breathing well. We're near Kitengela and coming by car, about 40 minutes. Do you have antivenom, or where should we go?
+
+Say the time, the place on the body, what's happening now and how far away you are. Write new signs down as they appear, with the time.
+
+## Before a trip to a snake area
+
+- Save the number of the nearest large hospital, and ask your camp what they do after a bite.
+- Pack a wide elastic bandage, a torch for each person, and closed shoes for the evening.
+- Put the car where it can leave quickly.
+- Tell children one rule: "See a snake, stand still, step back, call me."
+- Don't buy antivenom to carry. It needs the right storage, and it can cause a severe reaction that only a hospital can treat.
+
 ## Next
 
 - [Ambulances](/guides/ambulances-in-nairobi)

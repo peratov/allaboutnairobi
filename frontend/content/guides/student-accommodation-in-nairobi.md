@@ -3,7 +3,7 @@ title: Student accommodation in Nairobi
 short_title: Student accommodation
 description: Where university and college students live in Nairobi - campus halls, private hostels, student housing and shared rooms - with costs, checks and safety.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Finding a place to live is one of the first challenges for students coming
@@ -83,6 +83,32 @@ Ask in the first week if you must pay for the holiday to keep your room, and if 
 ## For parents paying from home
 
 Pay the hostel itself, not your child's agent. Ask for the caretaker's number and visit once in term time without notice. If your child is new to the city, being ten minutes from campus on a lit road is worth more than a gym.
+
+## A semester's budget: an example
+
+For four months in a shared hostel room near a campus:
+
+| | KES |
+| --- | --- |
+| Hostel, shared room | 28,000 |
+| Food, cooking most days, at 250 a day | 30,000 |
+| Fares | 6,000 |
+| Data, airtime | 4,000 |
+| Printing, soap, haircuts | 5,000 |
+| Something for fun and for illness | 5,000 |
+| **Total** | **78,000** |
+
+Put it in a separate account and send yourself a weekly amount. Most students who run out do so in week nine.
+
+## What to bring
+
+- bedsheets, a blanket, a mosquito net and two padlocks
+- one pot, one pan, a plate, a mug, a sharp knife
+- a multi-plug with a surge guard, if the hostel allows it
+- a torch and a power bank
+- copies of your ID, admission letter and fee receipts
+
+Buy the bucket, the basin and the mattress here, after you've seen the room. Leave the television at home.
 
 ## Next
 

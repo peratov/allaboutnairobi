@@ -3,7 +3,7 @@ title: AFCON 2027 for Nairobi businesses
 short_title: AFCON for businesses
 description: How Nairobi businesses can prepare for AFCON 2027 - rooms, food and drink, transport, merchandise and events - with the licences, tax and brand rules.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A month of international football brings tens of thousands of visitors and a
@@ -91,6 +91,26 @@ If you have 30 seats, it doesn't work. Showing only the weekend and Harambee Sta
 ## Plan for the quiet days
 
 There are gaps between rounds, and the host city changes as teams advance. Keep stock orders small and frequent, and don't sign staff or rent for longer than the group stage unless the bookings are real. See [Watching AFCON in Nairobi](/guides/watching-afcon-2027-in-nairobi).
+
+## A countdown for a small business
+
+| When | What to do |
+| --- | --- |
+| Six months before | Renew the county permit, and ask what a match-day event needs |
+| Three months before | Book the screen, generator and extra staff, in writing |
+| One month before | Test the card machine with a foreign card. Print the menu. |
+| The week before | Share your opening hours, and check road closures near you |
+| After each round | Look at the takings, and drop what isn't selling |
+
+Update your hours, phone number and photos on Google Maps early. Visitors look there first, and an old number loses the sale.
+
+## Mistakes that cost the most
+
+- Printing shirts for one team before the draw or before it qualifies.
+- Doubling prices for one week. Reviews last for years.
+- Taking a large group booking without a deposit.
+- Hiring a cousin's friend for cash, with no ID copy, on the busiest night of the year.
+- Forgetting the regulars, who will still be there when the visitors have flown home.
 
 ## Next
 

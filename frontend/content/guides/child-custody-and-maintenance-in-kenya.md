@@ -3,7 +3,7 @@ title: Child custody and maintenance in Kenya
 short_title: Custody and maintenance
 description: How custody, access and child support work in Kenya under the Children Act 2022 - shared parental responsibility, mediation, the Children's Court, enforcement.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 When parents separate - or were never together - Kenyan law expects both to
@@ -97,6 +97,24 @@ If one parent takes home KES 80,000 and the other KES 40,000, a two-to-one split
 ## Keeping children out of it
 
 Don't send messages through the child, ask them to choose, or refuse visits because money is late. Maintenance and access are separate matters in court. If you are afraid of the other parent, ask for supervised handovers, and see [Domestic violence and protection orders](/guides/domestic-violence-and-protection-orders-in-kenya).
+
+## What to bring to the children's office
+
+- the child's birth certificate, or the clinic card if there isn't one
+- your ID, and the other parent's name, phone number and workplace
+- a list of the monthly costs, with receipts
+- M-Pesa statements showing what each of you has paid
+- messages about money or visits, printed in date order
+- the name of the school, and any medical condition
+
+The children's officer will usually invite the other parent to talk first. The service is free. Ask for the date of the next meeting in writing.
+
+## Common questions
+
+- **His name isn't on the birth certificate.** You can still ask for maintenance. If he denies it, the court can order a DNA test.
+- **She won't let me see the child, so can I stop paying?** No. Pay, keep the record, and ask the court about access.
+- **He pays "when he can".** Ask for a fixed sum on a fixed date. A small regular amount is worth more to a child than a large one now and then.
+- **When does it end?** Usually at 18. A court can extend it, for example for a disability or for school.
 
 ## Next
 

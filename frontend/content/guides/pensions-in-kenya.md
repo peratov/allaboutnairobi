@@ -3,7 +3,7 @@ title: Pensions in Kenya - NSSF and personal plans
 short_title: Pensions
 description: How retirement saving works in Kenya - NSSF, employer schemes, personal pension plans, tax relief on contributions, and retiring or changing jobs.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most Kenyans retire with far less than they need. Saving early, and using the
@@ -88,6 +88,19 @@ The extra ten years add KES 1.2 million of your money and about KES 15 million t
 - **Old schemes.** List every employer you have had. If a scheme has lost touch with you, ask the RBA, and see [Unclaimed money](/guides/unclaimed-money-in-kenya).
 
 Source: [Retirement Benefits Authority on the 2024 tax changes](https://www.rba.go.ke/the-tax-laws-amendment-act-2024-a-detailed-analysis-of-the-amendments-benefiting-the-retirement-benefits-sector/)
+
+## Starting late
+
+At 45 with nothing saved, you still have fifteen years or more. An example at 10% a year:
+
+- KES 15,000 a month for 15 years is KES 2.7 million paid in, and grows to about KES 6.2 million.
+- Working and saving for five years longer takes it to about KES 11.4 million.
+
+Every extra year helps twice, since you add to it and don't yet draw from it. Then cut what you'll need: clear debts before you stop, and decide where you'll live.
+
+## Will it be enough?
+
+A rough guide is to draw no more than 5% in the first year. A pot of KES 6 million then gives KES 300,000 a year, or KES 25,000 a month. Compare that with what you spend today, less school fees, rent and commuting, plus medicines. If there's a gap, the ways to fill it are a rental room, part-time work, a farm that really makes money, or a smaller house. Children who "will take care of us" have their own fees to pay.
 
 ## Next
 

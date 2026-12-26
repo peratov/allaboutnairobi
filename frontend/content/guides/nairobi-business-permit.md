@@ -3,7 +3,7 @@ title: How to get Nairobi's Unified Business Permit
 short_title: Nairobi business permit
 description: Step by step - applying for or renewing Nairobi's Unified Business Permit online, what it costs, the start-up waiver, and what happens without one.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Every business trading from premises in Nairobi needs the county's **Unified
@@ -91,6 +91,28 @@ Look at the schedule in the county's **Finance Act** and find your line before y
 ## New in January
 
 Do it in the first week. By March, queues, slow systems and penalties arrive together.
+
+## The full first-year bill
+
+The permit is only one line. An example for a small eatery with four staff:
+
+| | Notes |
+| --- | --- |
+| Business permit | By activity and size |
+| Fire certificate | Yearly |
+| Food hygiene licence | Yearly, for the premises |
+| Medical certificates | For each person who handles food, renewed through the year |
+| Signboard | By size and place |
+| Music | A licence for playing recorded music in public |
+
+Ask the county for each figure on the same visit, and write the renewal months on the wall. Budget for all of them before you sign the lease, along with rent and deposit.
+
+## Common questions
+
+- **I sell online from my bedroom.** Ask the county in writing, and keep the reply.
+- **Two businesses share one shop.** Each usually needs its own permit.
+- **I'm open for only three months.** Ask about shorter permits before you pay for a full year.
+- **Can the landlord's permit cover me?** No. It's for their business, not yours.
 
 ## Next
 

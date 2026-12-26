@@ -3,7 +3,7 @@ title: Insurance for small businesses in Kenya
 short_title: Business insurance
 description: The insurance a Nairobi small business needs - WIBA, fire and burglary, public liability, goods in transit, vehicles - and which covers are compulsory.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A shop, salon, restaurant or small office in Nairobi faces the same risks as
@@ -81,6 +81,22 @@ If you can afford only one that the law doesn't require, take the one for the lo
 6. List each item with its cost and invoice.
 
 Late notice and missing records are the usual reasons for a refusal. If you're refused, see [Insurance claims and complaints](/guides/insurance-claims-and-complaints-in-kenya).
+
+## Questions to ask before you pay
+
+1. What are the three most common reasons you refuse claims from a business like mine?
+2. What's the excess, in shillings, on each part?
+3. Does burglary cover need signs of a break-in? Is theft by staff covered?
+4. Is flood included? In parts of Nairobi it matters more than fire.
+5. Can I pay in instalments, and does the cover stop if I'm a day late?
+
+Get the answers by email, from the broker, before the first premium.
+
+## Keep the cover up to date
+
+Tell the insurer when you move, add a second shop, start deliveries, install a gas cooker or let someone sleep in the store. A change that you didn't mention is an easy reason to reject a claim. Put the renewal date in your phone a month early, count the stock that week, and use the new figure.
+
+If money is tight at renewal, raise the excess or drop the smallest cover. Don't lower the value of the stock.
 
 ## Next
 

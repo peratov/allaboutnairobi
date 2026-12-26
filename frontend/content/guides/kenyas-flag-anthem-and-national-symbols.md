@@ -73,6 +73,20 @@ If you want to use a symbol in a business or a design, ask the Attorney-General'
 
 The beaded wristbands in black, red, white and green make an easy present. See [Maasai Market and souvenirs](/guides/maasai-market-and-souvenirs-in-nairobi).
 
+## Test yourself
+
+1. Which colour is at the top of the flag? *Black.*
+2. What does the green stand for? *The land and its wealth.*
+3. Whose lullaby gave the anthem its tune? *The Pokomo, on the Tana River.*
+4. How many verses does it have? *Three.*
+5. Which animals hold the coat of arms? *Two lions.*
+6. What's the word at the bottom? *Harambee.*
+7. Which is the fourth national symbol, after the flag, the anthem and the coat of arms? *The public seal.*
+
+## Drawing the flag
+
+Children often need it for school. Use a sheet that's half as wide again as it is high, such as 30 by 20 centimetres. Rule three broad bands, black, red and green, with a narrow white one on each side of the red. Put the shield in the centre, over all of them, standing upright, with the two spears crossed behind it. Colour the shield last. The commonest mistake is to leave out the white.
+
 ## Next
 
 - [Presidents of Kenya](/guides/presidents-of-kenya)

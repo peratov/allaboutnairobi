@@ -3,7 +3,7 @@ title: TVET colleges and learning a trade in Kenya
 short_title: TVET and trades
 description: Technical and vocational training in Kenya - TVET colleges and polytechnics, KUCCPS placement, certificates, NITA trade tests, funding and attachments.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Not every good career starts at university. Electricians, plumbers,
@@ -100,6 +100,24 @@ Come early, sweep, ask one good question a day and keep a notebook with photogra
 ## Already good at it?
 
 If you've worked for years without a paper, look into **recognition of prior learning** as well as NITA's trade tests. You're assessed on what you can do, without going back to a classroom.
+
+## What a trade can earn in the first year
+
+Pay depends on the town, the season and you. An example for someone doing small electrical jobs:
+
+- 3 jobs a week at KES 1,500 for labour is KES 18,000 a month
+- less transport and lost tools, about KES 3,000
+- leaves about KES 15,000
+
+After two years with a licence, a name and a helper, the same person may charge three times as much for each job. The first year is for learning and for phone numbers.
+
+## A first toolbox
+
+Buy good second-hand tools, and only the ones you need this month. For an electrician that's a tester, insulated screwdrivers, pliers, a stripper, tape, a torch and closed shoes. Mark them with paint. Don't lend them. Add one with every third job.
+
+## For parents who are worried
+
+A trade isn't a punishment for poor grades. Ask your electrician what they earned last month, and a jobless graduate the same. Then ask your child which work they talk about without being asked.
 
 ## Next
 

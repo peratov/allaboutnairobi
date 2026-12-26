@@ -3,7 +3,7 @@ title: Managing money and property in Kenya from abroad
 short_title: Kenyans abroad
 description: For Kenyans abroad - sending money home, buying or building safely from a distance, passports through embassies, tax, and planning a return.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Millions of Kenyans live abroad and keep close ties with home: supporting
@@ -89,3 +89,22 @@ Split the roles: whoever **orders** materials shouldn't be the one who **confirm
 ## Requests for money
 
 Agree on a budget for family support and on what counts as an emergency. When an urgent message comes, call the person on video before you send anything. For hospital and school bills, ask for the invoice and pay the institution. Saying "I can do half by Friday" is kinder than silence, and easier to keep up than always saying yes.
+
+## Building from abroad: pay by proof
+
+An example of stages for a small house. Money moves only when the proof has arrived:
+
+| Stage | Share | Proof before you pay the next |
+| --- | --- | --- |
+| Foundation and slab | 20% | Engineer's note, video with today's date |
+| Walls to ring beam | 20% | Photos of each room, receipts |
+| Roof | 20% | A visit by someone who isn't the contractor |
+| Windows, doors, wiring, plumbing | 20% | Tests on film |
+| Finishes | 15% | Snag list |
+| Three months later | 5% | Snags fixed |
+
+Pay an engineer or clerk of works yourself for four visits. It's the cheapest money in the project.
+
+## A visit home with a purpose
+
+Two weeks go quickly between weddings and lunches. Keep three weekday mornings for the bank, the lands office and KRA, booked before you fly. Bring originals, and see your plots with your own eyes. Check that the beacons are there and that nobody has started to build.

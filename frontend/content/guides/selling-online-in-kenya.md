@@ -69,6 +69,28 @@ Price − cost − packaging − delivery you absorb − ads − returns = what 
 
 Watch for scams aimed at sellers, such as fake M-Pesa messages and reversal tricks. See [M-Pesa fraud](/guides/mpesa-fraud-and-scams-in-kenya).
 
+## What's left from one dress
+
+An example, sold on Instagram at KES 1,800:
+
+| | KES |
+| --- | --- |
+| Price | 1,800 |
+| What you paid | - 900 |
+| Bag and tag | - 40 |
+| Delivery you covered | - 150 |
+| Advert, shared over the sales it brought | - 120 |
+| Set aside for returns | - 90 |
+| **Yours** | **500** |
+
+At ten a week that's KES 20,000 a month, before tax and your time. If you sell at 1,500 "to be competitive", it falls to 200.
+
+## Three messages to save
+
+- **Price:** "It's 1,800, size 12 to 14. Delivery in Nairobi is 250. Shall I keep it for you until 5pm?"
+- **After payment:** "Received, thank you. The rider comes tomorrow between 10 and 1."
+- **A complaint:** "I'm sorry. Please send me a photo, and I'll swap it or refund you today."
+
 ## Next
 
 - [Online shopping](/guides/online-shopping-in-kenya)

@@ -71,6 +71,22 @@ They eat the pests that attack crops, so farmers like them. In some years there 
 
 *This is general information. If you are worried, ask a pharmacist or doctor. See [Pharmacies and medicines](/guides/pharmacies-and-medicines-in-nairobi).*
 
+## Is it a Nairobi fly, or something else?
+
+| | Looks and feels like |
+| --- | --- |
+| Nairobi fly | A burning line or patch, a day after, often on the neck or face |
+| Bedbugs | Itchy bumps in a row, new ones every morning |
+| Mosquito | Single itchy bumps, gone in a day or two |
+| Shingles | Blisters in a band on one side only, with deep pain |
+| Heat burn | You remember it |
+
+If you can't tell, show it to a pharmacist, with a photo from the first day.
+
+## With children
+
+Tell them the rule in one line: "Don't hit it. Blow it." Check the cot and the pillow before bed in the rainy months, and keep the night light away from the bed. Cut nails short, so that a scratched blister doesn't get infected. A child with a burn can go to school, since it doesn't spread. Send a note saying so, because teachers sometimes send them home.
+
 ## Next
 
 - [Pest control](/guides/pest-control-in-nairobi)

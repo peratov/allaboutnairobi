@@ -3,7 +3,7 @@ title: Capital gains tax on selling property in Kenya
 short_title: Capital gains tax
 description: Capital gains tax when you sell land or a house in Kenya - the rate, working out the gain, deductions, exemptions, and paying on iTax before transfer.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 When you sell land, a house or a flat in Kenya, the **seller** owes
@@ -90,6 +90,18 @@ At {{ CAPITAL_GAINS_TAX_RATE|percent }}%, the tax is KES {{ (2000000 * CAPITAL_G
 ## Who pays, and when it bites
 
 The seller owes it, even if the agreement says the buyer will "sort out the taxes". If you agree a price "net of taxes", put the figure in writing. KRA can compare the price you declare with its own or the land office's valuation, so writing a low price on the agreement is an offence and may not save anything. Buyers pay [stamp duty](/tools/stamp-duty-calculator), which is separate.
+
+## Common questions
+
+- **I inherited the plot. What's my cost?** It isn't what your grandfather paid. Ask your advocate which value the law uses, and keep the valuation from the succession case.
+- **I'm giving land to my child.** A transfer within the immediate family can be exempt. Registering it still needs papers, so claim the exemption, don't just skip the return.
+- **I sold at a loss.** File anyway, with the receipts that show it.
+- **I live abroad.** The tax is the same, as the property is in Kenya.
+- **I sell plots as a business.** That's trading income, taxed as business profit, not capital gains.
+
+## A quick check before you agree a price
+
+Work out what you'll really receive: the price, less the tax, the agent, your advocate and any loan on the title. Sellers often plan the next purchase with the full figure and find they're short by hundreds of thousands. Ask your advocate for that sum on one page before you sign the sale agreement.
 
 ## Next
 

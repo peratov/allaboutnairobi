@@ -3,7 +3,7 @@ title: Libraries and bookshops in Nairobi
 short_title: Libraries and bookshops
 description: Where to read and buy books in Nairobi - public libraries, the McMillan restoration, cultural centre libraries, bookshops, second-hand books and Kenyan writers.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi has a lively book culture: public libraries being restored, busy
@@ -81,6 +81,23 @@ Look at the last page before you pay: some copies have pages missing or are pira
 ## Give books away
 
 Kaloleni and Makadara libraries, children's homes and estate libraries want children's books in good condition. Ask first what they need. Old encyclopaedias are nobody's gift.
+
+## Books for children
+
+- Look for Kenyan picture books in Swahili and English. Children like to see a matatu, an *ugali* pot and a name like theirs on the page.
+- Let them choose one of the two books, however silly.
+- Read aloud for ten minutes a night, in whatever language you speak best. Reading in a mother tongue helps English too.
+- Swap with two other families every month. Twelve families with five books each make a library.
+
+The free *African Storybook* site has short stories in dozens of African languages, to read on a phone or print.
+
+## Start a book club
+
+1. Four to eight people, one evening a month, in a café or by turns at home.
+2. Choose short books you can find second-hand, or that the library has.
+3. Announce three titles ahead, so people can hunt for copies.
+4. One person brings five questions. "Who annoyed you?" is a good first.
+5. Those who didn't finish still come.
 
 ## Next
 

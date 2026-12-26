@@ -3,7 +3,7 @@ title: Air pollution in Nairobi and how to cut your exposure
 short_title: Air quality
 description: Nairobi's air pollution explained - traffic, dust, burning rubbish and cooking fuels, the worst places and times, live readings, and protecting your family.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi's air looks clear on most days, but monitoring shows fine-particle
@@ -77,6 +77,20 @@ Most apps turn the figure into a coloured index. Look at **PM2.5 now** and at th
 - Report open burning to the county or NEMA, with the place and time.
 
 Source: [SEI and Kenya Met on Nairobi's PM2.5](https://www.sei.org/?p=218336)
+
+## If someone at home has asthma
+
+Write down three things for a month: the day, the symptoms, and what was in the air, such as burning, dust, paint or a dusty road. A pattern often appears, and it's far more use to a doctor than "it comes and goes". Keep a spare reliever inhaler at school, with a note for the teacher on when to use it.
+
+## Do air purifiers help?
+
+A purifier with a HEPA filter does clean the air of one closed room. Before you buy, check:
+
+- that it's rated for a room the size of your bedroom
+- the price of a new filter, and whether it's sold in Kenya
+- that you can sleep with the noise
+
+It does nothing with the windows open, and it doesn't remove carbon monoxide. For most homes, moving the *jiko* outside and stopping the rubbish fire next door makes a bigger difference and costs less. House plants don't clean the air enough to matter.
 
 ## Next
 

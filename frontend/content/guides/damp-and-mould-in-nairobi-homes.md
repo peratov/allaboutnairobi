@@ -69,6 +69,29 @@ Mould makes [asthma and allergies](/guides/asthma-and-allergies-in-nairobi) wors
 - Which way do the windows face? In Nairobi, a room with morning or afternoon sun stays drier than one facing a wall.
 - Ground floor beside a bank of soil: think twice.
 
+## What to spend first
+
+Rough costs, from nothing upwards:
+
+| Do | About (KES) |
+| --- | --- |
+| Open windows twice a day, move furniture off the wall | 0 |
+| Gloves, mask, cloths, cleaner | 800 |
+| Seal around a window | 1,000 to 2,500 |
+| Extractor fan in the bathroom, fitted | 5,000 to 9,000 |
+| Repaint one room with anti-mould paint | 8,000 to 15,000 |
+| Dehumidifier | 20,000 and up |
+
+Try the first two for a month before you buy anything. The last ones are wasted if water is still coming in.
+
+## Saving clothes, shoes and books
+
+- Leave a hand's width between hangers.
+- Never put away anything that's even a little damp.
+- Stuff leather shoes with newspaper and wipe them with a dry cloth every fortnight in the cold months.
+- Stand books upright, away from outside walls.
+- Keep documents in a sealed plastic box with a sachet that absorbs moisture. Certificates are hard to replace.
+
 ## Next
 
 - [Tenant rights](/guides/tenant-rights-in-kenya)

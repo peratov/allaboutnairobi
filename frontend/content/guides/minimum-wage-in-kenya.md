@@ -3,7 +3,7 @@ title: Minimum wage in Kenya - the 2026 rates for Nairobi
 short_title: Minimum wage
 description: Kenya's 2026 minimum wages for Nairobi by job, the housing allowance on top, who the rates cover, and what to do if you are paid less.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya sets minimum wages by **occupation** and by **area**. Nairobi falls in
@@ -88,6 +88,22 @@ Write down the months and the difference: *May to December, 8 months × KES 1,90
 ## For employers
 
 Raise pay in the month the order takes effect, and pay the difference for months missed. A one-line letter with the new rate, signed by both, prevents most quarrels.
+
+## The sentence to use
+
+If raising it with your employer feels hard, keep it short and polite:
+
+> *"The minimum for my work in Nairobi went up from 1 May 2026. My basic pay is KES 15,000. I think it should be KES {{ NAIROBI_MIN_WAGE_GENERAL_LABOURER|shillings }} plus the housing allowance. Please can we correct it from this month, and agree on how the difference will be paid?"*
+
+Send it as a message so there's a date, and take a screenshot. Many employers don't know that the rate has changed.
+
+## Common questions
+
+- **I'm on probation.** The minimum still applies.
+- **I'm paid by commission.** Your pay for the month shouldn't fall below the minimum for your job.
+- **I work half days.** The hourly rate in the order applies.
+- **I have no contract.** You're still covered. M-Pesa payments and messages show that you work there.
+- **I'm not a Kenyan citizen.** The minimum protects anyone employed here.
 
 ## Next
 

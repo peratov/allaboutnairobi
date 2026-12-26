@@ -3,7 +3,7 @@ title: Vaccinations, yellow fever and malaria in Kenya
 short_title: Vaccinations and malaria
 description: Yellow fever certificate rules for Kenya, malaria risk in Nairobi and beyond, which vaccinations to consider, and where to get vaccinated in Nairobi.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is high - about 1,700 metres above sea level - which keeps malaria
@@ -88,6 +88,24 @@ People who live in Nairobi often believe they are immune because they had malari
 ## After a dog, cat or monkey bite
 
 Wash the wound with soap and running water for 15 minutes, then go to a hospital **the same day** for rabies vaccine, even if the animal looks healthy or you were vaccinated before. Rabies is nearly always fatal once symptoms start, and it is preventable until then.
+
+## Packing for a malaria area
+
+- repellent with DEET (20 to 50%) or picaridin, enough for every evening
+- a long-sleeved light shirt, trousers and socks for after sunset
+- a treated net, if the hotel's has holes. A few safety pins help.
+- your tablets, in hand luggage
+- a thermometer
+
+Put sun cream on first and repellent on top. Mosquitoes that carry malaria bite mostly from dusk until dawn, so that's when it matters most.
+
+## Three things people get wrong
+
+- **"I'll take herbs or garlic instead."** They don't prevent malaria.
+- **"I took the tablets, so it can't be malaria."** It still can. Get the test.
+- **"The test was negative, so it's flu."** If the fever goes on, test again within a day or two.
+
+Don't buy malaria treatment without a test. A fever has many causes, and the wrong tablets lose time. In Kenya a rapid test costs little and takes about twenty minutes.
 
 ## Next
 

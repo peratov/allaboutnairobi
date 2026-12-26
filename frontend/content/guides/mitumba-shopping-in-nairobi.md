@@ -77,6 +77,26 @@ And when your own cupboard is full, give things to a children's home, or sell th
 Sources: [Kenyans.co.ke on the December demolitions](https://www.kenyans.co.ke/news/129966-gikomba-market-sections-demolished-overnight-police-fire-teargas-traders);
 [The Star on the relocated traders](https://www.the-star.co.ke/news/2026-03-31-6300-gikomba-traders-relocated-ahead-of-market-upgrade).
 
+## What KES 2,000 can bring home
+
+An example from a good morning at Toi:
+
+| | KES |
+| --- | --- |
+| Linen shirt | 250 |
+| Jeans | 400 |
+| Wool blazer | 600 |
+| Two T-shirts | 200 |
+| Tailor, to take in the blazer | 350 |
+| Fare and a chapati | 200 |
+| **Total** | **2,000** |
+
+First-choice pieces and shoes cost more, and prices rise with your accent and your handbag.
+
+## Before you go
+
+Write a list of three things you need, with your measurements in centimetres: chest, waist, hips, inside leg and foot. Sizes on labels come from a dozen countries and mean little. Then set a limit and carry only that. The most expensive thing at a mitumba market is the seventh bargain you never wear.
+
 ## Next
 
 - [Markets in Nairobi](/guides/markets-in-nairobi)

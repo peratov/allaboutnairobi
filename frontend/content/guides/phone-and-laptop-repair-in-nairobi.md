@@ -62,6 +62,27 @@ If it fails in a week, take it back. If they refuse, see [Consumer rights](/guid
 
 Do not throw it in the bin. Batteries burn in rubbish lorries. Nairobi has **e-waste** centres and collection points in some malls and phone shops. See [Waste and recycling](/guides/waste-and-recycling-in-nairobi). Wipe it first, or take out the drive. Then see [Buying a second-hand phone](/guides/buying-a-second-hand-phone-in-kenya).
 
+## Repair or replace?
+
+| Fault | Usually |
+| --- | --- |
+| Battery, charging port, speaker | Repair |
+| Cracked screen, phone under three years old | Repair |
+| Cracked screen, cheap old phone | Compare with a used one first |
+| Water damage | Pay for a diagnosis, save the data, then decide |
+| No more security updates | Replace it, above all if you bank on it |
+| Laptop that's only slow | Repair, with an SSD |
+
+## A message to three shops
+
+> Hello. Samsung A54, screen broken, touch works. How much for an original and for a good copy, with fitting? How long does it take, may I wait, and what's the warranty?
+
+Whoever answers all four parts is probably careful with a screwdriver as well.
+
+## Keeping it alive
+
+A case and a glass protector cost less than one repair. Don't charge it under a pillow. Blow dust from the port with air and not a pin. Back up on the first of each month, so a dead phone is only an expense.
+
 ## Next
 
 - [Second-hand phones](/guides/buying-a-second-hand-phone-in-kenya)

@@ -3,7 +3,7 @@ title: Lake Nakuru from Nairobi - a day trip
 short_title: Lake Nakuru
 description: Visiting Lake Nakuru National Park from Nairobi - getting there, rhinos, Rothschild's giraffes and flamingos, park fees, self-drive or tour, and where to stay.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 **Lake Nakuru National Park** is one of Kenya's best places to see
@@ -89,6 +89,20 @@ Since about 2010 the water has risen and drowned the old gate, roads and forest.
 ## Add on
 
 **Menengai Crater**, just north of Nakuru, has a view over one of the world's largest calderas. **Hyrax Hill** is a small prehistoric site beside the highway.
+
+## Sharing the cost
+
+The vehicle is the biggest expense, so numbers matter. If a van with a driver costs KES 18,000 for the day, that's KES 9,000 each for two people and KES 3,000 each for six. The park fee is per person, plus a charge for the vehicle, so it doesn't fall. Find others through a hiking or residents' group, and agree beforehand that the day is for wildlife and not for music.
+
+## What to bring
+
+- water and lunch, since there's nowhere to buy food on the tracks
+- binoculars, one pair for two people at least
+- a warm top for the morning, a hat for noon
+- the KWS receipt and everyone's ID, on paper or a full phone
+- toilet paper, and a bag to take all rubbish home
+
+Baboons know what a cool box is. Keep food in the boot, and never eat with a door open. If one gets in, open the doors, step away and let it leave.
 
 ## Next
 

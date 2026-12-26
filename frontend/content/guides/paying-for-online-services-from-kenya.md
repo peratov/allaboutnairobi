@@ -3,7 +3,7 @@ title: Paying for Netflix, Spotify and online services from Kenya
 short_title: Paying online from Kenya
 description: How to pay for streaming, apps and foreign websites from Kenya - bank cards, M-Pesa GlobalPay, currency charges, VAT and stopping repeat payments.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Streaming services, app stores, cloud storage and shops abroad usually want
@@ -84,6 +84,24 @@ If the price didn't include VAT, add that as well. Three such services come to a
 ## Free trials
 
 Put the end date in your calendar the moment you sign up, two days early. Cancel straight away if the service lets you keep the trial. Virtual cards can be locked between payments, which stops most surprises.
+
+## Sharing and paying less
+
+- Look for a mobile-only, student or family plan. Prices in Kenya are often lower than abroad.
+- Sharing one family plan among people at the same address is normally allowed. Selling "slots" to strangers isn't, and the account can be closed.
+- Pay by the year only for things you've used for six months already.
+- Rotate. Take one film service for two months, cancel, then take another.
+- Check your phone bundle: networks sometimes include music or video.
+
+## A list worth keeping
+
+| Service | Price | Renews on | Card | Still used? |
+| --- | --- | --- | --- | --- |
+| Films | 1,100 | 4th | GlobalPay | Yes |
+| Cloud photos | 400 | 11th | Bank | Yes |
+| Fitness app | 1,300 | 19th | Bank | Not since May |
+
+Five minutes with your last two statements fills it in. Most people find at least one they'd forgotten. When a card expires, don't rush to update it everywhere: whatever you don't miss after a month, you didn't need.
 
 ## Next
 

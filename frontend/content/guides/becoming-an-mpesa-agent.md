@@ -3,7 +3,7 @@ title: Becoming an M-Pesa agent - requirements, float and earnings
 short_title: M-Pesa agent business
 description: How to run an M-Pesa agent shop in Nairobi - working under a dealer or applying to Safaricom, documents, float, commissions, security and avoiding fraud.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 The green-and-white [[M-Pesa]] agent kiosk is one of Nairobi's most common
@@ -88,6 +88,27 @@ The total is always KES 100,000, but after three customers you can hardly accept
 ## Balancing at closing time
 
 Count cash plus e-float every evening and compare it with your opening total plus commission. If it is short, find the reason that night while you remember the customers. A small gap ignored for a month is how most agents discover they have been robbed by an employee or a trickster.
+
+## Will it pay? Work it out first
+
+Use your own figures. As an example, suppose a kiosk's share of commission averages KES 900 a day, six days a week:
+
+| A month | KES |
+| --- | --- |
+| Commission, 26 days | 23,400 |
+| Rent | - 7,000 |
+| Attendant | - 12,000 |
+| Power, airtime, security | - 1,500 |
+| **Left** | **2,900** |
+
+With an attendant, there's almost nothing left. If you serve customers yourself, or the same counter sells airtime, snacks and phone covers, it starts to make sense. Before you sign a lease, sit near the spot for two days and count how many people the nearest agent serves.
+
+## Tricks to know
+
+- A customer in a hurry shows you a message on their phone. Look at *your* phone, not theirs.
+- Someone "from Safaricom" asks for your PIN or tells you to dial a code. Hang up.
+- Two people talk to you at once during a big withdrawal. Stop, and serve one.
+- A regular asks for float "until evening". That's a loan. Say no kindly.
 
 ## Next
 

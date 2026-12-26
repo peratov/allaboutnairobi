@@ -3,7 +3,7 @@ title: The cheapest ways to send money to Kenya
 short_title: Sending money to Kenya
 description: How to compare money transfer services for sending money to Kenya - fees, exchange rates, M-Pesa and bank delivery - and the mistakes that cost the most.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenyans abroad send billions of dollars home every year, and the cost varies
@@ -94,6 +94,18 @@ Suppose the mid-market rate is KES 170 to the pound, so £200 is worth KES 34,00
 3. Ask whether the receiver's M-Pesa has reached its limit.
 4. Contact the service, not the receiver's network.
 5. If you sent it to a wrong number, call the service at once. Before it has been collected it can often be cancelled.
+
+## Setting up a cheap routine
+
+1. Choose two services, and verify your ID on both while there's no hurry.
+2. On payday, compare what arrives in shillings. It takes two minutes.
+3. Send from a bank account or debit card. A credit card often adds a cash fee.
+4. Fund it early in the week, since bank payments can wait over a weekend.
+5. Once a year, add up the fees and the lost rate. Many people find it's a flight's worth.
+
+## Supporting parents without being the only bank
+
+Cover fixed costs directly: SHA, power tokens, the house worker, a shop account with a limit. Then give one sum for them to spend as they like, without questions. Dignity matters as much as food. Share the plan with brothers and sisters, so that one person's hard month isn't a crisis. Put a small amount aside every month in Kenya for emergencies, in a money market fund that two of you can see.
 
 ## Next
 

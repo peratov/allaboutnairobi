@@ -3,7 +3,7 @@ title: Finding a good fundi in Nairobi
 short_title: Finding a fundi
 description: How to find and hire a reliable plumber, electrician, mason, carpenter or painter in Nairobi - licences to ask for, agreeing a price, and paying safely.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 In Nairobi, a tradesperson is a **fundi**: the plumber, electrician, mason,
@@ -91,6 +91,25 @@ Knowing where the valve and the main switch are can save you a ceiling.
 ## Keep a list
 
 Save each good fundi's name with the trade and the job: "Kamau plumber, fixed heater, March". Pay fairly and on time, and they will pick up when you phone on a Sunday.
+
+## If the work is bad
+
+1. Stop, take photos, and don't pay the next stage.
+2. Say exactly what's wrong and what "fixed" looks like, in a message.
+3. Give a date. Most fundis will come back once if you still owe them something.
+4. If they don't, get another fundi's price to repair it, and ask for that amount back.
+5. For larger sums, the Small Claims Court takes messages and M-Pesa records as evidence.
+
+## Safety on the job
+
+You could be blamed if someone is hurt in your home, so don't look away:
+
+- no work on live wires "just for a minute"
+- a proper ladder, held by a second person, not a chair on a table
+- a tank or septic pit must be aired first, and nobody goes in alone. People die in them every year.
+- children and pets in another room
+
+If you hire people for weeks, ask whether they have work injury cover, or arrange it. See [Work injury insurance](/guides/work-injury-insurance-wiba).
 
 ## Next
 

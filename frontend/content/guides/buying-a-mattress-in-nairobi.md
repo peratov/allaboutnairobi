@@ -70,6 +70,21 @@ Rolled, vacuum-packed foam needs a day or two to rise. A new smell fades with th
 
 Change it when you can feel a hollow, or when you sleep better in other people's houses.
 
+## Work out the density yourself
+
+You need a scale and a tape. Turn each side into metres, multiply the three, and divide the weight by the result.
+
+A 5 x 6 foot mattress, 8 inches thick, is 1.52 x 1.83 x 0.20 metres, or about 0.56 cubic metres. If it weighs 17 kilos, that's about 30 kilos per cubic metre. Do the same with two others in the shop. The label may say "HD" on all three, but the numbers will put them in order. It works for foam only, and not for springs.
+
+## Cheap or good? The price of a night
+
+| | Costs (KES) | Lasts | A night |
+| --- | --- | --- | --- |
+| Light foam | 9,000 | 2 years | 12 |
+| Good heavy foam | 22,000 | 8 years | 7.50 |
+
+These are examples. The dearer one is cheaper, and your back doesn't pay the difference. If KES 22,000 isn't possible this month, buy a smaller size in good foam, not a large one that will sink by Christmas.
+
 ## Next
 
 - [Buying furniture](/guides/buying-furniture-in-nairobi)

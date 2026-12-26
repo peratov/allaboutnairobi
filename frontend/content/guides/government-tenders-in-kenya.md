@@ -81,6 +81,28 @@ You will be told that "ten per cent" is normal. It is a crime for both sides, ca
 
 And beware of **fake tenders**: an email from a "ministry", an order for something odd that only one supplier sells, and a deposit to be paid to that supplier. Ring the ministry on the number in the directory.
 
+## Pricing a bid: an example
+
+Supplying furniture that costs you KES 400,000, when you expect to wait six months for payment:
+
+| | KES |
+| --- | --- |
+| Goods | 400,000 |
+| Delivery and fitting | 15,000 |
+| Loan for six months, at 2% a month | 48,000 |
+| Papers, copies, travel | 7,000 |
+| Your margin | 70,000 |
+| Price before VAT | 540,000 |
+| VAT, if you're registered | {{ (540000 * VAT_RATE / 100)|int|shillings }} |
+
+Leave out the third line and more than half of your profit goes to the lender. You also have to pay the VAT over on time, whether or not you've been paid, so ask your accountant how to plan for it.
+
+## Your first three months
+
+1. **Month one:** papers in order, AGPO certificate, portal account.
+2. **Month two:** prequalify with two buyers near you, such as a school and a sub-county office.
+3. **Month three:** quote for one small thing you already sell. Deliver early, and keep the signed note.
+
 ## Next
 
 - [Tax compliance certificate](/guides/kra-tax-compliance-certificate)

@@ -75,6 +75,33 @@ Sources: [Oraro & Company on the Basic Education Act, 2026](https://www.oraro.co
 [Capital FM on the gazetted senior school fees](https://www.capitalfm.co.ke/news/2026/02/kenya-senior-school-fees-gazette-2026);
 [tech-ish on the new assessments council](https://tech-ish.com/2026/12/17/knec-replaced-kneac-exams-certificates-kenya/).
 
+## A year for one child: an example
+
+A mid-range private primary, with invented but typical figures:
+
+| | KES |
+| --- | --- |
+| Tuition, three terms at 45,000 | 135,000 |
+| Van, three terms at 15,000 | 45,000 |
+| Lunch | 30,000 |
+| Uniform and shoes | 14,000 |
+| Books | 12,000 |
+| One club a term | 15,000 |
+| Trip, events, gifts | 9,000 |
+| **Year** | **260,000** |
+
+The website says 135,000. The family pays nearly double, or about KES 21,700 every month.
+
+## Questions for the bursar
+
+1. What did a child in this class really pay last year, all in?
+2. Which of these can I say no to?
+3. When do fees go up, and who's told?
+4. What happens to the place if I'm three weeks late?
+5. Is the deposit held separately, and when does it come back?
+
+Take notes, and ask for the answers by email. A school that explains its costs clearly will probably explain other things clearly as well.
+
 ## Next
 
 - [Schools](/guides/schools-in-nairobi)

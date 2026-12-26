@@ -78,6 +78,21 @@ At police-run junctions in Nairobi, you follow the officer even when the light s
 - Use the **Highway Code** from a bookshop, or NTSA's website.
 - Know the papers you must carry, and what is in a [car's safety kit](/guides/car-breakdowns-and-towing-in-nairobi): two warning triangles, and a jack.
 
+## Test yourself
+
+Cover the answers.
+
+1. A red ring with 50 inside. *You may not go faster than 50.*
+2. A blue disc with a white arrow pointing left. *You must go left.*
+3. A red triangle with a zebra crossing. *A crossing is ahead: slow down.*
+4. A solid line on your side and a broken one on the other. *You may not overtake.*
+5. The light is green and an officer holds up a hand. *Stop.*
+6. You're at a roundabout and a car is coming from your right. *Wait for it.*
+7. The traffic lights are dead. *Everyone gives way, slowly.*
+8. A white disc with a red ring and nothing in it. *No vehicles at all.*
+
+Eight out of eight? Do it again next week. Fewer than six? Learn the shapes first, then the pictures.
+
 ## Next
 
 - [Learning to drive](/guides/learning-to-drive-in-nairobi)

@@ -3,7 +3,7 @@ title: Pets in Nairobi - bringing, keeping and adopting
 short_title: Pets
 description: Bringing a dog or cat into Kenya, finding a vet, vaccinations, adopting from a rescue, and the practicalities of keeping pets in Nairobi.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is a good city for dogs and cats, with plenty of vets, green space in
@@ -83,3 +83,17 @@ Avoid roadside sellers: the puppies are often sick and too young. Visit the moth
 ## When you travel
 
 Book kennels for December by October. Leave the vet's number, a signed note that lets them treat, and a limit of cost.
+
+## The first week with a rescue dog
+
+1. Keep the world small: one room, one bed, one walk route.
+2. Let it come to you. Don't bend over it, and don't let children hug it.
+3. Same food, same times. A sudden change upsets the stomach.
+4. A vet visit within seven days, with whatever papers came with it.
+5. Collar with your phone number from the first hour. New dogs escape.
+
+Many rescues sleep for two days, then test every rule, then settle after about three months.
+
+## If your pet is lost
+
+Go out at once with a familiar smell and voice, and look close to home first: cats often hide within five houses. Tell guards, the *mama mboga* and boda riders, who see everything. Post a clear photo in the estate groups, and ring the KSPCA and nearby vets. Offer a reward but don't say how much, and don't send money to someone who "has found it" until you've seen the animal on a video call.

@@ -75,6 +75,27 @@ The vehicle pays **advance tax** each year before its licence is renewed, and yo
 
 Before you borrow millions, become a silent partner in one with an owner you trust, or buy shares in a SACCO that owns vehicles. Six months of seeing the real books is worth more than any seminar. Or look at a [ride-hailing car](/guides/starting-a-taxi-business-in-nairobi), with smaller sums and fewer partners.
 
+## One month, worked out
+
+An example for a used 14-seater with a target of KES 5,000 a day:
+
+| | 22 days | 27 days |
+| --- | --- | --- |
+| Target received | 110,000 | 135,000 |
+| Loan | - 45,000 | - 45,000 |
+| Insurance | - 12,000 | - 12,000 |
+| SACCO, stage, parking | - 12,000 | - 14,000 |
+| Service, tyres, brakes | - 15,000 | - 18,000 |
+| Put by for big repairs | - 12,000 | - 12,000 |
+| Tax put aside | - 3,000 | - 3,000 |
+| **Left** | **11,000** | **31,000** |
+
+The five extra days are nearly all of the profit. That's why owners care so much about an honest mechanic.
+
+## Before you sign anything
+
+Show these figures, filled in for your route, to an owner who isn't selling you the vehicle. Ask, "Which line is too low?" Then ask how many days theirs stood still last year.
+
 ## Next
 
 - [PSV badge](/guides/psv-badge-in-kenya)

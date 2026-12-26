@@ -3,7 +3,7 @@ title: Pest control in Nairobi - bedbugs to rats
 short_title: Pest control
 description: Dealing with pests at home in Nairobi - bedbugs, cockroaches, mosquitoes, rats, termites and safari ants - what to do yourself, and hiring a fumigator.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Warm weather, rain and close-packed buildings mean most Nairobi homes see
@@ -79,6 +79,20 @@ You may see more of them for a few days. That means it is working.
 ## Before the fumigator arrives
 
 Cover fish tanks and switch off the pump, take pets out, put food, toys and toothbrushes in sealed bags, and tell the neighbours. Afterwards, open the windows for at least the time on the product's label, then wipe the surfaces where you prepare food.
+
+## What to use, and what to avoid
+
+| Pest | Works | Wasted money |
+| --- | --- | --- |
+| Cockroaches | Gel bait, dry sink, sealed gaps | Ultrasonic plugs |
+| Rats | Steel wool in holes, snap traps with peanut butter | Poison in a flat: they die in the wall |
+| Mosquitoes | Net, screens, a fan by the bed | Phone apps that hum |
+| Ants | Bait at the trail, soapy water | Spraying the few you see |
+| Weevils | Freeze flour for three days, sealed jars | Bay leaves alone |
+
+## Market poisons
+
+Small unlabelled bottles and packets sold by hawkers for rats and bedbugs can contain banned or farm-strength chemicals. People, mostly children, are poisoned by them every year. Don't buy them, and don't spray farm pesticide on a mattress. If someone has swallowed or breathed in a pesticide, don't make them vomit. Take off wet clothes, wash the skin, and go to a hospital with the packet.
 
 ## Next
 

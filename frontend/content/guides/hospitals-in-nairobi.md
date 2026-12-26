@@ -3,7 +3,7 @@ title: Nairobi's main hospitals - which to use and what to expect
 short_title: Hospitals in Nairobi
 description: A guide to Nairobi's major private and public hospitals - where they are, what they are known for, emergencies, costs and paying with SHA or insurance.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi has the best-equipped hospitals in East Africa, and people travel
@@ -97,6 +97,24 @@ Don't go without the **discharge summary**, copies of scans and lab results, and
 ## A second opinion
 
 For major surgery or a serious diagnosis, asking for one is normal. Take your scans on a disc or as files, not only the report.
+
+## Make a card for your wallet
+
+Fill this in today, for everyone at home, and photograph it:
+
+- name, date of birth, blood group if you know it
+- SHA number, insurer, policy number and the insurer's emergency line
+- illnesses, medicines with doses, allergies
+- two people to call, one of whom lives nearby
+- the hospital you'd choose, and the nearest one
+
+## Visiting someone
+
+Ask the ward's hours first, and go two at a time. Bring fruit, water, a charger or a clean towel, not flowers for intensive care. Wash your hands on the way in and on the way out, and stay away with a cough. Twenty minutes is plenty. The person looking after the patient needs help too: offer to sit there for an afternoon while they go home, eat and sleep.
+
+## If you're unhappy with the care
+
+Speak to the nurse in charge, then ask for the patient relations office. Put it in writing with dates. For a serious matter, the KMPDC looks into complaints about doctors and hospitals. See [Healthcare in Nairobi](/guides/healthcare-in-nairobi).
 
 ## Next
 

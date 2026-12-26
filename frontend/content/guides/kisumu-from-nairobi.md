@@ -3,7 +3,7 @@ title: Kisumu from Nairobi - a trip to Lake Victoria
 short_title: Kisumu from Nairobi
 description: A trip to Kisumu from Nairobi - by plane, bus, car or the overnight train - then Lake Victoria, fish on Dunga beach, Kit Mikayi and the Impala Sanctuary.
 date_created: 2026-11-15
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 **Kisumu** is Kenya's third city, on the shore of **Lake Victoria** in the
@@ -82,6 +82,25 @@ You choose it raw. Look for clear eyes and red gills, ask the price **before** i
 ## Getting about, and staying safe
 
 *Tuk-tuks* and *boda bodas* go everywhere for little. The centre is easy on foot by day. On boats, insist on a **life jacket** that closes, and go out in the morning when the lake is calm, as storms come fast in the afternoon. On the water, rafts of hyacinth can block the way back.
+
+## What a weekend costs: an example
+
+For one person, two nights, mid-range:
+
+| | KES |
+| --- | --- |
+| Overnight coach, both ways | 3,000 |
+| Hotel, 2 nights | 8,000 |
+| Food | 4,000 |
+| Shared boat trip | 1,500 |
+| Entry fees, tuk-tuks | 1,500 |
+| **Total** | **18,000** |
+
+Flying instead can add KES 8,000 to 15,000, and saves about ten hours on the road. In the week before Christmas both cost far more.
+
+## Going with children
+
+The sanctuary, the boat and the train are the parts they'll remember. Choose a hotel with a pool, as midday is too hot to walk. Put on repellent before sunset, and check the net for holes. Don't let them paddle at the lake's edge, however calm it looks. The Kisumu Museum has a small aquarium, snakes and a traditional Luo homestead, and takes about an hour and a half.
 
 ## Next
 

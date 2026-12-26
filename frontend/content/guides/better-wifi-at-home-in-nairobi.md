@@ -81,6 +81,29 @@ Most people who upgrade needed to move the router instead.
 
 If you earn your living online, keep a SIM from **another** network with a bundle ready, and know which room has the best signal. See [Working remotely](/guides/working-remotely-from-nairobi) and [Saving mobile data](/guides/saving-mobile-data-in-kenya).
 
+## What to try, in order of price
+
+| Fix | About (KES) |
+| --- | --- |
+| Restart the router, move it, change the channel | 0 |
+| Change the password | 0 |
+| 20 metres of cable to the desk | 1,500 |
+| Mini-UPS | 3,000 |
+| Better router | 5,000 to 9,000 |
+| Mesh set for a maisonette | 12,000 and up |
+
+Do one at a time, and test after each. If you change four things at once, you won't know what helped.
+
+## Before an important call
+
+1. Sit near the router, or plug in the cable.
+2. Pause backups, games and the neighbours' children.
+3. Close other tabs, and turn the video off if it stutters.
+4. Have the phone's hotspot on and tested.
+5. Send your number to the other person: "If I vanish, ring me."
+
+If the call matters a great deal, such as an interview, book a room in a coworking space for an hour. It costs less than a bad first impression.
+
 ## Next
 
 - [Home internet](/guides/home-internet-in-nairobi)

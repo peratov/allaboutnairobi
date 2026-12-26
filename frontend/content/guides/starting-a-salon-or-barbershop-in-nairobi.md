@@ -74,6 +74,26 @@ Take bookings on WhatsApp, and be ready at the time. Write down what each person
 
 Theft of a day's takings by "customers", so bank at four. A star who leaves with half the clients. A quiet January. Buying a third chair before the second is full. See [Hair salons and barbers](/guides/hair-salons-and-barbers-in-nairobi) to see what customers look for.
 
+## A month with two chairs
+
+An example barbershop doing 22 cuts a day at KES 150, for 26 days:
+
+| | KES |
+| --- | --- |
+| Takings | 85,800 |
+| Barbers' commission, 40% | - 34,300 |
+| Rent | - 18,000 |
+| Power and water | - 4,000 |
+| Blades, sprays, towels | - 5,000 |
+| Permits and repairs, a month's share | - 2,500 |
+| **Left** | **22,000** |
+
+At 15 cuts a day it comes to about KES 5,600. Seven more people a day are the whole business, so ask yourself each evening who didn't come back, and why.
+
+## A trial day for a new stylist
+
+Watch three things: how they greet, how they clean, and how they finish. Give them a friend with difficult hair and an hour. Ask the friend afterwards, "Would you pay for that?" Skill can be improved. Being late on the trial day can't.
+
 ## Next
 
 - [Salons and barbers](/guides/hair-salons-and-barbers-in-nairobi)

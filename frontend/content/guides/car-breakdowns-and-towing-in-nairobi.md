@@ -69,6 +69,21 @@ Two triangles, a jack and the **right** wheel spanner, a spare with air in it, j
 
 Batteries here last two to three years. Change them before the third rainy season. Check coolant and tyres monthly. See [Servicing your car](/guides/servicing-your-car-in-nairobi).
 
+## A message to agree the tow
+
+Send it before the truck leaves, and wait for a yes:
+
+> Toyota Fielder, silver, KDx 123x. It's on Ngong Road opposite Prestige, facing town. Please bring a flatbed. Tow to Kamau's garage, Industrial Area. Agreed price KES ____ in total, paid by M-Pesa on arrival. You cover any damage while it's on your truck. OK?
+
+Take a screenshot of the answer.
+
+## Where you break down matters
+
+- **Expressway or superhighway:** out of the car, behind the barrier, and ring the operator or the police.
+- **A busy city street:** push it to the left with help, and ask a guard at the nearest gate if you can wait inside.
+- **A quiet road at night:** stay in the locked car with the lights on, share your live location, and ask a friend to stay on the phone.
+- **Upcountry:** walk to nobody. Wait by the car in daylight, and ask a passing matatu to send a mechanic from the next town.
+
 ## Next
 
 - [Car servicing](/guides/servicing-your-car-in-nairobi)

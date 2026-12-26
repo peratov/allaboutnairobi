@@ -3,7 +3,7 @@ title: Where to buy building materials in Nairobi
 short_title: Building materials
 description: Buying cement, steel, blocks, sand and roofing in Nairobi - hardware shops, Industrial Area suppliers, buying direct, delivery and short measures.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Building or renovating in or around Nairobi means buying a lot of materials,
@@ -78,6 +78,26 @@ A 20-tonne lorry arrives with 16. Cement is unloaded as "fifty bags" and is fort
 ## When to buy
 
 Order cement a week's work at a time. Buy steel and roofing together when the price is right, since they keep if they're raised off the ground and covered. Sand is dearer and harder to deliver in the rains, so stock up in February and September.
+
+## Reading two quotes
+
+For 200 bags of cement and 2 tonnes of steel, with example figures:
+
+| | Local hardware | Distributor |
+| --- | --- | --- |
+| Cement, a bag | 780 | 730 |
+| Steel, a tonne | 118,000 | 112,000 |
+| Delivery | Included | 9,000 |
+| **Total** | **392,000** | **379,000** |
+
+You save KES 13,000, but only if you can store it all and pay at once. For thirty bags, the shop on the corner wins, and it will take back what you don't use.
+
+## Returns and leftovers
+
+- Ask before you buy whether unopened tiles, paint and fittings can be returned, and within how many days.
+- Buy all the tiles in one go, with the same batch number on the boxes. Shades differ.
+- Keep one box of tiles and a small tin of each paint for repairs in later years.
+- Sell offcuts, planks and empty bags to the next site. Somebody always wants them.
 
 ## Next
 
