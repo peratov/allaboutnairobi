@@ -19,6 +19,9 @@
  *   Everything     network, falling back to whatever was cached.
  *   else
  *
+ * It also shows the notifications a reader turned on (see "Notifications"
+ * below), and opens the page one links to when it is tapped.
+ *
  * Nothing is precached except the offline page and the icon it shows, both of
  * which are almost static. Precaching guides would mean shipping a snapshot of
  * numbers that go out of date.
@@ -120,7 +123,7 @@ self.addEventListener('fetch', (event) => {
 	// The admin and the functions: answers that carry private data, live
 	// counts that are wrong the moment they are cached, and a page that is
 	// useless offline. Nothing here goes near a cache, not even as a fallback.
-	if (url.pathname === '/admin' || url.pathname.startsWith('/api/admin') || url.pathname.startsWith('/api/lost-found') || url.pathname.startsWith('/api/pulse') || url.pathname.startsWith('/api/play') || url.pathname.startsWith('/api/prompts') || url.pathname === '/api/news') return;
+	if (url.pathname === '/admin' || url.pathname.startsWith('/api/admin') || url.pathname.startsWith('/api/lost-found') || url.pathname.startsWith('/api/pulse') || url.pathname.startsWith('/api/play') || url.pathname.startsWith('/api/prompts') || url.pathname === '/api/news' || url.pathname === '/api/push') return;
 
 	if (request.mode === 'navigate') {
 		event.respondWith(pageFromNetwork(request));
@@ -139,4 +142,72 @@ self.addEventListener('fetch', (event) => {
 			throw new Error('Offline and not cached');
 		})
 	);
+});
+
+// --- Notifications ----------------------------------------------------------------------
+//
+// A reader who turned notifications on gets them here, from their browser's
+// push service, encrypted to this browser's keys (api/_push/webpush.mjs). The
+// message is JSON: title, body, url (always a page on this site), id (the
+// send's, for counting taps) and tag (so the same notification twice replaces
+// itself rather than stacking).
+
+const ICON = '/staticimages/icon-192.png';
+const BADGE = '/staticimages/icon-192.png';
+
+self.addEventListener('push', (event) => {
+	let data = {};
+	try {
+		data = event.data ? event.data.json() : {};
+	} catch {
+		data = { body: event.data ? event.data.text() : '' };
+	}
+	const url = typeof data.url === 'string' && data.url.startsWith('/') && !data.url.startsWith('//') ? data.url : '/';
+	event.waitUntil(
+		self.registration.showNotification(String(data.title || 'All About Nairobi').slice(0, 80), {
+			body: String(data.body || '').slice(0, 200),
+			icon: ICON,
+			badge: BADGE,
+			tag: String(data.tag || 'aan'),
+			data: { url, id: String(data.id || '') },
+		})
+	);
+});
+
+self.addEventListener('notificationclick', (event) => {
+	event.notification.close();
+	const { url = '/', id = '' } = event.notification.data || {};
+	const target = new URL(url, self.location.origin).href;
+	event.waitUntil(
+		Promise.all([
+			// Counted, by which notification; nothing about the reader.
+			/^[a-f0-9]{12}$/.test(id)
+				? fetch('/api/push?r=event', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'tap', send: id }), keepalive: true }).catch(() => {})
+				: null,
+			self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windows) => {
+				const same = windows.find((w) => w.url === target);
+				if (same) return same.focus();
+				const ours = windows.find((w) => new URL(w.url).origin === self.location.origin && 'navigate' in w);
+				if (ours) return ours.focus().then((w) => (w || ours).navigate(target)).catch(() => self.clients.openWindow(target));
+				return self.clients.openWindow(target);
+			}),
+		])
+	);
+});
+
+// The browser replaced this subscription (its push service rotated it). Ask
+// for a new one with the same key and tell the site, which moves the reader's
+// topics across; without this the reader would silently stop hearing anything.
+self.addEventListener('pushsubscriptionchange', (event) => {
+	const old = event.oldSubscription;
+	event.waitUntil((async () => {
+		const options = old?.options || (await fetch('/api/push?r=key').then((r) => r.json()).then((d) => ({ userVisibleOnly: true, applicationServerKey: d.key })));
+		const next = event.newSubscription || (await self.registration.pushManager.subscribe(options));
+		const json = old ? old.toJSON() : {};
+		await fetch('/api/push?r=subscribe', {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify({ subscription: next.toJSON(), old: json.endpoint, oldAuth: json.keys?.auth, from: 'page' }),
+		});
+	})().catch(() => {}));
 });

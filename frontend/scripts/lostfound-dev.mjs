@@ -19,6 +19,7 @@
 // confirmed, and an issue sent and read, with no account anywhere. It is kept
 // in memory and empties when the server stops.
 
+import { createECDH } from 'node:crypto';
 import { createServer } from 'node:http';
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
@@ -28,6 +29,7 @@ import adminHandler from '../api/admin.mjs';
 import pulseHandler from '../api/pulse.mjs';
 import promptsHandler from '../api/prompts.mjs';
 import newsHandler from '../api/news.mjs';
+import pushHandler from '../api/push.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..', 'output');
@@ -41,12 +43,21 @@ const env = {
 	LOSTFOUND_SALT: 'dev',
 	LOSTFOUND_BASE_URL: `http://localhost:${port}`,
 };
+// Notifications: a key pair made for this run, unless one is set. A browser
+// subscribed under the last run's key is subscribed again by the client.
+if (!env.VAPID_PUBLIC_KEY) {
+	const ecdh = createECDH('prime256v1');
+	ecdh.generateKeys();
+	const priv = ecdh.getPrivateKey();
+	env.VAPID_PUBLIC_KEY = ecdh.getPublicKey().toString('base64url');
+	env.VAPID_PRIVATE_KEY = Buffer.concat([Buffer.alloc(32 - priv.length), priv]).toString('base64url');
+}
 const mailbox = [];
 if (!env.RESEND_API_KEY) {
 	Object.assign(env, {
 		RESEND_API_KEY: 're_local',
 		RESEND_API_BASE: `http://localhost:${port}/__mail`,
-		NEWSLETTER_FROM: 'All About Accra <newsletter@localhost.test>',
+		NEWSLETTER_FROM: 'All About Nairobi <newsletter@localhost.test>',
 		NEWSLETTER_SECRET: 'a-local-newsletter-secret-only-for-localhost',
 	});
 }
@@ -81,6 +92,7 @@ delete env.FIRESTORE_EMULATOR_HOST;
 const TYPES = {
 	'.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.mjs': 'text/javascript',
 	'.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon',
+	'.webp': 'image/webp', '.jpg': 'image/jpeg',
 	'.webmanifest': 'application/manifest+json', '.xml': 'application/xml', '.txt': 'text/plain',
 };
 
@@ -100,7 +112,7 @@ async function file(urlPath) {
 // /api/newsletter-issues.json is a file, not the newsletter's function.
 const FUNCTIONS = {
 	'/api/lost-found': handler, '/api/admin': adminHandler, '/api/pulse': pulseHandler,
-	'/api/prompts': promptsHandler, '/api/news': newsHandler,
+	'/api/prompts': promptsHandler, '/api/news': newsHandler, '/api/push': pushHandler,
 };
 
 createServer(async (req, res) => {

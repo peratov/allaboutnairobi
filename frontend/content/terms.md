@@ -87,6 +87,8 @@ A few things are remembered *on your own device* using browser storage:
   questions at all, how many you have been asked this visit, and whether you
   said not to ask again
 - on the [feedback board](#feedback), which ideas you voted for
+- if you turned on [notifications](#notifications), that they are on, and
+  whether the installed app has already offered them
 
 You can clear all of them by clearing site data in your browser. None is ever
 sent to us - with two exceptions, on Nairobi Pulse and the feedback board: the
@@ -142,6 +144,39 @@ If you do subscribe, this is the whole of it:
 
 If you would rather read it without being on a list at all, that is what
 [the archive](/newsletter) and [the feed](/feed.xml) are for.
+
+## Notifications {: #notifications }
+
+You can ask this site to send notifications to your phone or computer - a new
+guide, something on this week, a new Pulse question, a fee or rule that
+changed, something new on the site - from [the notifications page](/notifications), or from the
+installed app. Nothing is sent unless you turn them on, and your browser
+asks you first.
+
+- **What is kept.** What your browser gives us to reach it: an address at its
+  notification service and the keys to lock each message so only your device
+  can read it. With it, the topics you chose, whether it is a phone or a
+  computer, whether you have the installed app, and the date.
+  No name, no email, no phone number, and nothing about what you read. It is
+  kept in the same database as lost and found, in London.
+- **Who delivers them.** The notification service your browser uses -
+  Google's for Chrome and Android, Apple's on an iPhone, Mozilla's for
+  Firefox, Microsoft's for Edge - carries each message to your device. It is
+  encrypted to your device, so the service cannot read it. Each service
+  applies its own privacy policy to delivering it.
+- **What we count.** How many notifications were delivered to the services,
+  and how many were tapped - by which notification and in which hour, not by
+  whom. We use the totals to choose what to send and when.
+- **Turning them off.** On [the notifications page](/notifications), or in
+  your browser's or phone's settings. Turning them off on the page deletes
+  what was kept at once; turning them off in your settings deletes it the
+  next time we send, when your browser's service tells us so.
+- **Who gets them.** Readers who chose the topic. Now and then one goes to
+  everyone who has the installed app and has notifications on, whichever
+  topics they chose.
+- A person reads and sends every notification; none goes out on its own.
+  They are sent rarely. They are never
+  sold, never sent for an advertiser, and always link to a page on this site.
 
 ## Lost and found {: #lost-and-found }
 

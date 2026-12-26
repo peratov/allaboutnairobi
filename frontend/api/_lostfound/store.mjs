@@ -62,6 +62,12 @@ const DEFAULTS = {
 	pulse_meta: () => ({}),
 	play_days: () => ({}),
 	prompt_days: () => ({}),
+	// Notifications: one row per browser that turned them on, each
+	// notification written in the admin, and the day's counts; see
+	// ../_push/handlers.mjs.
+	push_subs: () => ({}),
+	push_sends: () => ({}),
+	push_days: () => ({}),
 	// Donations the owner records by hand. See ../_admin/donations.mjs.
 	coffee_donations: () => ({}),
 	// The newsletter. Subscribers are written with write(), under a hash of the

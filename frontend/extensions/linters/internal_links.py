@@ -42,6 +42,8 @@ TEMPLATE_PAGES = {
     # The feedback board and its form: template pages driven by /api/lost-found.
     "feedback",
     "feedback/new",
+    # A reader's notification settings, drawn by js/components/push-settings.mjs.
+    "notifications",
     # Lost and found: template pages driven by /api/lost-found.
     "lost-and-found",
     "lost-and-found/report",

@@ -613,6 +613,8 @@ def _agri_build_month(m: int) -> dict:
     }
 
 
+# Every month, for the notifications' "in season" message.
+ctx["AGRICULTURE_MONTHS"] = [{"number": m, **_agri_build_month(m)} for m in range(1, 13)]
 ctx["AGRICULTURE_BUILD_MONTH"] = _agri_build_month(datetime.now(ZoneInfo("Africa/Nairobi")).month)
 
 # The home page's seasons card: for each month, up to four foods to show as
@@ -703,6 +705,17 @@ ctx["FEEDBACK"] = _vocab("_feedback/vocab.mjs")
 # (emailer() in api/_lostfound/http.mjs). Until it can, the form does not ask
 # for an address it could never write to. Only a yes or no reaches the pages.
 ctx["FEEDBACK_EMAIL"] = bool(env_str("RESEND_API_KEY") and env_str("LOSTFOUND_FROM"))
+
+# Notifications to readers who turn them on, sent from the admin through
+# api/push.mjs. The topics and the limits are api/_push/vocab.mjs. They open by
+# themselves on the first build after VAPID_PUBLIC_KEY and VAPID_PRIVATE_KEY are
+# set in Vercel, and PUSH_LIVE=0 closes them again. Until then /notifications is
+# linked only from /terms and says they are not open yet. Only a yes or no
+# reaches the pages.
+ctx["PUSH_LIVE"] = (
+    env_str("PUSH_LIVE", "1") != "0" and bool(env_str("VAPID_PUBLIC_KEY") and env_str("VAPID_PRIVATE_KEY"))
+)
+ctx["PUSH"] = _vocab("_push/vocab.mjs")
 
 # The site's own newsletter list (api/news.mjs, sending through Resend, managed
 # in the admin). A build-time switch like LOSTFOUND_LIVE; while it is off, the
@@ -858,6 +871,8 @@ config.renderers.append("extensions.renderers.event_pages.EventPagesRenderer")
 config.renderers.append("extensions.renderers.newsletter_issues.NewsletterIssuesRenderer")
 # Constants and data files by expiry date, for the admin's Site page.
 config.renderers.append("extensions.renderers.site_status.SiteStatusRenderer")
+# What there is to tell readers about, for the admin's suggested notifications.
+config.renderers.append("extensions.renderers.notify_feed.NotifyFeedRenderer")
 # Last but one: it reads the HTML the Jinja renderer just wrote.
 config.renderers.append("extensions.renderers.sitemap.SitemapRenderer")
 # Dead last: it rewrites files the other renderers have already written,

@@ -87,34 +87,59 @@
 		{% for name in featured %}
 		{% set size = 'is-lead' ~ (' is-alone' if featured|length == 1 else '') if loop.first else 'is-feature' %}
 		{% if name == 'afcon' %}
-			{# AFCON 2027, with its own live countdown, leads until the final. #}
+			{# AFCON 2027 leads until the final. Not one big link like the other
+			   cards: the photo and title open /afcon, and what people come for -
+			   the stadiums, tickets, the planner, where to watch - is one tap
+			   away. The photo is of the stadium itself, so what is on there next
+			   is read from the calendar; with nothing on, the next key date. #}
+			{% set A = AFCON.meta %}
+			{% set at_stadium = namespace(event=none) %}
+			{% for e in EVENTS.dated if e.category == 'sport' and 'Raila Odinga' in (e.get('venue') or '') and e.starts >= now.date() %}
+				{% if not at_stadium.event or e.starts < at_stadium.event.starts %}{% set at_stadium.event = e %}{% endif %}
+			{% endfor %}
+			{% set ahead = namespace(item=none) %}
+			{% for item in AFCON.key_dates if item.date is defined and item.date >= now.date() %}{% if not ahead.item %}{% set ahead.item = item %}{% endif %}{% endfor %}
 			<li class="explore-card explore-afcon {{ size }}">
-				<a href="{{ SITE_URL }}/afcon">
-					<span class="explore-afcon-visual" aria-hidden="true">
-						<svg class="explore-pitch" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" focusable="false">
-							<rect class="explore-pitch-grass" width="320" height="180"/>
-							<path class="explore-pitch-line" d="M20 20h280v140H20zM160 20v140M20 60h40v60H20M300 60h-40v60h40"/>
-							<circle class="explore-pitch-line" cx="160" cy="90" r="26"/>
-							<defs>
-								<linearGradient id="explore-flag" x1="0" x2="1" y1="0" y2="0">
-									<stop offset="0" stop-color="#111"/><stop offset="0.3" stop-color="#111"/>
-									<stop offset="0.3" stop-color="#fff"/><stop offset="0.33" stop-color="#fff"/>
-									<stop offset="0.33" stop-color="#b30f1f"/><stop offset="0.67" stop-color="#b30f1f"/>
-									<stop offset="0.67" stop-color="#fff"/><stop offset="0.7" stop-color="#fff"/>
-									<stop offset="0.7" stop-color="#0a6b35"/><stop offset="1" stop-color="#0a6b35"/>
-								</linearGradient>
-							</defs>
-							<rect class="explore-pitch-flag" x="0" y="0" width="320" height="8"/>
-						</svg>
-					</span>
-					<span class="explore-text">
-						<span class="explore-kicker">AFCON 2027</span>
-						<strong>The Africa Cup of Nations comes to Nairobi</strong>
-						<span>Three stadiums, the key dates, tickets, and a planner for getting to every match.</span>
-						<afcon-countdown data-starts="{{ AFCON.meta.starts }}" data-ends="{{ AFCON.meta.ends }}"></afcon-countdown>
-						<span class="explore-cta">Plan your AFCON &#10142;</span>
-					</span>
-				</a>
+				<div class="afcon-card">
+					<div class="afcon-card-top">
+						<img src="{{ SITE_URL }}/staticimages/afcon/raila-odinga-stadium-800.webp"
+							srcset="{{ SITE_URL }}/staticimages/afcon/raila-odinga-stadium-480.webp 480w, {{ SITE_URL }}/staticimages/afcon/raila-odinga-stadium-800.webp 800w, {{ SITE_URL }}/staticimages/afcon/raila-odinga-stadium-1600.webp 1600w"
+							sizes="(max-width: 60rem) 94vw, 39rem" width="800" height="322" loading="lazy" decoding="async"
+							alt="Raila Odinga International Stadium in Nairobi: a round white stadium with red and black Maasai shields on its walls">
+						<div class="afcon-card-words">
+							<p class="afcon-card-when"><b>AFCON 2027</b> {{ A.starts.day }} {{ A.starts.strftime('%B') }} to {{ A.ends.day }} {{ A.ends.strftime('%B') }}</p>
+							<a class="afcon-card-title" href="{{ SITE_URL }}/afcon">The Africa Cup of Nations comes to Nairobi</a>
+						</div>
+					</div>
+					<div class="afcon-card-board">
+						<afcon-countdown data-starts="{{ A.starts }}" data-ends="{{ A.ends }}"><p class="afcon-countdown-live">Kicks off on {{ A.starts.day }} {{ A.starts.strftime('%B %Y') }}</p></afcon-countdown>
+					</div>
+					<div class="afcon-card-body">
+						{% if at_stadium.event %}
+						<a class="afcon-card-next" href="{{ SITE_URL }}{{ at_stadium.event.path }}">
+							<span>Next at this stadium</span>
+							<strong>{{ at_stadium.event.title.split(':')[0] }}</strong>
+							<time datetime="{{ at_stadium.event.starts }}">{{ at_stadium.event.starts.day }} {{ at_stadium.event.starts.strftime('%b') }}</time>
+						</a>
+						{% elif ahead.item %}
+						<a class="afcon-card-next" href="{{ SITE_URL }}/afcon#key-dates">
+							<span>Next date</span>
+							<strong>{{ ahead.item.label }}</strong>
+							<time datetime="{{ ahead.item.date }}">{{ ahead.item.date.day }} {{ ahead.item.date.strftime('%b') }}</time>
+						</a>
+						{% endif %}
+						<ul class="afcon-card-links">
+							<li><a href="{{ SITE_URL }}/afcon#stadiums"><strong>The stadiums</strong><span>All three, and how to get there</span></a></li>
+							<li><a href="{{ SITE_URL }}/guides/afcon-2027-tickets-and-fan-id"><strong>Tickets and Fan ID</strong><span>What is known so far</span></a></li>
+							<li><a href="{{ SITE_URL }}/tools/afcon-matchday-planner"><strong>Matchday planner</strong><span>When to leave, and by what route</span></a></li>
+							<li><a href="{{ SITE_URL }}/guides/watching-afcon-2027-in-nairobi"><strong>Where to watch</strong><span>Fan zones, bars and TV</span></a></li>
+						</ul>
+						<div class="afcon-card-foot">
+							<a class="explore-cta" href="{{ SITE_URL }}/afcon">Plan your AFCON &#10142;</a>
+							<small>Raila Odinga Stadium. Photo: <a href="https://commons.wikimedia.org/wiki/File:Talanta_Sports_Stadium.jpg" rel="noopener">Bassclf</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>, cropped and lightened</small>
+						</div>
+					</div>
+				</div>
 			</li>
 		{% elif name == 'pulse' %}
 			{# Nairobi Pulse: the constituencies' outlines with a heartbeat across

@@ -378,6 +378,7 @@
 					<a href="{{ SITE_URL }}/about">About</a>
 					<a href="{{ SITE_URL }}/contact">Contact</a>
 					{% if FEEDBACK_LIVE %}<a href="{{ SITE_URL }}/feedback">Ideas and fixes</a>{% endif %}
+					{% if PUSH_LIVE %}<a href="{{ SITE_URL }}/notifications">Notifications</a>{% endif %}
 					<a href="{{ SITE_URL }}/events">Events</a>
 					<a href="{{ SITE_URL }}/afcon">AFCON 2027</a>
 					<a href="{{ SITE_URL }}/seasons">In season</a>
@@ -490,6 +491,7 @@
 				['[data-bank-finder]', '/js/components/bank-account-finder.mjs'],
 				['[data-feedback-board]', '/js/feedback/board.mjs'],
 				['[data-feedback-form]', '/js/feedback/form.mjs'],
+				['[data-push-settings]', '/js/components/push-settings.mjs'],
 			]) {
 				if (document.querySelector(selector)) import(module).then((loaded) => loaded.default());
 			}
@@ -499,6 +501,14 @@
 			// module decides whether and when, once the page has loaded and gone
 			// quiet, and costs a reader it will never ask one small request a day.
 			import('/js/components/pulse-prompt.mjs').then((loaded) => loaded.default());
+			{% endif %}
+			{% if PUSH_LIVE and not private_page|default(false) %}
+
+			// Notifications are offered inside the installed app only; a browser
+			// reader finds them in the footer.
+			if (window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) {
+				import('/js/components/push-offer.mjs').then((loaded) => loaded.default());
+			}
 			{% endif %}
 		{% endqueueJs %}
 

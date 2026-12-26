@@ -26,6 +26,9 @@
 		},
 		"api/news.mjs": {
 			"maxDuration": 15
+		},
+		"api/push.mjs": {
+			"maxDuration": 20
 		}
 	},
 	"crons": [
@@ -40,6 +43,10 @@
 		{
 			"path": "/api/news?r=purge",
 			"schedule": "0 3 * * *"
+		},
+		{
+			"path": "/api/push?r=daily",
+			"schedule": "0 5 * * *"
 		}
 	],
 	"trailingSlash": false,

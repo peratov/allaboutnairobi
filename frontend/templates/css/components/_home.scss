@@ -121,34 +121,10 @@
 
 .explore-road,
 .explore-burst,
-.explore-spark,
-.explore-pitch {
+.explore-spark {
 	display: block;
 	width: 100%;
 }
-
-// The AFCON card: a pitch from above, in fixed colours like an illustration,
-// with the Kenyan flag's stripe along the top. The countdown sits in its text.
-.explore-afcon-visual {
-	display: block;
-	flex: 1 1 auto;
-	min-height: 11rem;
-}
-
-.explore-pitch {
-	height: 100%;
-	min-height: 11rem;
-}
-
-.explore-pitch-grass { fill: #2f7a3e; }
-.explore-pitch-line { fill: none; stroke: #e9f3e4; stroke-width: 2; opacity: 0.85; }
-.explore-pitch-flag { fill: url(#explore-flag); }
-
-.explore-afcon afcon-countdown { margin: var(--s) 0 0; }
-.explore-afcon .afcon-countdown-grid { grid-template-columns: repeat(4, minmax(0, 4.5rem)); gap: var(--xs); }
-.explore-afcon .afcon-countdown-unit { padding: var(--xs); }
-.explore-afcon .afcon-countdown-value { font-size: 1.5rem; }
-.explore-afcon .afcon-countdown-caption { display: none; }
 
 // The road is an illustration with its own colours, like a photograph would
 // be: a late-afternoon sky over laterite earth, in either colour scheme.
@@ -1834,13 +1810,7 @@ a.now-link {
 }
 
 
-// Nairobi's own: AFCON's pitch fills the lead as Accra's picture does, and
-// the seasons tile shows two of this month's photos.
-.explore-top > .is-lead .explore-afcon-visual { flex: 1 1 auto; min-height: 14rem; }
-.explore-top > .is-lead .explore-pitch { min-height: 14rem; }
-.explore-top > .is-feature .explore-afcon-visual { flex: 0 0 34%; min-height: 8.5rem; }
-.explore-top > .is-feature .explore-pitch { min-height: 8.5rem; }
-
+// Nairobi's own: the seasons tile shows two of this month's photos.
 .explore-more > .explore-seasons {
 	.explore-seasons-visual { flex: 0 0 auto; height: 6.5rem; padding: var(--xs); }
 	.explore-food { height: 100%; gap: var(--xs); grid-auto-rows: 100%; }
@@ -1849,14 +1819,7 @@ a.now-link {
 	.explore-food-label { display: none; }
 }
 
-@media (max-width: 60rem) {
-	.explore-top > .is-lead .explore-afcon-visual,
-	.explore-top > .is-lead .explore-pitch { flex: 0 0 auto; height: 12rem; min-height: 0; }
-}
-
 @media (max-width: 40rem) {
-	.explore-top > .is-lead .explore-afcon-visual,
-	.explore-top > .is-lead .explore-pitch { height: 8rem; }
 	.explore-more > .explore-seasons .explore-seasons-visual { height: 5.5rem; }
 	.explore-burst-label { display: none; }
 	.explore-card > a:hover { transform: none; }
@@ -1885,3 +1848,192 @@ a.now-link {
 
 // "Opening soon" goes under a long kicker rather than squeezing it.
 .explore-kicker { flex-wrap: wrap; }
+
+// --- the AFCON card -------------------------------------------------------------
+//
+// The stadium's photo fading into a scoreboard, then what people come for.
+// The board keeps its own dark colours in both schemes, as a real one would;
+// everything under it is the page's paper.
+
+.afcon-card {
+	--board: #17130f;
+	--board-text: #fdf6ea;
+	--board-quiet: #cdbfab;
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	overflow: hidden;
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border);
+	border-radius: var(--b-radius);
+	box-shadow: var(--shadow-card);
+}
+
+.afcon-card-top {
+	position: relative;
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	overflow: hidden;
+	background: var(--board);
+
+	// The flag along the top edge.
+	&::before {
+		content: "";
+		position: absolute;
+		z-index: 1;
+		inset: 0 0 auto;
+		height: 5px;
+		background: linear-gradient(90deg, #111 0 32%, #fff 32% 34%, #b30f1f 34% 66%, #fff 66% 68%, #0a6b35 68%);
+	}
+
+	// Wide enough for both shields; what a tall card has to lose is sky.
+	img {
+		flex: 1 1 14rem;
+		width: 100%;
+		min-height: 14rem;
+		height: 14rem;
+		object-fit: cover;
+		object-position: 50% 100%;
+		transition: transform 500ms ease-out;
+	}
+
+	&:hover img { transform: scale(1.03); }
+}
+
+// The board starts a little way up the photo, so the two meet in shade.
+.afcon-card-words {
+	position: relative;
+	margin-top: -2.5rem;
+	padding: 2.5rem var(--l) var(--s);
+	background: linear-gradient(to top, var(--board) calc(100% - 2.5rem), rgba(23, 19, 15, 0));
+}
+
+.afcon-card-when {
+	margin: 0 0 0.3rem;
+	font-size: var(--f-s);
+	color: var(--board-text);
+
+	b {
+		margin-right: 0.4em;
+		padding: 0.15em 0.6em;
+		letter-spacing: 0.05em;
+		color: #fff;
+		background: #0a6b35;
+		border-radius: 999px;
+	}
+}
+
+.afcon-card-title {
+	display: block;
+	font-family: var(--font-heading);
+	font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+	font-weight: 700;
+	line-height: 1.15;
+	text-wrap: balance;
+
+	&, &:hover, &:visited { color: var(--board-text); text-decoration: none; }
+	&:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+
+	// The whole photo opens the page.
+	&::after { content: ""; position: absolute; inset: -20rem 0 0; }
+	&:focus-visible { outline: 2px solid var(--board-text); outline-offset: 3px; }
+}
+
+.afcon-card-board {
+	padding: 0 var(--l) var(--m);
+	color: var(--board-text);
+	background: var(--board);
+
+	// Its height is kept before the script draws it, so nothing moves.
+	afcon-countdown { display: flex; align-items: center; min-height: 3.9rem; margin: 0; }
+	.afcon-countdown-grid { width: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--xs); }
+	.afcon-countdown-unit {
+		padding: 0.45rem var(--xs);
+		background: rgba(255, 255, 255, 0.08);
+		border: 0;
+		border-radius: calc(var(--b-radius) / 2);
+	}
+	.afcon-countdown-value { font-size: 1.75rem; color: var(--board-text); }
+	.afcon-countdown-label { color: var(--board-quiet); }
+	.afcon-countdown-caption { display: none; }
+	.afcon-countdown-live { margin: 0; font-size: 1.15rem; color: var(--board-text); }
+}
+
+.afcon-card-body { padding: var(--m) var(--l); }
+
+.afcon-card-next {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.1rem 0.6rem;
+	margin-bottom: var(--s);
+	padding-bottom: var(--s);
+	border-bottom: 1px solid var(--c-border);
+	color: var(--c-text);
+	text-decoration: none;
+
+	span { flex: 1 0 100%; font-size: var(--f-xs); color: var(--c-text-light); }
+	strong { color: var(--c-text-heading); }
+	time { margin-left: auto; font-weight: 700; color: var(--c-highlight); white-space: nowrap; }
+	&:hover strong { text-decoration: underline; }
+}
+
+.afcon-card-links {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--xs);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+
+	li { margin: 0; }
+
+	a {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		height: 100%;
+		min-height: 2.75rem;
+		padding: var(--xs) var(--s);
+		color: var(--c-text);
+		text-decoration: none;
+		background: var(--c-bg-widget);
+		border: 1px solid var(--c-border);
+		border-radius: calc(var(--b-radius) / 1.5);
+		transition: border-color 160ms ease-out;
+
+		&:hover { border-color: var(--c-highlight); }
+	}
+
+	strong { font-size: var(--f-s); line-height: 1.3; color: var(--c-text-heading); }
+	span { font-size: var(--f-xs); line-height: 1.35; color: var(--c-text-light); }
+}
+
+.afcon-card-foot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.2rem var(--m);
+	margin-top: var(--s);
+
+	.explore-cta { margin: 0; padding: 0; text-decoration: none; }
+	.explore-cta:hover { text-decoration: underline; }
+	small { font-size: 0.72rem; color: var(--c-text-light); }
+	small a { color: inherit; }
+}
+
+@media (max-width: 40rem) {
+	.afcon-card-top img { flex-basis: 9.5rem; height: 9.5rem; min-height: 9.5rem; }
+	.afcon-card-words { margin-top: -1.75rem; padding: 1.75rem var(--m) var(--s); background: linear-gradient(to top, var(--board) calc(100% - 1.75rem), rgba(23, 19, 15, 0)); }
+	.afcon-card-board { padding: 0 var(--m) var(--m); }
+	.afcon-card-body { padding: var(--m); }
+	.afcon-card-title { font-size: 1.45rem; }
+	.afcon-card-board .afcon-countdown-value { font-size: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.afcon-card-top img { transition: none; }
+	.afcon-card-top:hover img { transform: none; }
+}

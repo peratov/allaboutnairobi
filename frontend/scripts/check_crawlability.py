@@ -53,6 +53,8 @@ NOINDEX_PATHS = {
     "/admin",
     # The feedback form; the board is the page to index.
     "/feedback/new",
+    # A reader's own notification settings: one switch and five boxes.
+    "/notifications",
     # Noindex until LOSTFOUND_LIVE=1 at build time (see ursus_config.py), so
     # they are linked but not yet in the sitemap. Once live they are in the
     # sitemap as well, which is harmless.

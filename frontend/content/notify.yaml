@@ -1,0 +1,482 @@
+# =============================================================================
+# Notifications written ahead, for the admin to suggest.
+#
+# Admin -> Notifications suggests what to tell readers. Most of its messages
+# write themselves from the site - a new guide, this weekend's events, a Pulse
+# question. This file holds the ones a person writes: a launch, a group of
+# guides that deserves better words than a list of titles, the turning points
+# of the year, and older guides worth another look.
+#
+# Nothing here is sent by being here. The owner reads, tests and sends.
+#
+#   written   something new, between two dates. Ship a feature, add its line in
+#             the same commit. With `collection`, it stands in for the message
+#             the site would have written about that subject's new guides.
+#   yearly    comes round every year, between a month and day and another.
+#   anytime   an older guide, suggested only when nothing has gone out for a
+#             week. `months` keeps it to the time of year it suits.
+#   figures   which constants are worth telling readers about when they change.
+#             The old and new figures are filled in by themselves.
+#
+# Every entry needs `why`, which the owner reads and readers never see; `needs`
+# is something the owner should check first. A title is at most 60 characters
+# and a line 160, counted after filling. `{NAME|shillings}` fills a constant:
+# type no figure. `style` is news, direct or question, one of each at most, and
+# is how the admin learns which way of putting things gets tapped.
+#
+# A message whose guide has a later `publish_on` waits for it.
+#
+# extensions/renderers/notify_feed.py checks all of it, and a mistake stops the
+# build.
+# =============================================================================
+
+written:
+  - id: nairobi-pulse
+    kind: features
+    topic: pulse
+    url: /pulse
+    from: 2026-12-26
+    until: 2027-01-31
+    why: Nairobi Pulse opened on 26 December and has not been announced.
+    wordings:
+      - style: question
+        title: How does your constituency feel?
+        body: Answer a question about life in Nairobi with one tap, then see it on a map of the seventeen constituencies.
+      - style: news
+        title: "New: Nairobi Pulse"
+        body: A quick question about the city, open to anyone in Nairobi, with the answers on a map. No account needed.
+
+  - id: lost-and-found
+    kind: features
+    topic: site
+    url: /lost-and-found
+    from: 2026-12-26
+    until: 2027-01-31
+    why: Lost and found opened on 26 December, and it only works once people know about it.
+    wordings:
+      - style: question
+        title: Lost something in Nairobi?
+        body: List it free, and look through what other people have found. IDs, phones, keys and bags. Your number stays private.
+      - style: news
+        title: "New: a lost and found for Nairobi"
+        body: Say what you lost or found, free and with no account. Your number is never shown on the listing.
+
+  - id: event-pages
+    kind: features
+    topic: events
+    url: /events
+    from: 2026-12-26
+    until: 2027-01-20
+    why: The events calendar now has a page for every event and dates through 2027.
+    wordings:
+      - style: direct
+        title: See what's on in Nairobi, day by day
+        body: Concerts, races, theatre and family days, with times and tickets. Tap any event and add it to your calendar.
+      - style: news
+        title: "New: Nairobi's events for 2027"
+        body: A page for every event, by day, month and kind, with the organisers' own posters where they have one.
+
+  - id: ideas-board
+    kind: features
+    topic: site
+    url: /feedback
+    from: 2026-12-26
+    until: 2027-02-14
+    why: The ideas and fixes board opened on 26 December.
+    wordings:
+      - style: question
+        title: What should this site do next?
+        body: Send an idea, or vote for one already on the board. You can see where each one stands.
+      - style: news
+        title: "New: vote on what we build next"
+        body: The ideas board shows what is planned, what is being built and what is done. Add yours, with no account.
+
+  - id: afcon-100-days
+    kind: features
+    topic: events
+    url: /afcon
+    from: 2027-03-11
+    until: 2027-03-11
+    why: 11 March is exactly 100 days before AFCON 2027 starts.
+    wordings:
+      - style: news
+        title: 100 days to AFCON in Nairobi
+        body: Three stadiums, the key dates, what is known about tickets, and a planner for getting to each match.
+      - style: question
+        title: Ready for AFCON? It is 100 days away
+        body: Where the matches are, how to get there, and what is known about tickets so far.
+
+  - id: afcon-kick-off
+    kind: features
+    topic: events
+    url: /afcon
+    from: 2027-06-10
+    until: 2027-06-18
+    why: AFCON 2027 starts on 19 June, and Nairobi is one of the hosts.
+    wordings:
+      - style: direct
+        title: AFCON starts on 19 June. Plan your matchday
+        body: How to reach each stadium, when to leave, and where to watch if you have no ticket.
+      - style: question
+        title: Going to a match at AFCON?
+        body: How to reach each Nairobi stadium, when to leave, and where to watch if you have no ticket.
+
+yearly:
+  - id: kcse-results
+    kind: evergreen
+    topic: guides
+    url: /guides/kcse-results-and-certificates
+    from: "01-04"
+    until: "01-25"
+    why: KCSE results usually come out early in January.
+    needs: Send it only once the ministry has released the results or named the day.
+    wordings:
+      - style: direct
+        title: How to check KCSE results
+        body: Where to look them up, how to get the certificate from the school, and what to do about a lost one.
+      - style: question
+        title: Waiting for KCSE results?
+        body: Where to look them up, what comes after, and how to get the certificate from the school.
+
+  - id: long-rains
+    topic: site
+    url: /guides/floods-and-the-rainy-season-in-nairobi
+    from: "03-08"
+    until: "04-05"
+    why: The long rains usually fall from around March to May.
+    needs: Check the Kenya Met's seasonal forecast first. The rains can start late.
+    wordings:
+      - style: direct
+        title: The long rains are close. Be ready
+        body: Flood warnings, driving and walking in floods, protecting your home, and the health risks to watch for.
+      - style: question
+        title: Is your house ready for the rains?
+        body: The long rains usually fall from around March to May. How to protect your home, and what to do in a flood.
+
+  - id: tax-return
+    kind: evergreen
+    topic: guides
+    url: /guides/filing-your-kra-return-with-a-p9
+    from: "04-01"
+    until: "04-24"
+    why: Returns are due by {TAX_RETURN_DEADLINE}, and most people leave it to the last week.
+    needs: Check that KRA has not moved the deadline.
+    wordings:
+      - style: direct
+        title: File your KRA return by {TAX_RETURN_DEADLINE}
+        body: Get your P9, file on iTax step by step, claim your reliefs, and what to do if it says you owe tax.
+      - style: question
+        title: Filed your KRA return yet?
+        body: It is due by {TAX_RETURN_DEADLINE}. What you need from your employer, and each step on iTax.
+
+  - id: cold-months
+    topic: site
+    url: /guides/weather-in-nairobi
+    from: "06-15"
+    until: "07-05"
+    why: June to August are the cool, grey months, and visitors are often surprised by them.
+    wordings:
+      - style: question
+        title: Is Nairobi always this cold in July?
+        body: The usual highs, lows and rain for every month of the year, and what to wear.
+      - style: direct
+        title: Nairobi's cold months are here
+        body: How cool it usually gets, when the sun comes back, and what to wear until then.
+
+  - id: migration
+    topic: events
+    url: /guides/maasai-mara-from-nairobi
+    from: "07-01"
+    until: "07-20"
+    why: The migration is usually in the Mara from July to October.
+    wordings:
+      - style: direct
+        title: The migration is due in the Mara
+        body: How to get there from Nairobi by road or by air, the reserve fees, and how to choose a safari package.
+      - style: question
+        title: Planning to see the migration?
+        body: It is usually in the Mara from July to October. The road, the flights, the fees and the packages.
+
+  - id: short-rains
+    topic: site
+    url: /guides/floods-and-the-rainy-season-in-nairobi
+    from: "10-05"
+    until: "10-25"
+    why: The short rains usually fall from around October to December.
+    needs: Check the Kenya Met's seasonal forecast first.
+    wordings:
+      - style: direct
+        title: The short rains usually start about now
+        body: Flood warnings, driving and walking in floods, and protecting your home before the wettest weeks.
+      - style: question
+        title: Ready for the short rains?
+        body: They usually fall from around October to December. How to protect your home and get around safely.
+
+  - id: december-travel
+    topic: events
+    url: /guides/christmas-and-new-year-in-nairobi
+    from: "11-20"
+    until: "12-10"
+    why: Buses and trains out of Nairobi fill up weeks before Christmas.
+    wordings:
+      - style: direct
+        title: Book your December travel early
+        body: When everyone leaves Nairobi, what stays open over Christmas, and where to see in the New Year.
+      - style: question
+        title: Travelling upcountry for Christmas?
+        body: When to book, what stays open in Nairobi if you stay, and how to keep your house safe while you are away.
+
+anytime:
+  - id: mpesa-reversal
+    topic: guides
+    url: /guides/reversing-an-mpesa-payment
+    why: Worth knowing before it happens, because the first minutes matter.
+    wordings:
+      - style: question
+        title: Sent M-Pesa to the wrong number?
+        body: What to do in the first minutes, when the other person must agree, and the fake reversals to watch for.
+      - style: direct
+        title: Know how to reverse a wrong M-Pesa payment
+        body: Keep this for the day you need it. What to do first, and how paybill and till mistakes differ.
+
+  - id: rental-scams
+    topic: guides
+    url: /guides/rental-scams-in-nairobi
+    why: Everyone looking for a house in Nairobi meets these, whatever the month.
+    wordings:
+      - style: question
+        title: Asked to pay before you see the house?
+        body: The rental scams Nairobi house hunters meet, from fake listings to double letting, and what to check first.
+      - style: direct
+        title: Check a landlord before you pay a deposit
+        body: Fake listings, booking fees and double letting. The checks to make before you send anyone money.
+
+  - id: sim-check
+    topic: guides
+    url: /guides/checking-sim-cards-registered-in-your-name
+    why: It is free, takes a minute, and few people know they can do it.
+    wordings:
+      - style: question
+        title: Is someone else using a SIM in your name?
+        body: Dial *106# to see the numbers registered with your ID, and how to remove one you do not recognise. It is free.
+      - style: direct
+        title: Check which SIM cards are in your name
+        body: One free code shows the numbers registered with your ID. How to report a line that is not yours.
+
+  - id: crb-check
+    topic: guides
+    url: /guides/checking-your-crb-status
+    why: Many people learn they are listed only when a loan is refused.
+    wordings:
+      - style: question
+        title: Are you listed with a CRB?
+        body: How to get your free report from all three bureaus, clear a listing, and dispute a wrong one.
+      - style: direct
+        title: Check your CRB record for free
+        body: Before a lender or an employer does. How to get the report, clear a listing and dispute a mistake.
+
+  - id: loan-apps
+    topic: guides
+    url: /guides/mobile-loans-true-cost
+    why: Mobile loans are quick to take and few people see the yearly cost.
+    wordings:
+      - style: question
+        title: What does that phone loan really cost?
+        body: Fuliza, M-Shwari and the loan apps compared as a yearly rate, the effect on your CRB record, and cheaper options.
+      - style: direct
+        title: See the true cost of a mobile loan
+        body: What Fuliza, M-Shwari and the apps charge over a year, and what to try first.
+
+  - id: power-tokens
+    topic: guides
+    url: /guides/kenya-power-tokens
+    why: One of the most common household questions in the city.
+    wordings:
+      - style: question
+        title: Paid for tokens and nothing came?
+        body: Get a missing token sent again with *977#, find your meter number, and see why the same money buys fewer units.
+      - style: direct
+        title: Get a missing KPLC token sent again
+        body: The code to dial, how to find your meter number, and why the same money can buy fewer units.
+
+  - id: water-bill
+    topic: guides
+    url: /guides/water-bills-and-connections-in-nairobi
+    why: A sudden huge water bill is common, and it can be disputed.
+    wordings:
+      - style: question
+        title: Water bill suddenly huge?
+        body: How to read your own meter, check the sum against the published prices, and dispute a bill that is wrong.
+      - style: direct
+        title: Check your water bill against the meter
+        body: What each unit costs, how to read the meter yourself, and how to dispute a bill that looks wrong.
+
+  - id: sha-cover
+    topic: guides
+    url: /guides/registering-for-sha
+    why: People often find out at the hospital that they are not covered.
+    wordings:
+      - style: question
+        title: Are you covered by SHA today?
+        body: How to check, how to register by *147# or online, and how to add your family.
+      - style: direct
+        title: Check your SHA cover before you need it
+        body: Register or check by *147# or online, add your family, and see what you pay if you work for yourself.
+
+  - id: unclaimed-money
+    topic: guides
+    url: /guides/unclaimed-money-in-kenya
+    why: The search is free, and few people know it exists.
+    wordings:
+      - style: question
+        title: Is there money in your name you forgot?
+        body: Old bank balances, shares, insurance and pensions. How to search for them and claim them, free.
+      - style: direct
+        title: Search for forgotten money, free
+        body: Bank balances, dividends, insurance payouts and pensions held for their owners. How to look, and how to claim.
+
+  - id: phone-scams
+    topic: guides
+    url: /guides/mpesa-fraud-and-scams-in-kenya
+    why: The same few scams keep working because each person meets them once.
+    wordings:
+      - style: question
+        title: Got a "wrong number" refund request?
+        body: The common M-Pesa and phone scams, how each one works, and how to report fraud.
+      - style: direct
+        title: Learn the M-Pesa scams before they call
+        body: Fake messages, wrong-number refunds, SIM swaps and fake jobs. How each works, and how to report it.
+
+  - id: day-trips
+    topic: guides
+    url: /guides/day-trips-from-nairobi
+    months: [1, 2, 6, 7, 8, 9]
+    why: The dry months are the easy ones for getting out of the city.
+    wordings:
+      - style: question
+        title: Need a day out of Nairobi?
+        body: Hikes, lakes, craters and tea farms within a few hours, and which trips are better done overnight.
+      - style: direct
+        title: Get out of Nairobi for a day
+        body: Hikes, lakes, craters and tea farms, how long each takes, and which need a night away.
+
+  - id: take-home-pay
+    topic: site
+    url: /tools/salary-calculator
+    why: The most useful tool here for anyone with a payslip or a job offer.
+    wordings:
+      - style: question
+        title: What will you really take home?
+        body: Put in a gross salary and see it after PAYE, NSSF, SHIF and the Housing Levy.
+      - style: direct
+        title: Check your payslip in a minute
+        body: Put in your gross pay and compare the deductions with the ones on your payslip.
+
+  - id: lost-found-reminder
+    kind: lostfound
+    topic: site
+    url: /lost-and-found
+    why: People remember lost and found only if they knew about it before losing something.
+    wordings:
+      - style: question
+        title: Found somebody's ID?
+        body: List it free. Your number stays private, and the owner has to describe it to you first.
+      - style: direct
+        title: Lost it in Nairobi? List it here
+        body: It is free, with no account. Look through what others have found, and say what you are missing.
+
+figures:
+  - id: minimum-wage
+    label: The minimum wage
+    url: /guides/minimum-wage-in-kenya
+    tail: See the rate for each job in Nairobi.
+    watch:
+      - {constant: NAIROBI_MIN_WAGE_GENERAL_LABOURER, label: A general labourer's monthly minimum in Nairobi, before: "KES "}
+      - {constant: MIN_WAGE_NIGHT_WATCHMAN, label: A night watchman's monthly minimum in Nairobi, before: "KES "}
+  - id: paye
+    label: Income tax bands
+    plural: true
+    url: /guides/paye-and-taxes
+    tail: See the new bands, and check your payslip.
+    watch:
+      - {constant: PAYE_BAND_1_LIMIT, label: The top of the lowest tax band, before: "KES "}
+      - {constant: PAYE_BAND_2_LIMIT, label: The top of the second tax band, before: "KES "}
+      - {constant: PAYE_RATE_1, label: The lowest rate of tax, format: percent, after: "%"}
+      - {constant: PAYE_TOP_RATE, label: The top rate of tax, format: percent, after: "%"}
+  - id: deductions
+    label: Payslip deductions
+    plural: true
+    url: /guides/paye-and-taxes
+    tail: Work out your new take-home pay.
+    watch:
+      - {constant: SHIF_RATE, label: SHIF, format: percent, after: "%"}
+      - {constant: HOUSING_LEVY_RATE, label: The Housing Levy, format: percent, after: "%"}
+      - {constant: NSSF_MAX_EMPLOYEE, label: The most NSSF takes from your pay a month, before: "KES "}
+  - id: vat
+    label: VAT
+    url: /tools/vat-calculator
+    tail: Work out what it adds to a price.
+    watch:
+      - {constant: VAT_RATE, label: VAT, format: percent, after: "%"}
+  - id: small-business-tax
+    label: Turnover tax
+    url: /guides/turnover-tax-vs-income-tax
+    tail: See which tax suits your business.
+    watch:
+      - {constant: TURNOVER_TAX_RATE, label: Turnover tax, format: percent, after: "%"}
+      - {constant: TURNOVER_TAX_UPPER, label: The most a business can turn over and use it, before: "KES "}
+  - id: tax-deadline
+    label: The deadline for tax returns
+    url: /guides/filing-your-kra-return-with-a-p9
+    tail: What you need, and each step.
+    watch:
+      - {constant: TAX_RETURN_DEADLINE, label: The deadline for tax returns, format: text}
+  - id: water
+    label: Water prices
+    plural: true
+    url: /guides/water-bills-and-connections-in-nairobi
+    tail: How to read your bill.
+    watch:
+      - {constant: WATER_TARIFF_1_6, label: "Water at home, the first units", before: "KES "}
+      - {constant: WATER_TARIFF_7_20, label: "Water at home, 7 to 20 units", before: "KES "}
+  - id: parking
+    label: Street parking
+    url: /guides/parking-in-nairobi
+    tail: How to pay, and which days are free.
+    watch:
+      - {constant: PARKING_DAY_SALOON, label: A day's street parking for a car, before: "KES "}
+      - {constant: PARKING_MONTH_SALOON, label: A month's street parking for a car, before: "KES "}
+  - id: passport
+    label: The passport fee
+    url: /guides/applying-for-a-kenyan-passport
+    tail: The documents, and how long it takes.
+    watch:
+      - {constant: PASSPORT_FEE, label: A Kenyan passport, before: "KES "}
+  - id: business-registration
+    label: Business registration fees
+    plural: true
+    url: /guides/registering-a-business-in-kenya
+    tail: Which kind to register, and how.
+    watch:
+      - {constant: BUSINESS_NAME_FEE, label: Registering a business name, before: "KES "}
+      - {constant: COMPANY_REGISTRATION_FEE, label: Registering a limited company, before: "KES "}
+  - id: mpesa-limits
+    label: M-Pesa limits
+    plural: true
+    url: /guides/mpesa-and-mobile-money
+    tail: How sending, paying and the limits work.
+    watch:
+      - {constant: MPESA_MAX_TRANSACTION, label: The most you can send at once, before: "KES "}
+      - {constant: MPESA_MAX_DAILY, label: The most you can send in a day, before: "KES "}
+  - id: hustler-fund
+    label: The Hustler Fund rate
+    url: /guides/hustler-fund
+    tail: How the loans work, and the risks.
+    watch:
+      - {constant: HUSTLER_FUND_INTEREST_RATE, label: Hustler Fund interest a year, format: percent, after: "%"}
+  - id: eta
+    label: The Kenya eTA fee
+    url: /guides/kenya-eta-step-by-step
+    tail: Who needs one, and what to send.
+    watch:
+      - {constant: ETA_FEE_USD, label: A standard Kenya eTA, format: usd, before: "US$ "}

@@ -1,0 +1,75 @@
+{% extends "_layout.html" %}
+{#
+	A reader's notification settings: turn them on, choose what to hear
+	about, turn them off. Drawn by js/components/push-settings.mjs; without
+	scripting it says what notifications are and that they need it.
+
+	It is a settings page, not content, so it is noindex. Linked from the
+	footer and the installed app's offer with PUSH_LIVE, and from
+	/terms#notifications always.
+#}
+{% set page_styles = ['push'] %}
+{% set page_robots = "noindex, follow" %}
+{% set metatitle = "Notifications" %}
+{% set metadescription = "Turn on notifications from All About Nairobi: new guides, events, Pulse questions and rule changes, on your phone. Choose what you hear about." %}
+
+{% block main %}
+	<main id="main" google-side-rail-overlap="false" class="single-column" aria-label="Main page">
+		<article class="section push-page" data-push-settings>
+			<p class="map-eyebrow">All About Nairobi</p>
+			<h1>Notifications</h1>
+			<p class="push-lede">
+				A short note on your phone when there is something worth knowing:
+				a new guide, what is on this week, a new Pulse question, a tax, fee
+				or rule that changed, or something new on the site. Choose what you want; turn them off here
+				any time, or in your phone's settings.
+			</p>
+
+			<div class="push-card" data-push-card>
+				<p class="push-status" data-push-status aria-live="polite">
+					<noscript>Notifications need JavaScript, which is off in this browser.</noscript>
+					<span class="push-checking">Checking this browser…</span>
+				</p>
+
+				<fieldset class="push-topics" data-push-topics hidden>
+					<legend>What to hear about</legend>
+					{%- for topic in PUSH.topics %}
+					<label class="push-topic"{% if topic.since is defined %} data-since="{{ topic.since }}"{% endif %}>
+						<input type="checkbox" value="{{ topic.id }}" checked>
+						<span><strong>{{ topic.label }}</strong>{% if topic.since is defined %} <span class="push-new" data-push-new hidden>New: tick it if you want it</span>{% endif %} <small>{{ topic.hint }}</small></span>
+					</label>
+					{%- endfor %}
+				</fieldset>
+
+				<div class="push-actions">
+					<button type="button" class="push-button is-primary" data-push-on hidden>Turn on notifications</button>
+					<button type="button" class="push-button" data-push-save hidden>Save my choices</button>
+					<button type="button" class="push-button is-quiet" data-push-off hidden>Turn off notifications</button>
+				</div>
+
+				<ol class="push-steps" data-push-ios hidden>
+					<li>Tap <strong>Share</strong> in Safari's bar</li>
+					<li>Tap <strong>Add to Home Screen</strong></li>
+					<li>Open All About Nairobi from your home screen, and come back to this page</li>
+				</ol>
+			</div>
+
+			<h2>What we keep</h2>
+			<p>
+				Only what your browser gives us to reach it - an address at its
+				notification service (Google's, Apple's, Mozilla's or Microsoft's)
+				and the keys to lock each message to your device - with the topics
+				you chose, whether it is a phone or a computer, and whether you
+				have the installed app. No name, no
+				email, nothing about what you read. Turning notifications off
+				deletes it. The service delivers the message but cannot read it.
+				<a href="{{ SITE_URL }}/terms#notifications">More in the terms</a>.
+			</p>
+			<p>
+				Now and then something goes to everyone who has the installed app,
+				whichever topics they chose.
+			</p>
+			<p>Most days there are none. A person reads and sends every one; none goes out on its own.</p>
+		</article>
+	</main>
+{% endblock %}

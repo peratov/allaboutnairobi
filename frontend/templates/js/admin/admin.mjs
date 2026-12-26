@@ -15,6 +15,7 @@
 // Every answer comes from /api/admin, which checks the session on every call;
 // this file decides nothing about who may see what.
 
+import { ideaPanels } from '/js/admin/push-ideas.mjs';
 import { element } from '/js/utils/format.mjs';
 import { shrinkPoster } from '/js/utils/shrink-poster.mjs';
 import { categoryLabel, categoryOptions, categoryShort, copy, districtName, districtOptions, districtShort, icon, placeIcon, placeKindLabel, vocab } from '/js/lostfound/common.mjs';
@@ -31,6 +32,7 @@ const VIEWS = {
 	traffic: ['Traffic', 'Readers · Google Analytics'],
 	search: ['Search', 'Readers · Search Console'],
 	ratings: ['Ratings', 'Readers · votes under the guides'],
+	push: ['Notifications', 'Readers · who has them on, writing and sending'],
 	prompts: ['Prompts', 'Readers · Pulse, ratings and coffee, asked and answered'],
 	installs: ['App installs', 'Readers · offered, installed and opened'],
 	calendar: ['Add to calendar', 'Readers · events sent to a calendar, and subscriptions'],
@@ -51,7 +53,7 @@ const VIEWS = {
 // `nav` in admin.html.jinja; change both together.
 const GROUPS = [
 	['overview', 'goals'],
-	['traffic', 'search', 'ratings', 'prompts', 'installs', 'calendar'],
+	['traffic', 'search', 'ratings', 'prompts', 'installs', 'calendar', 'push'],
 	['listings', 'places', 'reports', 'trends'],
 	['pulse', 'events', 'feedback', 'newsletter', 'donations'],
 	['settings', 'activity', 'site'],
@@ -59,7 +61,7 @@ const GROUPS = [
 // The phone's tab bar has five places; everything else is under More.
 const TABBAR = {
 	overview: 'overview',
-	traffic: 'analytics', search: 'analytics', ratings: 'analytics', prompts: 'analytics', installs: 'analytics', calendar: 'analytics',
+	traffic: 'analytics', search: 'analytics', ratings: 'analytics', prompts: 'analytics', installs: 'analytics', calendar: 'analytics', push: 'analytics',
 	events: 'events',
 	listings: 'listings', places: 'listings', reports: 'listings', trends: 'listings',
 };
@@ -345,6 +347,7 @@ async function showOverview() {
 	if (c.pending) needs.push([`${c.pending} place${c.pending === 1 ? '' : 's'} waiting for approval`, '#places=pending', 'warn']);
 	if (c.eventsPending) needs.push([`${c.eventsPending} event${c.eventsPending === 1 ? '' : 's'} sent in, waiting for approval`, '#events', 'warn']);
 	if (c.feedbackNew) needs.push([`${c.feedbackNew} piece${c.feedbackNew === 1 ? '' : 's'} of feedback to read${c.feedbackStale ? `, ${c.feedbackStale} waiting over a week` : ''}`, '#feedback', c.feedbackStale ? 'bad' : 'warn']);
+	if (c.pushDue) needs.push([`${c.pushDue} notification${c.pushDue === 1 ? '' : 's'} worth sending today`, '#push', 'warn']);
 	if (data.flagged.length) needs.push([`${data.flagged.length} reported listing${data.flagged.length === 1 ? '' : 's'}`, '#reports', 'bad']);
 	if (site?.latest && site.deploy.sha && site.latest.sha !== site.deploy.sha) needs.push(['The live site is behind master: a build may have failed', '#site', 'bad']);
 	if (site?.githubState === 'rejected') needs.push(['GitHub no longer accepts the token: events cannot be published', '#site', 'bad']);
@@ -985,6 +988,266 @@ async function showDonations() {
 	};
 	await draw();
 	return [analyticsNav('donations'), element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
+}
+
+// Notifications: what to send, suggested (push-ideas.mjs), who has them on, the owner's test devices, writing one,
+// testing it and sending it. The sending is driven from here, a batch at a
+// time, like the newsletter's - closed halfway, it waits; opened again, it
+// carries on. See api/_push/admin.mjs.
+const PUSH_STATUS = { draft: ['Draft', ''], sending: ['Sending', 'warn'], sent: ['Sent', 'good'], stopped: ['Stopped', 'bad'] };
+const PUSH_FROM = { app: 'The installed app\'s offer', page: 'The notifications page', admin: 'Your test devices' };
+
+async function showPush() {
+	const holder = element('div');
+	let editing = null;
+	let sending = false;
+
+	const topic = element('select', { 'aria-label': 'Topic' });
+	const title = element('input', { type: 'text', maxlength: '80', placeholder: 'New: how to replace a lost ID' });
+	const line = element('textarea', { rows: '2', maxlength: '200', placeholder: 'The police abstract, where to apply, and what it costs.' });
+	const link = element('input', { type: 'text', maxlength: '300', placeholder: '/guides/replacing-a-lost-id-in-kenya' });
+	const counter = element('p', { class: 'admin-hint' });
+	const preview = element('div', { class: 'admin-push-preview', 'aria-label': 'How it looks on a phone' }, [
+		element('img', { src: '/staticimages/icon-192.png', alt: '', width: '36', height: '36' }),
+		element('div', {}, [element('span', { class: 'admin-push-app', text: 'All About Nairobi · now' }), element('strong'), element('p')]),
+	]);
+	const formStatus = element('div', { 'aria-live': 'polite' });
+	const saveButton = element('button', { type: 'submit', class: 'admin-button is-primary', text: 'Save as a draft' });
+	const cancelButton = element('button', { type: 'button', class: 'admin-button', text: 'Cancel', hidden: '' });
+	let limits = { titleMax: 60, bodyMax: 160 };
+	const update = () => {
+		const t = [...title.value.trim()].length;
+		const b = [...line.value.trim()].length;
+		counter.textContent = `Title ${t} of ${limits.titleMax} · line ${b} of ${limits.bodyMax}. A phone cuts anything longer.`;
+		counter.classList.toggle('is-bad', t > limits.titleMax || b > limits.bodyMax);
+		preview.querySelector('strong').textContent = title.value.trim() || 'The title';
+		preview.querySelector('p').textContent = line.value.trim() || 'One line under it.';
+	};
+	for (const n of [title, line]) n.addEventListener('input', update);
+	const reset = () => {
+		editing = null;
+		title.value = '';
+		line.value = '';
+		link.value = '';
+		saveButton.textContent = 'Save as a draft';
+		cancelButton.hidden = true;
+		formStatus.replaceChildren();
+		update();
+	};
+	const form = element('form', { class: 'admin-form' }, [
+		element('label', {}, [element('span', { text: 'Goes to' }), topic]),
+		element('label', {}, [element('span', { text: 'Title' }), title]),
+		element('label', {}, [element('span', { text: 'One line' }), line]),
+		element('label', {}, [element('span', { text: 'Opens' }), link]),
+		counter,
+		preview,
+		element('p', { class: 'admin-hint', text: 'A topic reaches the readers who chose it. "Everyone with the app" reaches everyone who has installed it and has notifications on, whatever they chose. The link must be a page on this site. Saved as a draft; then send it to your own device, look at it there, and send it.' }),
+		element('div', { class: 'admin-actions' }, [saveButton, cancelButton]),
+		formStatus,
+	]);
+	cancelButton.addEventListener('click', reset);
+	form.addEventListener('submit', async (event) => {
+		event.preventDefault();
+		saveButton.disabled = true;
+		try {
+			await api('push', { body: { op: editing ? 'update' : 'create', id: editing || undefined, title: title.value, body: line.value, url: link.value, topic: topic.value } });
+			toast(editing ? 'Saved. Send yourself a test again.' : 'Saved as a draft. Send yourself a test next.', 'good');
+			reset();
+			await draw();
+		} catch (error) {
+			if (error.code !== 'auth') formStatus.replaceChildren(notice(error.message));
+		} finally {
+			saveButton.disabled = false;
+		}
+	});
+
+	const keepSending = async (id) => {
+		if (sending) return;
+		sending = true;
+		try {
+			let s;
+			do {
+				s = (await api('push', { body: { op: 'step', id } })).send;
+				if (!holder.isConnected) return;
+				const bar = holder.querySelector(`[data-push-progress="${id}"]`);
+				if (bar) {
+					bar.querySelector('span').style.width = `${s.total ? Math.min(100, ((s.sent + s.failed + s.gone) / s.total) * 100).toFixed(1) : 0}%`;
+					bar.nextElementSibling.textContent = `${fmt.int(s.sent)} delivered, ${fmt.int(s.gone)} gone, ${fmt.int(s.failed)} failed, of ${fmt.int(s.total)}`;
+				}
+			} while (s.status === 'sending');
+			if (s.status === 'sent') toast(`Sent: ${fmt.int(s.sent)} delivered.`, 'good');
+			await draw();
+		} catch (error) {
+			if (error.code !== 'auth') toast(`Sending paused: ${error.message} Open Notifications again to carry on.`, 'error');
+		} finally {
+			sending = false;
+		}
+	};
+
+	const useDevice = async (button) => {
+		button.disabled = true;
+		try {
+			const client = await import('/js/push/client.mjs');
+			if (client.support() === 'install') throw new Error('On an iPhone, open the admin from the installed app (Add to Home Screen first): Apple allows notifications only there.');
+			if (client.support() === 'blocked') throw new Error('Notifications are blocked for this site in this browser\'s settings.');
+			if (client.support() !== 'ok') throw new Error('This browser cannot show notifications.');
+			const subscription = await client.rawSubscription();
+			await api('push', { body: { op: 'device', subscription, platform: client.platform(), app: client.isInstalled() } });
+			toast('This device will get your tests.', 'good');
+			await draw();
+		} catch (error) {
+			if (error.code !== 'auth') toast(error.message, 'error');
+		} finally {
+			button.disabled = false;
+		}
+	};
+
+	let latest = null;
+	const draw = async (again = true) => {
+		const d = latest = again || !latest ? await api('push', { params: { days: String(rangeDays) } }) : latest;
+		limits = d.limits;
+		const places = [{ id: 'app', label: 'Everyone with the app' }, ...d.topics];
+		if (!topic.options.length) {
+			topic.append(...places.map((t) => element('option', { value: t.id, text: `${t.label} (${fmt.int(d.audience.topic[t.id] || 0)})` })));
+			topic.value = d.topics[0].id;
+			update();
+		} else {
+			for (const o of topic.options) {
+				const t = places.find((x) => x.id === o.value);
+				o.textContent = `${t.label} (${fmt.int(d.audience.topic[t.id] || 0)})`;
+			}
+		}
+		const total = (m) => Object.values(m || {}).reduce((a, n) => a + (typeof n === 'number' ? n : 0), 0);
+		const c = d.current;
+		const p = d.previous;
+		const topicLabel = (id) => places.find((t) => t.id === id)?.label || id;
+		const whoGets = (id) => (id === 'app' ? 'who have the app and notifications on, whatever topics they chose' : `who chose ${topicLabel(id)}`);
+		const edit = (s) => {
+			editing = s.id;
+			topic.value = s.topic;
+			title.value = s.title;
+			line.value = s.body;
+			link.value = s.url;
+			saveButton.textContent = 'Save changes';
+			cancelButton.hidden = false;
+			update();
+			form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+		};
+		const run = async (body, done, confirmText) => {
+			if (confirmText && !window.confirm(confirmText)) return;
+			try {
+				const r = await api('push', { body });
+				if (done) toast(typeof done === 'function' ? done(r) : done, 'good');
+				await draw();
+				if (r.send?.status === 'sending') keepSending(r.send.id);
+			} catch (error) {
+				if (error.code !== 'auth') toast(error.message, 'error');
+			}
+		};
+		const audienceOf = (s) => d.audience.topic[s.topic] || 0;
+		const sendCard = (s) => {
+			const [label, tone] = PUSH_STATUS[s.status] || [s.status, ''];
+			const button = (text, fn, cls = '') => element('button', { type: 'button', class: `admin-button is-small${cls}`, text, onclick: fn });
+			return element('li', { class: 'admin-push-send' }, [
+				element('div', { class: 'admin-row-top' }, [chip(label, tone), element('span', { class: 'admin-ref', text: topicLabel(s.topic) }), element('span', { class: 'admin-ref', text: when(s.started_at || s.created_at) })]),
+				element('strong', { text: s.title }),
+				element('p', { class: 'admin-hint', text: `${s.body} · opens ${s.url}` }),
+				s.status !== 'draft' ? element('div', {}, [
+					element('div', { class: 'admin-progress', 'data-push-progress': s.id }, [element('span', { style: `width:${s.total ? Math.min(100, ((s.sent + s.failed + s.gone) / s.total) * 100).toFixed(1) : 0}%` })]),
+					element('p', { class: 'admin-hint', text: `${fmt.int(s.sent)} delivered, ${fmt.int(s.gone)} gone, ${fmt.int(s.failed)} failed, of ${fmt.int(s.total)} · ${count(s.taps, 'tap')}${s.sent ? ` (${Math.round((s.taps / s.sent) * 100)}%)` : ''}${s.offs ? ` · ${fmt.int(s.offs)} turned notifications off that day or the next` : ''}` }),
+				]) : null,
+				s.error ? notice(`Last failure: ${s.error}`) : null,
+				element('div', { class: 'admin-actions' }, [
+					s.status === 'draft' ? button('Edit', () => edit(s)) : null,
+					s.status === 'draft' ? button('Send me a test', () => run({ op: 'test', id: s.id }, (r) => `Test sent to ${count(r.devices, 'device')}. Look at it there.`)) : null,
+					s.status === 'draft' ? button(`Send to ${fmt.int(audienceOf(s))}`, () => run({ op: 'start', id: s.id }, 'Sending.', `Send "${s.title}" to ${fmt.int(audienceOf(s))} reader${audienceOf(s) === 1 ? '' : 's'} ${whoGets(s.topic)}? It cannot be taken back.`), ' is-primary') : null,
+					s.status === 'draft' && s.test_sent_at ? element('span', { class: 'admin-hint', text: `tested ${when(s.test_sent_at)}` }) : null,
+					s.status === 'sending' ? button('Stop', () => run({ op: 'stop', id: s.id }, 'Stopped. Whoever has it, has it.'), ' is-bad') : null,
+					s.status === 'stopped' ? button('Carry on sending', () => run({ op: 'resume', id: s.id }, 'Carrying on.'), ' is-primary') : null,
+					s.status === 'draft' ? button('Discard', () => run({ op: 'delete', id: s.id }, 'Discarded.', 'Discard this draft?'), ' is-bad') : null,
+				]),
+			]);
+		};
+
+		const perDay = element('input', { type: 'number', min: '1', max: String(d.limits.perDayMax), step: '1', value: String(d.settings.perDay), 'aria-label': 'Notifications a day at most' });
+		const deviceButton = element('button', { type: 'button', class: 'admin-button', text: d.audience.owner ? 'Add this device too' : 'Use this device for tests' });
+		deviceButton.addEventListener('click', () => useDevice(deviceButton));
+
+		const perWeek = element('input', { type: 'number', min: '1', max: '14', step: '1', value: String(d.settings.perWeek), 'aria-label': 'Notifications a week before you are warned' });
+		const nudge = element('input', { type: 'checkbox' });
+		nudge.checked = d.settings.nudge;
+		const ideas = ideaPanels(d, {
+			api, chip, notice, section, toast, redraw: draw,
+			sendNow: async (id) => {
+				const r = await api('push', { body: { op: 'start', id } });
+				toast('Sending.', 'good');
+				await draw();
+				if (r.send?.status === 'sending') keepSending(r.send.id);
+			},
+		});
+		// A draft made from a suggestion still in the list is shown there.
+		const inIdeas = new Set((d.suggest?.now || []).map((i) => i.draft?.id).filter(Boolean));
+		const sends = d.sends.filter((s) => !inIdeas.has(s.id));
+
+		holder.replaceChildren(...[
+			!d.ready ? notice('Not switched on yet. Make the two keys once with "node scripts/push_keys.mjs" in frontend, set VAPID_PUBLIC_KEY and VAPID_PRIVATE_KEY in Vercel (Production), and redeploy. The footer link and the installed app\'s offer appear by themselves. Until then nobody can turn notifications on and nothing can be sent.', 'info') : null,
+			d.ready && !d.live ? notice('Readers are not offered notifications: PUSH_LIVE is set to 0 in Vercel. Remove it and redeploy to open them.', 'info') : null,
+			ideas.suggestions,
+			element('div', { class: 'kpis' }, [
+				kpi('Notifications on', d.audience.total, { note: `${fmt.int(d.audience.app)} have the installed app` }),
+				kpi('Turned on', total(c.on), { previous: total(p.on), spark: d.daily.map((x) => x.on) }),
+				kpi('Turned off', total(c.off), { previous: total(p.off), invert: true, spark: d.daily.map((x) => x.off) }),
+				kpi('Gone', c.gone || 0, { previous: p.gone || 0, invert: true, note: 'turned off in their settings; found when sending' }),
+				kpi('Delivered', c.sent || 0, { previous: p.sent || 0, note: 'taken by the push services' }),
+				kpi('Taps', c.tap?.total || 0, { previous: p.tap?.total || 0, note: c.sent ? `${Math.round(((c.tap?.total || 0) / c.sent) * 100)}% of delivered` : '' }),
+			]),
+			...ideas.after,
+			element('div', { class: 'admin-pair' }, [
+				section('Write one yourself', form),
+				section('Your test devices', [
+					element('p', { text: d.audience.owner ? `${count(d.audience.owner, 'device')} will get your tests.` : 'None yet. A test must go to your own device before anything goes to readers.' }),
+					element('p', { class: 'admin-hint', text: 'Open this page on your phone and press the button; your browser asks to allow notifications. On an iPhone, open the admin from the installed app. A test device also gets real notifications, on every topic.' }),
+					element('div', { class: 'admin-actions' }, [
+						deviceButton,
+						d.audience.owner ? element('button', { type: 'button', class: 'admin-button is-small', text: 'Forget test devices', onclick: () => run({ op: 'undevice' }, 'Forgotten. They stay subscribed as readers.', 'Stop sending tests to these devices?') }) : null,
+					]),
+				]),
+			]),
+			section('Notifications', sends.length ? element('ul', { class: 'admin-list admin-push-sends' }, sends.map(sendCard)) : empty('None written yet.')),
+			element('div', { class: 'admin-pair' }, [
+				section('Who chose what', barList(d.topics.map((t) => ({ label: t.label, value: d.audience.topic[t.id] || 0 })), { empty: 'Nobody yet.' })),
+				section('By device', barList(Object.entries(d.audience.platform).map(([id, n]) => ({ label: PLATFORM_LABELS[id] || id, value: n })), { empty: 'Nobody yet.' })),
+			]),
+			section('Every day', lineChart({
+				dates: d.daily.map((x) => x.date),
+				series: [
+					{ name: 'Turned on', values: d.daily.map((x) => x.on), tone: 'a' },
+					{ name: 'Taps', values: d.daily.map((x) => x.taps), tone: 'b' },
+				],
+				label: 'Notifications turned on, and taps, by day',
+			})),
+			element('div', { class: 'admin-pair' }, [
+				section('Where they turned them on', [
+					barList(Object.entries(PUSH_FROM).map(([id, label]) => ({ label, value: c.from?.[id] || 0 })).filter((r) => r.value), { empty: 'Nobody in this period.' }),
+					c.offer?.app ? element('p', { class: 'admin-hint', text: `The installed app offered ${count(c.offer.app, 'time')}; "Not now" ${count(c.notnow?.app || 0, 'time')}; the browser refused ${count(c.denied?.app || 0, 'time')}.` }) : null,
+				]),
+				section('How often', [
+					element('div', { class: 'admin-form' }, [
+						element('label', {}, [element('span', { text: 'Notifications a day, at most' }), perDay]),
+						element('label', {}, [element('span', { text: 'A week, before you are warned' }), perWeek]),
+						element('label', { class: 'admin-check' }, [nudge, element('span', { text: 'Tell my test devices when something should go today, once a day at most' })]),
+					]),
+					element('p', { class: 'admin-hint', text: `${count(d.startedToday, 'notification')} started today. A site that notifies too often is one readers turn off.` }),
+					element('button', { type: 'button', class: 'admin-button', text: 'Save', onclick: () => run({ op: 'settings', perDay: Number(perDay.value), perWeek: Number(perWeek.value), nudge: nudge.checked }, 'Saved.') }),
+				]),
+			]),
+			element('p', { class: 'admin-hint', text: 'Kept for each reader: the push service\'s address for their browser, its keys, the topics, phone or computer. Nothing about who they are. A subscription the push service says is gone is deleted while sending.' }),
+		].filter(Boolean));
+		const live = d.sends.find((s) => s.status === 'sending');
+		if (live) keepSending(live.id);
+	};
+	await draw();
+	return [element('div', { class: 'admin-toolbar' }, [rangePicker(() => draw())]), holder];
 }
 
 async function showPrompts() {
@@ -4017,6 +4280,7 @@ async function showSite() {
 
 const ROUTES = {
 	overview: showOverview,
+	push: showPush,
 	goals: showGoals,
 	traffic: showTraffic,
 	search: showSearch,
@@ -4292,6 +4556,7 @@ async function refreshBadges() {
 			reports: o.flagged.length,
 			events: c.eventsPending || 0,
 			feedback: c.feedbackNew || 0,
+			push: c.pushDue || 0,
 		};
 		// The phone's tab bar carries Events and Lost & found; the rest is under More.
 		n.lostfound = n.places + n.reports;

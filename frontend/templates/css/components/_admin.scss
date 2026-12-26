@@ -2823,3 +2823,195 @@ a.kpi:hover { transform: translateY(-2px); box-shadow: 0 1px 2px rgba(20, 16, 12
 	.fb-a-col { scroll-snap-align: start; }
 	.fb-a-scale .fb-a-scale-label { width: 100%; }
 }
+
+// --- Notifications ----------------------------------------------------------------------
+// The preview is drawn like a phone's notification: icon, the app's name,
+// the title and one line.
+
+.admin-push-preview {
+	display: flex;
+	gap: 0.75rem;
+	align-items: flex-start;
+	max-width: 24rem;
+	padding: 0.75rem 0.9rem;
+	border-radius: 1rem;
+	background: var(--c-bg-widget-opaque);
+	border: 1px solid var(--c-border);
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+
+	img {
+		flex: none;
+		border-radius: 0.6rem;
+	}
+
+	div {
+		min-width: 0;
+	}
+
+	strong {
+		display: block;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
+	p {
+		margin: 0.1rem 0 0;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+		color: var(--c-text-light);
+		font-size: 0.92rem;
+	}
+}
+
+.admin-push-app {
+	display: block;
+	font-size: 0.78rem;
+	color: var(--c-text-light);
+}
+
+.admin-hint.is-bad {
+	color: var(--c-danger-border);
+}
+
+.admin-push-sends > li {
+	display: grid;
+	gap: 0.35rem;
+	padding: 0.9rem 0;
+	border-top: 1px solid var(--c-border);
+
+	&:first-child {
+		border-top: 0;
+	}
+
+	p {
+		margin: 0;
+	}
+}
+
+// What to send (admin/push-ideas.mjs): the notification as a phone shows it and
+// its words on one side, why and when on the other, the decision under both.
+
+.push-pace {
+	margin: 0 0 12px;
+	font-size: 14px;
+	font-weight: 600;
+
+	&.is-over { padding: 10px 12px; border-radius: 10px; color: #6b4e00; background: #fbecc4; }
+}
+
+.aa .push-ideas {
+	display: grid;
+	gap: 14px;
+	margin: 0 0 12px;
+	padding: 0;
+	list-style: none;
+}
+
+.push-idea {
+	display: grid;
+	gap: 14px 24px;
+	margin: 0;
+	padding: 16px;
+	border: 1px solid var(--aa-line);
+	border-inline-start: 4px solid var(--c-forest);
+	border-radius: 14px;
+
+	&.is-urgent { border-inline-start-color: var(--c-laterite); }
+	&[data-busy] { opacity: 0.7; }
+	p { margin: 0; }
+	// Read before it is sent, so nothing is cut short here as a phone would.
+	.admin-push-preview { max-width: none; }
+	.admin-push-preview strong { white-space: normal; }
+	.admin-push-preview p { display: block; margin-top: 2px; }
+	summary { min-height: 32px; font-size: 14px; font-weight: 600; cursor: pointer; }
+}
+
+.push-idea-main, .push-idea-side { display: grid; gap: 10px; align-content: start; min-width: 0; }
+.push-idea-words { justify-self: start; }
+.push-idea-why, .push-idea-needs { font-size: 14.5px; line-height: 1.45; }
+.push-idea-needs { padding: 8px 12px; border-radius: 10px; color: #6b4e00; background: #fbecc4; }
+
+.aa .push-idea-facts {
+	display: grid;
+	gap: 4px;
+	margin: 0;
+	font-size: 14px;
+
+	div { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 8px; }
+	dt { margin: 0; font-weight: 400; color: var(--c-text-light); }
+	dd { margin: 0; overflow-wrap: anywhere; }
+}
+
+.push-idea-score ul {
+	display: grid;
+	gap: 6px;
+	margin: 4px 0 0;
+	padding: 0;
+	list-style: none;
+	font-size: 13.5px;
+}
+.push-idea-score li { display: grid; grid-template-columns: 6.5em 5em minmax(0, 1fr); gap: 8px; margin: 0; }
+.push-idea-score small { font-size: 13px; color: var(--c-text-light); }
+
+.push-idea-actions { padding-top: 12px; border-top: 1px solid var(--aa-line); }
+.push-idea-actions .admin-button { min-height: 42px; }
+.aa .push-idea-later { width: auto; min-height: 42px; font-size: 14px; }
+.aa .push-idea-to { width: auto; max-width: 100%; min-height: 40px; font-size: 14px; }
+@media (max-width: 40rem) {
+	.aa .push-idea-to { width: 100%; min-height: 44px; font-size: 16px; }
+	.aa .push-idea-side dl > .is-choice { display: block; }
+	.aa .push-idea-side .is-choice dd { margin: 4px 0; }
+}
+
+@media (min-width: 60rem) {
+	.push-idea { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); }
+	.push-idea-actions { grid-column: 1 / -1; }
+}
+
+.push-aside {
+	margin-top: 12px;
+	summary { min-height: 32px; font-size: 14px; font-weight: 600; cursor: pointer; }
+	ul { margin: 4px 0 0; padding: 0; list-style: none; }
+	li { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin: 0; padding: 8px 0; border-top: 1px solid var(--aa-line); }
+	small { color: var(--c-text-light); }
+	.admin-button { flex: none; }
+}
+
+.aa .push-plan {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+	gap: 6px;
+	margin: 12px 0 10px;
+	padding: 0;
+	list-style: none;
+
+	li { min-height: 92px; margin: 0; padding: 8px; border: 1px solid var(--aa-line); border-radius: 10px; font-size: 13px; }
+	li:first-child { grid-column-start: var(--lead, 1); }
+	.has-idea { background: var(--c-highlight-soft); border-color: transparent; }
+	.is-today { border-color: var(--c-laterite); }
+}
+.push-plan-day { display: block; color: var(--c-text-light); font-size: 12.5px; b { color: var(--c-text-heading); } }
+.push-plan-idea { display: block; margin-top: 6px; line-height: 1.3; color: var(--c-text-heading); overflow-wrap: anywhere;
+	small { display: block; margin-bottom: 2px; font-size: 12px; color: var(--c-text); }
+}
+
+// A list on a phone, and only the days with something on them.
+@media (max-width: 60rem) {
+	.aa .push-plan {
+		grid-template-columns: 1fr;
+		li, li:first-child { grid-column: 1; min-height: 0; }
+		li:not(.has-idea) { display: none; }
+		.has-idea { display: grid; grid-template-columns: 6em minmax(0, 1fr); gap: 8px; }
+	}
+	.push-plan-idea { margin-top: 0; }
+}
+
+.push-learnt {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+	gap: 12px 28px;
+	h3 { margin: 0 0 6px; font-size: 15px; }
+}

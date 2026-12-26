@@ -21,6 +21,8 @@ import { CATEGORIES as EVENT_CATEGORIES, applyChange, commitCalendar, commitFile
 import { pulseRoutes } from '../_pulse/admin.mjs';
 import { newsRoutes } from '../_news/admin.mjs';
 import { feedbackRoutes } from '../_feedback/admin.mjs';
+import { pushRoutes } from '../_push/admin.mjs';
+import { localDay } from '../_push/clock.mjs';
 import { goalsAction, goalsView } from './goals.mjs';
 import { promptSettings, vocab as pulseVocab } from '../_pulse/handlers.mjs';
 import { summary as promptSummary } from '../_prompts/handlers.mjs';
@@ -118,7 +120,7 @@ export const routes = {
 
 	async overview({ store }) {
 		const week = daysAgo(7);
-		const [open, expired, returned, hidden, pending, active, itemsWeek, claimsWeek, recent, waiting, flagged, eventsPending, feedbackNew, feedbackStale] = await Promise.all([
+		const [open, expired, returned, hidden, pending, active, itemsWeek, claimsWeek, recent, waiting, flagged, eventsPending, feedbackNew, feedbackStale, pushDue] = await Promise.all([
 			store.count('lf_items', live()),
 			store.count('lf_items', [['status', 'eq', 'open'], ['expires_at', 'lte', nowIso()]]),
 			store.count('lf_items', [['status', 'eq', 'returned']]),
@@ -134,9 +136,11 @@ export const routes = {
 			// A count that fails must not take the overview with it.
 			store.count('fb_items', [['status', 'eq', 'new']]).catch(() => 0),
 			store.count('fb_items', [['status', 'eq', 'new'], ['created_at', 'lt', daysAgo(7)]]).catch(() => 0),
+			// Noted by the morning's job (_push/admin.mjs), and only good today.
+			store.get('push_meta', 'today').then((t) => (t?.day === localDay() ? t.ids?.length || 0 : 0)).catch(() => 0),
 		]);
 		return {
-			counts: { open, expired, returned, hidden, pending, active, itemsWeek, claimsWeek, eventsPending, feedbackNew, feedbackStale },
+			counts: { open, expired, returned, hidden, pending, active, itemsWeek, claimsWeek, eventsPending, feedbackNew, feedbackStale, pushDue },
 			recent: await itemViews(store, recent),
 			pending: waiting.map((p) => pick(p, PLACE_FIELDS)),
 			flagged: await itemViews(store, flagged),
@@ -635,3 +639,7 @@ routes.donationAction = async ({ store, body }) => {
 // The feedback board: what readers sent, publishing, status and replies. See
 // ../_feedback/admin.mjs.
 Object.assign(routes, feedbackRoutes);
+
+// Notifications: who has them on, writing, testing and sending. See
+// ../_push/admin.mjs.
+Object.assign(routes, pushRoutes);
