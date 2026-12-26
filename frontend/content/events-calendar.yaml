@@ -23,7 +23,7 @@
 # =============================================================================
 
 meta:
-  last_reviewed: 2026-12-23
+  last_reviewed: 2026-12-26
   note: >-
     Curated by hand. Dated listings appear only once an organiser has announced
     them; the public holidays are computed.
@@ -98,6 +98,56 @@ events:
     source: "https://www.fitsavanna.co.ke/marathons"
     last_verified: 2026-12-23
 
+  - title: "Cheza Gospel Street Party"
+    starts: 2027-01-03
+    venue: "Uhuru Park"
+    area: "City centre"
+    category: music
+    organiser: "City Lighters Church"
+    url: "https://nairobievents.com/event/cheza-gospel-street-party-uhuru-park-2027/"
+    description: >-
+      A Sunday of gospel in the park, billed as old school against
+      new school: Daddy Owen on one side, Moji Shortbabaa on the
+      other. Entry details had not been published when we checked,
+      so look at the church's own pages before you set off.
+    source: "https://nairobievents.com/event/cheza-gospel-street-party-uhuru-park-2027/"
+    last_verified: 2026-12-26
+
+  - title: "West African cooking at Mlango Farm"
+    starts: 2027-01-03
+    time: "Noon to 3pm"
+    venue: "Mlango Farm"
+    area: "Limuru"
+    category: food
+    organiser: "Aimée Wallin"
+    price: "KSh 3,000"
+    url: "https://nairobieventsguide.com/event/west-african-food-culture-nutrition-cooking-conversations/"
+    description: >-
+      Cook and eat with baobab, egusi, moringa and groundnuts at a
+      farm outside the city, and talk about what West and East
+      African kitchens can learn from each other. Places are
+      limited, so book ahead.
+    source: "https://nairobieventsguide.com/event/west-african-food-culture-nutrition-cooking-conversations/"
+    last_verified: 2026-12-26
+
+  - title: "Mini Mornings at Unseen: films for small children"
+    starts: 2027-01-03
+    time: "10am, Sundays in January"
+    venue: "Unseen Nairobi, Wood Avenue"
+    area: "Kilimani"
+    category: family
+    organiser: "Unseen Nairobi"
+    price: "KSh 650 a child"
+    url: "https://nairobieventsguide.com/event/mini-mornings-at-unseen-january/"
+    description: >-
+      A first trip to the cinema for children of two and over:
+      about half an hour of short films with the lights soft and
+      the sound low. It runs every Sunday morning in January. The
+      ticket covers juice and a snack, and the accompanying adult
+      goes in free.
+    source: "https://nairobieventsguide.com/event/mini-mornings-at-unseen-january/"
+    last_verified: 2026-12-26
+
   - title: "Bayern Munich v Ajax: Raila Odinga Stadium opening match"
     starts: 2027-01-05
     venue: "Raila Odinga International Stadium (Talanta), Ngong Road"
@@ -114,6 +164,54 @@ events:
       Road, and buy only from the official seller.
     source: "https://talantasportscity.com"
     last_verified: 2026-12-23
+
+  - title: "Nairobi Nexus: networking night"
+    starts: 2027-01-07
+    time: "6pm to 10pm"
+    venue: "Alloy Bar and Lounge, Sarit Centre"
+    area: "Westlands"
+    category: business
+    organiser: "Africa's Nexus"
+    price: "From KSh 2,000"
+    url: "https://nairobievents.com/event/nairobi-nexus-pt-20/"
+    description: >-
+      An open networking evening on the sixth floor of the Sarit
+      Centre car park, now at its twentieth edition. Bring
+      business cards, or a phone with your details ready to share.
+    source: "https://nairobievents.com/event/nairobi-nexus-pt-20/"
+    last_verified: 2026-12-26
+
+  - title: "Poetry After Lunch"
+    starts: 2027-01-07
+    time: "2pm to 5pm, Thursdays in January"
+    venue: "Kenya National Theatre, Harry Thuku Road"
+    area: "City centre"
+    category: culture
+    organiser: "Kenya Cultural Centre"
+    url: "https://www.kenyaculturalcentre.go.ke/"
+    description: >-
+      Poets and spoken-word artists take the stage on a weekday
+      afternoon, every Thursday in January. An easy way to hear
+      new voices without staying out late. Ask the theatre about
+      entry.
+    source: "https://nairobievents.com/event/poetry-after-lunch-nairobi-january-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Dance and Go Home: Africa tour"
+    starts: 2027-01-08
+    time: "Late evening into the early hours"
+    venue: "Masshouse, Ngong Racecourse"
+    area: "Ngong Road"
+    category: music
+    price: "From KSh 1,000"
+    url: "https://nairobieventsguide.com/event/dance-and-go-home-nairobi-2027-africa-tour/"
+    description: >-
+      The travelling dance party stops in Nairobi on a run that
+      also takes in Cape Town, Lagos, Accra and Addis Ababa. It
+      goes on into the early hours; listings differ on whether it
+      opens at nine or ten, so go by your ticket.
+    source: "https://nairobieventsguide.com/event/dance-and-go-home-nairobi-2027-africa-tour/"
+    last_verified: 2026-12-26
 
   - title: "Fake Woke Live: Nobody's Coming To Save You"
     starts: 2027-01-09
@@ -132,6 +230,132 @@ events:
       Kenya's headlines.
     source: "https://nairobieventsguide.com/event/fake-woke-live-show-nobodys-coming-to-save-you/"
     last_verified: 2026-12-23
+
+  - title: "After Burn at Olepolos"
+    starts: 2027-01-09
+    venue: "Olepolos Country Club"
+    area: "Kajiado"
+    category: music
+    organiser: "Big Bad & Heavy and Jungle Culture Kenya"
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/after-burn/"
+    description: >-
+      Two bass-music crews, Big Bad & Heavy and Jungle Culture
+      Kenya, close the holidays out of town: swimming and nyama
+      choma by day, heavier music after dark. Olepolos is on the
+      far side of the Ngong Hills, so settle the drive home first.
+    source: "https://nairobieventsguide.com/event/after-burn/"
+    last_verified: 2026-12-26
+
+  - title: "The Myth of Self: Becoming"
+    starts: 2027-01-09
+    venue: "Braeburn School, Gitanga Road"
+    area: "Lavington"
+    category: music
+    organiser: "Nanjala Antonia Musundi"
+    price: "From KSh 2,500"
+    url: "https://nairobievents.com/event/the-myth-of-self-becoming-nanjala-2027/"
+    description: >-
+      An evening of classical song and poetry from Nanjala Antonia
+      Musundi, with music by Mozart, Fauré and Medtner. A quieter
+      night than most in the first week back.
+    source: "https://nairobievents.com/event/the-myth-of-self-becoming-nanjala-2027/"
+    last_verified: 2026-12-26
+
+  - title: "MZIZI with Skelm"
+    starts: 2027-01-09
+    time: "8pm to 6am"
+    venue: "KODA Nairobi, Kenrail Towers"
+    area: "Westlands"
+    category: music
+    organiser: "MZIZI"
+    price: "From KSh 2,000"
+    url: "https://nairobievents.com/event/mzizi-at-koda-skelm-2027/"
+    description: >-
+      An all-night Afro house session on Ring Road, headlined by
+      Skelm. There are ordinary and VIP tickets.
+    source: "https://nairobievents.com/event/mzizi-at-koda-skelm-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Black Excellence: The Last Dance"
+    starts: 2027-01-09
+    time: "3pm to 3am"
+    venue: "Sankara Nairobi, Woodvale Grove"
+    area: "Westlands"
+    category: music
+    price: "Early tickets KSh 2,000"
+    url: "https://nairobievents.com/event/black-excellence-last-dance-2027/"
+    description: >-
+      A party to close the festive season, starting in the
+      afternoon and running into the small hours at the Sankara
+      hotel in Westlands.
+    source: "https://nairobievents.com/event/black-excellence-last-dance-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Dad Pace 10K"
+    starts: 2027-01-10
+    time: "7am to 11am"
+    venue: "CJ's Lavington"
+    area: "Lavington"
+    category: sport
+    organiser: "Blue Ribbon"
+    price: "KSh 3,990"
+    url: "https://www.blueribbon.or.ke/events/dad-pace-10k-1-2027"
+    description: >-
+      A 10km run for fathers, and only fathers, starting from CJ's
+      in Lavington. It is the first of four that Blue Ribbon plans
+      for 2027, places are limited, and no particular pace is
+      expected.
+    source: "https://www.blueribbon.or.ke/events/dad-pace-10k-1-2027"
+    last_verified: 2026-12-26
+
+  - title: "Walkitectures: architecture walk in the CBD"
+    starts: 2027-01-10
+    time: "8.30am to 12.30pm"
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: culture
+    organiser: "See NBO by Design"
+    price: "KSh 2,500"
+    url: "https://nairobievents.com/event/walkitectures-nairobi-cbd-tour/"
+    description: >-
+      A guided walk of about 3km past the buildings that made the
+      city centre, starting at the KICC. The ticket includes entry
+      to the KICC. Wear proper shoes and a hat.
+    source: "https://nairobievents.com/event/walkitectures-nairobi-cbd-tour/"
+    last_verified: 2026-12-26
+
+  - title: "UNESCO conference on sustainable development education"
+    starts: 2027-01-13
+    ends: 2027-01-15
+    area: "Nairobi"
+    category: business
+    organiser: "UNESCO"
+    price: "By invitation"
+    url: "https://nairobievents.com/event/unesco-world-conference-education-sustainable-development-nairobi-2027/"
+    description: >-
+      UNESCO's world conference on teaching sustainability, held
+      with the Government of Kenya. Taking part is by invitation
+      and the venue had not been published when we checked. If you
+      are only passing through, expect fuller hotels and extra
+      security near the big conference centres.
+    source: "https://nairobievents.com/event/unesco-world-conference-education-sustainable-development-nairobi-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Band Wednesday"
+    starts: 2027-01-13
+    time: "2pm to 5pm, Wednesdays in January"
+    venue: "Kenya National Theatre, Harry Thuku Road"
+    area: "City centre"
+    category: music
+    organiser: "Kenya Cultural Centre"
+    url: "https://www.kenyaculturalcentre.go.ke/"
+    description: >-
+      Live bands at the National Theatre in the middle of the week
+      and the middle of the afternoon, on Wednesdays through
+      January. Ask the theatre who is playing and what it costs.
+    source: "https://nairobievents.com/event/band-wednesday-nairobi-january-2027/"
+    last_verified: 2026-12-26
 
   - title: "Raila: A Musical"
     starts: 2027-01-14
@@ -152,6 +376,83 @@ events:
     source: "https://www.sinemafocus.com/raila-odinga-musical-coming-to-stage-gilbert-lukalia/"
     last_verified: 2026-12-23
 
+  - title: "Adult Big Choir"
+    starts: 2027-01-14
+    venue: "Kahoffee House"
+    area: "Nairobi"
+    category: music
+    organiser: "Teacher Wambura's Music Room"
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/adult-big-choir-2027/"
+    description: >-
+      Grown-ups who like to sing meet to sing together, led by
+      Teacher Wambura, whose choir evenings are back after a
+      break. This is the first of three announced for the start of
+      2027; the others are in February and March.
+    source: "https://nairobieventsguide.com/event/adult-big-choir-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Viringo VIII"
+    starts: 2027-01-15
+    time: "3pm to 9am the next morning"
+    venue: "Masshouse, Ngong Racecourse"
+    area: "Ngong Road"
+    category: music
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/viringo-viii/"
+    description: >-
+      The eighth Viringo, an electronic music party that opens in
+      the afternoon and goes right through to the next morning at
+      the racecourse. Kenyan Afro-electronic DJs are on the bill.
+    source: "https://nairobieventsguide.com/event/viringo-viii/"
+    last_verified: 2026-12-26
+
+  - title: "Study Abroad University Fair"
+    starts: 2027-01-16
+    venue: "Villa Rosa Kempinski, Chiromo Road"
+    area: "Westlands"
+    category: business
+    url: "https://www.eventbrite.co.uk/e/study-abroad-university-fair-january-2027-tickets-2005878183644"
+    description: >-
+      Universities from abroad meet students and parents in a
+      hotel ballroom. Take copies of your results slips and a list
+      of questions about fees, scholarships and visas; registering
+      beforehand saves queueing.
+    source: "https://www.eventbrite.co.uk/e/study-abroad-university-fair-january-2027-tickets-2005878183644"
+    last_verified: 2026-12-26
+
+  - title: "Heart to Heart: a mother and daughter day"
+    starts: 2027-01-16
+    time: "From 11am"
+    venue: "Imani Gardens"
+    area: "Ruiru"
+    category: family
+    price: "KSh 500"
+    url: "https://nairobievents.com/event/heart-to-heart-mom-daughter-2027/"
+    description: >-
+      A day out for mothers and daughters in a garden at Ruiru,
+      off the Thika side of the city. A pair of tickets costs less
+      than two singles.
+    source: "https://nairobievents.com/event/heart-to-heart-mom-daughter-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Hilly Resolutions Run"
+    starts: 2027-01-16
+    time: "From 7am"
+    venue: "View Point near Flyover, Nairobi-Nakuru Highway"
+    area: "Kijabe"
+    category: sport
+    organiser: "Wandering Tamil"
+    price: "KSh 1,500"
+    url: "https://www.fitsavanna.co.ke/marathons/hilly-resolutions-run"
+    description: >-
+      Trail races of 16km, 26km and 35km on dirt paths in the
+      hills near Kijabe, with long, steep climbs. For people who
+      already run on trails. It is cold at that height in the
+      morning, so take a layer you can carry.
+    source: "https://www.fitsavanna.co.ke/marathons/hilly-resolutions-run"
+    last_verified: 2026-12-26
+
   - title: "Karen New Year Resolution Trail Run"
     starts: 2027-01-17
     time: "From 6:30am"
@@ -166,6 +467,70 @@ events:
       30km. Wear shoes with grip.
     source: "https://www.fitsavanna.co.ke/marathons"
     last_verified: 2026-12-23
+
+  - title: "Friends of Karura Race Series"
+    starts: 2027-01-17
+    time: "From 8am"
+    venue: "Amani Gardens, Karura Forest"
+    area: "Gigiri"
+    category: sport
+    organiser: "Friends of Karura Forest"
+    price: "KSh 3,000 for adults"
+    url: "https://www.fitsavanna.co.ke/marathons/friends-of-karura-race-series"
+    description: >-
+      The first of a season of timed trail races in the forest:
+      5km or 10km, and 3km for children under 15. The dates are
+      provisional, so check with the organisers before race week.
+    source: "https://www.fitsavanna.co.ke/marathons/friends-of-karura-race-series"
+    last_verified: 2026-12-26
+
+  - title: "Pasta masterclass at Jikoni Studio"
+    starts: 2027-01-17
+    time: "4pm to 8pm"
+    venue: "Jikoni Studio, Heltz House, Ngara Road"
+    area: "Ngara"
+    category: food
+    organiser: "Jikoni Studio"
+    price: "KSh 6,000"
+    url: "https://nairobieventsguide.com/event/a-journey-though-italy-pasta-masterclass/"
+    description: >-
+      Make fresh pasta by hand with guest chef Haron, who turns to
+      the cooking of Emilia-Romagna for the second part of the
+      studio's Italian series. The first class sold out.
+    source: "https://nairobieventsguide.com/event/a-journey-though-italy-pasta-masterclass/"
+    last_verified: 2026-12-26
+
+  - title: "Dumplings and bao workshop at Jikoni Studio"
+    starts: 2027-01-21
+    time: "6pm to 10pm"
+    venue: "Jikoni Studio, Heltz House, Ngara Road"
+    area: "Ngara"
+    category: food
+    organiser: "Jikoni Studio"
+    price: "KSh 5,000"
+    url: "https://nairobieventsguide.com/event/dumplings-and-bao-workshop/"
+    description: >-
+      Four hands-on hours making dumplings and steamed buns, from
+      the dough and the fillings to folding and cooking them, then
+      eating what you made.
+    source: "https://nairobieventsguide.com/event/dumplings-and-bao-workshop/"
+    last_verified: 2026-12-26
+
+  - title: "New Year, New Boo: singles night"
+    starts: 2027-01-21
+    time: "7pm to 11pm"
+    venue: "Birdies Bar & Golf"
+    area: "Nairobi"
+    category: culture
+    organiser: "Thursday"
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/new-year-new-boo/"
+    description: >-
+      A singles evening built around three golf simulators, for
+      people who would sooner meet in a room than text for a week.
+      The ticket covers the simulators and the clubs.
+    source: "https://nairobieventsguide.com/event/new-year-new-boo/"
+    last_verified: 2026-12-26
 
   - title: "Nairobi Beauty Week"
     starts: 2027-01-22
@@ -183,6 +548,21 @@ events:
     source: "https://nairobieventsguide.com/event/nairobi-beauty-week-2027/"
     last_verified: 2026-12-23
 
+  - title: "Picture Me: poetry by Lejosh Jamal"
+    starts: 2027-01-22
+    time: "5pm to 8.30pm"
+    venue: "Baraza Media Lab, Keystone Park, Riverside Drive"
+    area: "Westlands"
+    category: culture
+    organiser: "Lejosh Jamal"
+    price: "From KSh 700"
+    url: "https://nairobievents.com/event/picture-me-poetry-nairobi-2027/"
+    description: >-
+      The Nairobi night of a poetry show by Lejosh Jamal, at the
+      Baraza Media Lab off Riverside Drive.
+    source: "https://nairobievents.com/event/picture-me-poetry-nairobi-2027/"
+    last_verified: 2026-12-26
+
   - title: "HSBC SVNS 2: Nairobi rugby sevens"
     starts: 2027-01-23
     ends: 2027-01-24
@@ -198,6 +578,39 @@ events:
       Last season's Nairobi leg sold out, so buy early.
     source: "https://www.world.rugby/news/1048373/hsbc-svns-2-dates-and-destinations-confirmed-for-2027"
     last_verified: 2026-12-23
+
+  - title: "Tigoni Tea Trails"
+    starts: 2027-01-23
+    time: "From 6am"
+    venue: "Liquor Library, Tigoni"
+    area: "Limuru"
+    category: sport
+    organiser: "Bucket List Adventures"
+    price: "KSh 3,500 early entry; KSh 2,000 for children"
+    url: "https://www.fitsavanna.co.ke/marathons/tigoni-tea-trails"
+    description: >-
+      Walk, run or cycle through the tea farms at Tigoni, on five
+      trails from a 5km for families to a 50km ultra, with tea
+      tasting on the way and music at the finish. Bring your own
+      bottle: there is no plastic on the route.
+    source: "https://www.fitsavanna.co.ke/marathons/tigoni-tea-trails"
+    last_verified: 2026-12-26
+
+  - title: "Gochi Sake Festival"
+    starts: 2027-01-23
+    time: "Noon to 8pm"
+    venue: "Gochi Sake & Dining, Muthangari Drive"
+    area: "Lavington"
+    category: food
+    organiser: "Gochi Sake & Dining"
+    price: "From KSh 1,500"
+    url: "https://nairobievents.com/event/gochi-sake-festival-2027-nairobi/"
+    description: >-
+      An afternoon of sake tasting and Japanese food at a
+      restaurant in Lavington. Only a few early tickets were put
+      on sale. Leave the car at home.
+    source: "https://nairobievents.com/event/gochi-sake-festival-2027-nairobi/"
+    last_verified: 2026-12-26
 
   - title: "CavyFest: Roots n Riddim"
     starts: 2027-01-24
@@ -232,6 +645,115 @@ events:
     source: "https://www.fitsavanna.co.ke/marathons"
     last_verified: 2026-12-23
 
+  - title: "Gen Verde in concert"
+    starts: 2027-01-24
+    time: "From 3pm"
+    venue: "Catholic University of Eastern Africa, Bogani East Road"
+    area: "Langata"
+    category: music
+    organiser: "Gen Verde"
+    url: "https://www.genverde.it/"
+    description: >-
+      An international women's band on its first tour of Africa,
+      playing with young local performers who have trained with
+      them in the days before.
+    source: "https://nairobievents.com/event/gen-verde-in-concert-nairobi-cuea-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Poetry Slam Africa Festival"
+    starts: 2027-01-24
+    ends: 2027-01-31
+    venue: "Alliance Française, Utalii Lane"
+    area: "City centre"
+    category: culture
+    organiser: "Creative Spills"
+    url: "https://creativespills.org/"
+    description: >-
+      Eight days of spoken word that send a winner to the world
+      championships: street poetry, talks and pop-up shows around
+      the city, with the main programme at the Alliance Française
+      in the second half of the week.
+    source: "https://creativespills.org/"
+    last_verified: 2026-12-26
+
+  - title: "FIP Gold padel tournament"
+    starts: 2027-01-25
+    ends: 2027-01-30
+    venue: "Gigiri Social Club"
+    area: "Gigiri"
+    category: sport
+    organiser: "Gigiri Social Club"
+    price: "Ticketed"
+    url: "https://www.gigirisocialclub.com/"
+    description: >-
+      The first tournament of this grade on the international
+      padel circuit to come to Kenya: six days of matches at the
+      Gigiri Social Club, with the finals at the end of the week.
+    source: "https://nairobieventsguide.com/event/cupra-fip-tour-2027-fip-gold-queen-deli-nairobi/"
+    last_verified: 2026-12-26
+
+  - title: "East Africa LPG Expo"
+    starts: 2027-01-26
+    ends: 2027-01-27
+    venue: "The Edge Convention Centre, South C"
+    area: "South C"
+    category: business
+    url: "https://allevents.in/nairobi/3rd-east-africa-lpg-expo-nairobi-2027/200031011777713"
+    description: >-
+      Cooking-gas suppliers, cylinder makers, transporters and
+      regulators in one hall for two days. This is a trade show,
+      so register with the organisers before you go.
+    source: "https://allevents.in/nairobi/3rd-east-africa-lpg-expo-nairobi-2027/200031011777713"
+    last_verified: 2026-12-26
+
+  - title: "Summit on Clean Cooking in Africa"
+    starts: 2027-01-27
+    ends: 2027-01-28
+    area: "Nairobi"
+    category: business
+    organiser: "International Energy Agency"
+    price: "By application"
+    url: "https://nairobievents.com/event/summit-on-clean-cooking-in-africa-nairobi-2027/"
+    description: >-
+      The second summit on replacing charcoal and firewood across
+      the continent, convened by Kenya, Norway, the United States
+      and the International Energy Agency. You ask to take part
+      through the agency. The venue was still to be announced;
+      expect tighter security around it.
+    source: "https://nairobievents.com/event/summit-on-clean-cooking-in-africa-nairobi-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Higher Education Fair and Skills Expo"
+    starts: 2027-01-27
+    ends: 2027-01-28
+    time: "9am to 5pm daily"
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: business
+    url: "https://saritexpo.com/events"
+    description: >-
+      Universities, colleges and training institutes under one
+      roof, just as school leavers are choosing. Useful for
+      comparing fees and entry grades in a single afternoon.
+    source: "https://saritexpo.com/events"
+    last_verified: 2026-12-26
+
+  - title: "Three-course dinner party class at Jikoni Studio"
+    starts: 2027-01-29
+    time: "6pm to 10pm"
+    venue: "Jikoni Studio, Heltz House, Ngara Road"
+    area: "Ngara"
+    category: food
+    organiser: "Jikoni Studio"
+    price: "KSh 5,000"
+    url: "https://nairobieventsguide.com/event/how-to-3-course-dinner-party-part-2/"
+    description: >-
+      Learn to plan, cook and serve three courses for guests,
+      working beside the studio's chefs. For people who like
+      having friends round and would like it to be calmer.
+    source: "https://nairobieventsguide.com/event/how-to-3-course-dinner-party-part-2/"
+    last_verified: 2026-12-26
+
   - title: "Vladicare Drive 2027"
     starts: 2027-01-30
     time: "From 9am"
@@ -245,6 +767,37 @@ events:
       programme is on the ticket page.
     source: "https://woza.tickets/"
     last_verified: 2026-12-23
+
+  - title: "Me vs Me: The Kick-Off"
+    starts: 2027-01-30
+    time: "From 6.30am"
+    venue: "Ngong Road Forest Sanctuary"
+    area: "Ngong Road"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 2,027"
+    url: "https://www.fitsavanna.co.ke/marathons/the-commitment-run"
+    description: >-
+      A community run in the forest to open KinetiQ-Fit's year.
+      The entry fee covers breakfast and a medal. Ask the
+      organisers where in the forest to gather.
+    source: "https://www.fitsavanna.co.ke/marathons/the-commitment-run"
+    last_verified: 2026-12-26
+
+  - title: "Joshulogy 3.0: Loss and Lanes"
+    starts: 2027-01-30
+    time: "5pm to 8pm"
+    venue: "Santuri Salon, The Mall"
+    area: "Westlands"
+    category: culture
+    organiser: "Joshu Poet"
+    price: "From KSh 1,000"
+    url: "https://nairobievents.com/event/joshulogy-3-loss-and-lanes-2027/"
+    description: >-
+      Joshu Poet's third show under this name: spoken word with
+      live music at the Santuri Salon in Westlands.
+    source: "https://nairobievents.com/event/joshulogy-3-loss-and-lanes-2027/"
+    last_verified: 2026-12-26
 
   - title: "Circle Rewards Community Run"
     starts: 2027-01-31
@@ -298,6 +851,112 @@ events:
     source: "https://capitalfm.africa/africa-once-clothed-itself-nairobi-fashion-week-season-ix-asks-what-it-will-take-to-do-it-again/"
     last_verified: 2026-12-23
 
+  - title: "Corporate Game Night"
+    starts: 2027-02-04
+    time: "6pm to 10pm"
+    venue: "Village Market, Limuru Road"
+    area: "Gigiri"
+    category: business
+    organiser: "Hameco Limited Events"
+    price: "KSh 2,000 in advance"
+    url: "https://www.ticketsasa.com/events/corporate-game-night"
+    description: >-
+      A games evening for workplaces at Village Market. Tickets
+      cost more at the gate than in advance.
+    source: "https://www.ticketsasa.com/events/corporate-game-night"
+    last_verified: 2026-12-26
+
+  - title: "Oskido: My Other Side of the Moon"
+    starts: 2027-02-05
+    time: "From 8pm"
+    venue: "Jekyll & Hyde, Arcade Plaza"
+    area: "Westlands"
+    category: music
+    price: "Paid entry"
+    url: "https://allevents.in/nairobi/oskido-my-other-side-of-the-moon-label-show-case/200031299849530"
+    description: >-
+      The South African DJ and producer Oskido returns to Nairobi
+      with an Afro house showcase, joined by Ghedi, CheffK and
+      others.
+    source: "https://allevents.in/nairobi/oskido-my-other-side-of-the-moon-label-show-case/200031299849530"
+    last_verified: 2026-12-26
+
+  - title: "KSPCA Annual Golf Tournament"
+    starts: 2027-02-05
+    venue: "Karen Country Club"
+    area: "Karen"
+    category: sport
+    organiser: "KSPCA"
+    url: "https://nairobieventsguide.com/event/kspca-annual-golf-tournament/"
+    description: >-
+      A charity golf day for the animal welfare society. Enter a
+      team of four or put your name down as a single, and the
+      proceeds go to looking after animals. Book with the KSPCA.
+    source: "https://nairobieventsguide.com/event/kspca-annual-golf-tournament/"
+    last_verified: 2026-12-26
+
+  - title: "APEX 254 Challenge"
+    starts: 2027-02-06
+    time: "From 7am"
+    area: "Nairobi"
+    category: sport
+    organiser: "Apex Fitness KE"
+    price: "From KSh 4,000"
+    url: "https://nairobieventsguide.com/event/apex-254-challenge/"
+    description: >-
+      A fitness race under cover: a Kenyan-designed challenge in
+      the morning, and in the afternoon a simulation of eight 1km
+      runs broken up by eight work stations. There are events for
+      over-40s and over-50s. Listings name two different venues,
+      so go by your entry confirmation.
+    source: "https://nairobieventsguide.com/event/apex-254-challenge/"
+    last_verified: 2026-12-26
+
+  - title: "The Showstoppers: Rising Stars of Indian Idol 16"
+    starts: 2027-02-06
+    time: "From 7.30pm"
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: music
+    organiser: "Ranee Productions"
+    price: "Paid entry; early tickets are cheaper"
+    url: "https://www.ticketsasa.com/events/the-showstoppers-rising-stars-of-indian-idol-16"
+    description: >-
+      Singers from the sixteenth season of the Indian television
+      contest perform live at the Sarit. Early tickets cost less.
+    source: "https://www.ticketsasa.com/events/the-showstoppers-rising-stars-of-indian-idol-16"
+    last_verified: 2026-12-26
+
+  - title: "We Are Nubia: a Valentine Affair"
+    starts: 2027-02-06
+    time: "5pm to 11pm"
+    venue: "Homeboyz Entertainment Studios, Muchai Drive"
+    area: "Ngong Road"
+    category: music
+    organiser: "We Are Nubia"
+    price: "KSh 3,000"
+    url: "https://nairobieventsguide.com/event/we-are-nubia-valentine-affair/"
+    description: >-
+      Music and company a week ahead of Valentine's Day, for
+      couples and for people who are not. It ends before midnight.
+    source: "https://nairobieventsguide.com/event/we-are-nubia-valentine-affair/"
+    last_verified: 2026-12-26
+
+  - title: "Heartbeats of Lineage"
+    starts: 2027-02-06
+    time: "From 5.30pm"
+    venue: "Shree Navnat Vanik Mahajan, General Mathenge Drive"
+    area: "Westlands"
+    category: music
+    price: "From KSh 2,500"
+    url: "https://nairobievents.com/event/heartbeats-of-lineage-nairobi-feb-6/"
+    description: >-
+      A listening evening built on ancestral sound, with healing
+      instruments from Africa and Asia played live. Come to sit
+      still, not to dance.
+    source: "https://nairobievents.com/event/heartbeats-of-lineage-nairobi-feb-6/"
+    last_verified: 2026-12-26
+
   - title: "Nyuki Marathon"
     starts: 2027-02-07
     time: "6am"
@@ -313,6 +972,38 @@ events:
       to close early in the morning.
     source: "https://www.fitsavanna.co.ke/marathons"
     last_verified: 2026-12-23
+
+  - title: "Urban Retro Festival"
+    starts: 2027-02-07
+    time: "Noon to 9pm"
+    venue: "Maryen Gardens"
+    area: "Nairobi"
+    category: music
+    organiser: "Urban Retro Festival"
+    url: "https://nairobieventsguide.com/event/urban-retro-festival/"
+    description: >-
+      A Sunday afternoon of up-and-coming DJs, barbecue, board
+      games, sip-and-paint and fashion, with a show of classic and
+      high-performance cars and motorbikes alongside.
+    source: "https://nairobieventsguide.com/event/urban-retro-festival/"
+    last_verified: 2026-12-26
+
+  - title: "Global Mental Health Africa Conference"
+    starts: 2027-02-08
+    ends: 2027-02-10
+    venue: "Trademark Hotel, Village Market"
+    area: "Gigiri"
+    category: business
+    organiser: "Science for Africa Foundation"
+    price: "From USD 170"
+    url: "https://gmhac.scienceforafrica.foundation/"
+    description: >-
+      Researchers, clinicians and people who have lived with
+      mental illness meet for three days, with lower fees for
+      young people and early-career researchers. Registration
+      closes on 20 January.
+    source: "https://gmhac.scienceforafrica.foundation/"
+    last_verified: 2026-12-26
 
   - title: "Africa Tech Summit Nairobi"
     starts: 2027-02-10
@@ -331,6 +1022,21 @@ events:
       passes are cheaper.
     source: "https://www.africatechsummit.com/nairobi/"
     last_verified: 2026-12-23
+
+  - title: "Adult Big Choir"
+    starts: 2027-02-11
+    venue: "Kahoffee House"
+    area: "Nairobi"
+    category: music
+    organiser: "Teacher Wambura's Music Room"
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/adult-big-choir-2027-2/"
+    description: >-
+      The second of three evenings of group singing for adults
+      with Teacher Wambura this quarter. Check the ticket page for
+      the time.
+    source: "https://nairobieventsguide.com/event/adult-big-choir-2027-2/"
+    last_verified: 2026-12-26
 
   - title: "Nuit de la Rumba: Héritier Watanabe"
     starts: 2027-02-13
@@ -407,6 +1113,66 @@ events:
     source: "https://nairobieventsguide.com/event/rock-riot-metal-edition/"
     last_verified: 2026-12-23
 
+  - title: "Sweet Valentine's Run"
+    starts: 2027-02-13
+    time: "From 6am"
+    venue: "Twin Rivers Resort, Tigoni"
+    area: "Limuru"
+    category: sport
+    organiser: "Fitflex Sportx Adventures"
+    price: "KSh 1,900 for adults"
+    url: "https://www.fitsavanna.co.ke/marathons/sweet-valentines-run"
+    description: >-
+      Runs of 8km, 14km and 21km, mostly on tarmac, through the
+      tea country at Tigoni, with a separate 3km race for
+      children. Bring something warm for the start.
+    source: "https://www.fitsavanna.co.ke/marathons/sweet-valentines-run"
+    last_verified: 2026-12-26
+
+  - title: "Black Love"
+    starts: 2027-02-13
+    time: "Noon to midnight"
+    venue: "Casa Amani, Karura"
+    area: "Nairobi"
+    category: music
+    organiser: "The Party Palette"
+    price: "From KSh 1,000"
+    url: "https://nairobieventsguide.com/event/black-love/"
+    description: >-
+      Childhood games, team challenges, food and DJs from noon to
+      midnight, on Valentine's weekend but not only for couples.
+    source: "https://nairobieventsguide.com/event/black-love/"
+    last_verified: 2026-12-26
+
+  - title: "Rhythm & Brunch: Valentines"
+    starts: 2027-02-13
+    time: "From noon"
+    venue: "Naishola Gardens"
+    area: "Nairobi"
+    category: music
+    organiser: "Rhythm & Brunch"
+    url: "https://nairobieventsguide.com/event/rhythm-brunch-valentines/"
+    description: >-
+      A daytime party for people who grew up on the R&B of the
+      1990s and 2000s, on the Saturday of Valentine's weekend.
+    source: "https://nairobieventsguide.com/event/rhythm-brunch-valentines/"
+    last_verified: 2026-12-26
+
+  - title: "Love Notes III"
+    starts: 2027-02-13
+    time: "6pm to 8pm"
+    venue: "Braeburn Theatre, Gitanga Road"
+    area: "Lavington"
+    category: culture
+    organiser: "Frankhie"
+    price: "From KSh 1,500"
+    url: "https://nairobievents.com/event/love-notes-iii-nairobi-2027/"
+    description: >-
+      An evening of love poems by Frankhie in a proper theatre,
+      the day before Valentine's.
+    source: "https://nairobievents.com/event/love-notes-iii-nairobi-2027/"
+    last_verified: 2026-12-26
+
   - title: "KICC Ascent: The First Climb"
     starts: 2027-02-14
     venue: "KICC, Harambee Avenue"
@@ -416,10 +1182,45 @@ events:
     price: "Paid entry"
     url: https://www.fitsavanna.co.ke/marathons
     description: >-
-      A race up the stairs of Nairobi's best-known tower. The start time
-      had not been announced when this was checked.
-    source: "https://www.fitsavanna.co.ke/marathons"
-    last_verified: 2026-12-23
+      A group run through the city that ends with a climb up the stairs
+      of Nairobi's best-known tower. It is the first of eight through the
+      year, each booked separately. The start time had not been announced
+      when this was checked.
+    source: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-2"
+    last_verified: 2026-12-26
+
+  - title: "National ICT Summit and Connected Africa Summit"
+    starts: 2027-02-15
+    ends: 2027-02-18
+    area: "Nairobi"
+    category: tech
+    organiser: "Ministry of Information, Communications and the Digital Economy"
+    url: "https://techtrendske.co.ke/2026/11/30/kenya-to-host-national-ict-summit-and-connected-africa-summit-in-feb-2027/"
+    description: >-
+      Two government-hosted technology summits back to back: the
+      national one on the 15th and 16th, then Connected Africa,
+      with ministers and companies from across the continent, on
+      the 17th and 18th. The venue was still to be announced.
+    source: "https://techtrendske.co.ke/2026/11/30/kenya-to-host-national-ict-summit-and-connected-africa-summit-in-feb-2027/"
+    last_verified: 2026-12-26
+
+  - title: "AIFOD Nairobi Summit on AI"
+    starts: 2027-02-17
+    ends: 2027-02-19
+    venue: "United Nations Office at Nairobi, UN Avenue"
+    area: "Gigiri"
+    category: tech
+    organiser: "AI for Developing Countries Forum"
+    price: "Free, by application"
+    url: "https://aidevelopmentsummit.com/"
+    description: >-
+      Governments, investors and technology companies discuss what
+      artificial intelligence means for developing countries. You
+      apply for a place; the organisers asked for applications by
+      9 February. Carry identification, which the UN compound
+      checks at the gate.
+    source: "https://aidevelopmentsummit.com/"
+    last_verified: 2026-12-26
 
   - title: "Magical Kenya Open"
     starts: 2027-02-18
@@ -435,6 +1236,113 @@ events:
       the last one.
     source: "https://capitalfm.africa/dp-world-tour-announce-date-for-2027-magical-kenya-open/"
     last_verified: 2026-12-23
+
+  - title: "Nairobi International Education and Career Fair"
+    starts: 2027-02-18
+    ends: 2027-02-19
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: business
+    url: "https://allevents.in/nairobi/29th-nairobi-international-education-and-career-fair/200031191071751"
+    description: >-
+      The 29th edition of a long-running fair where students and
+      parents can question universities and colleges from Kenya
+      and abroad in one place.
+    source: "https://allevents.in/nairobi/29th-nairobi-international-education-and-career-fair/200031191071751"
+    last_verified: 2026-12-26
+
+  - title: "African Education Festival Kenya"
+    starts: 2027-02-18
+    ends: 2027-02-20
+    venue: "Hyatt Regency Nairobi Westlands, Muthithi Road"
+    area: "Westlands"
+    category: business
+    organiser: "International Baccalaureate"
+    price: "From USD 200"
+    url: "https://nairobievents.com/event/african-education-festival-kenya-2027/"
+    description: >-
+      Teachers and school leaders from across the continent meet
+      for the International Baccalaureate's gathering. It opens at
+      the Aga Khan University and moves to the Hyatt Regency. The
+      fee is lower before 15 January.
+    source: "https://nairobievents.com/event/african-education-festival-kenya-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Nairobi Whiskey Festival"
+    starts: 2027-02-20
+    time: "Sessions from 4pm"
+    area: "Nairobi"
+    category: food
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/nairobi-whiskey-festival-2027/"
+    description: >-
+      A dozen distilleries pour more than forty whiskies, with
+      masterclasses from visiting ambassadors. You pick one of
+      three sessions, at 4pm, 5pm or 6pm, and keep the tasting
+      glass. There is a discount for whoever is driving. The venue
+      had not been published when we checked.
+    source: "https://nairobieventsguide.com/event/nairobi-whiskey-festival-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Tales and Tunes"
+    starts: 2027-02-20
+    time: "6pm to 10pm"
+    venue: "Kenya Cultural Centre, Harry Thuku Road"
+    area: "City centre"
+    category: culture
+    price: "From KSh 1,500"
+    url: "https://nairobieventsguide.com/event/tales-and-tunes/"
+    description: >-
+      Storytellers and musicians share a stage beside the National
+      Theatre for an evening in the oral tradition. For adults of
+      21 and over.
+    source: "https://nairobieventsguide.com/event/tales-and-tunes/"
+    last_verified: 2026-12-26
+
+  - title: "Nairobi Developer Workshop: Python for logistics"
+    starts: 2027-02-20
+    time: "9am to 5pm"
+    venue: "Nairobi Garage"
+    area: "Westlands"
+    category: tech
+    price: "Free"
+    url: "https://nairobievents.com/event/nairobi-developer-workshop-python-urban-logistics/"
+    description: >-
+      A free Saturday of practical coding: using Python to plan
+      city deliveries and to automate a ledger. Bring a laptop and
+      register beforehand.
+    source: "https://nairobievents.com/event/nairobi-developer-workshop-python-urban-logistics/"
+    last_verified: 2026-12-26
+
+  - title: "Nairobi International College Fair"
+    starts: 2027-02-22
+    time: "10am to 4pm"
+    venue: "Villa Rosa Kempinski, Chiromo Road"
+    area: "Westlands"
+    category: business
+    price: "Free"
+    url: "https://nairobievents.com/event/nairobi-international-college-fair-villa-rosa-kempinski/"
+    description: >-
+      Overseas universities and admissions advisers meet students
+      face to face. Free to attend; registering online first gets
+      you in faster.
+    source: "https://nairobievents.com/event/nairobi-international-college-fair-villa-rosa-kempinski/"
+    last_verified: 2026-12-26
+
+  - title: "Sankalp Africa Summit week"
+    starts: 2027-02-22
+    ends: 2027-02-26
+    area: "Nairobi"
+    category: business
+    organiser: "Sankalp Forum"
+    url: "https://www.sankalpforum.com/sankalp-africa-summit/"
+    description: >-
+      A week for social enterprises and the investors who back
+      them. The main summit is on the 24th and 25th, with side
+      meetings around the city on the other days. Check the
+      organisers' page for the venue.
+    source: "https://www.sankalpforum.com/sankalp-africa-summit/"
+    last_verified: 2026-12-26
 
   - title: "Kilele Summit"
     starts: 2027-02-23
@@ -489,6 +1397,53 @@ events:
     source: "https://nairobieventsguide.com/event/ribbons-of-hope-run-walk-2027/"
     last_verified: 2026-12-23
 
+  - title: "MotorConnect Kenya"
+    starts: 2027-02-27
+    ends: 2027-02-28
+    time: "10am to 5pm daily"
+    venue: "Ngong Racecourse, Ngong Road"
+    area: "Ngong Road"
+    category: family
+    organiser: "MMG International"
+    price: "KSh 750; less in advance"
+    url: "https://nairobievents.com/event/motorconnect-kenya-2027-ngong-racecourse/"
+    description: >-
+      Two days of new and used cars, electric vehicles and test
+      drives at the racecourse. Worth a look if you are shopping
+      for a car and would rather compare several in one place.
+    source: "https://nairobievents.com/event/motorconnect-kenya-2027-ngong-racecourse/"
+    last_verified: 2026-12-26
+
+  - title: "KinetiQ-Fit Community Run"
+    starts: 2027-02-27
+    venue: "La Baita Lounge"
+    area: "Upper Hill"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    url: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-community-run-1"
+    description: >-
+      The club's first community run of 2027, from a lounge on
+      Upper Hill Road. All paces are welcome. The organisers'
+      pages disagree on whether there is a fee, so ask before you
+      pay.
+    source: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-community-run-1"
+    last_verified: 2026-12-26
+
+  - title: "Death Cafe Nairobi"
+    starts: 2027-02-27
+    time: "8.30am to 1pm"
+    area: "Nairobi"
+    category: culture
+    organiser: "Death Doula KE"
+    price: "KSh 3,800"
+    url: "https://nairobievents.com/event/death-cafe-nairobi-2027/"
+    description: >-
+      Brunch and an unhurried conversation about death and grief,
+      with live music by Serro. Nobody has to share more than they
+      want to. The location goes to those who book.
+    source: "https://nairobievents.com/event/death-cafe-nairobi-2027/"
+    last_verified: 2026-12-26
+
   - title: "Propak East Africa"
     starts: 2027-03-02
     ends: 2027-03-04
@@ -502,6 +1457,64 @@ events:
       processing, for people in the business.
     source: "https://www.propakeastafrica.com/"
     last_verified: 2026-12-23
+
+  - title: "AfriGlass and Windex Africa"
+    starts: 2027-03-03
+    ends: 2027-03-05
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: business
+    organiser: "Y T International"
+    url: "https://jambonairobi.com/nairobi-conferences-2027/"
+    description: >-
+      A trade show for people who make, fit or specify glass,
+      windows, doors and facades. Visitors register with the
+      organisers.
+    source: "https://jambonairobi.com/nairobi-conferences-2027/"
+    last_verified: 2026-12-26
+
+  - title: "National Open Boxing Championships"
+    starts: 2027-03-03
+    ends: 2027-03-06
+    area: "Nairobi"
+    category: sport
+    url: "https://www.tv47.digital/kenyas-2027-sports-calendar-afcon-global-stars-and-major-competitions-headline-landmark-year-172970/"
+    description: >-
+      Kenya's best amateur boxers fight for national titles over
+      four days. The venue had not been given when we checked; the
+      boxing federation announces it nearer the time.
+    source: "https://www.tv47.digital/kenyas-2027-sports-calendar-afcon-global-stars-and-major-competitions-headline-landmark-year-172970/"
+    last_verified: 2026-12-26
+
+  - title: "Kenya Coffee Hub International Convention"
+    starts: 2027-03-04
+    ends: 2027-03-05
+    area: "Nairobi"
+    category: business
+    organiser: "Kenya Coffee Hub"
+    url: "https://nairobieventsguide.com/event/kenya-coffee-hub-international-convention/"
+    description: >-
+      The second convention for the country's coffee trade, from
+      growers and millers to roasters, exporters and buyers. The
+      venue was still to be announced.
+    source: "https://nairobieventsguide.com/event/kenya-coffee-hub-international-convention/"
+    last_verified: 2026-12-26
+
+  - title: "Dignity Gala"
+    starts: 2027-03-05
+    time: "6pm to 11pm"
+    venue: "PrideInn Azure Hotel, Lantana Road"
+    area: "Westlands"
+    category: culture
+    organiser: "Wandering Women International and Born to Be Awesome Initiative"
+    price: "KSh 6,000"
+    url: "https://nairobievents.com/event/dignity-gala-2027-westlands/"
+    description: >-
+      Dinner, a speaker and an auction to pay for sanitary pads
+      for girls who go without. Tables are limited, so book as a
+      group.
+    source: "https://nairobievents.com/event/dignity-gala-2027-westlands/"
+    last_verified: 2026-12-26
 
   - title: "International Women's Day Run"
     starts: 2027-03-06
@@ -520,6 +1533,167 @@ events:
     source: "https://nairobieventsguide.com/event/international-womens-day-run-2027/"
     last_verified: 2026-12-23
 
+  - title: "iToka Chapter Three"
+    starts: 2027-03-06
+    venue: "Eva's Garden, Redhill"
+    area: "Limuru"
+    category: music
+    organiser: "iToka"
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/itoka-chapter-three/"
+    description: >-
+      The third iToka concert, in a garden at Redhill, for a crowd
+      that likes to sing along. Arrange the ride home before you
+      go.
+    source: "https://nairobieventsguide.com/event/itoka-chapter-three/"
+    last_verified: 2026-12-26
+
+  - title: "Women in Tech Kenya: Women's Day summit"
+    starts: 2027-03-06
+    time: "8am to 8pm"
+    venue: "Trademark Hotel, Village Market"
+    area: "Gigiri"
+    category: tech
+    organiser: "Women in Tech Kenya"
+    price: "From KSh 1,000"
+    url: "https://nairobievents.com/event/women-in-tech-kenya-iwd-2027/"
+    description: >-
+      A long day of talks, workshops and introductions for women
+      who work in technology or want to, marking International
+      Women's Day.
+    source: "https://nairobievents.com/event/women-in-tech-kenya-iwd-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Ngong Road derby: Harlequin v Impala"
+    starts: 2027-03-06
+    area: "Ngong Road"
+    category: sport
+    price: "Paid entry"
+    url: "https://scrummage.co.ke/2026/11/11/2026-27-kenya-cup-fixtures/"
+    description: >-
+      Two rugby clubs a short walk apart on Ngong Road meet in the
+      Kenya Cup, one of the livelier afternoons of the club
+      season. Check the kick-off and the ground that week.
+    source: "https://scrummage.co.ke/2026/11/11/2026-27-kenya-cup-fixtures/"
+    last_verified: 2026-12-26
+
+  - title: "KICC Ascent: Episode 2"
+    starts: 2027-03-07
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 927"
+    url: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-2"
+    description: >-
+      A group run through the city that ends with a climb up the
+      stairs of the KICC. This is the second of eight in the
+      season; each is booked separately.
+    source: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-2"
+    last_verified: 2026-12-26
+
+  - title: "Obesity Awareness Charity Walk and Half Marathon"
+    starts: 2027-03-07
+    venue: "Ballmania"
+    area: "Utawala"
+    category: sport
+    organiser: "Nutritionist Lucy Chege"
+    url: "https://nairobievents.com/event/obesity-awareness-charity-walk-2027/"
+    description: >-
+      Walk 5km or run anything up to a half marathon on the
+      eastern side of the city. There are free health checks, and
+      a T-shirt and medal for those who enter.
+    source: "https://nairobievents.com/event/obesity-awareness-charity-walk-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Adult Big Choir"
+    starts: 2027-03-11
+    venue: "Kahoffee House"
+    area: "Nairobi"
+    category: music
+    organiser: "Teacher Wambura's Music Room"
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/adult-big-choir-2027-3/"
+    description: >-
+      The last of the three adult singing evenings that Teacher
+      Wambura has announced for the start of the year. Check the
+      ticket page for the time.
+    source: "https://nairobieventsguide.com/event/adult-big-choir-2027-3/"
+    last_verified: 2026-12-26
+
+  - title: "Ikumbi ria Wajoy: stand-up at the KICC"
+    starts: 2027-03-13
+    time: "First show 3pm"
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: culture
+    organiser: "Wajoy"
+    price: "From KSh 1,000"
+    url: "https://nairobievents.com/event/ikumbi-ria-wajoy-comedy-kicc-2027/"
+    description: >-
+      A one-person stand-up show of characters by Joy, known as
+      Wajoy. More than one show is planned, the first in the
+      afternoon.
+    source: "https://nairobievents.com/event/ikumbi-ria-wajoy-comedy-kicc-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Legacy of Worship: a tribute to Mercy Masika"
+    starts: 2027-03-14
+    time: "2pm to 6.30pm"
+    venue: "Nairobi Chapel, Ngong Road"
+    area: "Ngong Road"
+    category: music
+    organiser: "Baraka Polepole"
+    price: "From KSh 500"
+    url: "https://nairobievents.com/event/legacy-of-worship-mercy-masika/"
+    description: >-
+      A Sunday afternoon of gospel in honour of the singer Mercy
+      Masika.
+    source: "https://nairobievents.com/event/legacy-of-worship-mercy-masika/"
+    last_verified: 2026-12-26
+
+  - title: "Congress on Genetic Biocontrol Technologies"
+    starts: 2027-03-15
+    ends: 2027-03-18
+    venue: "Radisson Blu Hotel"
+    area: "Upper Hill"
+    category: business
+    url: "https://conference2027.genbioconsortium.africa/about-the-congress/"
+    description: >-
+      Scientists and regulators discuss controlling pests and
+      disease-carrying insects through genetics. A specialist
+      meeting; registration is through the organisers.
+    source: "https://conference2027.genbioconsortium.africa/about-the-congress/"
+    last_verified: 2026-12-26
+
+  - title: "Intersolar Africa"
+    starts: 2027-03-16
+    ends: 2027-03-17
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: business
+    organiser: "Intersolar Africa"
+    url: "https://nairobievents.com/event/intersolar-africa-2027/"
+    description: >-
+      Solar panels, batteries and electric vehicles, with a
+      conference alongside. Useful for installers, and for anyone
+      planning a large rooftop system who wants to meet suppliers.
+    source: "https://nairobievents.com/event/intersolar-africa-2027/"
+    last_verified: 2026-12-26
+
+  - title: "African Youth Skilling Conference"
+    starts: 2027-03-17
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: business
+    url: "https://allevents.in/nairobi/2nd-african-youth-skilling-conference-2027/"
+    description: >-
+      The second conference on training young Africans for work,
+      bringing together colleges, employers and government. Check
+      the times when you register.
+    source: "https://allevents.in/nairobi/2nd-african-youth-skilling-conference-2027/"
+    last_verified: 2026-12-26
+
   - title: "Safari Rally Kenya"
     starts: 2027-03-18
     ends: 2027-03-21
@@ -535,6 +1709,22 @@ events:
       slow all weekend.
     source: "https://www.standardmedia.co.ke/sports/sports/article/2001559743/safari-rally-secures-place-on-2027-wrc-calendar"
     last_verified: 2026-12-23
+
+  - title: "KPRA Business and Home Expo"
+    starts: 2027-03-19
+    venue: "Garden City Mall, Thika Superhighway"
+    area: "Kasarani"
+    category: business
+    organiser: "Kenya Professional Realtors Association"
+    url: "https://www.eventbrite.com/e/kpra-business-home-expo-2027-tickets-2005025223417"
+    description: >-
+      The estate agents' association brings property sellers,
+      businesses and suppliers for the home together with buyers
+      at the mall. It runs on more than one day, so check the
+      hours. Search the title before you pay a deposit on
+      anything.
+    source: "https://www.eventbrite.com/e/kpra-business-home-expo-2027-tickets-2005025223417"
+    last_verified: 2026-12-26
 
   - title: "Coffee Run: The First Sip"
     starts: 2027-03-20
@@ -553,6 +1743,36 @@ events:
     source: "https://www.blueribbon.or.ke/events/coffee-run-series-2027-the-first-sip"
     last_verified: 2026-12-23
 
+  - title: "Worldview Education Fair"
+    starts: 2027-03-20
+    time: "From noon"
+    venue: "Nairobi Serena Hotel, Kenyatta Avenue"
+    area: "City centre"
+    category: business
+    organiser: "Worldview Education"
+    price: "Free entry"
+    url: "https://nairobievents.com/event/worldview-education-fair-2027-nairobi-serena/"
+    description: >-
+      Meet representatives of universities abroad and ask about
+      courses, fees and scholarships. Entry is free, and it starts
+      at midday.
+    source: "https://nairobievents.com/event/worldview-education-fair-2027-nairobi-serena/"
+    last_verified: 2026-12-26
+
+  - title: "Dusk 2 Dawn run"
+    starts: 2027-03-20
+    venue: "Public Service Club, Mara Road"
+    area: "Upper Hill"
+    category: sport
+    organiser: "Bucket List Adventures"
+    url: "https://www.fitsavanna.co.ke/marathons/dusk-to-dawn-v"
+    description: >-
+      A night run from the Public Service Club in Upper Hill. The
+      start and finish times and the entry fee were still to come
+      when we checked. Bring a head torch and warm clothes.
+    source: "https://www.fitsavanna.co.ke/marathons/dusk-to-dawn-v"
+    last_verified: 2026-12-26
+
   - title: "Blankets & Wine"
     starts: 2027-03-21
     venue: "Laureate Gardens, Kasarani"
@@ -568,6 +1788,259 @@ events:
     source: "https://capitalfm.africa/bien-to-headline-blankets-wine-as-festival-marks-18-years/"
     last_verified: 2026-12-23
 
+  - title: "Africa Finance and Trading Expo"
+    starts: 2027-03-23
+    ends: 2027-03-24
+    time: "10.30am to 6pm daily"
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: business
+    url: "https://www.eventbrite.com/e/africa-finance-trading-expo-afte-kenya-2027-tickets-2002433882647"
+    description: >-
+      Two days on currency trading, crypto and financial
+      technology, with the firms that sell them. Treat it as a
+      place to ask questions rather than to sign up, and check
+      that any broker is licensed by the Capital Markets Authority
+      first.
+    source: "https://www.eventbrite.com/e/africa-finance-trading-expo-afte-kenya-2027-tickets-2002433882647"
+    last_verified: 2026-12-26
+
+  - title: "Connected Banking Summit East Africa"
+    starts: 2027-03-24
+    time: "8.30am to 4.30pm"
+    area: "Nairobi"
+    category: business
+    organiser: "International Center for Strategic Alliances"
+    url: "https://nairobievents.com/event/connected-banking-summit-nairobi-2027/"
+    description: >-
+      Bankers and their technology suppliers on payments, security
+      and artificial intelligence, followed by an awards ceremony.
+      The venue was still to be confirmed.
+    source: "https://nairobievents.com/event/connected-banking-summit-nairobi-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Eastern Bypass Run: Easter edition"
+    starts: 2027-03-27
+    venue: "Eastern Bypass"
+    area: "Nairobi"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 2,527"
+    url: "https://www.fitsavanna.co.ke/marathons/eastern-bypass-run"
+    description: >-
+      A road run on the eastern edge of the city on Easter
+      Saturday, listed at 10km, 15km and 25km. The starting point
+      was still to be confirmed when we checked.
+    source: "https://www.fitsavanna.co.ke/marathons/eastern-bypass-run"
+    last_verified: 2026-12-26
+
+  - title: "Barrels Whiskey Expo"
+    starts: 2027-03-28
+    venue: "Kenya Railways Museum"
+    area: "City centre"
+    category: food
+    price: "From KSh 3,000"
+    url: "https://mtickets.com/"
+    description: >-
+      A whisky expo at the old railway museum, on Easter Sunday.
+      Leave the car at home.
+    source: "https://mtickets.com/"
+    last_verified: 2026-12-26
+
+  - title: "KICC Ascent: Episode 3"
+    starts: 2027-04-04
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 927"
+    url: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-3"
+    description: >-
+      A group run through the city that ends with a climb up the
+      stairs of the KICC. The third of eight. April is the wettest
+      month, so expect a damp run and a dry climb.
+    source: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-3"
+    last_verified: 2026-12-26
+
+  - title: "Woodtech Africa and Hardware Expo Africa"
+    starts: 2027-04-08
+    ends: 2027-04-10
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: business
+    url: "https://www.woodtechafrica.com/"
+    description: >-
+      Two trade shows side by side: woodworking machines, boards
+      and furniture fittings in one, tools and hardware in the
+      other. Good for a carpenter or a shop looking for a direct
+      supplier.
+    source: "https://www.woodtechafrica.com/"
+    last_verified: 2026-12-26
+
+  - title: "Jiachilie Challenge"
+    starts: 2027-04-10
+    venue: "Public Service Club, Mara Road"
+    area: "Upper Hill"
+    category: sport
+    organiser: "Bucket List Adventures"
+    url: "https://www.fitsavanna.co.ke/marathons/jiachilie-challenge"
+    description: >-
+      The name is Swahili for letting yourself go. It is the
+      fourth of the Bucket List Adventures runs for 2027, at the
+      Public Service Club in Upper Hill; the distances and fees
+      come nearer the time.
+    source: "https://www.fitsavanna.co.ke/marathons/jiachilie-challenge"
+    last_verified: 2026-12-26
+
+  - title: "Meet Nairobi"
+    starts: 2027-04-20
+    ends: 2027-04-22
+    area: "Nairobi"
+    category: business
+    organiser: "Meet Nairobi"
+    url: "https://nairobieventsguide.com/event/meet-nairobi-2027/"
+    description: >-
+      Three days for the business of conferences and company
+      travel: a leadership summit on the first, then a marketplace
+      with booked meetings between hotels, venues and buyers.
+    source: "https://nairobieventsguide.com/event/meet-nairobi-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Energy Access Investment Forum"
+    starts: 2027-04-20
+    ends: 2027-04-23
+    area: "Nairobi"
+    category: business
+    organiser: "Alliance for Renewable Electrification"
+    url: "https://www.ruralelec.org/"
+    description: >-
+      Companies that bring power to places off the grid meet the
+      people who might finance them. Organised by the Alliance for
+      Renewable Electrification; the venue was still to be announced.
+    source: "https://www.ruralelec.org/"
+    last_verified: 2026-12-26
+
+  - title: "TEMS Africa ICT Expo"
+    starts: 2027-04-22
+    ends: 2027-04-23
+    time: "9am to 6pm daily"
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: tech
+    url: "https://temsafrica.com/"
+    description: >-
+      Two days of artificial intelligence, cloud computing,
+      telecoms and security for businesses, with a conference
+      beside the stands. Register with the organisers before you
+      go.
+    source: "https://temsafrica.com/"
+    last_verified: 2026-12-26
+
+  - title: "Fitness Fusion at the KICC"
+    starts: 2027-04-22
+    time: "From 7am"
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 3,027"
+    url: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-fitness-fusion"
+    description: >-
+      A DJ leads a run through the city, then up the stairs of the
+      KICC, followed by Zumba, Tabata and a dance party. All
+      levels are welcome, and the fee includes breakfast and a
+      medal.
+    source: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-fitness-fusion"
+    last_verified: 2026-12-26
+
+  - title: "Kenya Cup rugby final"
+    starts: 2027-04-24
+    area: "Nairobi"
+    category: sport
+    organiser: "Kenya Rugby Union"
+    price: "Paid entry"
+    url: "https://scrummage.co.ke/2026/11/11/2026-27-kenya-cup-fixtures/"
+    description: >-
+      The last match of the club rugby season decides the national
+      champions. The ground depends on who gets there, so check
+      the week before.
+    source: "https://scrummage.co.ke/2026/11/11/2026-27-kenya-cup-fixtures/"
+    last_verified: 2026-12-26
+
+  - title: "QS Master's and MBA Fair"
+    starts: 2027-04-24
+    time: "11am to 3pm"
+    venue: "Hyatt Regency Nairobi Westlands, Muthithi Road"
+    area: "Westlands"
+    category: business
+    organiser: "QS"
+    url: "https://www.eventbrite.co.uk/e/qs-discover-masters-mba-fair-nairobi-tickets-2007562975903"
+    description: >-
+      Universities from Britain, America, Canada, Australia and
+      elsewhere meet people thinking about a second degree. Take
+      your transcript and ask each one what its scholarships
+      really cover.
+    source: "https://www.eventbrite.co.uk/e/qs-discover-masters-mba-fair-nairobi-tickets-2007562975903"
+    last_verified: 2026-12-26
+
+  - title: "Nairobi Colour Festival"
+    starts: 2027-04-24
+    time: "From 10am"
+    area: "Nairobi"
+    category: family
+    url: "https://allevents.in/nairobi/nairobi-colour-festival-2027/200031374200127"
+    description: >-
+      Powder paint, music, art and food, modelled on the Hindu
+      spring festival of Holi. Wear clothes and shoes you can
+      throw away. The venue was still to be announced.
+    source: "https://allevents.in/nairobi/nairobi-colour-festival-2027/200031374200127"
+    last_verified: 2026-12-26
+
+  - title: "Sunset Corsa drag racing: season opener"
+    starts: 2027-04-24
+    ends: 2027-04-25
+    venue: "ICD Road"
+    area: "Nairobi"
+    category: sport
+    organiser: "Daimlar Motorsports Kenya"
+    url: "https://nairobieventsguide.com/event/sunset-corsa-drag-race-championship-2027-season-opener/"
+    description: >-
+      The first two days of the drag racing championship, with
+      cars and motorbikes running in pairs near the inland
+      container depot. It is loud: take ear protection, above all
+      for children.
+    source: "https://nairobieventsguide.com/event/sunset-corsa-drag-race-championship-2027-season-opener/"
+    last_verified: 2026-12-26
+
+  - title: "AFMASS Food Expo Eastern Africa"
+    starts: 2027-04-27
+    ends: 2027-04-30
+    area: "Nairobi"
+    category: business
+    organiser: "AFMASS"
+    url: "https://www.afmass.com/"
+    description: >-
+      Food processors, millers, packagers and hotel suppliers meet
+      for the region's food-industry show. One listing gives a day
+      less than the organisers do, so check before booking travel.
+    source: "https://www.afmass.com/"
+    last_verified: 2026-12-26
+
+  - title: "Africa ESG Summit and Investment Conference"
+    starts: 2027-04-29
+    ends: 2027-04-30
+    venue: "Trademark Hotel, Village Market"
+    area: "Gigiri"
+    category: business
+    organiser: "Ambassador Amina Live Foundation"
+    price: "From KSh 6,000"
+    url: "https://nairobievents.com/event/africa-esg-summit-2027/"
+    description: >-
+      Two days on how companies report what they do to people and
+      the environment, and whether it brings investors in.
+    source: "https://nairobievents.com/event/africa-esg-summit-2027/"
+    last_verified: 2026-12-26
+
   - title: "Kip Keino Classic"
     starts: 2027-04-30
     venue: "A Nairobi stadium, to be confirmed"
@@ -581,6 +2054,96 @@ events:
       Kenya's track stars at home.
     source: "https://www.the-star.co.ke/sports/athletics/2026-09-30-2027-kip-keino-classic-to-serve-as-world-championships-test-event-meet-director-korir-says"
     last_verified: 2026-12-23
+
+  - title: "Geco Hangout: ten years of Geco Cafe"
+    starts: 2027-04-30
+    ends: 2027-05-02
+    venue: "Lukenya Conservancy"
+    area: "Lukenya"
+    category: music
+    organiser: "Geco Cafe"
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/geco-hangout-2027/"
+    description: >-
+      A weekend of camping, music and outdoor games for the cafe's
+      tenth birthday, over the Labour Day holiday. Camp from
+      Friday to Sunday, or buy a ticket for the Saturday alone.
+      April is wet: bring a tent you trust.
+    source: "https://nairobieventsguide.com/event/geco-hangout-2027/"
+    last_verified: 2026-12-26
+
+  - title: "iGaming AFRIKA Summit"
+    starts: 2027-05-03
+    ends: 2027-05-06
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: business
+    organiser: "iGaming AFRIKA"
+    url: "https://igamingafrika.com/igaming-afrika-summit-returns-to-nairobi-in-may-2027-for-flagship-global-gaming-event/"
+    description: >-
+      The betting and gaming industry's own conference, for
+      operators, regulators and suppliers. It is a trade event,
+      not a place to play.
+    source: "https://igamingafrika.com/igaming-afrika-summit-returns-to-nairobi-in-may-2027-for-flagship-global-gaming-event/"
+    last_verified: 2026-12-26
+
+  - title: "Nairobi Litfest"
+    starts: 2027-05-07
+    ends: 2027-05-09
+    area: "Nairobi"
+    category: culture
+    url: "https://www.hayfestival.com/nbolitfest"
+    description: >-
+      Writers, poets and thinkers talk to readers over a long
+      weekend, in partnership with the Hay Festival. In past years
+      it has used the city's old libraries. The programme comes
+      out nearer the time.
+    source: "https://www.hayfestival.com/nbolitfest"
+    last_verified: 2026-12-26
+
+  - title: "Legends rugby: Kenya v South Africa"
+    starts: 2027-05-08
+    area: "Nairobi"
+    category: sport
+    organiser: "Kenya Rugby Union"
+    url: "https://nairobieventsguide.com/event/sportpesa-legends-rugby-cup-legends-ke-x-rugby-legends-sa/"
+    description: >-
+      Former internationals from Kenya and South Africa play the
+      first of two matches, with the return in Cape Town in July.
+      The ground had not been named when we checked.
+    source: "https://nairobieventsguide.com/event/sportpesa-legends-rugby-cup-legends-ke-x-rugby-legends-sa/"
+    last_verified: 2026-12-26
+
+  - title: "Wings for Life World Run"
+    starts: 2027-05-09
+    time: "From 2pm"
+    venue: "Public Service Club, Mara Road"
+    area: "Upper Hill"
+    category: sport
+    organiser: "Wings for Life"
+    price: "EUR 10"
+    url: "https://www.wingsforlifeworldrun.com/en/locations/nairobi?eventType=app"
+    description: >-
+      Everyone in the world starts at the same moment and runs
+      until a virtual car on the app catches them. Nairobi's group
+      sets off from Upper Hill in the afternoon. The entry fees go
+      to research on spinal cord injury.
+    source: "https://www.wingsforlifeworldrun.com/en/locations/nairobi?eventType=app"
+    last_verified: 2026-12-26
+
+  - title: "Africa 4P Kenya"
+    starts: 2027-05-11
+    ends: 2027-05-13
+    venue: "Bomas of Kenya"
+    area: "Langata"
+    category: business
+    url: "https://allevents.in/nairobi/africa-4p-kenya/3700031190639644"
+    description: >-
+      A trade exhibition for plastics, printing, packaging and
+      petrochemicals, listed at Bomas. The site has been under
+      reconstruction, so confirm the hall with the organisers.
+    source: "https://allevents.in/nairobi/africa-4p-kenya/3700031190639644"
+    last_verified: 2026-12-26
 
   - title: "Medexpo Kenya"
     starts: 2027-05-12
@@ -596,6 +2159,119 @@ events:
       with laboratory and medical technology shows alongside.
     source: "https://www.expogr.com/kenyamed/"
     last_verified: 2026-12-23
+
+  - title: "GTR East Africa"
+    starts: 2027-05-12
+    ends: 2027-05-13
+    venue: "JW Marriott Hotel Nairobi, Chiromo Lane"
+    area: "Westlands"
+    category: business
+    organiser: "Global Trade Review"
+    price: "From USD 299"
+    url: "https://www.gtreview.com/events/africa/gtr-east-africa-2027-nairobi/"
+    description: >-
+      Banks, traders and exporters on how trade across the region
+      is paid for and insured. The rate for companies that trade
+      is far lower than the standard one.
+    source: "https://www.gtreview.com/events/africa/gtr-east-africa-2027-nairobi/"
+    last_verified: 2026-12-26
+
+  - title: "China Trade Week Kenya"
+    starts: 2027-05-12
+    ends: 2027-05-14
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: business
+    url: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    description: >-
+      Chinese companies meet Kenyan buyers over three days. Go
+      with a price in mind, and ask about warranties and spare
+      parts.
+    source: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    last_verified: 2026-12-26
+
+  - title: "Kenya Homes Expo"
+    starts: 2027-05-13
+    ends: 2027-05-15
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: business
+    url: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    description: >-
+      Everything for a house short of the house itself: tiles,
+      kitchens, lighting, paint, appliances and generators. It is
+      held twice a year.
+    source: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    last_verified: 2026-12-26
+
+  - title: "KICC Ascent: Episode 4"
+    starts: 2027-05-16
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 927"
+    url: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-4"
+    description: >-
+      A group run through the city that ends with a climb up the
+      stairs of the KICC. The fourth of eight, which takes the
+      series to halfway.
+    source: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-4"
+    last_verified: 2026-12-26
+
+  - title: "Africa Fintech Live"
+    starts: 2027-05-18
+    time: "From 9am"
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: tech
+    url: "https://www.eventbrite.com/e/africa-fintech-live-2027-tickets-2003827767795"
+    description: >-
+      A day on payments, banking and digital money, in the city
+      where much of mobile money began.
+    source: "https://www.eventbrite.com/e/africa-fintech-live-2027-tickets-2003827767795"
+    last_verified: 2026-12-26
+
+  - title: "Africa Soft Power Summit"
+    starts: 2027-05-19
+    ends: 2027-05-22
+    area: "Nairobi"
+    category: business
+    organiser: "The Africa Soft Power Project"
+    url: "https://nairobieventsguide.com/event/africa-soft-power-summit-2027/"
+    description: >-
+      The eighth summit on what African culture, creative work and
+      business carry into the world, with a gala and awards. The
+      organisers say 19 to 22 May and warn that dates may move.
+    source: "https://nairobieventsguide.com/event/africa-soft-power-summit-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Beauty Kenya"
+    starts: 2027-05-21
+    ends: 2027-05-23
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: business
+    url: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    description: >-
+      Cosmetics, hair care, wellness and spa products, shown to
+      the trade in Kenya and its neighbours over three days.
+    source: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    last_verified: 2026-12-26
+
+  - title: "AfroSAFE road safety conference"
+    starts: 2027-05-24
+    ends: 2027-05-27
+    area: "Nairobi"
+    category: business
+    url: "https://www.ictct.net/afrosafe-conference/2027-kenya/"
+    description: >-
+      Researchers and engineers on how to stop people dying on
+      Africa's roads. The conference itself is on the 27th, after
+      a two-day training course. For professionals; register with
+      the organisers.
+    source: "https://www.ictct.net/afrosafe-conference/2027-kenya/"
+    last_verified: 2026-12-26
 
   - title: "Africa Sourcing and Fashion Week"
     starts: 2027-05-27
@@ -614,6 +2290,111 @@ events:
     source: "https://asfw-nairobi.com/visitor-information/"
     last_verified: 2026-12-23
 
+  - title: "CAMFEB Breastfeeding Run"
+    starts: 2027-05-29
+    time: "From 6am"
+    venue: "The Waterfront Karen, Langata Road"
+    area: "Karen"
+    category: sport
+    organiser: "CAMFEB"
+    price: "KSh 2,000 to 2,500"
+    url: "https://camfeb.com/breastfeedingrun2027/"
+    description: >-
+      Run or walk 5km, 10km or a half marathon in support of
+      breastfeeding mothers. People gather at six for a start at
+      seven. The organisers' page gives two different fees, so
+      check at sign-up.
+    source: "https://camfeb.com/breastfeedingrun2027/"
+    last_verified: 2026-12-26
+
+  - title: "Strathmore Annual Run"
+    starts: 2027-05-29
+    venue: "Strathmore University, Ole Sangale Road"
+    area: "Madaraka"
+    category: sport
+    organiser: "Strathmore University"
+    url: "https://nairobieventsguide.com/event/strathmore-annual-run-2027/"
+    description: >-
+      The university's yearly run, which raises money for
+      scholarships. Only the date has been announced so far;
+      distances and entry follow.
+    source: "https://nairobieventsguide.com/event/strathmore-annual-run-2027/"
+    last_verified: 2026-12-26
+
+  - title: "IFTEX flower trade fair"
+    starts: 2027-06-02
+    ends: 2027-06-04
+    time: "From 10am"
+    venue: "Oshwal Centre, Ring Road Parklands"
+    area: "Westlands"
+    category: business
+    organiser: "HPP Exhibitions"
+    url: "https://hppexhibitions.com/iftex/"
+    description: >-
+      Kenya's flower growers show what they have bred to buyers
+      from around the world. It is for the trade, and you register
+      before you go. Friday ends earlier.
+    source: "https://hppexhibitions.com/iftex/"
+    last_verified: 2026-12-26
+
+  - title: "Women in STEM Africa Summit"
+    starts: 2027-06-03
+    ends: 2027-06-04
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: tech
+    url: "https://summit.witia.africa/"
+    description: >-
+      Two days for women in science, technology, engineering and
+      mathematics, with an innovation showcase alongside.
+      Full-time students pay less.
+    source: "https://summit.witia.africa/"
+    last_verified: 2026-12-26
+
+  - title: "Agritec Africa and Dairytech Africa"
+    starts: 2027-06-09
+    ends: 2027-06-11
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: business
+    url: "https://www.agritecafrica.com/"
+    description: >-
+      Farm machinery and supplies in one show, milking and dairy
+      processing in the other, both at the KICC. Grain and
+      food-processing shows are listed there on the same days.
+    source: "https://www.agritecafrica.com/"
+    last_verified: 2026-12-26
+
+  - title: "Kenya Buildcon"
+    starts: 2027-06-09
+    ends: 2027-06-11
+    time: "10am to 6pm daily"
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: business
+    url: "https://www.kenyabuildcon.com/"
+    description: >-
+      Building materials, machines, tiles and fittings from local
+      and overseas suppliers. Power, lighting and wood shows are
+      listed at the same place on the same days.
+    source: "https://www.kenyabuildcon.com/"
+    last_verified: 2026-12-26
+
+  - title: "Honeymoon: Njuki live"
+    starts: 2027-06-12
+    time: "2pm to 10pm"
+    venue: "2 Grapes Wine & Friends"
+    area: "Nairobi"
+    category: music
+    organiser: "Njuki"
+    price: "Paid entry"
+    url: "https://nairobieventsguide.com/event/honeymoon-njuki-live-experience/"
+    description: >-
+      The musician Njuki performs songs, stories and culture from
+      the afternoon into the evening at a wine bar.
+    source: "https://nairobieventsguide.com/event/honeymoon-njuki-live-experience/"
+    last_verified: 2026-12-26
+
   - title: "Solar Africa Kenya"
     starts: 2027-06-16
     ends: 2027-06-18
@@ -630,6 +2411,33 @@ events:
     source: "https://www.expogr.com/solarafrica/"
     last_verified: 2026-12-23
 
+  - title: "Power and Energy Kenya"
+    starts: 2027-06-16
+    ends: 2027-06-18
+    venue: "Carnivore Grounds, Langata Road"
+    area: "Langata"
+    category: business
+    organiser: "Expogroup"
+    url: "https://www.expogr.com/kenyaenergy/"
+    description: >-
+      Generators, transformers, switchgear and cable, on at the
+      same time and place as Solar Africa. One visit covers both.
+    source: "https://www.expogr.com/kenyaenergy/"
+    last_verified: 2026-12-26
+
+  - title: "BEZA Converge: creative industries conference"
+    starts: 2027-06-16
+    venue: "PrideInn Azure Hotel, Lantana Road"
+    area: "Westlands"
+    category: business
+    url: "https://www.eventbrite.co.uk/e/beza-converge-2027-international-creative-industries-business-conferenc-tickets-2006818231352"
+    description: >-
+      A one-day business conference for people who work in the
+      creative industries. Read the ticket page for the speakers
+      and the times nearer the day.
+    source: "https://www.eventbrite.co.uk/e/beza-converge-2027-international-creative-industries-business-conferenc-tickets-2006818231352"
+    last_verified: 2026-12-26
+
   - title: AFCON 2027 - Africa Cup of Nations
     starts: 2027-06-19
     ends: 2027-07-17
@@ -643,6 +2451,34 @@ events:
     description: >-
       Africa's biggest football tournament, co-hosted by Kenya, Uganda and
       Tanzania, with three stadiums in Nairobi. Plan it at /afcon.
+
+  - title: "Sickle Cell Awareness Walk and Run"
+    starts: 2027-06-19
+    area: "Nairobi"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 3,027"
+    url: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-sickle-cell-awareness-walk-run"
+    description: >-
+      A walk and run on World Sickle Cell Day to raise awareness
+      of the disease and to challenge the stigma around it. The
+      venue was still to be announced.
+    source: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-sickle-cell-awareness-walk-run"
+    last_verified: 2026-12-26
+
+  - title: "Blue Ribbon Father's Day Run"
+    starts: 2027-06-20
+    venue: "The Waterfront Karen, Langata Road"
+    area: "Karen"
+    category: sport
+    organiser: "Blue Ribbon"
+    url: "https://www.fitsavanna.co.ke/marathons/blue-ribbon-fathers-day-run"
+    description: >-
+      Bring the family for the fourth of these Father's Day runs,
+      which celebrate fathers and get people talking about
+      prostate health and men's mental health.
+    source: "https://www.fitsavanna.co.ke/marathons/blue-ribbon-fathers-day-run"
+    last_verified: 2026-12-26
 
   - title: "Buildexpo Kenya"
     starts: 2027-07-01
@@ -659,6 +2495,66 @@ events:
     source: "https://www.expogr.com/buildexpokenya/"
     last_verified: 2026-12-23
 
+  - title: "Watertech, Minexpo, Lightexpo and Afriwood Kenya"
+    starts: 2027-07-01
+    ends: 2027-07-03
+    venue: "Carnivore Grounds, Langata Road"
+    area: "Langata"
+    category: business
+    organiser: "Expogroup"
+    url: "https://www.expogr.com/"
+    description: >-
+      Four smaller trade shows, on water, mining, lighting and
+      wood, that share the Carnivore grounds with Buildexpo.
+      Visitors to one can walk through the rest.
+    source: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    last_verified: 2026-12-26
+
+  - title: "Fearless Summit"
+    starts: 2027-07-01
+    ends: 2027-07-03
+    time: "7am to 5pm daily"
+    venue: "Mavuno Church, Hill City Campus, Mlolongo"
+    area: "Athi River"
+    category: culture
+    organiser: "Mavuno Church"
+    price: "KSh 6,000"
+    url: "https://mookh.com/fearless-summit-2027/"
+    description: >-
+      Three days at Mavuno Church's campus out along Mombasa Road.
+      The half-price early tickets had sold out when we checked;
+      the full ticket can be paid for in instalments.
+    source: "https://mookh.com/fearless-summit-2027/"
+    last_verified: 2026-12-26
+
+  - title: "Mudathon"
+    starts: 2027-07-03
+    area: "Nairobi"
+    category: sport
+    organiser: "Bucket List Adventures"
+    url: "https://www.fitsavanna.co.ke/marathons/mudathon"
+    description: >-
+      A mud and obstacle run. Bring a full change of clothes and a
+      bag you do not care about. The meeting point and the entry
+      fee were still to be announced.
+    source: "https://www.fitsavanna.co.ke/marathons/mudathon"
+    last_verified: 2026-12-26
+
+  - title: "KICC Ascent: Episode 5"
+    starts: 2027-07-04
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 927"
+    url: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-5"
+    description: >-
+      A group run through the city that ends with a climb up the
+      stairs of the KICC. The fifth of eight, in the coldest month
+      of the year: bring a layer for the start.
+    source: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-5"
+    last_verified: 2026-12-26
+
   - title: "Autoexpo Kenya"
     starts: 2027-07-14
     ends: 2027-07-16
@@ -673,6 +2569,145 @@ events:
       electric vehicle show and a tools fair at the same grounds.
     source: "https://www.expogr.com/kenyaauto/"
     last_verified: 2026-12-23
+
+  - title: "Tools and Hardware Kenya and Indusmach"
+    starts: 2027-07-14
+    ends: 2027-07-16
+    venue: "Carnivore Grounds, Langata Road"
+    area: "Langata"
+    category: business
+    organiser: "Expogroup"
+    url: "https://www.expogr.com/"
+    description: >-
+      Hand tools, power tools and industrial machinery, on beside
+      Autoexpo at the Carnivore grounds. For workshops, factories
+      and hardware shops looking for suppliers.
+    source: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    last_verified: 2026-12-26
+
+  - title: "Victor Patrascan: stand-up comedy"
+    starts: 2027-08-04
+    time: "From 7pm"
+    venue: "Kenya Cultural Centre, Harry Thuku Road"
+    area: "City centre"
+    category: culture
+    organiser: "Victor Patrascan"
+    price: "Paid entry"
+    url: "https://www.victorpatrascan.com/"
+    description: >-
+      The travelling Romanian comedian brings a show called The
+      Biggest Problem in the World to Nairobi for one night, in
+      what he calls broken English.
+    source: "https://www.victorpatrascan.com/"
+    last_verified: 2026-12-26
+
+  - title: "National Teachers Conference"
+    starts: 2027-08-04
+    ends: 2027-08-06
+    venue: "Jamhuri Park, off Ngong Road"
+    area: "Ngong Road"
+    category: business
+    url: "https://ask.co.ke/calendar-of-events1/"
+    description: >-
+      Teachers from around the country meet at the showground for
+      three days. It is on the Agricultural Society of Kenya's
+      calendar, whose ground this is.
+    source: "https://ask.co.ke/calendar-of-events1/"
+    last_verified: 2026-12-26
+
+  - title: "KICC Ascent: Episode 6"
+    starts: 2027-08-15
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 927"
+    url: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-6"
+    description: >-
+      A group run through the city that ends with a climb up the
+      stairs of the KICC. The sixth of eight. The fee covers this
+      climb only.
+    source: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-6"
+    last_verified: 2026-12-26
+
+  - title: "Rhythm Ritual run"
+    starts: 2027-08-22
+    venue: "La Baita Lounge"
+    area: "Upper Hill"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 2,527"
+    url: "https://www.fitsavanna.co.ke/marathons/kinetiq-rhythm-ritual-reimagined"
+    description: >-
+      Run 4km, 8km or 12km to music from a lounge on Upper Hill
+      Road, with breakfast and a medal at the end.
+    source: "https://www.fitsavanna.co.ke/marathons/kinetiq-rhythm-ritual-reimagined"
+    last_verified: 2026-12-26
+
+  - title: "Food and Beverages Africa and Agro and Poultry Africa"
+    starts: 2027-08-27
+    ends: 2027-08-29
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: business
+    url: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    description: >-
+      A cluster of trade shows sharing the Sarit halls: food
+      processing and kitchens, farming and poultry, plastics,
+      packaging and paper.
+    source: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    last_verified: 2026-12-26
+
+  - title: "KICC Ascent: Episode 7"
+    starts: 2027-09-05
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: sport
+    organiser: "KinetiQ-Fit"
+    price: "KSh 927"
+    url: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-7"
+    description: >-
+      A group run through the city that ends with a climb up the
+      stairs of the KICC. The seventh of eight. The date of the
+      last one had not been listed when we checked.
+    source: "https://www.fitsavanna.co.ke/marathons/kicc-ascent-7"
+    last_verified: 2026-12-26
+
+  - title: "World Health Expo Nairobi"
+    starts: 2027-09-15
+    ends: 2027-09-17
+    time: "From 9am or 10am"
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: business
+    organiser: "Informa"
+    url: "https://www.worldhealthexpo.com/events/healthcare/nairobi/en/home.html"
+    description: >-
+      The region's big medical trade show, once called Medic East
+      Africa: hospital equipment, laboratories, medicines and
+      training. For people who work in health; register online
+      first.
+    source: "https://www.worldhealthexpo.com/events/healthcare/nairobi/en/home.html"
+    last_verified: 2026-12-26
+
+  - title: "Nairobi International Trade Fair"
+    slug: nairobi-international-trade-fair
+    starts: 2027-09-27
+    ends: 2027-10-03
+    venue: "Jamhuri Park, off Ngong Road"
+    area: "Ngong Road"
+    category: business
+    organiser: "Agricultural Society of Kenya"
+    price: "Paid entry"
+    url: "https://ask.co.ke/calendar-of-events1/"
+    description: >-
+      The Agricultural Society of Kenya's week-long show:
+      livestock, farm machinery, county and company stands, and
+      school trips by the busload. Weekdays belong to the schools
+      and the weekend to families. Traffic on Ngong Road is heavy
+      all week.
+    source: "https://ask.co.ke/calendar-of-events1/"
+    last_verified: 2026-12-26
 
   - title: "Big 5 Construct Kenya"
     starts: 2027-10-13
@@ -690,6 +2725,20 @@ events:
     source: "https://www.big5constructkenya.com/"
     last_verified: 2026-12-23
 
+  - title: "Africa Food Show Kenya"
+    starts: 2027-10-27
+    ends: 2027-10-29
+    venue: "Bomas International Convention Centre"
+    area: "Langata"
+    category: business
+    url: "https://www.africafoodshow.com/"
+    description: >-
+      Suppliers and buyers of food, drink and farm produce from
+      across the continent, with live cooking demonstrations.
+      Trade visitors register online.
+    source: "https://www.africafoodshow.com/"
+    last_verified: 2026-12-26
+
   - title: "Standard Chartered Nairobi Marathon"
     starts: 2027-10-31
     time: "From 6am"
@@ -706,24 +2755,53 @@ events:
     source: "https://nairobieventsguide.com/event/standard-chartered-nairobi-marathon-2027/"
     last_verified: 2026-12-23
 
-  - title: Nairobi International Trade Fair
-    annual: true
-    when: Usually late September or early October
-    venue: Jamhuri Park, off Ngong Road
-    area: Nairobi
+  - title: "ESG and Climate Africa Summit"
+    starts: 2027-11-24
+    ends: 2027-11-25
+    area: "Nairobi"
     category: business
-    price: Paid entry
-    url: https://ask.co.ke
+    price: "USD 500"
+    url: "https://allevents.in/nairobi/2nd-annual-esg-and-climate-africa-summit/100001985896810820"
     description: >-
-      The Agricultural Society of Kenya's week-long show: livestock, farm
-      machinery, county and company stands, and school trips by the busload.
-      Traffic on Ngong Road is heavy all week.
-    source: Agricultural Society of Kenya
-    last_verified: 2026-09-22
+      The second of these summits on climate finance and how
+      companies account for their footprint. The venue was not
+      given when we checked.
+    source: "https://allevents.in/nairobi/2nd-annual-esg-and-climate-africa-summit/100001985896810820"
+    last_verified: 2026-12-26
+
+  - title: "ISEE Africa: lifts and escalators"
+    starts: 2027-11-24
+    ends: 2027-11-26
+    venue: "KICC, Harambee Avenue"
+    area: "City centre"
+    category: business
+    url: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    description: >-
+      A small specialist show, held every two years, for lift and
+      escalator makers, architects and building owners.
+    source: "https://www.eventseye.com/fairs/cy1_trade-shows-nairobi.html"
+    last_verified: 2026-12-26
+
+  - title: "UN Environment Assembly"
+    starts: 2027-12-06
+    ends: 2027-12-10
+    venue: "UN Environment Programme headquarters, UN Avenue"
+    area: "Gigiri"
+    category: business
+    organiser: "UN Environment Programme"
+    price: "Accredited delegates only"
+    url: "https://www.unep.org/environmentassembly/"
+    description: >-
+      Governments meet at UNEP's home in Gigiri to agree what the
+      world does about pollution, nature and climate. It is open
+      only to accredited delegates, but everyone feels it: allow
+      far longer on Limuru Road and UN Avenue that week.
+    source: "https://www.unep.org/environmentassembly/"
+    last_verified: 2026-12-26
 
   - title: Nairobi City Marathon
     annual: true
-    when: Usually June
+    when: "Usually the first Sunday in June"
     venue: Nairobi city roads
     area: Nairobi
     category: sport
@@ -732,10 +2810,12 @@ events:
     image: "/staticimages/events/nairobi-city-marathon-2026.webp"
     image_from: "https://www.nairobicitymarathon.com"
     description: >-
-      A newer city marathon, with shorter races alongside
-      the full distance. Check the organiser's site for road closures.
-    source: Nairobi City Marathon
-    last_verified: 2026-11-14
+      A newer city marathon, with shorter races alongside the full
+      distance. The athletics calendar for 2027 has it on 6 June, but
+      the organisers had not confirmed that when this was checked. Look
+      at their site for the date and the road closures.
+    source: "https://www.tv47.digital/kenyas-2027-sports-calendar-afcon-global-stars-and-major-competitions-headline-landmark-year-172970/"
+    last_verified: 2026-12-26
 
   - title: Nairobi Restaurant Week
     annual: true
@@ -760,3 +2840,162 @@ events:
       architects and makers.
     source: Organiser listings
     last_verified: 2026-09-22
+
+  - title: "Gertrude's Family Cancer Walk"
+    annual: true
+    when: "Usually early March"
+    venue: "Uhuru Gardens, Langata Road"
+    area: "Langata"
+    category: sport
+    price: "Paid entry for runners"
+    url: "https://www.fitsavanna.co.ke/marathons/gertrudes-family-cancer-walk"
+    description: >-
+      The yearly family walk run by the foundation of Gertrude's
+      Children's Hospital, across the road from the Carnivore.
+    source: "https://www.fitsavanna.co.ke/marathons/gertrudes-family-cancer-walk"
+    last_verified: 2026-12-26
+
+  - title: "Run for the Bibleless"
+    annual: true
+    when: "Usually mid-March"
+    venue: "Carnivore Grounds, Langata Road"
+    area: "Langata"
+    category: sport
+    price: "Paid entry for runners"
+    url: "https://www.fitsavanna.co.ke/marathons/run-for-the-bibleless"
+    description: >-
+      A run held in several towns on the same day, organised by
+      Bible Translation and Literacy, which translates the Bible
+      into Kenyan languages.
+    source: "https://www.fitsavanna.co.ke/marathons/run-for-the-bibleless"
+    last_verified: 2026-12-26
+
+  - title: "Nairobi Marathon Relay"
+    annual: true
+    when: "Usually May"
+    venue: "Carnivore Grounds, Langata Road"
+    area: "Langata"
+    category: sport
+    price: "Paid entry for runners"
+    url: "https://www.fitsavanna.co.ke/marathons/fwd-nairobi-marathon-relay"
+    description: >-
+      A marathon shared by a team of six, each running about 7km
+      on closed roads. In 2026 it was on 10 May.
+    source: "https://www.fitsavanna.co.ke/marathons/fwd-nairobi-marathon-relay"
+    last_verified: 2026-12-26
+
+  - title: "Mater Heart Run"
+    annual: true
+    when: "Usually late May"
+    area: "Nairobi"
+    category: sport
+    price: "Paid entry for runners"
+    url: "https://www.fitsavanna.co.ke/marathons/mater-heart-run"
+    description: >-
+      A run and walk in towns across Kenya that pays for heart
+      operations for children whose families cannot. You get in by
+      wearing the year's T-shirt. In 2026 it was on 23 May.
+    source: "https://www.fitsavanna.co.ke/marathons/mater-heart-run"
+    last_verified: 2026-12-26
+
+  - title: "Sahihi Green Run"
+    annual: true
+    when: "Usually late May"
+    venue: "Cianda High School, Kiambu-Limuru Road"
+    area: "Kiambu"
+    category: sport
+    price: "Paid entry for runners"
+    url: "https://www.fitsavanna.co.ke/marathons/sahihi-green-run"
+    description: >-
+      A run and walk through the tea and coffee estates of Kiambu,
+      a short drive north of the city. The proceeds go to
+      university grants and fruit trees.
+    source: "https://www.fitsavanna.co.ke/marathons/sahihi-green-run"
+    last_verified: 2026-12-26
+
+  - title: "Alliance Classic Run"
+    annual: true
+    when: "Usually late May"
+    venue: "Alliance High School"
+    area: "Kikuyu"
+    category: sport
+    price: "Paid entry for runners"
+    url: "https://www.fitsavanna.co.ke/marathons/alliance-classic-run"
+    description: >-
+      Old boys of one of Kenya's best-known high schools organise
+      this run at Kikuyu to pay for scholarships. There is a 5km
+      for families and beginners.
+    source: "https://www.fitsavanna.co.ke/marathons/alliance-classic-run"
+    last_verified: 2026-12-26
+
+  - title: "Henry Wanyoike Hope Run"
+    annual: true
+    when: "Usually June"
+    venue: "Kanjeru Primary School"
+    area: "Kikuyu"
+    category: sport
+    price: "Paid entry for runners"
+    url: "https://www.fitsavanna.co.ke/marathons/henry-wanyoike-hope-run"
+    description: >-
+      Founded by the blind Kenyan runner who won Paralympic gold,
+      and held in his home area to support children in need and
+      people with disabilities.
+    source: "https://www.fitsavanna.co.ke/marathons/henry-wanyoike-hope-run"
+    last_verified: 2026-12-26
+
+  - title: "TESPOK Autism Run"
+    annual: true
+    when: "Usually June"
+    venue: "Tatu City"
+    area: "Ruiru"
+    category: sport
+    price: "Paid entry for runners"
+    url: "https://www.fitsavanna.co.ke/marathons/tespok-autism-run"
+    description: >-
+      Run 5km, 10km or 20km at Tatu City in support of people with
+      autism and their families. Carry a bottle you can refill.
+    source: "https://www.fitsavanna.co.ke/marathons/tespok-autism-run"
+    last_verified: 2026-12-26
+
+  - title: "Nairobi International Book Fair"
+    annual: true
+    when: "Usually late September"
+    venue: "Sarit Expo Centre, Karuna Road"
+    area: "Westlands"
+    category: culture
+    price: "Free entry in 2026"
+    url: "https://internationalpublishers.org/book-fairs-events/27th-nairobi-international-book-fair/"
+    description: >-
+      Kenyan and visiting publishers fill the Sarit for the best
+      part of a week, with book launches, readings and school
+      parties. The 2026 fair ran from 23 to 27 September.
+    source: "https://internationalpublishers.org/book-fairs-events/27th-nairobi-international-book-fair/"
+    last_verified: 2026-12-26
+
+  - title: "Africa Concours d'Elegance"
+    annual: true
+    when: "Usually the last Sunday of September"
+    venue: "Ngong Racecourse, Ngong Road"
+    area: "Ngong Road"
+    category: family
+    price: "Paid entry"
+    url: "https://apps.little.africa/events/55"
+    description: >-
+      Vintage and classic cars and motorcycles are judged at the
+      racecourse. The 2026 show, the 54th, was on 27 September.
+    source: "https://apps.little.africa/events/55"
+    last_verified: 2026-12-26
+
+  - title: "Safari Sevens"
+    annual: true
+    when: "Usually October"
+    venue: "Nyayo National Stadium"
+    area: "Nairobi"
+    category: sport
+    price: "Paid entry"
+    url: "https://www.riotimesonline.com/safari-7s-2026-nairobi-nyayo-stadium-9-11-october/"
+    description: >-
+      Nairobi's own rugby sevens, as much a party as a tournament.
+      In 2026 it was at Nyayo Stadium from 9 to 11 October.
+    source: "https://www.riotimesonline.com/safari-7s-2026-nairobi-nyayo-stadium-9-11-october/"
+    last_verified: 2026-12-26

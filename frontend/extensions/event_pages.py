@@ -191,7 +191,8 @@ def area_of(event: dict) -> dict | None:
 
 
 # Places outside the city that the calendar covers, and the county each is in.
-TOWNS = {"Naivasha": "Nakuru County", "Thika": "Kiambu County", "Limuru": "Kiambu County", "Kiambu": "Kiambu County",
+TOWNS = {"Naivasha": "Nakuru County", "Kajiado": "Kajiado County", "Lukenya": "Machakos County", "Kijabe": "Kiambu County",
+         "Kikuyu": "Kiambu County", "Ruiru": "Kiambu County", "Thika": "Kiambu County", "Limuru": "Kiambu County", "Kiambu": "Kiambu County",
          "Machakos": "Machakos County", "Athi River": "Machakos County"}
 
 
@@ -199,7 +200,7 @@ def address(event: dict) -> dict:
     """The venue's name, the street and quarter the calendar gives, and the town."""
     parts = [p.strip() for p in str(event.get("venue") or event.get("area") or "Nairobi").split(",")]
     said = parts[1:] + [p.strip() for p in str(event.get("area") or "").split(",")]
-    town = next((t for t in TOWNS if re.search(rf"\b{t}\b(?! Road)", ", ".join(parts + said))), "Nairobi")
+    town = next((t for t in TOWNS if re.search(rf"\b{t}\b(?! Road| Superhighway)", ", ".join(parts + said))), "Nairobi")
     rest = [p for p in dict.fromkeys(said) if p and p not in (parts[0], town) and p.lower() not in ("nairobi", "kenya")]
     return {"name": parts[0], "street": ", ".join(rest), "town": town, "region": TOWNS.get(town, "Nairobi")}
 

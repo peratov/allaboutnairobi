@@ -76,7 +76,7 @@ Cite the page, not the site: each guide carries its own last-updated date.
 - [{{ page.h1 }}]({{ CANONICAL_ORIGIN }}{{ page.path }}): {{ page.description }}
 {%- endfor %}
 {%- for event in EVENTS.dated if not event.computed %}
-- [{{ event.title }}]({{ CANONICAL_ORIGIN }}{{ event.path }}): {{ event.starts.isoformat() }}{% if event.is_multi_day %} to {{ event.ends.isoformat() }}{% endif %}{% if event.get('time') %}, {{ event.time }}{% endif %}, {{ event.venue }}.{% if event.get('price') %} {{ event.price }}.{% endif %}
+- [{{ event.title }}]({{ CANONICAL_ORIGIN }}{{ event.path }}): {{ event.starts.isoformat() }}{% if event.is_multi_day %} to {{ event.ends.isoformat() }}{% endif %}{% if event.get('time') %}, {{ event.time }}{% endif %}, {{ event.get('venue') or event.get('area') or 'Nairobi' }}.{% if event.get('price') %} {{ event.price }}.{% endif %}
 {%- endfor %}
 - [What's in season in Nairobi]({{ CANONICAL_ORIGIN }}/seasons): {{ AGRICULTURE['items']|length }} foods - fruit, vegetables, staples, meat, milk and fish - month by month, each window marked as sourced, typical or unconfirmed, with where the city's food is grown.
 - [AFCON 2027 in Nairobi]({{ CANONICAL_ORIGIN }}/afcon): The Nairobi stadiums, key dates and a matchday planner for the Africa Cup of Nations, June to July 2027.

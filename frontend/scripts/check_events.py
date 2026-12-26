@@ -52,6 +52,7 @@ check("words are not a price", lowest_price({"price": "Ticketed"}) is None and l
 check("free is free", lowest_price({"price": "Free"}) == ("0", "KES"))
 check("Karen is not found inside another word", area_of({"venue": "Karendi Hall"}) is None and area_of({"venue": "The Hub Karen"})["name"] == "Karen")
 check("the Hub on Ngong Road is in Nairobi, the rally is not", address({"venue": "Racecourse, Ngong Road"})["town"] == "Nairobi" and address({"venue": "Stages around Naivasha", "area": "Naivasha"})["region"] == "Nakuru County")
+check("Thika Superhighway is in Nairobi, Kikuyu is not", address({"venue": "Garden City Mall, Thika Superhighway"})["town"] == "Nairobi" and address({"venue": "Alliance High School", "area": "Kikuyu"})["region"] == "Kiambu County")
 check("a weekend runs from Friday", weekend(date(2026, 12, 23)) == (date(2026, 12, 25), date(2026, 12, 27)))
 check("and on a Sunday is that Sunday", weekend(date(2026, 12, 27)) == (date(2026, 12, 27), date(2026, 12, 27)))
 check("an August fixture is next year's by December", next_year({"when": "August into September"}, date(2026, 12, 25)) == 2027)
