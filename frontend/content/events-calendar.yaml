@@ -105,6 +105,8 @@ events:
     category: music
     organiser: "City Lighters Church"
     url: "https://nairobievents.com/event/cheza-gospel-street-party-uhuru-park-2027/"
+    image: "/staticimages/events/cheza-gospel-street-party-2027-01-03.webp"
+    image_from: "https://nairobievents.com/event/cheza-gospel-street-party-uhuru-park-2027/"
     description: >-
       A Sunday of gospel in the park, billed as old school against
       new school: Daddy Owen on one side, Moji Shortbabaa on the
@@ -122,6 +124,8 @@ events:
     organiser: "Aimée Wallin"
     price: "KSh 3,000"
     url: "https://nairobieventsguide.com/event/west-african-food-culture-nutrition-cooking-conversations/"
+    image: "/staticimages/events/west-african-cooking-at-mlango-farm-2027-01-03.webp"
+    image_from: "https://nairobieventsguide.com/event/west-african-food-culture-nutrition-cooking-conversations/"
     description: >-
       Cook and eat with baobab, egusi, moringa and groundnuts at a
       farm outside the city, and talk about what West and East
@@ -139,6 +143,8 @@ events:
     organiser: "Unseen Nairobi"
     price: "KSh 650 a child"
     url: "https://nairobieventsguide.com/event/mini-mornings-at-unseen-january/"
+    image: "/staticimages/events/mini-mornings-at-unseen-films-for-small-children-2027-01-03.webp"
+    image_from: "https://nairobieventsguide.com/event/mini-mornings-at-unseen-january/"
     description: >-
       A first trip to the cinema for children of two and over:
       about half an hour of short films with the lights soft and
@@ -174,6 +180,8 @@ events:
     organiser: "Africa's Nexus"
     price: "From KSh 2,000"
     url: "https://nairobievents.com/event/nairobi-nexus-pt-20/"
+    image: "/staticimages/events/nairobi-nexus-networking-night-2027-01-07.webp"
+    image_from: "https://nairobievents.com/event/nairobi-nexus-pt-20/"
     description: >-
       An open networking evening on the sixth floor of the Sarit
       Centre car park, now at its twentieth edition. Bring
@@ -205,6 +213,8 @@ events:
     category: music
     price: "From KSh 1,000"
     url: "https://nairobieventsguide.com/event/dance-and-go-home-nairobi-2027-africa-tour/"
+    image: "/staticimages/events/dance-and-go-home-africa-tour-2027-01-08.webp"
+    image_from: "https://nairobieventsguide.com/event/dance-and-go-home-nairobi-2027-africa-tour/"
     description: >-
       The travelling dance party stops in Nairobi on a run that
       also takes in Cape Town, Lagos, Accra and Addis Ababa. It
@@ -239,6 +249,8 @@ events:
     organiser: "Big Bad & Heavy and Jungle Culture Kenya"
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/after-burn/"
+    image: "/staticimages/events/after-burn-at-olepolos-2027-01-09.webp"
+    image_from: "https://nairobieventsguide.com/event/after-burn/"
     description: >-
       Two bass-music crews, Big Bad & Heavy and Jungle Culture
       Kenya, close the holidays out of town: swimming and nyama
@@ -271,6 +283,8 @@ events:
     organiser: "MZIZI"
     price: "From KSh 2,000"
     url: "https://nairobievents.com/event/mzizi-at-koda-skelm-2027/"
+    image: "/staticimages/events/mzizi-with-skelm-2027-01-09.webp"
+    image_from: "https://nairobievents.com/event/mzizi-at-koda-skelm-2027/"
     description: >-
       An all-night Afro house session on Ring Road, headlined by
       Skelm. There are ordinary and VIP tickets.
@@ -301,6 +315,8 @@ events:
     organiser: "Blue Ribbon"
     price: "KSh 3,990"
     url: "https://www.blueribbon.or.ke/events/dad-pace-10k-1-2027"
+    image: "/staticimages/events/dad-pace-10k-2027-01-10.webp"
+    image_from: "https://www.blueribbon.or.ke/events/dad-pace-10k-1-2027"
     description: >-
       A 10km run for fathers, and only fathers, starting from CJ's
       in Lavington. It is the first of four that Blue Ribbon plans
@@ -318,6 +334,8 @@ events:
     organiser: "See NBO by Design"
     price: "KSh 2,500"
     url: "https://nairobievents.com/event/walkitectures-nairobi-cbd-tour/"
+    image: "/staticimages/events/walkitectures-architecture-walk-in-the-cbd-2027-01-10.webp"
+    image_from: "https://nairobievents.com/event/walkitectures-nairobi-cbd-tour/"
     description: >-
       A guided walk of about 3km past the buildings that made the
       city centre, starting at the KICC. The ticket includes entry
@@ -384,6 +402,8 @@ events:
     organiser: "Teacher Wambura's Music Room"
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/adult-big-choir-2027/"
+    image: "/staticimages/events/adult-big-choir-2027-01-14.webp"
+    image_from: "https://nairobieventsguide.com/event/adult-big-choir-2027/"
     description: >-
       Grown-ups who like to sing meet to sing together, led by
       Teacher Wambura, whose choir evenings are back after a
@@ -400,6 +420,8 @@ events:
     category: music
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/viringo-viii/"
+    image: "/staticimages/events/viringo-viii-2027-01-15.webp"
+    image_from: "https://nairobieventsguide.com/event/viringo-viii/"
     description: >-
       The eighth Viringo, an electronic music party that opens in
       the afternoon and goes right through to the next morning at
@@ -413,6 +435,8 @@ events:
     area: "Westlands"
     category: business
     url: "https://www.eventbrite.co.uk/e/study-abroad-university-fair-january-2027-tickets-2005878183644"
+    image: "/staticimages/events/study-abroad-university-fair-2027-01-16.webp"
+    image_from: "https://www.eventbrite.co.uk/e/study-abroad-university-fair-january-2027-tickets-2005878183644"
     description: >-
       Universities from abroad meet students and parents in a
       hotel ballroom. Take copies of your results slips and a list
@@ -445,6 +469,8 @@ events:
     organiser: "Wandering Tamil"
     price: "KSh 1,500"
     url: "https://www.fitsavanna.co.ke/marathons/hilly-resolutions-run"
+    image: "/staticimages/events/hilly-resolutions-run-2027-01-16.webp"
+    image_from: "https://www.fitsavanna.co.ke/marathons/hilly-resolutions-run"
     description: >-
       Trail races of 16km, 26km and 35km on dirt paths in the
       hills near Kijabe, with long, steep climbs. For people who
@@ -477,6 +503,8 @@ events:
     organiser: "Friends of Karura Forest"
     price: "KSh 3,000 for adults"
     url: "https://www.fitsavanna.co.ke/marathons/friends-of-karura-race-series"
+    image: "/staticimages/events/friends-of-karura-race-series-2027-01-17.webp"
+    image_from: "https://www.fitsavanna.co.ke/marathons/friends-of-karura-race-series"
     description: >-
       The first of a season of timed trail races in the forest:
       5km or 10km, and 3km for children under 15. The dates are
@@ -493,6 +521,8 @@ events:
     organiser: "Jikoni Studio"
     price: "KSh 6,000"
     url: "https://nairobieventsguide.com/event/a-journey-though-italy-pasta-masterclass/"
+    image: "/staticimages/events/pasta-masterclass-at-jikoni-studio-2027-01-17.webp"
+    image_from: "https://nairobieventsguide.com/event/a-journey-though-italy-pasta-masterclass/"
     description: >-
       Make fresh pasta by hand with guest chef Haron, who turns to
       the cooking of Emilia-Romagna for the second part of the
@@ -509,6 +539,8 @@ events:
     organiser: "Jikoni Studio"
     price: "KSh 5,000"
     url: "https://nairobieventsguide.com/event/dumplings-and-bao-workshop/"
+    image: "/staticimages/events/dumplings-and-bao-workshop-at-jikoni-studio-2027-01-21.webp"
+    image_from: "https://nairobieventsguide.com/event/dumplings-and-bao-workshop/"
     description: >-
       Four hands-on hours making dumplings and steamed buns, from
       the dough and the fillings to folding and cooking them, then
@@ -519,12 +551,14 @@ events:
   - title: "New Year, New Boo: singles night"
     starts: 2027-01-21
     time: "7pm to 11pm"
-    venue: "Birdies Bar & Golf"
-    area: "Nairobi"
+    venue: "Birdies Bar & Golf, Riverside"
+    area: "Westlands"
     category: culture
     organiser: "Thursday"
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/new-year-new-boo/"
+    image: "/staticimages/events/new-year-new-boo-singles-night-2027-01-21.webp"
+    image_from: "https://nairobieventsguide.com/event/new-year-new-boo/"
     description: >-
       A singles evening built around three golf simulators, for
       people who would sooner meet in a room than text for a week.
@@ -588,9 +622,11 @@ events:
     organiser: "Bucket List Adventures"
     price: "KSh 3,500 early entry; KSh 2,000 for children"
     url: "https://www.fitsavanna.co.ke/marathons/tigoni-tea-trails"
+    image: "/staticimages/events/tigoni-tea-trails-2027-01-23.webp"
+    image_from: "https://www.fitsavanna.co.ke/marathons/tigoni-tea-trails"
     description: >-
       Walk, run or cycle through the tea farms at Tigoni, on five
-      trails from a 5km for families to a 50km ultra, with tea
+      trails from a 5km for families to an ultra of 45km to 50km, with tea
       tasting on the way and music at the finish. Bring your own
       bottle: there is no plastic on the route.
     source: "https://www.fitsavanna.co.ke/marathons/tigoni-tea-trails"
@@ -653,6 +689,8 @@ events:
     category: music
     organiser: "Gen Verde"
     url: "https://www.genverde.it/"
+    image: "/staticimages/events/gen-verde-in-concert-2027-01-24.webp"
+    image_from: "https://www.genverde.it/"
     description: >-
       An international women's band on its first tour of Africa,
       playing with young local performers who have trained with
@@ -668,6 +706,8 @@ events:
     category: culture
     organiser: "Creative Spills"
     url: "https://creativespills.org/"
+    image: "/staticimages/events/poetry-slam-africa-festival-2027-01-24.webp"
+    image_from: "https://creativespills.org/"
     description: >-
       Eight days of spoken word that send a winner to the world
       championships: street poetry, talks and pop-up shows around
@@ -685,6 +725,8 @@ events:
     organiser: "Gigiri Social Club"
     price: "Ticketed"
     url: "https://www.gigirisocialclub.com/"
+    image: "/staticimages/events/fip-gold-padel-tournament-2027-01-25.webp"
+    image_from: "https://nairobieventsguide.com/event/cupra-fip-tour-2027-fip-gold-queen-deli-nairobi/"
     description: >-
       The first tournament of this grade on the international
       padel circuit to come to Kenya: six days of matches at the
@@ -699,6 +741,8 @@ events:
     area: "South C"
     category: business
     url: "https://allevents.in/nairobi/3rd-east-africa-lpg-expo-nairobi-2027/200031011777713"
+    image: "/staticimages/events/east-africa-lpg-expo-2027-01-26.webp"
+    image_from: "https://allevents.in/nairobi/3rd-east-africa-lpg-expo-nairobi-2027/200031011777713"
     description: >-
       Cooking-gas suppliers, cylinder makers, transporters and
       regulators in one hall for two days. This is a trade show,
@@ -747,6 +791,8 @@ events:
     organiser: "Jikoni Studio"
     price: "KSh 5,000"
     url: "https://nairobieventsguide.com/event/how-to-3-course-dinner-party-part-2/"
+    image: "/staticimages/events/three-course-dinner-party-class-at-jikoni-studio-2027-01-29.webp"
+    image_from: "https://nairobieventsguide.com/event/how-to-3-course-dinner-party-part-2/"
     description: >-
       Learn to plan, cook and serve three courses for guests,
       working beside the studio's chefs. For people who like
@@ -777,6 +823,8 @@ events:
     organiser: "KinetiQ-Fit"
     price: "KSh 2,027"
     url: "https://www.fitsavanna.co.ke/marathons/the-commitment-run"
+    image: "/staticimages/events/me-vs-me-the-kick-off-2027-01-30.webp"
+    image_from: "https://www.fitsavanna.co.ke/marathons/the-commitment-run"
     description: >-
       A community run in the forest to open KinetiQ-Fit's year.
       The entry fee covers breakfast and a medal. Ask the
@@ -793,6 +841,8 @@ events:
     organiser: "Joshu Poet"
     price: "From KSh 1,000"
     url: "https://nairobievents.com/event/joshulogy-3-loss-and-lanes-2027/"
+    image: "/staticimages/events/joshulogy-3-0-loss-and-lanes-2027-01-30.webp"
+    image_from: "https://nairobievents.com/event/joshulogy-3-loss-and-lanes-2027/"
     description: >-
       Joshu Poet's third show under this name: spoken word with
       live music at the Santuri Salon in Westlands.
@@ -854,12 +904,14 @@ events:
   - title: "Corporate Game Night"
     starts: 2027-02-04
     time: "6pm to 10pm"
-    venue: "Village Market, Limuru Road"
+    venue: "Ball Point, Village Market"
     area: "Gigiri"
     category: business
     organiser: "Hameco Limited Events"
     price: "KSh 2,000 in advance"
     url: "https://www.ticketsasa.com/events/corporate-game-night"
+    image: "/staticimages/events/corporate-game-night-2027-02-04.webp"
+    image_from: "https://www.ticketsasa.com/events/corporate-game-night"
     description: >-
       A games evening for workplaces at Village Market. Tickets
       cost more at the gate than in advance.
@@ -874,6 +926,8 @@ events:
     category: music
     price: "Paid entry"
     url: "https://allevents.in/nairobi/oskido-my-other-side-of-the-moon-label-show-case/200031299849530"
+    image: "/staticimages/events/oskido-my-other-side-of-the-moon-2027-02-05.webp"
+    image_from: "https://allevents.in/nairobi/oskido-my-other-side-of-the-moon-label-show-case/200031299849530"
     description: >-
       The South African DJ and producer Oskido returns to Nairobi
       with an Afro house showcase, joined by Ghedi, CheffK and
@@ -888,6 +942,8 @@ events:
     category: sport
     organiser: "KSPCA"
     url: "https://nairobieventsguide.com/event/kspca-annual-golf-tournament/"
+    image: "/staticimages/events/kspca-annual-golf-tournament-2027-02-05.webp"
+    image_from: "https://nairobieventsguide.com/event/kspca-annual-golf-tournament/"
     description: >-
       A charity golf day for the animal welfare society. Enter a
       team of four or put your name down as a single, and the
@@ -903,6 +959,8 @@ events:
     organiser: "Apex Fitness KE"
     price: "From KSh 4,000"
     url: "https://nairobieventsguide.com/event/apex-254-challenge/"
+    image: "/staticimages/events/apex-254-challenge-2027-02-06.webp"
+    image_from: "https://nairobieventsguide.com/event/apex-254-challenge/"
     description: >-
       A fitness race under cover: a Kenyan-designed challenge in
       the morning, and in the afternoon a simulation of eight 1km
@@ -921,6 +979,8 @@ events:
     organiser: "Ranee Productions"
     price: "Paid entry; early tickets are cheaper"
     url: "https://www.ticketsasa.com/events/the-showstoppers-rising-stars-of-indian-idol-16"
+    image: "/staticimages/events/the-showstoppers-rising-stars-of-indian-idol-16-2027-02-06.webp"
+    image_from: "https://www.ticketsasa.com/events/the-showstoppers-rising-stars-of-indian-idol-16"
     description: >-
       Singers from the sixteenth season of the Indian television
       contest perform live at the Sarit. Early tickets cost less.
@@ -936,6 +996,8 @@ events:
     organiser: "We Are Nubia"
     price: "KSh 3,000"
     url: "https://nairobieventsguide.com/event/we-are-nubia-valentine-affair/"
+    image: "/staticimages/events/we-are-nubia-a-valentine-affair-2027-02-06.webp"
+    image_from: "https://nairobieventsguide.com/event/we-are-nubia-valentine-affair/"
     description: >-
       Music and company a week ahead of Valentine's Day, for
       couples and for people who are not. It ends before midnight.
@@ -976,11 +1038,14 @@ events:
   - title: "Urban Retro Festival"
     starts: 2027-02-07
     time: "Noon to 9pm"
-    venue: "Maryen Gardens"
-    area: "Nairobi"
+    venue: "Maryen Gardens, Redhill"
+    area: "Limuru"
     category: music
     organiser: "Urban Retro Festival"
+    price: "KSh 1,000 in advance; KSh 1,500 at the gate"
     url: "https://nairobieventsguide.com/event/urban-retro-festival/"
+    image: "/staticimages/events/urban-retro-festival-2027-02-07.webp"
+    image_from: "https://nairobieventsguide.com/event/urban-retro-festival/"
     description: >-
       A Sunday afternoon of up-and-coming DJs, barbecue, board
       games, sip-and-paint and fashion, with a show of classic and
@@ -1031,6 +1096,8 @@ events:
     organiser: "Teacher Wambura's Music Room"
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/adult-big-choir-2027-2/"
+    image: "/staticimages/events/adult-big-choir-2027-02-11.webp"
+    image_from: "https://nairobieventsguide.com/event/adult-big-choir-2027/"
     description: >-
       The second of three evenings of group singing for adults
       with Teacher Wambura this quarter. Check the ticket page for
@@ -1138,6 +1205,8 @@ events:
     organiser: "The Party Palette"
     price: "From KSh 1,000"
     url: "https://nairobieventsguide.com/event/black-love/"
+    image: "/staticimages/events/black-love-2027-02-13.webp"
+    image_from: "https://nairobieventsguide.com/event/black-love/"
     description: >-
       Childhood games, team challenges, food and DJs from noon to
       midnight, on Valentine's weekend but not only for couples.
@@ -1147,14 +1216,17 @@ events:
   - title: "Rhythm & Brunch: Valentines"
     starts: 2027-02-13
     time: "From noon"
-    venue: "Naishola Gardens"
-    area: "Nairobi"
+    venue: "Naishola Gardens, Tigoni"
+    area: "Limuru"
     category: music
     organiser: "Rhythm & Brunch"
+    price: "From KSh 3,500"
     url: "https://nairobieventsguide.com/event/rhythm-brunch-valentines/"
+    image: "/staticimages/events/rhythm-brunch-valentines-2027-02-13.webp"
+    image_from: "https://nairobieventsguide.com/event/rhythm-brunch-valentines/"
     description: >-
       A daytime party for people who grew up on the R&B of the
-      1990s and 2000s, on the Saturday of Valentine's weekend.
+      1990s and 2000s, on the Saturday of Valentine's weekend, with a live band.
     source: "https://nairobieventsguide.com/event/rhythm-brunch-valentines/"
     last_verified: 2026-12-26
 
@@ -1244,6 +1316,8 @@ events:
     area: "Westlands"
     category: business
     url: "https://allevents.in/nairobi/29th-nairobi-international-education-and-career-fair/200031191071751"
+    image: "/staticimages/events/nairobi-international-education-and-career-fair-2027-02-18.webp"
+    image_from: "https://allevents.in/nairobi/29th-nairobi-international-education-and-career-fair/200031191071751"
     description: >-
       The 29th edition of a long-running fair where students and
       parents can question universities and colleges from Kenya
@@ -1271,16 +1345,19 @@ events:
   - title: "Nairobi Whiskey Festival"
     starts: 2027-02-20
     time: "Sessions from 4pm"
-    area: "Nairobi"
+    area: "Lavington"
     category: food
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/nairobi-whiskey-festival-2027/"
+    image: "/staticimages/events/nairobi-whiskey-festival-2027-02-20.webp"
+    image_from: "https://nairobieventsguide.com/event/nairobi-whiskey-festival-2027/"
     description: >-
       A dozen distilleries pour more than forty whiskies, with
       masterclasses from visiting ambassadors. You pick one of
       three sessions, at 4pm, 5pm or 6pm, and keep the tasting
-      glass. There is a discount for whoever is driving. The venue
-      had not been published when we checked.
+      glass. There is a discount for whoever is driving. The
+      poster says only a private venue in Lavington, so look for
+      the address with your ticket.
     source: "https://nairobieventsguide.com/event/nairobi-whiskey-festival-2027/"
     last_verified: 2026-12-26
 
@@ -1292,6 +1369,8 @@ events:
     category: culture
     price: "From KSh 1,500"
     url: "https://nairobieventsguide.com/event/tales-and-tunes/"
+    image: "/staticimages/events/tales-and-tunes-2027-02-20.webp"
+    image_from: "https://nairobieventsguide.com/event/tales-and-tunes/"
     description: >-
       Storytellers and musicians share a stage beside the National
       Theatre for an evening in the oral tradition. For adults of
@@ -1336,6 +1415,8 @@ events:
     category: business
     organiser: "Sankalp Forum"
     url: "https://www.sankalpforum.com/sankalp-africa-summit/"
+    image: "/staticimages/events/sankalp-africa-summit-week-2027-02-22.webp"
+    image_from: "https://www.sankalpforum.com/sankalp-africa-summit/"
     description: >-
       A week for social enterprises and the investors who back
       them. The main summit is on the 24th and 25th, with side
@@ -1421,6 +1502,8 @@ events:
     category: sport
     organiser: "KinetiQ-Fit"
     url: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-community-run-1"
+    image: "/staticimages/events/kinetiq-fit-community-run-2027-02-27.webp"
+    image_from: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-community-run-1"
     description: >-
       The club's first community run of 2027, from a lounge on
       Upper Hill Road. All paces are welcome. The organisers'
@@ -1437,6 +1520,8 @@ events:
     organiser: "Death Doula KE"
     price: "KSh 3,800"
     url: "https://nairobievents.com/event/death-cafe-nairobi-2027/"
+    image: "/staticimages/events/death-cafe-nairobi-2027-02-27.webp"
+    image_from: "https://nairobievents.com/event/death-cafe-nairobi-2027/"
     description: >-
       Brunch and an unhurried conversation about death and grief,
       with live music by Serro. Nobody has to share more than they
@@ -1489,14 +1574,17 @@ events:
   - title: "Kenya Coffee Hub International Convention"
     starts: 2027-03-04
     ends: 2027-03-05
-    area: "Nairobi"
+    venue: "The ASK Dome, Ngong Road"
+    area: "Ngong Road"
     category: business
     organiser: "Kenya Coffee Hub"
     url: "https://nairobieventsguide.com/event/kenya-coffee-hub-international-convention/"
+    image: "/staticimages/events/kenya-coffee-hub-international-convention-2027-03-04.webp"
+    image_from: "https://nairobieventsguide.com/event/kenya-coffee-hub-international-convention/"
     description: >-
       The second convention for the country's coffee trade, from
-      growers and millers to roasters, exporters and buyers. The
-      venue was still to be announced.
+      growers and millers to roasters, exporters and buyers,
+      with cupping, a forum and an expo.
     source: "https://nairobieventsguide.com/event/kenya-coffee-hub-international-convention/"
     last_verified: 2026-12-26
 
@@ -1509,6 +1597,8 @@ events:
     organiser: "Wandering Women International and Born to Be Awesome Initiative"
     price: "KSh 6,000"
     url: "https://nairobievents.com/event/dignity-gala-2027-westlands/"
+    image: "/staticimages/events/dignity-gala-2027-03-05.webp"
+    image_from: "https://nairobievents.com/event/dignity-gala-2027-westlands/"
     description: >-
       Dinner, a speaker and an auction to pay for sanitary pads
       for girls who go without. Tables are limited, so book as a
@@ -1541,6 +1631,8 @@ events:
     organiser: "iToka"
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/itoka-chapter-three/"
+    image: "/staticimages/events/itoka-chapter-three-2027-03-06.webp"
+    image_from: "https://nairobieventsguide.com/event/itoka-chapter-three/"
     description: >-
       The third iToka concert, in a garden at Redhill, for a crowd
       that likes to sing along. Arrange the ride home before you
@@ -1557,6 +1649,8 @@ events:
     organiser: "Women in Tech Kenya"
     price: "From KSh 1,000"
     url: "https://nairobievents.com/event/women-in-tech-kenya-iwd-2027/"
+    image: "/staticimages/events/women-in-tech-kenya-women-s-day-summit-2027-03-06.webp"
+    image_from: "https://nairobievents.com/event/women-in-tech-kenya-iwd-2027/"
     description: >-
       A long day of talks, workshops and introductions for women
       who work in technology or want to, marking International
@@ -1614,6 +1708,8 @@ events:
     organiser: "Teacher Wambura's Music Room"
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/adult-big-choir-2027-3/"
+    image: "/staticimages/events/adult-big-choir-2027-03-11.webp"
+    image_from: "https://nairobieventsguide.com/event/adult-big-choir-2027/"
     description: >-
       The last of the three adult singing evenings that Teacher
       Wambura has announced for the start of the year. Check the
@@ -1646,6 +1742,8 @@ events:
     organiser: "Baraka Polepole"
     price: "From KSh 500"
     url: "https://nairobievents.com/event/legacy-of-worship-mercy-masika/"
+    image: "/staticimages/events/legacy-of-worship-a-tribute-to-mercy-masika-2027-03-14.webp"
+    image_from: "https://nairobievents.com/event/legacy-of-worship-mercy-masika/"
     description: >-
       A Sunday afternoon of gospel in honour of the singer Mercy
       Masika.
@@ -1712,16 +1810,19 @@ events:
 
   - title: "KPRA Business and Home Expo"
     starts: 2027-03-19
+    ends: 2027-03-21
     venue: "Garden City Mall, Thika Superhighway"
     area: "Kasarani"
     category: business
     organiser: "Kenya Professional Realtors Association"
+    price: "Free entry; register to attend"
     url: "https://www.eventbrite.com/e/kpra-business-home-expo-2027-tickets-2005025223417"
+    image: "/staticimages/events/kpra-business-and-home-expo-2027-03-19.webp"
+    image_from: "https://www.eventbrite.com/e/kpra-business-home-expo-2027-tickets-2005025223417"
     description: >-
       The estate agents' association brings property sellers,
       businesses and suppliers for the home together with buyers
-      at the mall. It runs on more than one day, so check the
-      hours. Search the title before you pay a deposit on
+      at the mall, on the open parking at the front. Search the title before you pay a deposit on
       anything.
     source: "https://www.eventbrite.com/e/kpra-business-home-expo-2027-tickets-2005025223417"
     last_verified: 2026-12-26
@@ -1796,6 +1897,8 @@ events:
     area: "Westlands"
     category: business
     url: "https://www.eventbrite.com/e/africa-finance-trading-expo-afte-kenya-2027-tickets-2002433882647"
+    image: "/staticimages/events/africa-finance-and-trading-expo-2027-03-23.webp"
+    image_from: "https://www.eventbrite.com/e/africa-finance-trading-expo-afte-kenya-2027-tickets-2002433882647"
     description: >-
       Two days on currency trading, crypto and financial
       technology, with the firms that sell them. Treat it as a
@@ -1812,6 +1915,8 @@ events:
     category: business
     organiser: "International Center for Strategic Alliances"
     url: "https://nairobievents.com/event/connected-banking-summit-nairobi-2027/"
+    image: "/staticimages/events/connected-banking-summit-east-africa-2027-03-24.webp"
+    image_from: "https://nairobievents.com/event/connected-banking-summit-nairobi-2027/"
     description: >-
       Bankers and their technology suppliers on payments, security
       and artificial intelligence, followed by an awards ceremony.
@@ -1899,6 +2004,8 @@ events:
     category: business
     organiser: "Meet Nairobi"
     url: "https://nairobieventsguide.com/event/meet-nairobi-2027/"
+    image: "/staticimages/events/meet-nairobi-2027-04-20.webp"
+    image_from: "https://nairobieventsguide.com/event/meet-nairobi-2027/"
     description: >-
       Three days for the business of conferences and company
       travel: a leadership summit on the first, then a marketplace
@@ -1928,6 +2035,8 @@ events:
     area: "Westlands"
     category: tech
     url: "https://temsafrica.com/"
+    image: "/staticimages/events/tems-africa-ict-expo-2027-04-22.webp"
+    image_from: "https://temsafrica.com/"
     description: >-
       Two days of artificial intelligence, cloud computing,
       telecoms and security for businesses, with a conference
@@ -1945,6 +2054,8 @@ events:
     organiser: "KinetiQ-Fit"
     price: "KSh 3,027"
     url: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-fitness-fusion"
+    image: "/staticimages/events/fitness-fusion-at-the-kicc-2027-04-22.webp"
+    image_from: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-fitness-fusion"
     description: >-
       A DJ leads a run through the city, then up the stairs of the
       KICC, followed by Zumba, Tabata and a dance party. All
@@ -1975,6 +2086,8 @@ events:
     category: business
     organiser: "QS"
     url: "https://www.eventbrite.co.uk/e/qs-discover-masters-mba-fair-nairobi-tickets-2007562975903"
+    image: "/staticimages/events/qs-master-s-and-mba-fair-2027-04-24.webp"
+    image_from: "https://www.eventbrite.co.uk/e/qs-discover-masters-mba-fair-nairobi-tickets-2007562975903"
     description: >-
       Universities from Britain, America, Canada, Australia and
       elsewhere meet people thinking about a second degree. Take
@@ -1989,6 +2102,8 @@ events:
     area: "Nairobi"
     category: family
     url: "https://allevents.in/nairobi/nairobi-colour-festival-2027/200031374200127"
+    image: "/staticimages/events/nairobi-colour-festival-2027-04-24.webp"
+    image_from: "https://allevents.in/nairobi/nairobi-colour-festival-2027/200031374200127"
     description: >-
       Powder paint, music, art and food, modelled on the Hindu
       spring festival of Holi. Wear clothes and shoes you can
@@ -2004,6 +2119,8 @@ events:
     category: sport
     organiser: "Daimlar Motorsports Kenya"
     url: "https://nairobieventsguide.com/event/sunset-corsa-drag-race-championship-2027-season-opener/"
+    image: "/staticimages/events/sunset-corsa-drag-racing-season-opener-2027-04-24.webp"
+    image_from: "https://nairobieventsguide.com/event/sunset-corsa-drag-race-championship-2027-season-opener/"
     description: >-
       The first two days of the drag racing championship, with
       cars and motorbikes running in pairs near the inland
@@ -2035,6 +2152,8 @@ events:
     organiser: "Ambassador Amina Live Foundation"
     price: "From KSh 6,000"
     url: "https://nairobievents.com/event/africa-esg-summit-2027/"
+    image: "/staticimages/events/africa-esg-summit-and-investment-conference-2027-04-29.webp"
+    image_from: "https://nairobievents.com/event/africa-esg-summit-2027/"
     description: >-
       Two days on how companies report what they do to people and
       the environment, and whether it brings investors in.
@@ -2064,6 +2183,8 @@ events:
     organiser: "Geco Cafe"
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/geco-hangout-2027/"
+    image: "/staticimages/events/geco-hangout-ten-years-of-geco-cafe-2027-04-30.webp"
+    image_from: "https://nairobieventsguide.com/event/geco-hangout-2027/"
     description: >-
       A weekend of camping, music and outdoor games for the cafe's
       tenth birthday, over the Labour Day holiday. Camp from
@@ -2080,6 +2201,8 @@ events:
     category: business
     organiser: "iGaming AFRIKA"
     url: "https://igamingafrika.com/igaming-afrika-summit-returns-to-nairobi-in-may-2027-for-flagship-global-gaming-event/"
+    image: "/staticimages/events/igaming-afrika-summit-2027-05-03.webp"
+    image_from: "https://igamingafrika.com/igaming-afrika-summit-returns-to-nairobi-in-may-2027-for-flagship-global-gaming-event/"
     description: >-
       The betting and gaming industry's own conference, for
       operators, regulators and suppliers. It is a trade event,
@@ -2107,6 +2230,8 @@ events:
     category: sport
     organiser: "Kenya Rugby Union"
     url: "https://nairobieventsguide.com/event/sportpesa-legends-rugby-cup-legends-ke-x-rugby-legends-sa/"
+    image: "/staticimages/events/legends-rugby-kenya-v-south-africa-2027-05-08.webp"
+    image_from: "https://nairobieventsguide.com/event/sportpesa-legends-rugby-cup-legends-ke-x-rugby-legends-sa/"
     description: >-
       Former internationals from Kenya and South Africa play the
       first of two matches, with the return in Cape Town in July.
@@ -2123,6 +2248,8 @@ events:
     organiser: "Wings for Life"
     price: "EUR 10"
     url: "https://www.wingsforlifeworldrun.com/en/locations/nairobi?eventType=app"
+    image: "/staticimages/events/wings-for-life-world-run-2027-05-09.webp"
+    image_from: "https://www.wingsforlifeworldrun.com/en/locations/nairobi?eventType=app"
     description: >-
       Everyone in the world starts at the same moment and runs
       until a virtual car on the app catches them. Nairobi's group
@@ -2169,6 +2296,8 @@ events:
     organiser: "Global Trade Review"
     price: "From USD 299"
     url: "https://www.gtreview.com/events/africa/gtr-east-africa-2027-nairobi/"
+    image: "/staticimages/events/gtr-east-africa-2027-05-12.webp"
+    image_from: "https://www.gtreview.com/events/africa/gtr-east-africa-2027-nairobi/"
     description: >-
       Banks, traders and exporters on how trade across the region
       is paid for and insured. The rate for companies that trade
@@ -2226,6 +2355,8 @@ events:
     area: "Westlands"
     category: tech
     url: "https://www.eventbrite.com/e/africa-fintech-live-2027-tickets-2003827767795"
+    image: "/staticimages/events/africa-fintech-live-2027-05-18.webp"
+    image_from: "https://www.eventbrite.com/e/africa-fintech-live-2027-tickets-2003827767795"
     description: >-
       A day on payments, banking and digital money, in the city
       where much of mobile money began.
@@ -2239,6 +2370,8 @@ events:
     category: business
     organiser: "The Africa Soft Power Project"
     url: "https://nairobieventsguide.com/event/africa-soft-power-summit-2027/"
+    image: "/staticimages/events/africa-soft-power-summit-2027-05-19.webp"
+    image_from: "https://nairobieventsguide.com/event/africa-soft-power-summit-2027/"
     description: >-
       The eighth summit on what African culture, creative work and
       business carry into the world, with a gala and awards. The
@@ -2314,6 +2447,8 @@ events:
     category: sport
     organiser: "Strathmore University"
     url: "https://nairobieventsguide.com/event/strathmore-annual-run-2027/"
+    image: "/staticimages/events/strathmore-annual-run-2027-05-29.webp"
+    image_from: "https://nairobieventsguide.com/event/strathmore-annual-run-2027/"
     description: >-
       The university's yearly run, which raises money for
       scholarships. Only the date has been announced so far;
@@ -2373,6 +2508,8 @@ events:
     area: "Westlands"
     category: business
     url: "https://www.kenyabuildcon.com/"
+    image: "/staticimages/events/kenya-buildcon-2027-06-09.webp"
+    image_from: "https://www.kenyabuildcon.com/"
     description: >-
       Building materials, machines, tiles and fittings from local
       and overseas suppliers. Power, lighting and wood shows are
@@ -2383,12 +2520,14 @@ events:
   - title: "Honeymoon: Njuki live"
     starts: 2027-06-12
     time: "2pm to 10pm"
-    venue: "2 Grapes Wine & Friends"
-    area: "Nairobi"
+    venue: "2 Grapes Wine & Friends, George Padmore Road"
+    area: "Kilimani"
     category: music
     organiser: "Njuki"
     price: "Paid entry"
     url: "https://nairobieventsguide.com/event/honeymoon-njuki-live-experience/"
+    image: "/staticimages/events/honeymoon-njuki-live-2027-06-12.webp"
+    image_from: "https://nairobieventsguide.com/event/honeymoon-njuki-live-experience/"
     description: >-
       The musician Njuki performs songs, stories and culture from
       the afternoon into the evening at a wine bar.
@@ -2431,6 +2570,8 @@ events:
     area: "Westlands"
     category: business
     url: "https://www.eventbrite.co.uk/e/beza-converge-2027-international-creative-industries-business-conferenc-tickets-2006818231352"
+    image: "/staticimages/events/beza-converge-creative-industries-conference-2027-06-16.webp"
+    image_from: "https://www.eventbrite.co.uk/e/beza-converge-2027-international-creative-industries-business-conferenc-tickets-2006818231352"
     description: >-
       A one-day business conference for people who work in the
       creative industries. Read the ticket page for the speakers
@@ -2459,6 +2600,8 @@ events:
     organiser: "KinetiQ-Fit"
     price: "KSh 3,027"
     url: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-sickle-cell-awareness-walk-run"
+    image: "/staticimages/events/sickle-cell-awareness-walk-and-run-2027-06-19.webp"
+    image_from: "https://www.fitsavanna.co.ke/marathons/kinetiq-fit-sickle-cell-awareness-walk-run"
     description: >-
       A walk and run on World Sickle Cell Day to raise awareness
       of the disease and to challenge the stigma around it. The
@@ -2473,6 +2616,8 @@ events:
     category: sport
     organiser: "Blue Ribbon"
     url: "https://www.fitsavanna.co.ke/marathons/blue-ribbon-fathers-day-run"
+    image: "/staticimages/events/blue-ribbon-father-s-day-run-2027-06-20.webp"
+    image_from: "https://www.fitsavanna.co.ke/marathons/blue-ribbon-fathers-day-run"
     description: >-
       Bring the family for the fourth of these Father's Day runs,
       which celebrate fathers and get people talking about
@@ -2594,6 +2739,8 @@ events:
     organiser: "Victor Patrascan"
     price: "Paid entry"
     url: "https://www.victorpatrascan.com/"
+    image: "/staticimages/events/victor-patrascan-stand-up-comedy-2027-08-04.webp"
+    image_from: "https://www.victorpatrascan.com/"
     description: >-
       The travelling Romanian comedian brings a show called The
       Biggest Problem in the World to Nairobi for one night, in
@@ -2762,6 +2909,8 @@ events:
     category: business
     price: "USD 500"
     url: "https://allevents.in/nairobi/2nd-annual-esg-and-climate-africa-summit/100001985896810820"
+    image: "/staticimages/events/esg-and-climate-africa-summit-2027-11-24.webp"
+    image_from: "https://allevents.in/nairobi/2nd-annual-esg-and-climate-africa-summit/100001985896810820"
     description: >-
       The second of these summits on climate finance and how
       companies account for their footprint. The venue was not
