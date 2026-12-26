@@ -78,6 +78,41 @@ Sources: the [Auctioneers Rules](https://new.kenyalaw.org/akn/ke/act/ln/1997/120
 and [Auctioneers Act](https://new.kenyalaw.org/akn/ke/act/1996/5/eng@2022-12-31),
 Kenya Law.
 
+## Seven days: a plan
+
+| Day | Do |
+| --- | --- |
+| 1 | Photograph the papers. Which court, which number, how much? Check the licence. |
+| 2 | Look the case up online. Call the lawyer or [legal aid](/guides/free-legal-aid-in-kenya). |
+| 3 | Write to the creditor: a deposit now, instalments from when, until when |
+| 4 | Gather receipts for things that aren't yours |
+| 5 | Pay the deposit to the creditor or the court; send the proof to the auctioneer |
+| 6 | Get it **confirmed in writing** that the removal is stopped |
+| 7 | Stay at home, with a witness and the papers |
+
+A phone call isn't a confirmation. Ask for two lines by email.
+
+## What the visit costs
+
+Ask for the list: the fee for the proclamation, transport, storage, commission. If KES 30,000 has become 52,000, you'd like to know which line says what. Charges for a lorry that never came, or for "guards", can be challenged in court.
+
+## Is he a real one?
+
+- He's got a licence with a photograph, for this year.
+- The warrant has a court stamp, a case number and **your** name.
+- The number exists in the court's system.
+- He leaves you a signed copy.
+
+If one of these is missing, don't open the gate. Say that you'll check with the court, and call the police if he tries to force his way in.
+
+## Rent arrears
+
+A landlord with a proper claim can also use an auctioneer. Come with a proposal before that happens: half the arrears now, the rest over three months, on top of the rent. A tenant who talks and pays something is nearly always cheaper for a landlord than an empty flat.
+
+## A debt collector on the phone
+
+"Please send me the name of the lender, the amount and the contract by email. I only discuss it in writing." Then hang up. Note the time. If they call your boss or your mother, that's a complaint, with their number and the date.
+
 ## Next
 
 - [Getting out of debt](/guides/getting-out-of-debt-in-kenya)

@@ -3,7 +3,7 @@ title: Living in Ruaka and on Thika Road
 short_title: Ruaka and Thika Road
 description: What it is like to live in Ruaka, Kasarani, Roysambu, Ruiru and other Thika Road towns - lower rents, new apartments, commutes and trade-offs.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 North of the city, **Ruaka** and the towns along the **Thika Superhighway**
@@ -103,6 +103,48 @@ too, so what a friend tells you about one side may not hold for the other.
 ## How people live here, by the census
 
 {% with guide_slug="living-in-ruaka-and-thika-road" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
+
+## Two commuters
+
+**Faith, Ruaka to Gigiri.** She pays 28,000 for one bedroom and is at her desk in 25 minutes by matatu. In Kilimani, the same flat
+would cost 50,000 and the journey an hour. For her, Ruaka is unbeatable.
+
+**Joseph, Juja to Upper Hill.** He pays 14,000 and leaves at 5.15. Ninety minutes in, ninety to two hours back, and two matatus each
+way. After six months he takes a small flat in Roysambu for 20,000, and gets back an hour and a half a day.
+
+The first question isn't "how cheap?" but "where will I be at eight o'clock?"
+
+## The ride, by the clock
+
+| Leave Kasarani for the CBD at | Roughly |
+| --- | --- |
+| 5:30 | 25 minutes |
+| 6:45 | 60 to 80 minutes |
+| 9:30 | 35 minutes |
+| 17:30, back | 70 to 90 minutes |
+| 20:30, back | 35 minutes |
+
+These are rough figures, and rain adds half as much again. Sit in the matatu on two mornings before you pay a deposit.
+
+## Seeing a flat in a new tower
+
+1. Go up the **stairs** once. You'll need them.
+2. Turn on the shower on the top floor.
+3. Is there a second staircase, and is it open?
+4. Look out of every window: whose wall comes next?
+5. Ask how many of the flats are empty. Half full means bargaining. Half full after two years means a question.
+6. Smell the ground floor. Sewage doesn't improve.
+
+## Students
+
+Around USIU, KU and JKUAT, look in **July and December**, when people leave, not in September. Share a two-bedroom flat with one person
+you've already met. Pay by the month, never for the whole semester to someone you met on Facebook. Ask older students which hostels
+have water at weekends. See [Student accommodation](/guides/student-accommodation-in-nairobi).
+
+## In the evenings
+
+Ruaka's main street and TRM Drive are full until late, with food, music and barbers. It's lively, and it's loud. For quiet, look two or
+three streets back, but only where the way home is lit.
 
 ## Next
 

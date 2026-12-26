@@ -85,6 +85,37 @@ an insolvency practitioner or advocate. Ask what it will cost before you sign.
 Sources: [Business Registration Service, a layman's guide to insolvency](https://brs.go.ke/a-laymans-guide-to-insolvency-part-1/);
 [the Insolvency Act](https://new.kenyalaw.org/akn/ke/act/2015/18/eng@2022-12-31).
 
+## Which way out? Four examples
+
+| Your situation | Look at |
+| --- | --- |
+| 180,000 in app loans, a steady job | A budget, one cheaper loan, instalments. Not bankruptcy. |
+| 700,000, job lost, owns a television and a bed | No-asset procedure |
+| 6 million from a failed shop, a house, income from work | Voluntary arrangement with all the creditors |
+| 25 million, several lawsuits, nothing left to bargain with | Bankruptcy, with a lawyer |
+
+## Before you go, put this together
+
+1. A list of **all** debts, with names, amounts, dates and guarantors, family included.
+2. Everything you own, with an honest price.
+3. What comes in and what you need for a month.
+4. Everything you sold or gave away in the last two years.
+5. Letters, court papers, loan contracts.
+
+Leave nothing out because you're ashamed of it. An honest mistake can be explained. Something hidden can cost you the whole protection.
+
+## What everyday life is like
+
+You may work and keep an ordinary part of your wages. You need a bank account, and you may have to explain yourself to get one. Nobody comes to the door any more, and the phone stops. You'll be asked for figures, and must answer. That quiet is worth a good deal in itself.
+
+## Tell your guarantors early
+
+They'll be asked to pay as soon as you no longer do. Call them before they get the letter, show them the list, and ask your adviser how an arrangement would affect them. It's the hardest call and the most important one.
+
+## Afterwards
+
+Save first, even 500 a month. Pay everything on the day. After discharge, ask for the certificate and send it to the credit bureaus. Don't take the first loan that's offered. It'll come quickly, and it'll be expensive.
+
 ## Next
 
 - [Getting out of debt](/guides/getting-out-of-debt-in-kenya)

@@ -73,6 +73,45 @@ income.
 Sources: [Safaricom, Lipa Mdogo Mdogo](https://safaricom.co.ke/media-center-landing/frequently-asked-questions/lipa-mdogo-mdogo);
 [Citizen Digital on the true price](https://citizen.digital/article/kenyans-pay-nearly-double-amount-for-phones-in-lipa-polepole-plans-is-it-economic-n356927).
 
+## Three ways to the same phone
+
+An example with a phone that costs KES 15,000 in cash, using the plan from above:
+
+| | You pay | You have it |
+| --- | --- | --- |
+| Credit: 2,799 + 62 a day for a year | 25,429 | Today |
+| Save 62 a day | 15,000 | In about eight months |
+| Loan of 15,000 from a chama at 1% a month, over six months | about 15,500 | This week |
+
+The first way costs over 10,000 more. That's the price of not waiting.
+
+## Does it earn its money? Do the sum
+
+Kevin wants to ride for a delivery app. The phone costs him 62 shillings a day. With it, after fuel, he expects 700 a day. Even with a bad week in every month, that works. Mercy wants one for videos. It'll earn nothing, and 62 a day is her lunch. For her, the used phone with a receipt is the better buy.
+
+## At the counter
+
+Say it in this order:
+
+1. "What does it cost **in cash today**?"
+2. "What will I have paid **on the last day**?" Get it written down.
+3. "What happens if I miss three days?"
+4. "What if it's stolen in the second month?"
+5. "Can I finish early, and what do I pay then?"
+
+If the answer to number two is "don't worry, it's only 62", you've got your answer.
+
+## While you're paying
+
+- Set a reminder for seven in the evening. Pay before you eat.
+- Keep each M-Pesa message, or a screenshot of the balance once a week.
+- Back up your photos and contacts. A locked phone doesn't open for them.
+- Moving, or changing your number? Tell the company first.
+
+## After the last payment
+
+Ask for the message saying that the contract is **finished**. Check that the lock software is gone, for example by restarting the phone. Keep the message as long as you've got the phone, since the person who buys it from you will want to see it. And then go on putting 62 shillings a day aside. The next one is yours in cash.
+
 ## Next
 
 - [Second-hand phones](/guides/buying-a-second-hand-phone-in-kenya)

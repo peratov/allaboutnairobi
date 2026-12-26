@@ -90,6 +90,34 @@ you a little while it waits.
 Sources: [KRA, instalment tax](https://kra.go.ke/individual/filing-paying/types-of-taxes/installment-tax);
 [PwC, Kenya tax administration](https://taxsummaries.pwc.com/kenya/individual/tax-administration).
 
+## Three people, one question: do I have to?
+
+| | Expected tax on the extra income | Instalments? |
+| --- | --- | --- |
+| Employee who sells cakes, profit 60,000 a year | Small | Probably below the limit; declare it in the return |
+| Consultant, profit 900,000 | Well above the limit | Yes |
+| Teacher who lets one flat, taxed monthly | None on top | No |
+
+The limit is about the **tax**, not the income. Estimate it before each April.
+
+## When the year changes on you
+
+You planned with last year's figures, and then lost a big client in July. Work out the year again **before the September payment**: income so far, what's likely until December, minus costs. Pay the third and fourth on the new figure. Keep the calculation, with the date on it. If KRA asks, that sheet
+shows you didn't guess.
+
+It also goes the other way. If a very good contract comes in October, the "last year plus 10%" method still protects you from the penalty. But the balance in April will be large, so put it aside now.
+
+## Four dates, four reminders
+
+Set them for the **10th**, not the 20th: 10 April, 10 June, 10 September, 10 December. By the 15th it's paid. That leaves time when iTax is slow or a payment slip has the wrong tax type on it.
+
+## Questions people ask
+
+- **I started in August. Do I pay for April?** Not for months before you had the income. Pay on the dates that are left.
+- **Can I pay it all at once?** Yes, early. Nobody minds.
+- **I paid too much.** It's counted in your return, against the balance or the next year.
+- **I'm registered for turnover tax and also consult.** Then you've two kinds of income. Ask a tax adviser how to separate them.
+
 ## Next
 
 - [Freelancing](/guides/freelancing-in-kenya)

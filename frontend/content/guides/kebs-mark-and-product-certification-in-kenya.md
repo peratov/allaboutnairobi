@@ -76,6 +76,42 @@ For how to get in with the big shops, see [Supplying supermarkets](/guides/suppl
 
 Source: [KEBS, quality assurance FAQs](https://kebs.org/wp-content/uploads/2024/11/FAQs-Quality-Assurance.pdf).
 
+## A peanut butter maker's first year
+
+| Month | Halima does | Cost she notes down |
+| --- | --- | --- |
+| 1 | Sells to friends, writes down every batch | Ingredients |
+| 2 | Business name, county permit | Fees |
+| 3 | Rents two days a week in a shared kitchen, food certificates | Rent, medicals |
+| 4 | Reads the standard, has one sample tested privately | Lab |
+| 5 | Too much moisture. Buys a better roaster. | Machine |
+| 6 | Applies, pays, inspection | KEBS fee |
+| 8 | Permit. Prints 500 labels, not 10,000. | Printing |
+| 9 | First two shops | Transport |
+
+Testing **before** she applied saved her a failed official sample.
+
+## The day of the inspection
+
+They'll want to see: a floor that can be washed, nets on the windows, a sink with soap and running water, clean overalls and hair nets, raw goods apart from finished ones, a scale that's been checked, a cleaning plan with signatures, and the batch book. They'll ask, "**If a customer complains about this jar, how do you
+find the others?**" The batch number is the answer.
+
+## Common reasons for failing
+
+- weight below what the label says
+- moisture or mould, above all in flour, nuts and spices (aflatoxin)
+- "sugar free" or "cures diabetes" on the label
+- no best-before date, or one that nobody ever tested
+- the address of the shop instead of the maker
+
+## Price it properly
+
+Add up jar, label, ingredients, gas, wages, rent, the certification spread over a year, breakages and the shop's margin of perhaps 25 to 30%. If your jar then costs more than the big brand's, sell it as what it is: small batches, a known farm, a name. Don't sell below cost in the hope of volume.
+
+## Later
+
+Put the renewal in your calendar **three months** before the two years are over. A new flavour or factory can need a new application, so ask first.
+
 ## Next
 
 - [Supplying supermarkets](/guides/supplying-supermarkets-in-kenya)

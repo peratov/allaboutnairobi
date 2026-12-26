@@ -65,6 +65,47 @@ The badge covers people, not vehicles. For the rest, see [Starting a matatu busi
 Sources: [The Kenya Times on PSV badges](https://thekenyatimes.com/latest-kenya-times-news/how-to-apply-for-psv-badge-and-license-on-ntsa-tims/);
 [Kenyans.co.ke](https://www.kenyans.co.ke/news/115557-how-apply-ntsa-psv-badge-and-license-your-matatu-business).
 
+## In which order: a five-week plan
+
+| Week | Do | Why now |
+| --- | --- | --- |
+| 1 | Apply for good conduct, fingerprints | It takes longest |
+| 1 | Check the licence: class, expiry date | You may need to add a class |
+| 2 | Compare names on ID, licence, KRA | One letter can stop everything |
+| 3 | Medical and eye test | It mustn't be too old |
+| 4 | Scan, upload, pay | All in one evening |
+| 5 | Follow up, collect | |
+
+## Scans that aren't rejected
+
+Lay the paper flat by a window, without a shadow. All four corners must be in the picture. One document in one file, with a name such as "good-conduct-otieno.pdf". Check that you can read the smallest number. Look at the size limit on the page before you go to the cyber café.
+
+## What it costs to start: an example
+
+| | KES |
+| --- | --- |
+| Good conduct certificate | about 1,050 |
+| Medical with eye test | 1,000 to 2,000 |
+| Badge and fee | about 1,050 |
+| Photos, scans, transport | 700 |
+| Uniform | 2,500 |
+| **To plan for** | **about 6,300 to 7,300** |
+
+Prices change, and the invoice is what counts. If a driver earns by the day, that's a week without extras, so begin while you still have other work.
+
+## Your first day as a conductor
+
+Be at the stage half an hour early. Ask what the fare is on **every** section, also at rush hour. Count the float in front of the driver. Keep notes facing the same way, coins in one pocket. Say the fare before they get in. Don't hang out of the door: it's an offence, and it's how conductors die. Hand in the money with a list, and let
+somebody sign.
+
+## If you're stopped
+
+Badge, licence, ID, and the vehicle's papers in one plastic folder. Stay in your seat, be polite, ask which offence it is. If there's a fine, pay the official way. If the badge has expired, admit it, and don't drive on.
+
+## For ride-hailing drivers
+
+The app will block you on the day one paper runs out. Put four dates in your calendar, each with a reminder six weeks before: badge, licence, insurance, inspection.
+
 ## Next
 
 - [Driving licence](/guides/getting-a-kenyan-driving-licence)

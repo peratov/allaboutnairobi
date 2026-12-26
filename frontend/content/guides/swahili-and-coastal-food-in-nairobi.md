@@ -67,6 +67,36 @@ Buy spices at City Market, Ngara or Diamond Plaza. Coconut milk from a tin is fi
 
 Take the [train to Mombasa](/guides/nairobi-to-mombasa), walk through the Old Town at breakfast time, and follow your nose. Or go on to [Lamu](/guides/lamu-from-nairobi).
 
+## Ordering, without speaking Swahili
+
+| You say | You get |
+| --- | --- |
+| *Pilau ya mbuzi, moja* | One goat pilau |
+| *Biryani ya kuku, na kachumbari* | Chicken biryani with salad |
+| *Mbaazi na mahamri mawili* | Pigeon peas and two mahamri |
+| *Pilipili kando, tafadhali* | Chilli on the side, please |
+| *Chai ya maziwa, bila sukari* | Milk tea without sugar |
+| *Nifungie, tafadhali* | Please pack it for me |
+
+Ask, "*Leo kuna nini?*" (what is there today?) before you read the menu. Half of what's printed on it isn't ready, and the best thing often isn't on it.
+
+## A coastal feast for ten
+
+An example that works well with a home cook: one *sufuria* of pilau or biryani, twenty *mishkaki*, a whole fish *kupaka* for the middle, *kachumbari*, a plate of *viazi karai*, *kaimati* and fruit, and a big jug of tamarind juice. Order **three days ahead** and pay a part. Ask whether the pots have to go back. Reckon with 150 g of dry rice for
+each person and you'll have some left for breakfast.
+
+## How to tell a good biryani
+
+The rice is loose, white and orange, every grain on its own. The sauce is dark, thick and a little sweet from onions. The meat comes off the bone with a spoon. If it's all one colour, it's pilau, whatever the sign says.
+
+## Hot, not hot
+
+Coastal food is fragrant rather than burning. The fire is in the *pilipili* beside it. Children usually like coconut beans, *mahamri*, rice and grilled fish. For people allergic to nuts, ask about cashews in the sauce. For vegetarians there's more here than anywhere: peas and beans in coconut, spinach, aubergine, okra.
+
+## Ramadan evenings
+
+From sunset, the streets around the mosques in Eastleigh, South C and the centre smell of samosa, *kaimati*, dates and grilled meat. Come a few minutes after the prayer, bring small change, and eat standing up.
+
 ## Next
 
 - [Food and eating out](/guides/kenyan-food-and-eating-out)

@@ -73,6 +73,33 @@ fraud and scams](/guides/mpesa-fraud-and-scams-in-kenya).
 Sources: [Safaricom's reversal terms](https://safaricom.co.ke/media-center-landing/terms-and-conditions/m-pesa-reversal);
 [People Daily on refused reversals](https://peopledaily.digital/insights/can-safaricom-force-an-m-pesa-reversal-heres-what-the-law-says).
 
+## By the size of the mistake
+
+| Amount | Worth doing |
+| --- | --- |
+| Under 500 | Ask for the reversal, send one polite text, then let it go |
+| 500 to 5,000 | Also call customer care and follow up for a week |
+| 5,000 and more | Also report to the police the same day |
+| A month's rent | All of that, and prepare the small claims court |
+
+## Three calls, three answers
+
+**It worked.** Lucy typed 0722 instead of 0721. She forwarded the message within two minutes. The stranger was a grandmother in Meru, who pressed "accept" and rang to say God bless you.
+
+**It half worked.** Hassan noticed after an hour. By then KES 3,000 of 8,000 had been spent. He agreed with the other person on two parts, in writing, and got it all by the end of the month.
+
+**It didn't work.** The number belonged to a lender. The money went at once towards somebody else's loan. He had to write to the company with the message and his ID, and waited three weeks.
+
+They're examples, but the pattern is real: minutes matter more than arguments.
+
+## If you received money by mistake
+
+Leave it alone. Don't spend it, withdraw it or send it back yourself. When Safaricom's request comes, accept it. If somebody rings and puts pressure on you, say, "Please ask Safaricom for a reversal. I'll accept." That protects both of you.
+
+## Did the reversal go through?
+
+You'll get a message, and your balance changes. Look at both. If nothing has happened after a day or two, call customer care with the **transaction code**, the time and the amount, and ask for a reference number. Note the name of the person you spoke to.
+
 ## Next
 
 - [M-Pesa fraud and scams](/guides/mpesa-fraud-and-scams-in-kenya)

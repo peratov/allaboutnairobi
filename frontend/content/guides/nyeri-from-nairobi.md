@@ -55,6 +55,39 @@ Nights are cold, so bring a jacket. It is clearest in **January, February and Se
 
 It is also a good trip for a school group. Pair it with the [National Museum](/guides/nairobi-national-museum) in Nairobi, which tells the wider story, and with [Kenya's history in Nairobi](/guides/history-of-nairobi).
 
+## What a weekend costs: an example
+
+For two people in their own car: fuel 6,000, a mid-range room for one night 8,000, meals 7,000, museums and small entries 2,500, a guide for the caves 2,000. **About 25,500.** By shuttle and with a guest house, around half. A night at one of the tree lodges is a different matter, so ask for the rate for residents.
+
+## A history day, in the right order
+
+| Time | |
+| --- | --- |
+| 9.00 | Nyeri Museum. Start here, because then you understand the rest. |
+| 10.30 | Dedan Kimathi's monument |
+| 12.00 | A cave or trench with a guide |
+| 1.30 | Lunch |
+| 3.00 | The Italian church |
+| 4.00 | Baden-Powell's grave and Paxtu, tea in the garden |
+
+A freedom fighter, a colonial general, Italian prisoners of war, all within ten kilometres. Nobody planned it like that.
+
+## Talking about it
+
+For many families here the 1950s aren't history. People were on **both** sides, sometimes in the same house. Listen more than you ask. Don't ask who was a "loyalist". Don't take out your phone while someone's telling you about a camp. If a guide tells you a story that's different from the one in the museum, you've learnt something about how memory works.
+
+## With a school class
+
+Ring the museum two weeks ahead. Give each group one question: "Why did people go into the forest?" "What did the British fear?" "Who's missing from this room?" Bring paper. Have lunch on the grass at the grave, where there's space. Plan a stop at Karatina market on the way home, with 100 shillings each and a task: bargain for something.
+
+## Coffee, from the bush to the cup
+
+If a co-operative lets you in, you'll see the red cherries being sorted by hand, the pulp being washed off, and the beans drying on long tables under the sun, turned every hour. Ask what the farmer gets for a kilo of cherry, and what a cup costs in Westlands. Buy a bag roasted in the last two weeks. It'll have a date on it. If not, leave it.
+
+## Looking for the mountain
+
+Set the alarm for six, and look **north-east** from anywhere high. If it's there, you'll have an hour or two. If it isn't, go back to bed. From the garden of the old hotel, with a cup of tea, it's one of the best sights in the country.
+
 ## Next
 
 - [The Aberdares](/guides/aberdares-from-nairobi)

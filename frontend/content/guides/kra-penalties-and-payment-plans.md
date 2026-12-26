@@ -83,6 +83,36 @@ Sources: [KRA, 2026 tax amnesty at a glance](https://www.kra.go.ke/2026-tax-amne
 [KRA service charter](https://www.kra.go.ke/images/publications/KRA-Service-Charter-2026.pdf);
 [Finance Act, 2026, section 18](https://www.kra.go.ke/images/publications/Finance-Act-2026.pdf).
 
+## What a ledger tells you: an example
+
+| Line | KES | What it is |
+| --- | --- | --- |
+| Income tax 2022, late filing | 2,000 | Penalty |
+| Income tax 2023, late filing | 2,000 | Penalty |
+| Income tax 2024, principal | 18,400 | Tax you really owe |
+| Income tax 2024, late payment | 920 | Penalty |
+| Interest | 1,656 | Grows each month |
+
+The first two lines come from missed returns, and the third from a side job. All of it falls in the years the 2026 amnesty covered. Had this person filed and paid the 18,400 by 31 December 2026, the rest should have gone. Now the tax comes first, because the interest follows it. If you **did** pay in time and the penalties are still there, write to KRA with the receipt.
+
+## A payment plan, on paper
+
+> I owe KES 21,000 in income tax for 2024. I earn KES 48,000 a month (payslips attached). I can pay KES 5,000 now and KES 4,000 on the 5th of each month from February to May. All my returns are filed. Please confirm.
+
+Offer an amount you'd manage even in a bad month. Pay **one day early**, and keep every receipt together.
+
+## If you get a letter or an email
+
+1. Is it real? Log in to iTax yourself. Don't click.
+2. What's the date on it? The 30 days run from there.
+3. Which tax, which year, how much?
+4. Do you agree? Then pay or ask for time. Don't agree? Object, with papers.
+5. Not sure? An hour with a tax agent now costs less than an appeal later.
+
+## An agency notice to your bank or employer
+
+It means the earlier letters weren't answered, or went to an old address. Go to your tax office **the same day** with ID, your returns and a proposal. They can lift or reduce it if you agree on a plan. Ask your bank for a copy of the notice, so you know the exact amount.
+
 ## Next
 
 - [Filing a nil return](/guides/filing-a-kra-nil-return)

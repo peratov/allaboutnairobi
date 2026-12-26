@@ -65,6 +65,50 @@ Get a quote per person with **food, time, coach and a rain plan**. Confirm by me
 
 White-water rafting and kayaking on the **Tana near Sagana**, about two hours north, is the best day of adventure within reach. Life jacket, helmet, safety talk. Go when they say the river's right. For cliffs and bikes with zebras, see [Hell's Gate](/guides/hells-gate-from-nairobi). For long walks, see [Hiking near Nairobi](/guides/hiking-near-nairobi).
 
+## Who's coming?
+
+| Group | Good choice | Not so good |
+| --- | --- | --- |
+| Six children aged seven | Trampolines, indoor climbing | Paintball |
+| Teenagers who are "bored" | Karting, zip line | Pony rides |
+| Ten colleagues | Paintball, rafting | Ice skating, if half won't try |
+| A couple | Climbing for beginners, riding at dawn | Quad bikes in a crowd |
+| Three generations | Racecourse, Karura with bikes | Anything with a harness |
+
+## A birthday for ten: an example
+
+| KES | Karting | Karura with bikes |
+| --- | --- | --- |
+| Activity | 20,000 | 5,000 |
+| Food and cake | 12,000 | 7,000 |
+| Transport | 6,000 | 4,000 |
+| Entry, tips, water | 2,000 | 3,000 |
+| **Together** | **40,000** | **19,000** |
+
+Ask the birthday child first. Quite often they'd rather have the second one, with three good friends instead of ten guests.
+
+## Ringing up: what to ask
+
+"Are you open this Saturday, and until when? What does it cost for each person, with equipment? From what age and height? Do we have to book? What if it rains? Is there food, or may we bring our own? Where do we park?" Two minutes on the phone save two hours in the car with disappointed children.
+
+## Checking a harness, even as a beginner
+
+- Straps flat, not twisted, and tight enough that you can only just get a hand under them
+- The buckle is shut, and somebody else has looked at it
+- The helmet doesn't slip when you nod
+- The person holding the rope talks to **you**, and not to a friend
+- You may say "down" at any time
+
+If you're afraid at the top, that's normal. Look at the wall in front of you, breathe out, and say so. A good guide will bring you down without making a joke of it.
+
+## Rafting on the Tana
+
+You don't have to be able to swim well, but you do have to say so. Wear shoes that stay on, a T-shirt that may get wet and sun cream. Leave glasses and rings on the bank. If you fall in: on your back, feet downstream, and wait for the boat. Afterwards there's lunch by the river. Don't drive yourself home if you're exhausted.
+
+## If something happens
+
+Stop the activity. Someone rings for help, someone writes down the time and names, someone takes photographs of the equipment. See a doctor the same day after a blow to the head, even if it seems fine. Tell the operator in writing. Keep the form you signed.
+
 ## Next
 
 - [Things to do](/guides/things-to-do-in-nairobi)

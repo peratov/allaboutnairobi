@@ -59,6 +59,41 @@ With a 4x4 and a guide, people go on to **Shompole** and the Ewaso Ng'iro, or up
 
 Fuel, the museum's entry, the community fee, a guide and lunch from your own cool box. A car of four has a cheap day, and an unforgettable one.
 
+## The day, by the clock
+
+| Time | |
+| --- | --- |
+| 5.45 | Leave, with a full tank or fuel up in Kiserian |
+| 7.00 | Coffee at the viewpoint at Kona Baridi |
+| 8.00 | Olorgesailie, walk with the guide |
+| 9.30 | On to Magadi |
+| 10.30 | Sign in, pick up your guide, the causeway |
+| 11.30 | Hot springs, feet only where you're shown |
+| 12.30 | Lunch in what shade there is |
+| 1.30 | Start back |
+| 4.30 | Home before the traffic in Rongai |
+
+## Getting the car ready
+
+Do it the day before: tyres and the spare, coolant, oil, wiper water. In the car: jack, wheel spanner, a board to put the jack on, tow rope, 10 litres of extra water, a torch. Turn the air conditioning off on the long climb home if the needle rises. Stop, let it cool, and never open the radiator while it's hot.
+
+## Heat: what to look out for
+
+A headache, dizziness, cramps: into the shade, drink, wet shirt. If somebody's confused, stops making sense or collapses, that's **heatstroke**. Pour water over them, fan them, drive to the nearest help and ring ahead. Magadi town has a small hospital. Agree on this rule before you leave: whoever says "I'm not feeling well" is taken seriously the
+first time.
+
+## Staying a night
+
+Then you've got the two best hours: sunset over pink water, and dawn. Simple bandas or your own tent at Olorgesailie, a guest house in town, or camping with a guide near the springs. Bring everything, water included. The stars are worth the hard mattress.
+
+## What are you looking at?
+
+There's no outlet, and hot springs bring soda up from below. The sun takes the water away and leaves the crust. Tiny living things colour it pink, and flamingos that eat them turn pink too. The crust grows back as it's scraped off, which is why a factory has been able to work here for more than a hundred years.
+
+## Manners
+
+You're on Maasai land. Greet people, ask before you take a photograph of anyone or their animals, and pay the guide what you agreed. Drive slowly past goats. Leave nothing behind, because nothing rots here.
+
 ## Next
 
 - [Day trips](/guides/day-trips-from-nairobi)

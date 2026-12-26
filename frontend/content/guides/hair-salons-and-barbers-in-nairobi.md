@@ -3,7 +3,7 @@ title: Hair salons and barbers in Nairobi
 short_title: Salons and barbers
 description: Getting your hair done in Nairobi - barbers, salons, braiding, locs and natural hair, home visits, prices, hygiene and finding someone who knows your hair type.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Salons and barbershops are everywhere in Nairobi, from a single chair in an
@@ -82,6 +82,48 @@ A picture on your phone works better than any word.
 ## If it goes wrong
 
 Say so before you pay. A salon that cares will fix it, or take something off. For a burn from relaxer, rinse with plenty of cool water, and see a pharmacist or doctor. Take pictures and keep the box.
+
+## What a style really costs
+
+An example for medium knotless braids:
+
+| | Estate salon | Mall salon |
+| --- | --- | --- |
+| Work | 2,000 | 6,000 |
+| Extensions | 900, bought yourself | Included |
+| Wash and blow-dry | 500 | 1,000 |
+| Hours in the chair | 7 | 5 |
+| Lasts | 6 weeks | 6 weeks |
+| **A week** | **about 570** | **about 1,170** |
+
+These are example prices. What you mostly pay for in the mall is comfort, parking and two braiders instead of one. A good pair
+of hands costs less in the estate, and has a queue on Saturdays.
+
+## Making it last
+
+- Sleep with a satin scarf or on a satin pillowcase.
+- Oil the scalp lightly, not daily. Too much collects dust.
+- Wash braids with diluted shampoo and dry them well. Damp braids smell.
+- Take them out after six to eight weeks, and give your hair two weeks of rest.
+- For a fade, book the next cut the day you have this one. It looks its best for about ten days.
+
+## Children's hair
+
+Go on a weekday morning, with a snack and a cartoon. Ask for fewer, looser braids. Stop if the child cries from pain, not
+boredom. Look at the school's rules first: some still allow only plain cornrows or short hair, and argue about locs. Don't
+use relaxer on small children.
+
+## New in Nairobi, with hair nobody has cut here before
+
+Take a photo of the cut you had when you liked it. Ask how often they do hair like yours, and to see a picture. Start with a
+trim. Salons near the international schools and in the bigger malls see every kind. For a colour, have a strand tested first, as
+water and sun here change it quickly.
+
+## Ringworm and razor bumps
+
+Round, scaly, itchy patches need a pharmacist or doctor, not another haircut. Bumps on the neck get better if the barber
+leaves a little length and shaves with the grain. You can also bring **your own clippers or guards**. Many regulars do, and no
+barber minds.
 
 ## Next
 

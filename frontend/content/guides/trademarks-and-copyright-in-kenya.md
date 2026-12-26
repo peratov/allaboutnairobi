@@ -3,7 +3,7 @@ title: Trademarks and copyright in Kenya
 short_title: Trademarks and copyright
 description: Protecting a business name, logo, music, writing or software in Kenya - registering a trademark with KIPI and copyright with KECOBO, and dealing with copying.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Your business name, logo, songs, photos, writing and software are
@@ -88,6 +88,47 @@ Search KIPI's records, the business name register, web domains and social media 
 Paying a designer or developer doesn't always give you the copyright. Write into the agreement that the rights pass to you on full payment, and get the source files. The same goes for photographers and jingle writers. For staff, the contract should say that work made in the job belongs to the employer.
 
 Source: [Kenya Industrial Property Institute](https://www.kipi.go.ke/)
+
+## A small brand, protected step by step
+
+Njoki makes hot sauce, called "Pilipala". What she does, and why:
+
+1. **Searches** KIPI for "Pilipala" and names that sound the same. Nothing in food.
+2. Buys the web address and the social media names that evening.
+3. Registers the **business name**, so she can open an account.
+4. Applies for the **word** as a trademark in the class for sauces. The logo can follow. The word is what people say.
+5. Has the designer sign that all rights in the logo are hers.
+6. Puts "Pilipala" with the small TM on the label, and waits with the ® until it's registered.
+7. Saves the first labels, invoices and photographs with their dates.
+
+If the money covers only one thing now, it should be the word.
+
+## What protects what?
+
+| You have | Protected by |
+| --- | --- |
+| Name, logo, slogan | Trademark |
+| Song, text, photo, film, code | Copyright, automatically |
+| The look of a bottle or chair | Industrial design |
+| A new technical solution | Patent or utility model. **Don't publish it first.** |
+| A recipe, a customer list | Keep it secret, with a signed agreement |
+| An idea | Nothing, until you make something of it |
+
+## Somebody is using my photo
+
+> I took the photograph on your page of 4 June. The original is attached. You're using it without permission. Please take it down by 10 June, or pay KES 8,000 for a licence for one year.
+
+That's often enough, and many businesses pay. If they don't answer, report it to the platform, then go to KECOBO.
+
+## You've received such a letter
+
+Don't ignore it and don't delete the evidence. Ask for proof that it's theirs. If it is, take it down the same day, apologise, and talk about a fair price. "I found it on Google" doesn't help. For your own
+adverts, use pictures you took, free ones with a clear licence, or bought ones, and keep the licence.
+
+## Music in your shop, bar or video
+
+You need a licence to play recorded music for customers. Ask for the inspector's authorisation and check on KECOBO's site **which organisation is licensed this year**, as it has changed more than once. For a video, the
+app's own music library may be for private accounts only. Business accounts have a separate one.
 
 ## Next
 

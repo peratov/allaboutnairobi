@@ -3,7 +3,7 @@ title: Traffic offences and instant fines in Kenya
 short_title: Traffic offences and fines
 description: What happens when Kenyan traffic police stop you, instant fines for minor offences, going to court, paying officially, and avoiding the common offences.
 date_created: 2026-11-14
-date_updated: 2026-12-22
+date_updated: 2026-12-26
 ---
 
 Traffic police checks are common on Nairobi's roads. Knowing your
@@ -86,6 +86,44 @@ otherwise.
 Sources: [allAfrica on the tribunal order](https://allafrica.com/stories/202612030021.html);
 [Kenyans.co.ke on where the instant fines stand](https://www.kenyans.co.ke/news/129657-instant-traffic-fines-remain-operational-despite-court-case-ntsa-boss-clarifies);
 [Kenyans.co.ke on online appeals](https://www.kenyans.co.ke/news/129757-transport-appeals-board-opens-online-appeals-drivers-disputing-ntsa-fines).
+
+## A stop, from beginning to end
+
+You're waved to the side on Ngong Road.
+
+1. Indicate, stop where it's safe, engine off, window down, hands on the wheel. At night, inside light on.
+2. "Good evening, officer." Hand over the licence when asked. The rest stays in the car until it's wanted.
+3. "What have I done, please?" Listen. Look at the thing yourself: the light, the tyre.
+4. If it's true, say so. Often a warning is the end of it.
+5. If there's a fine: "Please give me the notice, I'll pay it." Note the officer's number, the place and the time.
+6. If you're asked to follow to the station, go, and tell someone where you are.
+
+Never leave the car key or the original logbook with anybody in the street.
+
+## Pay or contest?
+
+| Situation | Sensible |
+| --- | --- |
+| You did it, and the fine is fixed | Pay through the official channel, keep the receipt |
+| It wasn't your car, or you'd sold it | Contest, with the sale agreement and the transfer |
+| The picture shows another number plate | Contest, with a photo of your car |
+| You were on the way to hospital | Contest politely, with the papers |
+| You don't recognise the message | Look in your NTSA account before anything else |
+
+## Is this SMS real?
+
+Fraudsters copy the messages about fines. A real one gives an offence, a place, a date and your number plate, and the fine is also **in your NTSA account**. A false one says "pay within 2 hours", has a link
+with a strange address or a personal phone number. Don't click. Type the address in yourself.
+
+## If someone else was driving
+
+The message goes to the registered owner. Write down who had the car, and when. Firms should keep a simple book with the driver, date and time. If you lent it to a cousin, talk to them now, not after the
+third notice.
+
+## Fewer stops
+
+Once a month, check the lights, tyres, the insurance date, two triangles, the extinguisher and first-aid kit. Belts on in the back as well. Phone in a holder. Stay behind the line at the lights, even if the matatu
+beside you doesn't.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Volunteering and giving in Nairobi
 short_title: Volunteering and giving
 description: How to volunteer and give well in Nairobi - finding reputable organisations, avoiding voluntourism and scams, and giving through local groups.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Many people want to give something back while living in Nairobi. The best
@@ -88,6 +88,38 @@ nurse. It is often a better gift.
 Your estate's residents' association, a school's parents' group, a place of worship
 or a football team for local children need steady people more than any charity does.
 You will know your neighbours by the end, too.
+
+## What kind of time do you have?
+
+| You have | Good for |
+| --- | --- |
+| One Saturday | Tree planting, a clean-up, giving blood |
+| Two hours a week for a year | Mentoring a student, reading in a library, bookkeeping |
+| A skill, and one free month | One clear job: a website, a budget, a training |
+| Two weeks on holiday | Spend money locally, and give to someone who stays |
+| Work leave as a team | Ask what they need. It may be a truck, not a painted wall. |
+
+## Is this children's home all right?
+
+Most children in homes have a living parent or relative. Good organisations work on **getting them back into families**, and you'll hardly see them on Instagram. Ask how many children went home last year, whether the home is
+registered with the children's office, who checks on it, and who may be alone with a child. If visitors may hug children they've known for ten minutes, leave, and give your money to a family programme instead.
+
+## Photographs
+
+Would you want your own child shown like this, with this caption? Ask the person, not only the organisation. Show dignity and names, if they want to be named. No faces of children with their illness or their story.
+
+## Giving money so it helps
+
+- A small sum **every month** is worth more to them than a large one at Christmas. They can plan with it.
+- Let them choose what it's for. Rent and salaries aren't waste.
+- Ask for a short report once a year, and read it.
+- School fees for one child: pay the school directly, and think about what happens in the third year.
+- For a disaster, send money, not old clothes.
+
+## Your first day
+
+Come on time, in ordinary clothes, and leave the camera in the bag. Learn the names of the staff first. Ask, "What's the most annoying job this week?" and do that. Don't promise anything you can't keep, above all not to a child. Tell them early when
+you'll be leaving, and leave behind something that works without you.
 
 ## Next
 

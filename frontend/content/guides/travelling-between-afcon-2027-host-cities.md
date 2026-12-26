@@ -3,7 +3,7 @@ title: Travelling between AFCON 2027 host cities
 short_title: Between the host cities
 description: How to travel between AFCON 2027 host cities - Nairobi, Kampala, Dar es Salaam, Arusha, Zanzibar and more - by air and road, with visas and border tips.
 date_created: 2026-09-28
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 AFCON 2027 is spread across **three countries and seven cities**. Fans
@@ -80,6 +80,44 @@ carry your match tickets and any Fan ID - they may be asked for at the border.
 
 **Malaria** is a greater risk in parts of Uganda, coastal Tanzania and
 Zanzibar than in Nairobi. Take advice from a travel clinic before you go.
+
+## Three plans that work
+
+**One team, group stage only.** Stay in the city where your team plays most. Take one flight for the other match, out the day before and back the day after.
+
+**Two countries in ten days.** Nairobi, four nights. Fly to Kilimanjaro, or take the shuttle to Arusha, three nights with a day in Tarangire or on Kilimanjaro's lower slopes. Then Zanzibar or Dar es Salaam, three nights.
+Fly home from there: an open-jaw ticket saves a day.
+
+**Following your team to the end.** You can't know the city until the day before, more or less. Book rooms you can cancel in both possible cities, and look at the last flights each evening. Keep a day in hand after each knockout
+match.
+
+## How long it really takes
+
+Nairobi to Kampala, door to door:
+
+| | By air | By bus |
+| --- | --- | --- |
+| Hotel to airport or station | 1 h | 0.5 h |
+| Check-in and waiting | 2 h | 0.5 h |
+| Travel, with the border | 1.25 h | 13 h |
+| Into town | 1.5 h | 0.5 h |
+| **Together** | **about 6 h** | **about 14.5 h** |
+
+Never plan a match on the day you travel by bus. During the tournament, allow even more at the border.
+
+## One bag
+
+Yellow fever certificate if your route needs it, passport with empty pages, printed tickets and bookings, a light rain jacket and a jumper (Nairobi in June is cold), mosquito spray and long sleeves for the lakes and the coast, a three-pin
+adapter, medicines in their boxes, a power bank in your hand luggage. **No plastic carrier bags.**
+
+## Money at the borders
+
+Take a little of each currency from a bank or bureau, not from a man at the gate. Ugandan and Tanzanian notes have more zeros, so make yourself a small table: what are 100 Kenyan shillings here? Tell your bank which three countries
+you'll be in, and take two cards from different banks.
+
+## If a flight is cancelled
+
+Go to the desk **and** ring the airline at the same time. Ask for the next flight on any airline, then for a hotel and meals. Keep the receipts. For Arusha, the shuttle is a real alternative; for Zanzibar it isn't.
 
 ## Next
 

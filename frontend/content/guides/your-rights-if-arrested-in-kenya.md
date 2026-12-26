@@ -80,6 +80,39 @@ Sources: [Constitution of Kenya, Article 49](https://new.kenyalaw.org/akn/ke/act
 the [Bail and Bond Policy Guidelines](https://www.klrc.go.ke/index.php/mandate/bail-and-bond-policy-guidelines/619-introduction).
 General information, not legal advice.
 
+## A card for your wallet
+
+Write it small, and put it behind your ID:
+
+> **I'd like to call:** Mum 07xx, lawyer 07xx
+> **I take medicine for:** asthma, inhaler in my bag
+> **I'd like to know:** why am I being arrested, and where are we going?
+> **I'll answer questions with a lawyer present.**
+
+Learn two numbers by heart. The phone will be in a drawer.
+
+## Hour by hour
+
+| Time | What should happen | What you can do |
+| --- | --- | --- |
+| Arrest | You're told why | Ask, calmly, and tell someone |
+| First hour | Entry in the OB, list of your things | Remember the number, read before signing |
+| Same evening | Bond considered, if it's a small matter | Ask for it. Family brings ID. |
+| Night | Water, toilet, medicine | Say if you're ill, and to whom you said it |
+| Within 24 hours | Court | Tell the magistrate about injuries or threats **the first time you're there** |
+
+Arrested on a Friday afternoon, you may only see a court on Monday. Families should ask about bond at once.
+
+## Sentences that help, and sentences that don't
+
+**Helps:** "I'm not resisting." "I'd like to call my family." "I don't agree to a search, but I won't stop you."
+
+**Doesn't help:** "Do you know who I am?" "I'll have your job." "Can't we settle this between us?" The last one can bring you a second charge.
+
+## If you're a parent
+
+Under-18s need you there. Go straight away with the birth certificate. Ask for the child to be kept apart from adults and for the children's officer. Don't let anyone question your child alone. At home, listen first. The telling-off can wait until tomorrow.
+
 ## Next
 
 - [Bail and bond](/guides/bail-and-bond-in-kenya)

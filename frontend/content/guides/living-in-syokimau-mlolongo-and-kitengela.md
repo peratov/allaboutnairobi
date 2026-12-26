@@ -3,7 +3,7 @@ title: Living in Syokimau, Mlolongo and Kitengela near Nairobi
 short_title: Syokimau and Kitengela
 description: What it is like to live in Syokimau, Mlolongo, Athi River and Kitengela - lower rents and more space, near JKIA and the SGR, and the commute.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 South-east of Nairobi, along **Mombasa Road** and the **Namanga Road**,
@@ -93,6 +93,45 @@ Homes in Syokimau were **demolished in 2011** because they stood on land claimed
 for the airport, though the owners had papers. It is the best-known warning in
 Kenyan property. A title deed shown by a seller proves nothing until you have
 searched it. See [Buying property in Kenya](/guides/buying-property-in-kenya).
+
+## Toll, train or Mombasa Road?
+
+| | Good | Less good |
+| --- | --- | --- |
+| Expressway by car | Fast and predictable | Tolls and fuel, twice a day |
+| Commuter train from Syokimau | No traffic | A few trains, at fixed times; full at rush hour |
+| Matatu below | Cheapest, always one coming | Slow from 6 to 9 and from 4 to 8 |
+
+Work it out for 22 days. Many people mix them: the train in the morning, when time matters, and a matatu home. If you count on the train, live
+within **walking distance of the station**, and look at the current timetable before you sign. See
+[Commuter trains in Nairobi](/guides/commuter-trains-in-nairobi).
+
+## Rent here, or build here?
+
+Many people come to Kitengela with a plan: rent a cheap house, buy a plot, build slowly. It works for those who
+
+- rent for a year first and get to know the roads **in the rain**
+- buy a plot with water and power at the boundary, not "coming soon"
+- check the title, the survey map and the seller themselves
+- build a small finished house, not a large one without windows
+
+See [Building a house in Kenya](/guides/building-a-house-in-kenya).
+
+## A month of water, as an example
+
+A family of four without a good supply buys two 10,000-litre tankers a month. At KES 5,000 each that's 10,000, plus drinking water at about
+1,000. A house 8,000 dearer with a working borehole and treated water can be the cheaper one. Ask the neighbours what **they** pay.
+
+## What life is like
+
+Syokimau is mostly young families in gated courts, with a WhatsApp group for everything. Mlolongo never sleeps: lorries, bars, food at three
+in the morning. Kitengela has the big market, cattle on the road and a wide sky. In all of them, hot afternoons, cool evenings and wind. Plant
+trees that can stand salty water, and ask a local nursery which ones do.
+
+## Schools and hospitals
+
+There are many private schools, of very different quality. Visit during lessons, not on the open day. For an emergency, find the nearest
+**24-hour** hospital now and drive there once. At rush hour, a Nairobi hospital is too far.
 
 ## Next
 

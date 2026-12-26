@@ -78,6 +78,31 @@ Sources: [Safaricom, M-Pesa business till](https://www.safaricom.co.ke/lipa-na-m
 [The Star, explainer on Lipa na M-Pesa](https://www.the-star.co.ke/news/2025-03-13-explainer-what-to-know-about-lipa-na-m-pesa).
 Safaricom cut several business charges in August 2026, some of them only until the end of October. Check the current tariff on its own site before you choose.
 
+## Three businesses
+
+**Mama Njeri, vegetables on the corner.** Pochi. Thirty payments a day, all small, and she's alone. In a year, when her daughter helps out, she'll want a till.
+
+**A barbershop with three chairs.** A till. The barbers see the payments as assistants, and only the owner can take money out. Each evening they compare the total with the notebook.
+
+**A landlord with 24 rooms.** A paybill, or the bank's shared one. Tenants type the room number. On the 6th, one look shows who hasn't paid.
+
+## What it costs: do the sum
+
+Say you sell KES 200,000 a month, and the charge is half a per cent. That's 1,000. Compare it with cash: notes that go missing, false money, half an hour a day at the bank, the walk home with the takings. Put in the current charges from Safaricom's own page. And don't raise prices for people who pay by phone. They'll go to the next shop.
+
+## The first week with a till
+
+1. Print the number **large**, with the business name under it, and put it at eye level.
+2. Teach everybody to say, "Please wait until I see it come in."
+3. Agree where the phone lies and who holds it.
+4. Send yourself 10 shillings each morning, to test it.
+5. Look at your own sticker daily. Thieves paste their number over it.
+6. Compare in the evening: payments, notebook, stock.
+
+## When it's time to change
+
+You're growing out of Pochi when customers ask for a receipt, someone else serves, or you're near the limits of a personal line. You're growing out of a till when you have to ask people, "What was this payment for?" You can use both for a month until everybody knows the new number.
+
 ## Next
 
 - [M-Pesa agent business](/guides/becoming-an-mpesa-agent)

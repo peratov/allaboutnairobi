@@ -80,6 +80,49 @@ at once and report it to Safaricom with the transaction code.
 Sources: [Safaricom, GlobalPay questions](https://www.safaricom.co.ke/media-center-landing/frequently-asked-questions/m-pesa-globalpay);
 [The Star on how to access it](https://www.the-star.co.ke/news/infographics/2025-03-21-how-to-access-m-pesa-globalpay).
 
+## What a payment costs: an example
+
+You want to pay US$20. Say the day's rate is 130 shillings, and the margin is the 3.5% that's been reported:
+
+| | KES |
+| --- | --- |
+| 20 × 130 | 2,600 |
+| Margin of 3.5% | 91 |
+| **Leaves M-Pesa** | **about 2,691** |
+
+So have at least 2,800 there. For US$600 the same margin would be about 2,730, which is worth comparing with your bank card first. The app shows the rate it uses.
+
+## First time? Do it in this order
+
+1. Pay for something **small**, a dollar or two, on a site you know.
+2. Watch the message: which amount in shillings?
+3. Take a screenshot of the confirmation page.
+4. Only then pay for the flight.
+
+Do it with the app open and the item already in the basket. The code runs out while you're still choosing your seat.
+
+## Card, till or bank?
+
+| You're paying | Best |
+| --- | --- |
+| A shop in Kenya | Till |
+| An app, 1,000 a month | GlobalPay |
+| Flight abroad, 70,000 | Compare with a bank card |
+| Hotel that wants a deposit at the desk | A physical card |
+| A stranger on a marketplace | None of them |
+
+## If it's declined
+
+Count to ten. Then go through it: money plus a margin? New code? Number typed right, date the right way round? Country set to Kenya? Try once more. After a third attempt many shops lock the account for a day. Write to the shop, "Which kinds of card do you take?" before you try it a fourth time.
+
+## Staying safe
+
+- Never send the card number, date and code to anyone in a chat, not even to "support".
+- Type in the shop's address yourself instead of clicking on an advert.
+- Keep only as much in M-Pesa as you need for the payment.
+- Go through the subscriptions every three months. Whatever you haven't opened, cancel.
+- Lost your phone? Block the line **first**, then worry about the card.
+
 ## Next
 
 - [Paying online from Kenya](/guides/paying-for-online-services-from-kenya)

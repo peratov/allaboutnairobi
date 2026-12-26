@@ -77,6 +77,31 @@ Sources: [Business Radar's comparison](https://businessradar.co.ke/pesalink-vs-r
 [NCBA, PesaLink questions](https://ncbagroup.com/wp-content/uploads/sites/2/2026/08/FAQ-Pesalink.pdf).
 Your bank's tariff guide has its own fees and limits.
 
+## Which one? Six real situations
+
+| You need to | Use |
+| --- | --- |
+| Pay rent of 45,000 on Sunday evening | PesaLink |
+| Pay 2.4 million for a car on Tuesday | RTGS, before midday |
+| Send 60,000 to your mother, who has only M-Pesa | Bank to M-Pesa |
+| Pay 14 workers every Friday | Your bank's bulk payment, or EFT |
+| Put 5,000 into the chama each month | Standing order |
+| Move 1.8 million between your own banks, no hurry | RTGS, or PesaLink over two days |
+
+## Before a big payment day
+
+A week ahead, ask your bank three things: my **daily limit**, the **cut-off time** for RTGS at my branch, and which papers you'll want. Raising a limit may need a visit. If a seller won't hand anything over until
+the money arrives, meet at **their** bank in the morning, so that both of you can see the credit and nobody has to trust a screenshot.
+
+## Has it really arrived?
+
+"Sent" on the payer's phone isn't "received". The receiver should open **their own** app or ask the bank. A confirmation message can be faked, and an RTGS form with a stamp only shows that somebody asked for the payment.
+Don't hand over keys, a logbook or goods until the balance has changed.
+
+## A good reference line
+
+Write what a stranger could understand in three years: "Plot Kiambu 1234 deposit J Mwangi", not "as agreed". It's what your accountant, KRA or a court will look at.
+
 ## Next
 
 - [Opening a bank account](/guides/opening-a-bank-account)

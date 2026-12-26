@@ -3,7 +3,7 @@ title: Work injury insurance (WIBA) for employers in Kenya
 short_title: WIBA cover
 description: The Work Injury Benefits Act requires every Kenyan employer to insure staff, including house managers, guards and drivers. What WIBA covers and costs.
 date_created: 2026-11-10
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 The **Work Injury Benefits Act, 2007** (WIBA) makes every employer in Kenya
@@ -90,6 +90,48 @@ lawyer read it. See [Free legal aid](/guides/free-legal-aid-in-kenya).
 - *"You were careless."* That alone doesn't cancel compensation.
 - *"We have no insurance."* Then the employer owes it directly.
 - *"It's been months."* Claim anyway, and quickly. The usual limit is a year.
+
+## What an award might look like
+
+An example, using the Act's basic idea for permanent disablement of **96 months' earnings multiplied by the percentage**. Someone earning KES 25,000 loses part of a hand, and the doctor puts it at 20%:
+
+25,000 x 96 x 20% = **KES 480,000**
+
+Medical costs and pay during the time off are separate. The doctor's percentage and the correct wage make all the difference, so check both. Have the labour office confirm the calculation for your own case, since rules and
+limits can change.
+
+## For a household
+
+You employ a house manager and a gardener. What to do this week:
+
+1. Ask your home insurer to add **both** by name, with their real pay.
+2. Put a first-aid box, a fire blanket and gloves in the house.
+3. Show how the gas, the iron and the ladder are to be used. No windows cleaned from outside above the ground floor.
+4. Agree on which hospital, who drives and whom to call.
+5. Write their next of kin on a card.
+
+It usually costs less a year than one evening out for the family.
+
+## For a building site or workshop
+
+Most serious accidents are the same few: falls, collapsing trenches, unguarded machines, electricity. Helmets and boots are the smallest part of it. A guard rail, a harness, a covered blade and ten minutes of talk every Monday
+prevent more. Before you let a **subcontractor** start, ask for their WIBA certificate and look at the dates. If they have none, the injured worker will come to you.
+
+## A diary for the injured person
+
+| Date | Write down |
+| --- | --- |
+| The day | What happened, the machine, who was there |
+| Every visit | Hospital, doctor, what you paid |
+| Every day off | And whether you were paid |
+| Each conversation | With whom, what was promised |
+
+After three months nobody remembers exactly. You will.
+
+## Illness from work
+
+It isn't only accidents. Hearing loss after years beside a loud machine, lungs damaged by dust, skin burned by chemicals and backs ruined by loads can count too. They come slowly and are harder to show. Tell the doctor **exactly** what
+you do and since when, and ask for it to be written down.
 
 ## Next
 

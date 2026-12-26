@@ -3,7 +3,7 @@ title: Festivals and annual events in Nairobi - a year in the city
 short_title: Festivals and events
 description: Nairobi's year of events - marathons, the Safari Rally, the Nairobi International Trade Fair, music and food festivals, holidays - and how to find what's on.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi's calendar is busy year-round, with sport, trade shows, music,
@@ -82,6 +82,48 @@ Gallery openings, university concerts, church choirs, park runs and cultural-cen
 
 Organising one yourself? See
 [how to get it listed and seen](/guides/list-your-event-in-nairobi).
+
+## What an evening costs
+
+An example for two at an outdoor concert:
+
+| | KES |
+| --- | --- |
+| Two advance tickets at 2,500 | 5,000 |
+| Rides there and back, the second at a high price | 2,400 |
+| Food and four drinks | 3,200 |
+| **Total** | **10,600** |
+
+Tickets are often less than half of it. Eating first and sharing the ride home with friends saves more than
+hunting for a discount.
+
+## Which one is for you?
+
+| You like | Look for |
+| --- | --- |
+| Food, with children | The trade fair, farmers' markets, food fairs on a Sunday |
+| Dancing until morning | DJ nights and December concerts |
+| Running | The two city marathons and their shorter races |
+| Film, books, talks | Cultural centres and universities, midweek |
+| Cars and dust | The Safari Rally at Naivasha |
+| Something quiet | Gallery openings and garden concerts |
+
+## Safari Rally weekend
+
+Naivasha fills up and prices double, so book months ahead or go for the day and leave Nairobi before five in
+the morning. Take water, a hat, a scarf for the dust and something to sit on. Stand where the marshals say and
+**behind the tape**, never on the outside of a bend. The traffic back on Sunday is the slowest part of the rally.
+
+## If it's cancelled
+
+Keep the ticket and the payment message. Look at the organiser's page for a new date before you write. Then ask
+the **ticket seller** for the money, with the order number. If there's no answer in two weeks, you have the same
+rights as with any other purchase. See [Consumer rights](/guides/consumer-rights-in-kenya).
+
+## Going alone
+
+Plenty of people do. Choose something with an activity, such as a run, a workshop or a food fair, where talking
+is easy. Tell a friend where you are, and leave while there are still many rides about.
 
 ## Next
 

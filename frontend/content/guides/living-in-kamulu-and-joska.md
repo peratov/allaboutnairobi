@@ -67,6 +67,44 @@ retirement. It is a poor fit for a nine-to-five in Westlands.
 For something nearer at a higher price, compare [Utawala and Ruai](/guides/living-in-utawala-and-ruai). To the south,
 [Kitengela](/guides/living-in-syokimau-mlolongo-and-kitengela) has more shops and services for a similar trip.
 
+## What the plot really costs: an example
+
+| | KES |
+| --- | --- |
+| Plot as advertised | 900,000 |
+| Lawyer, search, stamp duty, registration | 75,000 |
+| Own surveyor | 20,000 |
+| Fence and gate | 120,000 |
+| Tank, stand and gutters | 90,000 |
+| Electricity to the plot | 60,000 |
+| **Before the first stone** | **1,265,000** |
+
+The figures are only for illustration. The point is that a third or more comes on top. If the seller says "all inclusive", ask for that same list with a tick beside every line.
+
+## Building on black cotton soil
+
+Ask an engineer about it before you choose the plan. Usually the black layer is dug out until you reach firm ground, and filled with hardcore. That can add a good deal to the foundation. Keep water away from the walls: gutters, a slope, a paved strip a metre wide. No big trees next to the house. Hairline cracks are normal in the first
+dry season. Cracks you can put a coin into are not.
+
+## Water: do your sum
+
+A family of four uses about 300 litres a day if they're careful. That's 9,000 a month. A roof of 100 square metres collects about 80 litres for each millimetre of rain, so one good shower of 25 millimetres brings **2,000 litres**. With a 10,000-litre tank you'd get through a month or so without a lorry. Buy the tank before the sofa.
+
+## Three months on trial
+
+Rent a small house on the road, and live as you would later:
+
+- to work five days a week, by the transport you'd really use
+- children to the school you'd choose
+- shopping, clinic, church, all out here
+- once with a flat battery, once in the rain
+
+Afterwards ask everyone in the family for **one** thing they'd miss and one they wouldn't want to give up. Then decide.
+
+## If you've bought and aren't building yet
+
+Fence it. Put up a sign with a number. Let a neighbour grow beans on it, with a **written** page saying that it's a loan. Go every two months, and take photographs. An empty plot that nobody visits soon has a new owner.
+
 ## Next
 
 - [Living in Utawala and Ruai](/guides/living-in-utawala-and-ruai)

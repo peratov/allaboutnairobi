@@ -80,6 +80,50 @@ Nairobi](/guides/buying-land-around-nairobi).
 Sources: [Ministry of Lands, processing mutations](https://lands.go.ke/processing-mutations);
 the [Ministry's service charter](https://lands.go.ke/sites/default/files/2025-04/Lands%20English%20Service%20Charter.pdf).
 
+## One acre, four children: an example
+
+An acre is about 4,047 square metres. It looks as if each would get 1,011. But first:
+
+| | Square metres |
+| --- | --- |
+| Whole plot | 4,047 |
+| Access road, 6 metres wide and 60 long | -360 |
+| Left to share | 3,687 |
+| **For each of four** | **about 922** |
+
+If the county's minimum in that zone is larger than 922, four plots won't be approved. Then the choices are three plots, one title held in shares, or one child buying out another. That's why you ask about the **minimum size first**.
+
+## Who holds the file?
+
+Name one person in the family. They keep a list:
+
+| Step | Handed in | Receipt | Expected | Done |
+| --- | --- | --- | --- | --- |
+| Search | 3 March | 0012 | 5 March | Yes |
+| County plan | 20 March | 0457 | Six weeks | |
+| Land Control Board | | | Next sitting: ? | |
+
+Everyone else gets a photo of it on the first of each month. It prevents half of the arguments.
+
+## Choosing a surveyor
+
+Ask for the licence number, and look it up. Ask for two families whose titles were finished last year, and ring them. The quote should name each government fee separately, say what happens if the county refuses, and be paid in **stages**: a part at the start, a part when beacons are in the ground, the rest when the new titles are there. Never the
+whole sum at the beginning.
+
+## The day the beacons are set
+
+Be there, all of you, and invite the neighbours on every side. Walk round it once together. Photograph each beacon with something fixed in the background, and note its number. Plant a tree or put a post beside it. Then sign.
+
+## Mistakes that come up years later
+
+- a road that only exists on the sketch
+- a borehole on one plot and pipes under another, with nothing in writing
+- one new title never collected, because "we'll do it later"
+- a daughter who wasn't asked
+- a house that stands on the new line
+
+For each of these, an afternoon now is worth ten years in court.
+
 ## Next
 
 - [Buying land around Nairobi](/guides/buying-land-around-nairobi)

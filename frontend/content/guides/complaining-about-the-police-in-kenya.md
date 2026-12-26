@@ -83,6 +83,35 @@ Protection Agency** for serious cases.
 
 Source: [IPOA, frequently asked questions](https://www.ipoa.go.ke/ipoa/faqs).
 
+## A complaint you can copy
+
+> On Saturday 14 March 2027, at about 21:40, I was stopped at the roundabout on Outer Ring Road near Donholm by three officers in uniform. One wore the number 98xxx. They asked for KES 3,000 to let me go. When I refused, one of them hit me twice on the left arm. The vehicle was a white
+> Land Cruiser, GK xxx. My colleague Peter Otieno, 07xx, saw it. I was treated the same night at Mama Lucy Hospital; the notes are attached. I'd like this investigated, and to be told the result.
+
+No insults, no guesses. "One wore the number 98..." is worth more than a page of anger.
+
+## When the station won't record your report
+
+1. Ask politely for the officer in charge.
+2. Say, "Please give me the OB number, or your name and the reason for refusing."
+3. Go to another station or the sub-county commander's office.
+4. Write to the Internal Affairs Unit or the Ombudsman, with the date, the time and the name.
+
+For violence at home, a robbery or an accident, don't lose a day over it. Get treated, and report it at the next station.
+
+## Which evidence lasts?
+
+| Do today | Because |
+| --- | --- |
+| Hospital, with photographs | Bruises fade |
+| Ask shops for their camera pictures | They're often wiped within days |
+| Names and numbers of witnesses | People move on |
+| Write it all down | You'll be asked in eight months |
+
+## While you wait
+
+Send a short email with your reference number every two months. Keep one folder. Tell IPOA at once if somebody threatens you or offers money to drop it. And don't put names on social media before you've spoken to a lawyer: it can harm the case, and you.
+
 ## Next
 
 - [Police services explained](/guides/kenyan-police-services-explained)

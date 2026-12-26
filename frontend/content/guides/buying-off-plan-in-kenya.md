@@ -3,7 +3,7 @@ title: Buying off-plan in Kenya - protecting your deposit
 short_title: Buying off-plan
 description: How to buy an off-plan apartment in Nairobi safely - checking the developer and approvals, the sale agreement, escrow and staged payments, and delays.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Buying **off-plan** - before or during construction - can be cheaper than
@@ -89,6 +89,33 @@ Take a friend and a phone charger, and spend an hour:
 - Measure the rooms against the plan in your agreement.
 
 Write a snag list, have both sides sign it, and keep a copy with photos. The defects period runs from handover, so report problems in writing as they appear.
+
+## Is the discount worth the wait?
+
+An example. A finished flat costs KES 9 million. The same flat off-plan is 8 million, ready in two years.
+
+- You save 1 million on paper.
+- Meanwhile you go on paying rent, say 50,000 a month: 1.2 million over two years.
+- The money you pay in stages earns nothing for you while the building goes up.
+- If completion slips by a year, add another 600,000 in rent.
+
+On those figures the finished flat is cheaper. Off-plan makes more sense when the discount is
+large, when you aren't paying rent, or when the stages let you buy something you couldn't pay
+for at once.
+
+## If the building is late
+
+1. Read the agreement for the completion date and any extension the developer allowed itself.
+2. Visit, count the workers and photograph the site.
+3. Write asking for a new date, the reason and what they'll pay you for the delay.
+4. **Pay no further stage** until the work it's tied to has been certified. Ask your advocate to confirm that you're entitled to hold it back.
+5. Find the other buyers. A group with one advocate is taken more seriously than twenty separate callers.
+
+## Questions people ask
+
+- **Can I sell before it's finished?** Often only with the developer's consent, and for a fee. Look for the word "assignment" in the agreement.
+- **Will a bank lend on it?** Some do, for projects they've approved. Ask your bank before you sign, not after.
+- **What if the developer changes the plan?** Small changes are usually allowed by the contract. Ask for a clause that lets you withdraw if the size or layout changes by more than an agreed amount.
 
 ## Next
 

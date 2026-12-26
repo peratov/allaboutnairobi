@@ -74,6 +74,43 @@ If you want the shops without the noise, [Pangani and Ngara](/guides/living-in-n
 
 {% with guide_slug="living-in-eastleigh" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
+## A month for a family of six
+
+An example, three bedrooms on a numbered street:
+
+| | KES |
+| --- | --- |
+| Rent | 55,000 |
+| Service charge, water, rubbish | 6,000 |
+| Electricity, gas | 6,000 |
+| Food | 45,000 |
+| Transport | 6,000 |
+| Phones and internet | 5,000 |
+| **Before school and madrasa** | **123,000** |
+
+Shared by three people who earn, that's less for each than a studio in Kilimani. That's how many families here do the sum.
+
+## Viewing a flat
+
+1. Come on a **weekday at five in the afternoon**. If you can stand the street then, you can stand it always.
+2. Count the generators. Is there one for the lift?
+3. Ask about water on the sixth floor on a Thursday.
+4. Look for a second staircase, and whether goods are stored in it. In buildings with shops below, that's a question of life and death.
+5. Stand at the bedroom window for five minutes: loudspeaker, bar, lorry yard?
+6. Who has keys to the roof?
+
+## A day here
+
+Before six, the call to prayer and the first lorries. By eight, *anjera* and liver in every café. From ten the malls fill up, and nothing moves on First Avenue. After the afternoon prayer, tea and talk on the pavement. At nine in the evening it's busier than most of Nairobi at noon. Around midnight it's almost quiet.
+
+## New here, and not Somali?
+
+Many Kenyans from everywhere live and trade here. A greeting goes a long way: "*Salaam aleikum*", and "*mahadsanid*" for thank you. Learn how to bargain without rushing, drink the tea that's offered, don't photograph people without asking, and during Ramadan don't eat on the street in the day.
+
+## Moving in
+
+Hire porters by the job, not by the hour. Bring the lorry before seven or on a Sunday morning. And introduce yourself in the shop downstairs, because they know everyone, and take parcels in.
+
 ## Next
 
 - [Buying wholesale](/guides/buying-wholesale-in-nairobi)

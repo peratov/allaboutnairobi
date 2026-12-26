@@ -3,7 +3,7 @@ title: How to register for VAT in Kenya
 short_title: Registering for VAT
 description: When a Kenyan business must register for VAT, voluntary registration, how to register on iTax, charging VAT with eTIMS, and monthly VAT returns.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 **VAT** (value added tax) is charged at {{ VAT_RATE|percent }}% on most goods
@@ -85,6 +85,42 @@ They look the same on the shelf, at no VAT, but they differ for you:
 ## Before you volunteer
 
 Say no if your customers are ordinary people and your competitors aren't registered: your price goes up by the whole tax. Say yes if you supply companies, which can claim it back and often won't buy from anyone unregistered.
+
+## Am I near the line?
+
+Count your taxable sales in the **last twelve months**, not in the calendar year, and look ahead.
+
+| Month | Sales in the last 12 months, KES | What to do |
+| --- | --- | --- |
+| March | 6,900,000 | Add it up monthly |
+| June | 7,600,000 | Speak to your accountant, sort out eTIMS |
+| August, after one big order | Past the threshold | Apply within 30 days |
+
+Sales mean everything you invoiced, not the profit. Splitting one business between two names to stay under the line is exactly what KRA looks for.
+
+## What to do with your prices
+
+A chair sells for KES 10,000. From the day you're registered, you have two choices:
+
+- **Add the tax:** the customer pays {{ (10000 * (100 + VAT_RATE) / 100)|shillings }}. You still have 10,000.
+- **Keep the price:** the customer pays 10,000, and only about 8,620 is yours.
+
+Many people do neither, lose a tenth or more of every sale, and find out at the first return. Change the price list and the quotations on the same day. On new
+quotations, write "plus VAT" or "including VAT".
+
+## Your monthly half hour
+
+1. By the 5th: collect all sales invoices, and compare them with bank and M-Pesa.
+2. By the 10th: purchases. Is there an eTIMS invoice **with your PIN** on each one?
+3. By the 15th: fill in the return and look at what's odd.
+4. By the 18th: pay. Not on the 20th, when everybody does.
+
+## Questions people ask
+
+- **A customer hasn't paid me yet. Do I owe the VAT?** Generally it follows the invoice, not the payment. Ask an accountant how bad debts work.
+- **Can I claim for a car, dinners or my phone?** Some things are blocked or shared with private use. Don't guess.
+- **My sales have fallen. Can I leave?** You can apply to be deregistered. Until it's approved, keep filing.
+- **I had no sales.** File a nil return anyway.
 
 ## Next
 

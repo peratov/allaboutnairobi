@@ -83,6 +83,47 @@ like fraud.
 Sources: [Ministry of Lands, replacement of a lost title](https://lands.go.ke/replacement-lost-title-reconstruction-land-register);
 [The Kenya Times on the process](https://thekenyatimes.com/latest-kenya-times-news/how-to-replace-a-lost-title-deed-in-kenya/).
 
+## Is it really lost?
+
+Before you pay for a notice, look here:
+
+- the bank where you once had a loan, even one that was repaid
+- the lawyer who did the purchase. Files are kept for years.
+- the land registry itself. New titles sometimes were **never collected**.
+- your parents' metal box, the Bible, the back of a picture frame
+- a brother who "looked after it"
+
+Write to the first three. An email costs nothing, and a replacement costs months.
+
+## A timetable: an example
+
+| Week | |
+| --- | --- |
+| 1 | Search, police abstract, letter to the registrar |
+| 2 | Advocate prepares declaration and indemnity |
+| 3 | Handed in, fees paid |
+| 6 | Notice in the Gazette and the paper |
+| 15 | 60 days are over, nobody has objected |
+| 18 | New title ready |
+
+It's a good case. Add a month for every "the file isn't here today".
+
+## Your statement on how it was lost
+
+Keep to what you know:
+
+> In March 2024 I moved from Umoja to Ruiru. The title deed for plot ... was in a brown envelope with my school certificates. When I needed it on 4 January 2027, I found the certificates but not the envelope. I've searched the house and asked my bank and my former advocate (replies attached). I haven't sold, charged or given away the land.
+
+Don't write "stolen" if you don't know it. What you sign here is sworn.
+
+## While you're waiting
+
+Do a search **every four weeks**. Go to the plot, and tell the neighbours to ring you if anybody comes measuring. Pay the rates. Don't show anyone copies of your ID and title "for a valuation". If somebody rings and says they've found the deed and want a reward, meet them at a police station.
+
+## Afterwards
+
+Scan the new title, front and back. Keep it in a fireproof box or at the bank, and the scan somewhere else. Write on a page where it is, and tell **one** person you trust. Put a yearly search in your calendar. If you've got several papers of this kind, now's the time to go through all of them.
+
 ## Next
 
 - [Land search on Ardhisasa](/guides/land-search-on-ardhisasa)

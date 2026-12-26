@@ -80,6 +80,37 @@ certificate](/guides/certificate-of-good-conduct) instead.
 Sources: [Judiciary, e-filing and the cause list portal](https://judiciary.go.ke/judiciary-launches-e-filing-in-all-courts-data-tracking-dashboard-and-causelist-portal-portal/);
 [Kenya Law cause lists](https://kenyalaw.org/causelists/).
 
+## Words on the list
+
+| You read | It means |
+| --- | --- |
+| Mention | A short date, to see how things stand. Often minutes. |
+| Hearing | Witnesses and evidence. Allow the whole day. |
+| Plea | The accused says guilty or not guilty |
+| Pre-trial | Lawyers exchange documents and agree on dates |
+| Ruling | A decision on one question along the way |
+| Judgment | The decision |
+| Stood over | Put off to another date |
+| Dismissed for non-attendance | Nobody came. Act **at once**; it can sometimes be brought back. |
+
+## My case isn't on the list
+
+Look the evening before and again at seven. Try the other courts at the same station, the name instead of the number, and the number without the E. Still nothing? Go anyway, or call the registry when it opens. Then write a short email: "Case ..., the date given in court on 4 March was today. It isn't on the list." That
+protects you if someone says later that you didn't come.
+
+## A hearing by video
+
+- Test the camera and sound the evening before.
+- Sit facing the light, in front of a plain wall, dressed as you'd be in court.
+- Have the documents printed and numbered beside you.
+- Stay on mute until you're called, and don't eat or drive.
+- Lost the connection? Join again and say so politely. Keep a second phone with data ready.
+- Don't record it. That needs the court's permission.
+
+## A folder for your case
+
+On the first page: case number, court, the other side, your lawyer's number, and a table with every date and what happened. Behind it, copies in order of date. People who come with this folder understand their own case, pay less for legal work, and are heard with more patience.
+
 ## Next
 
 - [Small Claims Court](/guides/small-claims-court-in-kenya)

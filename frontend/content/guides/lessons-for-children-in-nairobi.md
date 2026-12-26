@@ -66,6 +66,58 @@ Finish the term you paid for. Then let them go. Children need to try and drop th
 
 And leave one afternoon with nothing at all. That's when they learn to climb trees.
 
+## What a term can cost: an example
+
+Swimming twice a week for twelve weeks, in a group:
+
+| | KES |
+| --- | --- |
+| 24 lessons at 600 | 14,400 |
+| Goggles, cap, costume | 2,500 |
+| Entry for the parent watching | 2,400 |
+| Rides | 7,200 |
+| **Together** | **26,500** |
+
+The lesson itself is only a little over half of it. If the teacher comes to a pool near you, or three families share a car, you'll save more than by bargaining.
+
+## A trial lesson: what to watch
+
+Not only your child. Watch the **teacher**:
+
+- Do they know every name after ten minutes?
+- How long do children stand about waiting?
+- What do they say to the one who can't do it?
+- Do they look at the water, or at their phone?
+- Does your child come out talking, or silent?
+
+Then ask on the way home, "What did you do?" and not "Did you like it?"
+
+## A week that still has air in it
+
+| | |
+| --- | --- |
+| Monday | Nothing |
+| Tuesday | Swimming |
+| Wednesday | Practise ten minutes, play |
+| Thursday | Swimming |
+| Friday | Nothing |
+| Saturday | Football with friends |
+| Sunday | Family |
+
+One thing with a teacher, one with friends, and lots of nothing. If homework takes until eight, drop something. And it shouldn't be sleep.
+
+## Practising without tears
+
+At the same time each day. Short. Let them play the piece they like first. Say what was good, exactly: "The end was so quiet." Set a kitchen timer, and stop when it rings, even in the middle. If there's a battle three days running, talk to the teacher. The piece may be too hard.
+
+## For a child who finds groups difficult
+
+Ask for the first lesson alone, or in a pair. Tell the teacher beforehand what helps: showing instead of explaining, a break after ten minutes, no whistle. Swimming, riding, climbing, drums and martial arts suit many children who hate ball games. Some schools and therapists run groups for children with disabilities, so ask them who's good.
+
+## Is it for them or for you?
+
+It's a fair question, and every parent should ask it once a year. If you stopped paying tomorrow, would your child ask when the next lesson is?
+
 ## Next
 
 - [With kids](/guides/nairobi-with-kids)

@@ -3,7 +3,7 @@ title: How to get a KRA tax compliance certificate in Kenya
 short_title: Tax compliance certificate
 description: Step by step - applying for a KRA tax compliance certificate on iTax, why applications are rejected, and how to check a certificate is genuine.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 A **tax compliance certificate** (TCC) is KRA's confirmation that you have
@@ -76,6 +76,40 @@ If the debt is real and too large, ask KRA for a **payment plan** before you app
 ## Someone offers to "fix" it
 
 A cyber café can help you file. Nobody can sell you a certificate. Never give out your iTax password: change it if you did.
+
+## Two stories
+
+**Same day.** Mercy has one job and files each February. She applies on her phone at lunch and has the PDF by three.
+
+**Six weeks.** Dennis registered for VAT in 2021 for a business that never started. He finds more than fifty missing monthly
+returns, each with a penalty. He files them as nil, asks in writing to have the VAT obligation removed, applies for the
+penalties to be waived, and explains why. Then he applies again. If he'd looked in January, he wouldn't have missed the tender in
+March.
+
+## For a company
+
+The company has its own PIN and its own certificate. The directors' personal ones are separate, and a tender may ask for all
+of them. Check PAYE, VAT, income tax and any rental or withholding tax. Check that the **name** is spelled as on the CR12. One
+missing nil PAYE month is enough to be refused.
+
+## Asking for a waiver
+
+Keep it short, and attach proof:
+
+> I registered for turnover tax in May 2023 and didn't start the business. I had no sales. I've now filed all the returns and
+> asked for the obligation to be removed. Please waive the penalties of KES ... for the periods ... Attached: bank statements
+> for those months.
+
+Illness, a wrong registration or a mistake by an employer are the kind of reasons that can be shown. "I didn't know" is weak on
+its own. The tax itself isn't waived in this way.
+
+## Questions people ask
+
+- **How long is it valid?** Look at the date on the certificate. It can be withdrawn earlier if you fall behind.
+- **I've never worked.** You can still get one, once your nil returns are in.
+- **I live abroad.** You apply online in the same way.
+- **The recruiter wants to see it, but my name has changed.** Update the PIN first, with the marriage certificate or deed poll.
+- **Is a screenshot enough?** Send the PDF. They'll look the number up.
 
 ## Next
 

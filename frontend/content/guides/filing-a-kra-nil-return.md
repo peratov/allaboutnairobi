@@ -3,7 +3,7 @@ title: How to file a KRA nil return on iTax in Kenya
 short_title: Filing a nil return
 description: Step by step - who should file a nil return, how to do it on iTax in five minutes, the deadline and the penalty for missing it.
 date_created: 2026-09-28
-date_updated: 2026-12-22
+date_updated: 2026-12-26
 ---
 
 Everyone with a [[KRA PIN]] must file an income tax return every year by
@@ -73,6 +73,42 @@ turnover tax, that you signed up for by mistake. Each registered obligation
 needs its own returns, including nil ones, until it is removed. If an
 obligation does not apply to you, apply to deregister it on iTax rather than
 leaving it to build up penalties.
+
+## Is it really nil? Some cases
+
+| Your year | What to file |
+| --- | --- |
+| Student, no work | Nil |
+| Student with three months of paid internship | Employment return, with the P9 |
+| Looking for work since January | Nil |
+| Lost your job in February | Employment return for the pay you had |
+| Housewife or househusband, no income | Nil |
+| Sold clothes online now and then | Not nil: that's business income |
+| Only interest from a bank, taxed there | Ask KRA; often nothing more is due, but don't guess |
+| Moved abroad, nothing earned in Kenya | Usually nil, until your status changes |
+
+## Do it in January
+
+Nothing is gained by waiting. In the last week before the deadline the site is slow, cyber cafés have queues and
+the password you forgot is still forgotten. Pick a date you remember, such as the first Saturday of the year.
+
+## Helping a parent or a younger brother or sister
+
+Sit with them, use **their** email and phone, and let them choose the password. Write down where it's kept. If a
+cyber café files it, ask for the receipt with the right name and year on it, and change the password when you
+get home. Some people have paid for years and find that nothing was ever filed.
+
+## What the receipt should show
+
+Check four things: your PIN, the tax type, the **period**, and the word "nil". Save it as "KRA 2026 nil.pdf". If you
+filed the wrong year, file the right one too.
+
+## Questions people ask
+
+- **I filed nil by mistake and I had a salary.** File an amended return as soon as you notice. It's much better than waiting for a letter.
+- **I got my PIN in November. Do I file for that year?** Yes, for the year in which you got it.
+- **Does it cost anything?** No. Only a café charges, for its help.
+- **I don't want the PIN any more.** It stays with you. Filing takes three minutes a year.
 
 ## Next
 

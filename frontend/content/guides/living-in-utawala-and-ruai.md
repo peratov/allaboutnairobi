@@ -76,6 +76,46 @@ yard. If you do not own a car, test the last matatu home first.
 
 {% with guide_slug="living-in-utawala-and-ruai" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
+## Rent first, or build at once?
+
+| | Rent for a year | Build now |
+| --- | --- | --- |
+| You learn | Water, road, flooding, neighbours | The same, but too late |
+| It costs | Twelve rents | Mistakes in concrete |
+| Good if | You've never lived out here | You grew up nearby or your family's here |
+
+Twelve months of rent is less than one wrong plot. While you rent, walk the lanes on Sundays, ask who sells, and see where the water stands in April.
+
+## A house in stages
+
+Many homes here grow with the salary:
+
+1. Fence, gate, water tank, a small store
+2. Foundation for the **whole** house, on an engineer's drawing
+3. Two rooms, kitchen, toilet: move in
+4. The other rooms
+5. Ceiling, tiles, paint, the garden
+
+Keep the approved plan at hand, and don't change it halfway. Iron bars that stick out for years rust, so protect them. And don't take an expensive loan for stage five while stage one still needs a guard.
+
+## The commute, honestly counted
+
+Say it takes 80 minutes each way, five days a week. That's more than 13 hours a week, or nearly two working days. For some people that's worth a garden. For others it's the reason they come back. Try it out: spend a week with a relative or in a short-let, and go to work from there.
+
+## Things to ask the residents' association
+
+- What's the monthly fee, and what does it pay for?
+- When was the last break-in, and how did they get in?
+- Who's grading the road, and who pays?
+- Is there a borehole committee? What does a cubic metre cost?
+- Which plots here are in court?
+
+They'll know the answer to the last one long before the registry does.
+
+## Your first month
+
+Buy the biggest tank you can afford and gutters. Lights at the front and back. Get the numbers of the guard, a boda rider, the water lorry and the nearest clinic. Plant something. In the second rains you'll be glad you did.
+
 ## Next
 
 - [Buying land around Nairobi](/guides/buying-land-around-nairobi)

@@ -78,6 +78,39 @@ anyone who likes a neighbourhood where people know your name.
 
 {% with guide_slug="living-in-buruburu" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
+## Whole house, half a house or an extension?
+
+| You are | Look for | Be careful about |
+| --- | --- | --- |
+| A family of five | Whole maisonette | Roof, wiring and pipes from the seventies |
+| Three friends | Maisonette, a room each | One contract, all three names |
+| A couple | New extension with its own meter | Light, and noise from the main house |
+| One person | Bedsitter at the back | Only one exit |
+
+## Looking at an older house
+
+Bring someone who knows about building, and allow an hour:
+
+1. Turn on **all** the taps, upstairs as well, at the same time.
+2. Look up: brown rings on the ceiling mean the roof leaks.
+3. Open the fuse box. Old cloth-covered wires or black marks must be dealt with before you move in.
+4. Stamp on the upstairs floor. Lean on the banister.
+5. Look at where the extension joins the house. A crack as wide as a coin needs an engineer.
+6. Ask where the septic or sewer cover is. Is there a room on top of it?
+
+Write what has to be repaired, by whom and by when, into the agreement.
+
+## What a court is
+
+A court is a ring of perhaps twenty or thirty houses with one gate. It's a small village: a committee, a WhatsApp group, a guard everybody knows, a tent when somebody dies. As a new tenant, greet the chairperson, pay the fee on the first and come to one meeting. You'll be told more than any agent knows.
+
+## Questions people ask
+
+- **Is it still "middle class"?** Teachers, civil servants, traders, pensioners who bought in 1980, and their grown-up children. A good mixture.
+- **Can I run a business from home?** Ask the court and the county. Tailoring or tuition is usually fine. A bar is not.
+- **Is there parking for visitors?** On ordinary days. Not on a Sunday with a church fundraiser.
+- **Which phase is quietest?** Look on a Friday evening. It changes from court to court more than from phase to phase.
+
 ## Next
 
 - [Living in Eastlands](/guides/living-in-eastlands)

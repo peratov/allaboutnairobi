@@ -3,7 +3,7 @@ title: Setting up your home in Nairobi
 short_title: Setting up home
 description: Furnishing an unfurnished Nairobi flat - furniture made to order, second-hand, appliances, water, gas, security and the first-week shopping list.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most Nairobi rentals come unfurnished, often without a fridge or cooker. This
@@ -82,6 +82,45 @@ Buy in the order you will miss things, and live with gaps for a month:
 ## Before you plug it all in
 
 Test every socket with a phone charger, run the shower, flush the toilet and photograph marks on the walls on the day you get the keys. Send the pictures to the landlord. It takes twenty minutes, and it is what gets your deposit back.
+
+## Three budgets for a one-bedroom flat
+
+Example prices, to help you plan:
+
+| | Just enough | Comfortable | New from the shop |
+| --- | --- | --- | --- |
+| Bed and mattress | 18,000 | 40,000 | 95,000 |
+| Sofa or chairs | 6,000 | 30,000 | 90,000 |
+| Table, two chairs | 5,000 | 12,000 | 35,000 |
+| Fridge | 14,000, used | 32,000 | 60,000 |
+| Cooker and gas | 7,000 | 18,000 | 45,000 |
+| Kitchen things, bedding, curtains | 12,000 | 25,000 | 50,000 |
+| **Together** | **62,000** | **157,000** | **375,000** |
+
+The first column is a real home. Add to it slowly, and buy the mattress and the fridge as good as you can afford. You notice them every day.
+
+## Buying from somebody who's leaving
+
+June to August and December are the best months, when contracts and school years end. Answer quickly and politely, say when you can collect, and offer for **several things
+together**. Look at the fridge while it's running, and turn on every ring of the cooker. Pay when you collect, not before. Bring two friends, a van, rope and a screwdriver.
+
+## Delivery day
+
+- Tell the caretaker. Some buildings want notice, a form or a deposit for the lift.
+- Measure the doors and the turn on the stairs.
+- Keep the driver's number, and photograph the furniture before it leaves the shop.
+- Unpack and test **while they're still there**.
+- Have small notes for the helpers.
+
+## Your first evening with no power
+
+It'll come. Know where the lamp is, keep the phone charged above half, leave the fridge shut (it stays cold for hours), and unplug the television until the light has been steady
+for ten minutes. Ask a neighbour if theirs is off too. If it isn't, look at your tokens.
+
+## Things people forget
+
+A bin with a lid, a doormat for red mud, an extension lead, hooks, a mop, a plunger, a washing line, candles **and** matches, a basic tool kit, a first-aid box, and a spare key with
+a friend. Then invite the neighbours for tea. It's the best security there is.
 
 ## Next
 

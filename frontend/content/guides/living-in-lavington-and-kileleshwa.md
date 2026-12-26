@@ -3,7 +3,7 @@ title: Living in Lavington and Kileleshwa, Nairobi
 short_title: Lavington and Kileleshwa
 description: What it is like to live in Lavington and Kileleshwa - rents, houses vs apartments, schools, commutes, safety and shopping - and who each suits.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Lavington and Kileleshwa sit side by side west of the city centre, between
@@ -96,6 +96,36 @@ the gate to the nearest stage before you decide, and imagine it in the rain.
 ## How people live here, by the census
 
 {% with guide_slug="living-in-lavington-and-kileleshwa" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
+
+## What the money buys: two homes
+
+**Kileleshwa, three bedrooms at 120,000.** Eighth floor, two lifts, small gym, a pool the children use on Sundays, a borehole, one
+parking space, a second one to pay for. Service charge often on top. You hear the building site until six.
+
+**Lavington, a townhouse at 250,000.** Four bedrooms, a strip of garden, a room for staff, eleven neighbours who know your
+children. You share the guard and the generator. For milk, you take the car.
+
+Both are examples, not offers. For the difference of 130,000 a month, ask yourself how often you'd really use the garden.
+
+## School mornings
+
+More families choose this area for schools than for anything else. Before you sign, drive from the gate to the school at 7am **in
+term time**. Three kilometres on Gitanga Road can take half an hour. Ask about the school bus, where it stops and when it leaves.
+Children who can walk with a grown-up have the best mornings of all, and there are streets where that's possible.
+
+## Five questions for this area
+
+1. Is the garden wall next to a plot that's about to be built on?
+2. Is the service charge in the rent? What was it last year?
+3. How many days a week does council water come, and how deep does the borehole reach?
+4. Who may use the garden and the pool, and until when?
+5. Are dogs allowed? Many compounds say yes, and many blocks say no.
+
+## A little further, a little cheaper
+
+Look along Riara Road and towards Kawangware's edge, where the same size costs less and the shops are livelier. Ask for older
+blocks near Kileleshwa's police station and Mandera Road: big rooms, trees and no lift. And ask caretakers directly. Flats in
+good old blocks are often let by word of mouth and never reach a website.
 
 ## Compare
 

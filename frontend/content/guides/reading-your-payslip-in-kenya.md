@@ -81,6 +81,42 @@ Save every payslip as a PDF, off your work computer. You will need them for a lo
 a visa, a new employer's offer or an argument over [final
 dues](/guides/dismissal-and-redundancy-in-kenya).
 
+## A payslip, worked through
+
+An example for basic pay of KES 50,000 and house allowance of 10,000:
+
+| Line | How it's worked out |
+| --- | --- |
+| Gross pay | 50,000 + 10,000 = 60,000 |
+| SHIF | {{ SHIF_RATE }}% of 60,000 = {{ (60000 * SHIF_RATE / 100)|shillings }} |
+| Housing levy | {{ HOUSING_LEVY_RATE }}% of 60,000 = {{ (60000 * HOUSING_LEVY_RATE / 100)|shillings }} |
+| NSSF | {{ NSSF_RATE }}% up to the limit |
+| Taxable pay | 60,000 minus these three |
+| PAYE | By the bands, minus personal relief |
+| Net pay | What's left after your own deductions, such as the SACCO |
+
+The [salary calculator](/tools/salary-calculator) gives you the exact NSSF and PAYE for the same 60,000. Print it and lay it beside your slip.
+
+## Something's different this month
+
+| You see | Often it's |
+| --- | --- |
+| Less than last month, same basic | A loan started, a refund ended, fewer days worked |
+| More tax than usual | A bonus or back pay pushed you into the next band |
+| "Arrears" | A correction from an earlier month. Ask which. |
+| A deduction with initials you don't know | Union, welfare or a loan. Ask for the form you signed. |
+| "Unpaid leave" though you were ill | The sick sheet didn't reach payroll |
+
+## A message to payroll
+
+> Hello Ann, on my slip for March there's a deduction "WLF 500" that wasn't there in February. I don't remember agreeing to it. Could you send me the form, or refund it in April?
+
+One question, one month, one figure. That gets an answer the same day more often than "my pay is wrong".
+
+## Before you sign a new contract
+
+Ask for a **sample payslip** at the pay they've offered. Two jobs with the same gross can differ by thousands, because of a pension, medical cover for the family or an allowance that disappears during leave.
+
 ## Next
 
 - [PAYE and taxes](/guides/paye-and-taxes)

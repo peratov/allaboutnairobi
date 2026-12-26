@@ -65,6 +65,38 @@ Somali restaurants give the most food for the money in Nairobi. Ethiopian ones r
 
 Go with four people. With two you'll only have room for one thing, and you'll look at the next table all night.
 
+## A first meal for four
+
+**Ethiopian:** one mixed platter for three, one extra *shiro*, a plate of *tibs*, water, and coffee to finish. For the vegan at the table, ask for *beyaynetu* on its own tray, away from the meat.
+
+**Somali:** two portions of rice with goat, one of pasta, *anjera* on the side, four bananas (they come by themselves), camel milk to share, tea.
+
+Order that, eat for twenty minutes, then see. In both places you can always get more, and nobody leaves until they've been asked twice.
+
+## Breakfast is the secret
+
+Between seven and ten in Eastleigh you get *anjera* with honey and butter, liver with onions, beans and strong tea, for the price of a coffee in Westlands. It's quieter than lunch, and somebody has time to explain it to you. The Ethiopian version is *firfir*: torn injera in a spicy sauce, with egg. It wakes you up.
+
+## Words
+
+| | Amharic | Somali |
+| --- | --- | --- |
+| Hello | Selam | Salaan |
+| Thank you | Ameseginalehu | Mahadsanid |
+| Delicious | T'afach | Macaan |
+| Water | Wuha | Biyo |
+| Without meat | Yetsom (fasting food) | Hilib la'aan |
+
+The spelling is only a guide. A smile does the rest.
+
+## With children
+
+Somali rice, pasta and *malawah* go down well with nearly every child. Injera is a plate you're allowed to eat, which is hard to beat. Ask for the food without *berbere*. The family rooms have space to run about in and nobody minds the noise.
+
+## Try it at home
+
+*Shiro*: soften an onion in oil for ten minutes, add garlic and a spoon of *berbere*, stir in half a cup of *shiro* powder and two and a half cups of water, and let it simmer for fifteen minutes. Eat it with bought injera or, if need be, with *chapati*. No Ethiopian will be told about it.
+
 ## Next
 
 - [Food and eating out](/guides/kenyan-food-and-eating-out)

@@ -79,6 +79,58 @@ debt](/guides/auctioneers-and-debt-collectors-in-kenya).
 A loan **against** a car you already own is a different, costlier product. See [Logbook
 loans](/guides/logbook-loans-in-kenya).
 
+## The same car, three ways: an example
+
+A car with a cash price of KES 1,000,000, over 24 months, with 400,000 paid at the start:
+
+| | Interest on 600,000 | A month | Interest in all |
+| --- | --- | --- | --- |
+| SACCO | 1% a month, reducing | about 28,200 | about 78,000 |
+| Bank | 16% a year, reducing | about 29,400 | about 105,000 |
+| Dealer | 3% a month, flat | 43,000 | 432,000 |
+
+The rates are examples, not offers. But look at the last line. "3% a month" sounds like three times as much as the SACCO. In fact it's more than **five** times as much, because flat interest is always worked out on the whole sum, even when you've nearly paid it back.
+
+## What the car costs you each month
+
+For the bank's version, as an example:
+
+| | KES |
+| --- | --- |
+| Loan | 29,400 |
+| Insurance, about 4% a year | 3,300 |
+| Fuel, 1,000 kilometres | 16,000 |
+| Service, tyres, repairs | 6,000 |
+| Parking, washing | 4,000 |
+| **Together** | **58,700** |
+
+Twice the instalment. If that's a fifth of your take-home pay, you earn nearly 300,000. If you earn 120,000, the car's too dear, even though the bank says yes.
+
+## What you'll need to have ready
+
+ID, KRA PIN, three to six payslips, six months of statements, a letter from your employer, the car's details, and the deposit in your **own** account. If you're self-employed: tax returns and business statements for a year or two. Look at your credit report before the bank does.
+
+## Questions that save money
+
+1. What's the total I'll have repaid at the end?
+2. Which fees are added: processing, valuation, tracker, legal?
+3. Do I have to take your insurer?
+4. May I pay extra, and does that shorten the loan?
+5. What does it cost to finish early?
+6. What do you charge if I'm a week late?
+
+Get offers from two lenders on the same day, for the same amount and time.
+
+## Three mistakes
+
+- Putting **all** your savings into the deposit. In month two the gearbox goes.
+- Choosing 48 months to make the instalment look small. You pay far more interest, on a car that's worth less every month.
+- Falling in love before you've been approved. Agree on the amount first, then look.
+
+## Do you need it?
+
+Work out what you spend on rides now. With 15,000 a month for matatus and taxis, you can be driven about for a long time before your own car is cheaper. A car's worth it for school runs, night shifts, a business, a place with no transport. "Everyone at work has one" isn't on that list.
+
 ## Next
 
 - [Buying a used car](/guides/buying-a-used-car-in-kenya)

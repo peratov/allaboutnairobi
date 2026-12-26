@@ -63,6 +63,38 @@ Across the road is a small **forest reserve** with a 1.5-kilometre path down to 
 
 The classic Lang'ata and Karen loop is the [elephant orphanage](/guides/sheldrick-elephant-orphanage) at eleven, the giraffes, lunch in Karen, and then the [Karen Blixen Museum](/guides/karen-blixen-museum). See [Nairobi in 48 hours](/guides/nairobi-in-48-hours).
 
+## What a family pays: an example
+
+At the prices listed above, for two adults and two children over three:
+
+| | Residents | Visitors |
+| --- | --- | --- |
+| Two adults | 800 | 3,000 |
+| Two children | 400 | 1,500 |
+| **Tickets** | **1,200** | **4,500** |
+
+A mixed family pays by each person's own papers, so bring the ID of everyone who lives here.
+
+## An hour that goes well
+
+- **First ten minutes:** watch from the lawn. Children see how big the heads are before one comes close.
+- **Next twenty:** the platform. Stand at the far end, away from the stairs, where fewer people queue.
+- **Then the talk.** Ask a guide which giraffe is the greedy one, and who the youngest is. They know them all by name.
+- **Last twenty minutes:** the forest path across the road, or something cold to drink.
+
+## Photographs that work
+
+The sun is behind you on the platform for part of the morning, so walk round it once and see which side is lit. Hold the pellet at arm's length and get someone else to press the button. Take a burst of pictures: the tongue is out for a second and then gone. For small children, kneel, and keep an arm round them. A giraffe
+in the picture without a person is best from below, on the lawn.
+
+## Questions people ask
+
+- **Is it cruel?** They have woodland to walk about in and come to the platform when they want to. You can see that by how often they leave.
+- **Can we feed them our own food?** No. Only the pellets.
+- **Is there lunch?** Something small. For a proper meal, go into Karen, ten minutes away.
+- **Is there a gift shop?** Yes, and what you spend there helps the centre too.
+- **How long should we plan with the drive?** From Westlands or Kilimani, half a day.
+
 ## Next
 
 - [Elephant orphanage](/guides/sheldrick-elephant-orphanage)

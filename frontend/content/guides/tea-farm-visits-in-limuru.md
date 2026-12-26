@@ -64,6 +64,39 @@ Ask about **purple tea**, a Kenyan variety, and buy a packet of the good loose l
 
 If you find that you do not want to leave, read [Living in Limuru and Tigoni](/guides/living-in-limuru-and-tigoni), and come back in July before deciding.
 
+## Which visit suits you?
+
+| You'd like | Choose |
+| --- | --- |
+| To impress your in-laws | A long lunch with the tour, booked early |
+| Something with four children | A farm with space, a short tour, a picnic |
+| Photos for an engagement | A place that allows shoots, on a weekday, with a permit |
+| To understand tea | A small farm that lets you pluck, wither and roll |
+| Two free hours | Drive through, cheese or coffee, a walk along a lane |
+
+## A message for booking
+
+> Hello, we'd like to come on Saturday 12 June, six adults and two children (4 and 9), one vegetarian. Is lunch included in the price, and is there a rate for residents? What time do we start, and what happens if it rains? How do we pay the deposit?
+
+Everything in one message, and you'll have everything in one reply. Ring the number on the farm's **own** website before you pay.
+
+## The day itself
+
+Leave half an hour earlier than you think. Fill up with fuel in town. Children go to the toilet before the talk. Leave your phone in your pocket for the first ten minutes and listen, because the story of how tea came to these hills is the best part. Eat slowly. Ask for the recipe. At three, when everybody goes to their cars, stay sitting for another
+quarter of an hour.
+
+## Tasting like a professional
+
+Pour three teas into white cups. First look at the **colour**: bright copper is good, dull brown isn't. Smell. Then slurp, loudly, so that air gets in. Is it brisk, almost pinching your cheeks? That's a strong black tea, made for milk. Flowery and light? That's better without. Purple tea with a few drops of lemon changes its colour, which delights children.
+
+## Make a proper cup at home
+
+One heaped teaspoon for each cup, water that's just boiling, three to four minutes, then strain. For Kenyan *chai*: half water and half milk, tea and sugar, bring to the boil **together**, let it rise once, strain. Keep tea in a tin away from coffee and spices, and use it within half a year.
+
+## What visitors should know about the work
+
+A plucker is paid by weight and stands outside in all weathers. Ask how much a kilo brings, how many kilos make a good day, and what happens in the cold months, when the bush hardly grows. You'll look at the price of a packet differently. Buy one there.
+
 ## Next
 
 - [Coffee and tea](/guides/coffee-and-tea-in-nairobi)

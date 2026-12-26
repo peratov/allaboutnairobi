@@ -79,6 +79,58 @@ A farm run by phone fails. You need a manager you trust, a camera, daily figures
 
 If land is short, consider [poultry](/guides/starting-a-poultry-farm-near-nairobi) or [small livestock and mushrooms](/guides/small-scale-farming-near-nairobi).
 
+## Three cows, one year: an example
+
+Two of the three are usually in milk. Together 26 litres a day, sold at KES 60:
+
+| | KES a month |
+| --- | --- |
+| Milk, 26 × 60 × 30 | 46,800 |
+| Fodder and hay | -16,000 |
+| Dairy meal and minerals | -11,000 |
+| Worker | -10,000 |
+| Vet, breeding, water, power | -4,500 |
+| **Left** | **5,300** |
+
+That's before the shed is paid off. If you grow your own fodder, or sell straight to neighbours at 75, it looks very different: 15 shillings more a litre is 11,700 a month. So work first on **feed** and **customers**, and only then on more cows.
+
+## Buying a heifer: what to look at
+
+1. See the mother milked, or her records.
+2. Feel all four quarters of the udder: soft, no lumps.
+3. Watch her walk on a hard floor.
+4. Clear eyes, a wet nose, a shiny coat, eating.
+5. Have a vet confirm that she's in calf, and how far.
+6. Vaccinations, treatments, last calving: on paper.
+7. Why's she being sold?
+
+Bring **your** vet, not the seller's. Pay after the check, and keep her apart from the others for two to three weeks.
+
+## The day, from five to seven
+
+| Time | |
+| --- | --- |
+| 5.00 | Clean, milk, weigh, write it down |
+| 6.00 | Milk leaves, feed, water |
+| 9.00 | Clean out, look at the feet and udders |
+| 1.00 | Feed, water, shade |
+| 4.30 | Milk again |
+| 6.30 | Feed for the night, a last look: is one in heat? |
+
+Every day. At Christmas too. Before you begin, know who'll do this when you or your worker are ill.
+
+## Making silage, in short
+
+Cut maize when the grain's doughy. Chop it to two or three centimetres. Fill bags or a pit fast, and tread out **all** the air. Seal it, weigh it down. Open after about six weeks. It should smell like vinegar and bread. If it's black or mouldy, throw it away, and don't give it to a cow that "will eat anything".
+
+## The calves
+
+A litre or two of the first milk within the first hours, and again the same day. Navel in iodine. A dry pen for each. Clean buckets. More calves die of dirty buckets than of anything else. A heifer calf you've raised well is your next cow, for less than half the price.
+
+## Stop or go on?
+
+After a year, look at your book. If a cow eats more than she brings, sell her, however sweet she is.
+
 ## Next
 
 - [Poultry farming](/guides/starting-a-poultry-farm-near-nairobi)

@@ -75,6 +75,36 @@ Nairobi](/guides/saccos-in-nairobi).
 Sources: [Nation on guarantors](https://nation.africa/kenya/news/guarantors-spend-sleepless-nights-as-kin-friends-default-374648);
 [DLA Piper Africa, the weight guarantors carry](https://www.dlapiperafrica.com/en/kenya/insights/2023/the-weight-loan-guarantors-carry.html).
 
+## What it could cost: an example
+
+Mary borrows KES 400,000 from her SACCO. Four guarantors promise 100,000 each. After a year she loses her job, and 280,000 is still open.
+
+| Step | KES |
+| --- | --- |
+| Still owed | 280,000 |
+| Her own deposits are taken first | -120,000 |
+| Left for the four guarantors | 160,000 |
+| **For each** | **40,000** |
+
+Grace's deposits were 150,000. 40,000 is gone, and she couldn't use the rest as security for her own loan while all this was going on. She can ask Mary for the 40,000, but Mary has no job.
+
+## How to say no, kindly
+
+- "I can't guarantee, but let me help you look at the budget."
+- "We've agreed at home not to sign for anybody."
+- "My deposits are already tied up."
+- "I'll give you 5,000 as a gift instead."
+
+The last one is often the best answer. You know what it costs you, and nobody owes anybody.
+
+## Your page on every guarantee
+
+Name, SACCO or bank, total loan, **my share**, first and last instalment, the other guarantors with their phone numbers, and a reminder every three months. When it's repaid, add the date of the release. Tell your husband or wife where this page is. A guarantee can outlive you and become a claim on what you leave.
+
+## For the borrower
+
+Call your guarantors **before** the bank does. "I've lost the job. This is what I've got, this is my plan, I'm seeing the SACCO on Monday. Will you come?" People forgive bad luck. What they don't forgive is reading it in a message from the lender.
+
 ## Next
 
 - [SACCOs](/guides/saccos-in-nairobi)

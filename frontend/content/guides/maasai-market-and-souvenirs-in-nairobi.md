@@ -70,6 +70,39 @@ Posting? See [Sending parcels](/guides/sending-parcels-in-kenya).
 
 Coffee, purple tea, macadamias and Kenyan chocolate from any supermarket cost less than at the airport, and everyone uses them. More ideas in [Gifts and flowers](/guides/gifts-and-flowers-in-nairobi).
 
+## One deal, from hello to goodbye
+
+An example, with a beaded belt:
+
+> "*Habari*, how much is this one?" "For you, 2,500." "It's beautiful. I was thinking of 800." "No, no! 2,000, it's handmade." "I can see that. 1,000." "Last price, 1,500." "If I take the bracelet too, 1,400 for both?" "...Okay, my friend. 1,400."
+
+Nobody got angry, both laughed, and both have done well. That's a good bargain. If you'd pay 1,400 gladly, it doesn't matter what the person beside you paid.
+
+## Plan your two hours
+
+- **Before you go:** write down who you're buying for. Ten names, ten ideas, one total.
+- **First half hour:** look only. Photograph the stalls you like, after asking.
+- **Next hour:** buy the big or fragile thing first, when you're fresh.
+- **Last half hour:** the small ones, all from one seller, for one price.
+
+Bring a cloth bag, water, small notes and a phone that's charged. Go before eleven, when it's cooler and the sellers want their first sale, which many believe brings luck for the day.
+
+## Which present for whom?
+
+| For | Idea |
+| --- | --- |
+| Colleagues | Small soapstone hearts or animals |
+| A teenager | Beaded bracelet, football shirt, recycled bag |
+| Parents | *Kikoy*, a carved bowl, tea and coffee |
+| Somebody with everything | A *kanga* with the right proverb |
+| Children | Flip-flop animals, a small drum |
+| Yourself | One good thing, not five |
+
+## Is it good quality?
+
+Turn it over. On a basket, look at the bottom and pull gently on the handles. Run a finger along beadwork: loose threads will go on loosening. Set a bowl on a table to see if it rocks. Smell a leather sandal. Wood with fresh cracks or that feels damp will split in a heated home. If you're unsure, ask,
+"**Who made this, and where?**" A person who knows will tell you with pleasure.
+
 ## Next
 
 - [Markets in Nairobi](/guides/markets-in-nairobi)

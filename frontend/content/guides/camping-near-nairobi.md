@@ -68,6 +68,55 @@ Never bring a **charcoal burner** into a tent, even for warmth. The gas kills pe
 
 Take all your rubbish home. Plastic bags are banned in Kenya, and single-use plastics are banned in parks. See [the plastic bag ban](/guides/plastic-bag-ban-in-kenya).
 
+## The first night out: a plan
+
+**Thursday:** put the tent up in the garden or on the roof. Is anything missing? Cook the stew, freeze it, and freeze two bottles of water.
+
+**Friday:** pack the car, with the tent **on top**, and leave early. Tent up before dark, and only then the first drink.
+
+**Saturday:** porridge, boats or bikes, a sleep in the shade, fire, stars.
+
+**Sunday:** let the tent dry, pack, lunch on the way, home by three.
+
+## What it costs: an example
+
+Two people at Naivasha, two nights, with hired gear:
+
+| | KES |
+| --- | --- |
+| Camping fee, 2 people × 2 nights at 1,000 | 4,000 |
+| Tent, mats, sleeping bags, stove | 5,000 |
+| Food and charcoal | 4,000 |
+| Fuel | 4,000 |
+| Firewood, tips, a boat ride shared | 3,000 |
+| **Together** | **20,000** |
+
+From the fourth trip on, owning a simple tent is cheaper. Buy the mat first, though. That's what decides whether you sleep.
+
+## Three meals that always work
+
+- **Friday:** the frozen stew, with bread
+- **Saturday morning:** eggs, avocado, coffee
+- **Saturday evening:** potatoes in foil in the embers (45 minutes), sausages, *kachumbari*
+
+Bring salt, oil, a sharp knife, matches in a dry jar, a tin opener and a big pot. Whatever you forget, your neighbours at the site will have.
+
+## Where to put the tent
+
+Flat, with your head slightly higher. Not in a hollow, where the water runs. Not under dead branches or a tree full of birds. With the door away from the wind and a wall towards the afternoon sun. Clear away stones and thorns with your hand, not your foot. Peg it properly even if there isn't any wind. There will be at three in the morning.
+
+## With children
+
+Let them help and give them a torch of their own. Agree on a line they may not cross after dark. A potty or a bucket saves you walking about at night. Extra socks, their own pillow, the cuddly toy. If someone cries at two, sleeping in the car is allowed too. The next morning they'll tell everyone how brave they were.
+
+## Leaving the fire
+
+Pour water over it, stir, pour again, and feel with the back of your hand. If it's warm, it's still alight. In dry months ask first if you may light one at all. Collecting wood in a park is usually forbidden, so buy it at the gate.
+
+## Noise
+
+Sound carries across water. Music off by ten. The best thing you'll hear out there is hippos, eating grass a few metres away, while you lie very still.
+
 ## Next
 
 - [Weekend getaways](/guides/weekend-getaways-from-nairobi)

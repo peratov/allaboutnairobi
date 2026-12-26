@@ -71,6 +71,45 @@ Ask tenants, "How many cuts a month, and how long?" Ask if the generator serves 
 
 Numbers and codes change. Kenya Power's own site, kplc.co.ke, has the current ones.
 
+## A message that gets through
+
+> Meter 14-xxxx-xxxx. Power off since 18:40 today in Kileleshwa, Othaya Road, Block C, near the Total station. The whole block and two neighbouring ones are affected. We heard a bang from the transformer beside the gate. Reference from my first report: 12345.
+
+Number, time, place, how many, what you saw. If you post it publicly, leave out the full meter number and your phone number.
+
+## The first ten minutes
+
+1. Look outside: only us?
+2. Look at the meter: lit? units left?
+3. Look at the switchboard: has anything tripped?
+4. Switch off the iron, cooker, heater and television, so that the surge doesn't hit them when it returns.
+5. Leave **one** lamp switched on. Then you'll see when it's back.
+6. Report it.
+7. Is someone in the lift? Don't force the doors. Ring the caretaker.
+
+## The fridge
+
+Keep it closed. If you know a long cut's coming, freeze bottles of water the day before and put them at the top. After four hours or so without power, throw out cooked rice, meat, fish and milk that have become warm. In the freezer, whatever still has ice crystals can be cooked or frozen again. Put a coin on a frozen cup of water: if it has sunk to the bottom when you come home from
+a journey, everything had thawed.
+
+## What does a backup cost? Three sizes
+
+| | Runs | About, in KES |
+| --- | --- | --- |
+| Small | Router and phone, for an evening | 4,000 to 8,000 |
+| Middle | Plus lamps, television, laptop | 40,000 to 90,000 |
+| Large | Plus the fridge, most of a home | From 200,000 |
+
+Rough sizes to start with. Add up the watts of what you really need and ask for two quotes. For most flats the small one solves nine out of ten cuts.
+
+## When it happens every week
+
+Keep a list on the fridge: date, from, to. After a month, write one letter as a building, with the list, all the meter numbers and signatures, asking for the transformer to be looked at. Send a copy to the regulator if nothing happens. One neat table does more than fifty angry posts.
+
+## Someone at home needs a machine
+
+Oxygen, a nebuliser, insulin in the fridge? Ask your doctor for a plan, and get a battery that you've **tested** for longer than the longest cut. Keep a cool bag ready. Know where you can go at two in the morning, and tell the neighbours.
+
 ## Next
 
 - [Kenya Power tokens](/guides/kenya-power-tokens)

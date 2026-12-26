@@ -3,7 +3,7 @@ title: Getting a Kenyan driving licence
 short_title: Driving licence
 description: Learning to drive and getting a smart driving licence through NTSA, and how foreigners convert a licence from home - the steps, documents and timing.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Driving licences in Kenya are issued by [[NTSA]] (the National Transport and
@@ -77,6 +77,48 @@ route covers cars and motorcycles; for lorries and buses expect a Kenyan test.
 Carry the licence whenever you drive. If a police officer asks, show it but keep
 hold of it if you can. See [Traffic offences](/guides/traffic-offences-and-fines-in-kenya)
 and [Driving in Nairobi](/guides/driving-in-nairobi).
+
+## From zero to a licence: a rough timetable
+
+| Weeks | You |
+| --- | --- |
+| 1 | Compare three schools, enrol, open the NTSA account, get the provisional licence |
+| 2 to 5 | Theory and lessons. Two shorter drives a week teach more than one long one. |
+| 6 | Mock test, in the area where the test is held |
+| 7 | The test |
+| 8 to 12 | Fingerprints, photo, card |
+
+## What the examiner looks at
+
+- the model town board: who goes first, which lane, what the sign means
+- mirrors **before** the indicator, and the indicator before you move
+- starting on a slope without rolling back
+- parking and reversing at walking pace
+- a seatbelt, both hands, no rush
+
+People mostly fail from nerves and from not looking round. Talk quietly through what you're doing. If you don't pass,
+ask what went wrong, book two lessons on exactly that, and try again.
+
+## After you pass
+
+You know the rules. You don't yet know Nairobi. Spend the first month on Sunday mornings: Uhuru Highway, one roundabout,
+one parking garage. Then a drive in the rain with someone calm beside you. Leave the matatus alone. They'll always win.
+
+## For foreigners: drive now, convert, or do neither?
+
+| You'll be here | Sensible |
+| --- | --- |
+| Two weeks | Your licence with an International Driving Permit, or a driver |
+| Six months | Start the conversion in the first month |
+| Years | Convert, and tell your insurer the new number |
+
+Ask your **insurer** in writing whether it accepts your foreign licence, and until when. After an accident that's the
+only answer that counts.
+
+## Lost, stolen or wrong
+
+Report a loss to the police, then apply for a replacement in your NTSA account. If the name or date of birth is wrong on
+the card, take it up before you use it: it has to match your ID at every police stop and with every claim.
 
 ## Next
 

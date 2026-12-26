@@ -3,7 +3,7 @@ title: Company annual returns in Kenya
 short_title: Company annual returns
 description: How to file a Kenyan company's annual return (CR29) on eCitizen, what else a company must file every year, and how to avoid being struck off the register.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Every limited company in Kenya must file an **annual return** with the
@@ -83,6 +83,40 @@ Banks, tender boards and buyers check the register. An out-of-date CR12 can hold
 up a loan or a contract for weeks. If the company has been struck off, its bank
 account can be frozen, and bringing it back means an application and possibly a
 court.
+
+## Before you press submit
+
+Have these beside you: the certificate of incorporation, the latest CR12, each director's ID, KRA PIN,
+phone and email, the number of shares each person holds, and the registered office with its postal address.
+
+Then compare them with what the system shows. The mistakes that come back are always the same:
+
+- a director who left in 2022 and is still listed
+- shares that were sold with a handshake and never filed
+- an email belonging to the agent who registered the company
+- names that differ from the ID by one letter
+
+## Who does it, and what it costs
+
+A small company with nothing to change can do it alone in under an hour. Use an accountant or company
+secretary when shares have moved, a director has died, or several years are missing. Ask for the
+government fee and **their** fee as separate figures, and ask for the official receipt.
+
+## Keep trading, or close it?
+
+| Your company | Sensible choice |
+| --- | --- |
+| Trading, even a little | File every year |
+| Resting, but you want the name or a contract back | File, with nil tax returns |
+| Finished, no debts, nothing owned | Apply to have it struck off properly |
+| Finished, but it owes money | Speak to an accountant or lawyer first |
+
+## Questions people ask
+
+- **We made no money. Do we still file?** Yes. The return is about who owns and runs the company.
+- **We registered this year. When is the first one?** After the first anniversary on the certificate.
+- **Is this the same as the KRA return?** No. One goes to the business registry and the other to the tax office. Doing one doesn't do the other.
+- **Do business names file it?** No, this one is for companies. A business name has its own, lighter rules.
 
 ## Next
 

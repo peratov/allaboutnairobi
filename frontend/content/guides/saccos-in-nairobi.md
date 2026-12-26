@@ -3,7 +3,7 @@ title: SACCOs in Nairobi - how they work and how to choose one
 short_title: SACCOs
 description: How savings and credit co-operatives work in Kenya - saving, borrowing a multiple of your deposits, dividends, the regulator, and how to choose a safe SACCO.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 **SACCOs** (savings and credit co-operative societies) are one of the main
@@ -87,6 +87,43 @@ Employers sometimes deduct SACCO money from pay and don't send it, and then loan
 show as unpaid. Check your SACCO statement each quarter against your payslip. If
 they differ, write to both HR and the SACCO. If the SACCO doesn't answer, complain
 to SASRA.
+
+## Three SACCOs, which one?
+
+| | At work | Open to all | Savings only |
+| --- | --- | --- | --- |
+| Joining | Easy, through payroll | Online, with ID and PIN | Through a group or trade |
+| Paying in | Taken from salary | Standing order or M-Pesa | By hand |
+| Supervised by | SASRA, usually | SASRA | SASRA or the co-operatives office |
+| Loans | Fast; colleagues guarantee | You need guarantors who are members | Smaller |
+| If you change jobs | Ask what happens | No change | No change |
+
+Many people have one at work for loans and nothing else. That's enough. Two half-used SACCOs give you two small limits.
+
+## What a loan costs
+
+SACCO loans are often quoted at **1% a month on the reducing balance**. On KES 300,000 over 36 months that's about 9,960 a month and roughly 58,700 in
+interest. A loan at "1% a month flat" sounds the same and costs 108,000. Always ask, "Is that on the balance that's left?" Then add insurance and processing
+fees. Try your own figures in the [loan repayment calculator](/tools/loan-repayment-calculator).
+
+## Asked to be a guarantor
+
+Say, "Let me look at my own plans first." Then ask how much of it falls on **you**, who the others are, and what happens if the person loses their job. Your
+own deposits are tied up until the loan is paid, and may stop you borrowing. If you say no, say it early and kindly. If you say yes, ask for a message each
+month that the instalment has gone out.
+
+## Leaving
+
+1. Pay off the loan, or have it set against your deposits.
+2. Free yourself as a guarantor: somebody else must take your place.
+3. Give notice in writing, and keep a stamped copy.
+4. Ask for the date the deposits will be paid. Sixty days or more is common.
+5. Shares are normally sold to another member. Ask the office who's looking.
+
+## At the annual meeting
+
+Go once. Look at three things: how much of the loans aren't being repaid, whether the dividend was paid out of earnings or borrowed money, and whether questions are
+welcome. A SACCO where nobody dares to ask isn't a safe one.
 
 ## Next
 

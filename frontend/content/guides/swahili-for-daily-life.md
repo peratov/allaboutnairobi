@@ -3,7 +3,7 @@ title: Swahili for daily life in Nairobi
 short_title: Swahili basics
 description: The Swahili and Sheng you will actually use in Nairobi - greetings, matatus, shopping, numbers and a few phrases that make everything friendlier.
 date_created: 2026-09-23
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 English is an official language and widely spoken in Nairobi, so you can live
@@ -123,6 +123,48 @@ Jumatatu (Monday), Jumanne, Jumatano, Alhamisi, Ijumaa (Friday), Jumamosi, Jumap
 | Sielewi | I don't understand |
 | Sema pole pole, tafadhali | Please speak slowly |
 | Wacha! | Stop that! |
+
+## How the sentences are built
+
+Swahili puts who, when and what into one word. **Ni-na-soma**: I, now, read.
+
+| Who | | When | |
+| --- | --- | --- | --- |
+| ni- | I | -na- | now |
+| u- | you | -li- | in the past |
+| a- | he or she | -ta- | will |
+| tu- | we | -me- | has just done |
+| wa- | they | | |
+
+So *ninaenda* is "I'm going", *nitaenda* "I'll go", *alienda* "he or she went", *tumefika* "we've arrived". For "not" with "I", it starts with *si-*: *sijui*, I don't know. With those ten pieces and
+twenty verbs you can say a great deal.
+
+## Twenty verbs to start with
+
+*kwenda* go, *kuja* come, *kula* eat, *kunywa* drink, *kulala* sleep, *kununua* buy, *kuuza* sell, *kulipa* pay, *kutaka* want, *kupenda* like, *kujua* know, *kusema* say, *kusikia* hear,
+*kuona* see, *kusaidia* help, *kungoja* wait, *kufungua* open, *kufunga* close, *kuosha* wash, *kupika* cook.
+
+## At home, with someone who works for you
+
+| Swahili | Meaning |
+| --- | --- |
+| Umelalaje? | How did you sleep? |
+| Tafadhali osha vyombo | Please wash the dishes |
+| Mtoto amekula? | Has the child eaten? |
+| Funga mlango | Close the door |
+| Tutaonana kesho | See you tomorrow |
+| Asante kwa kazi nzuri | Thank you for your good work |
+
+*Tafadhali* and *asante* belong in there. Orders without them sound harder than you mean.
+
+## Four weeks, ten minutes a day
+
+1. **Greetings.** Use them with every person you meet, and wait for the answer.
+2. **Numbers and prices.** Ask at the market even when you can read the price.
+3. **Verbs.** Say what you're doing while you do it: *ninapika, ninaosha*.
+4. **Questions.** *Wapi, lini, nani, nini, kwa nini, ngapi*: where, when, who, what, why, how many.
+
+If people answer in English, say "*Najifunza Kiswahili*", I'm learning Swahili. They'll slow down, smile and correct you.
 
 ## Next
 

@@ -82,6 +82,43 @@ document behind it" is hard to brush off.
 Source: the [Access to Information Act](https://new.kenyalaw.org/akn/ke/act/2016/31/eng@2022-12-31),
 Kenya Law.
 
+## A request you can copy
+
+> To the Information Access Officer, [name of the county]
+>
+> Under the Access to Information Act, 2016, please send me these records about the borehole at [school], financial year 2025/26:
+>
+> 1. the contract and the name of the contractor
+> 2. the amounts paid, with dates
+> 3. the completion certificate
+>
+> A PDF by email is enough. My ID number is ... and my phone number ...
+
+Three points, one project, one year. If you ask for everything, you'll be waiting for everything.
+
+## What other people have asked for
+
+- how bursary money in their ward was shared out
+- why a building beside a river was approved
+- how many doctors a county hospital has, and how many it should have
+- the marks and the scoring for a tender they lost
+- their own file at a former employer in the public service
+
+## Follow it up
+
+| Day | Do |
+| --- | --- |
+| 1 | Send it, save the proof |
+| 7 | Ring: has it reached the right desk? |
+| 21 | Nothing? Write once more, "the 21 days have passed" |
+| 22 to 51 | Apply for a review, with copies |
+
+Make a note of the thirtieth day in red. After that you have to explain why you're late.
+
+## When the answer comes
+
+Read whether it answers **every** point. If pages are missing or blacked out, ask for the reason for each. Thank the officer by name: next time you'll have someone who knows you. And share what you've learned with the people it concerns, such as the parents, the neighbours or the local radio station.
+
 ## Next
 
 - [The Ombudsman](/guides/complaining-to-the-ombudsman-in-kenya)

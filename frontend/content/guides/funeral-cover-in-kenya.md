@@ -83,6 +83,52 @@ insurance](/guides/life-insurance-in-kenya) as well.
 Sources: policy documents from [Britam](https://connect.britam.com/our-products/group-last-expense)
 and [Old Mutual](https://www.oldmutual.co.ke/personal/insure/diaspora-last-expense/).
 
+## What the sum has to cover: an example
+
+| | KES |
+| --- | --- |
+| Mortuary, eight days | 16,000 |
+| Coffin | 35,000 |
+| Hearse to Kisii and a van for the family | 55,000 |
+| Tent, chairs, sound | 25,000 |
+| Food for 250 | 75,000 |
+| Grave, programme, small things | 24,000 |
+| **Together** | **230,000** |
+
+Now ask what your welfare group and your job would pay. Say that's 90,000. Then you need cover for about 140,000, not half a million. Buy for the **gap**.
+
+## Reading two offers side by side
+
+| Ask | Offer A | Offer B |
+| --- | --- | --- |
+| Premium for a year | | |
+| Sum for me, for a parent | | |
+| Waiting time for parents | | |
+| Oldest age to join, age when it ends | | |
+| Can my in-laws be added? | | |
+| What if I pay a week late? | | |
+
+Fill it in with the agent sitting there, and have them sign it. Whoever doesn't want to write it down has just answered you.
+
+## The night it happens
+
+Somebody has to do this, so decide today who. Call the insurer. Write down the time and the name. Get the notification from the hospital. Take a photograph of the ID. Ask, "What else do you need, so that it's paid tomorrow?" Send everything in **one** email. While it's being dealt with, don't sign a loan. Ask the mortuary and the coffin
+maker if they'd wait for the insurer's letter. Many do.
+
+## Common reasons for a "no"
+
+- The premium for the month was missing.
+- Father's age was wrong by three years on the form.
+- The illness was known and not mentioned.
+- Death came within the waiting time.
+- Nobody claimed for a year.
+
+If you think it's wrong, ask for the reason in writing with the clause, answer it, and then go to the regulator.
+
+## Tell the family
+
+One page in the metal box and a photo in the family group: company, policy number, who's covered, whom to call. Look at it every January. Have you got married, had a child, lost someone? Then the list has to change.
+
 ## Next
 
 - [Funerals in Kenya](/guides/funerals-in-kenya)

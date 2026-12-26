@@ -66,6 +66,47 @@ The falls suit any age, with a hand held. The walk is too long for under-tens, b
 
 If you have a car and a free Saturday, yes. If you are in Kenya for a week, go to [Lake Naivasha](/guides/lake-naivasha-from-nairobi) and Hell's Gate first.
 
+## What a day costs: an example
+
+For four people in one car, without the park fee, which you should look up:
+
+| | KES |
+| --- | --- |
+| Fuel, about 170 kilometres | 3,000 |
+| Falls: entry for four, and the car | 1,200 |
+| Guide at the falls | 500 |
+| Ranger on the mountain | 1,500 to 2,500 |
+| Picnic from the supermarket | 2,000 |
+| **Together** | **8,200 to 9,200** |
+
+Shared, that's not much more than a cinema evening with food.
+
+## Two shorter versions
+
+**Only the falls:** leave at eight, be there by half past nine, an hour of looking, then lunch in Thika and home by three. Good with grandparents and small children.
+
+**Only the mountain:** at the gate by eight. Walk up at your own pace, eat on top, down by two. Good for a hiking group that wants to train without the crowds on Longonot.
+
+## Is the water high or low?
+
+The falls depend on rain in **Nairobi**, not in Thika. Two days after a big storm in the city it's all brown thunder, and the rocks nearest the edge are under water. In February you can see the separate falls and walk further out. Both are worth seeing. Ring a local guide the day before and ask, "How's the river?"
+
+## On the mountain
+
+The track winds up through forest, so there's shade, but it's steady climbing. Keep close to the ranger, talk quietly, and let them go first round corners. If they raise a hand, stand still. Buffalo mostly leave if you give them time. Near the top it opens out into moorland-like scrub, with wind. Put on your jacket before you sit down.
+
+## Mistakes people make
+
+- Going to the falls first and reaching the park too late to walk
+- White shoes
+- Relying on being able to pay at the gate without a signal. Pay the evening before.
+- Paying a "guide" on the road before you've reached the entrance
+- Letting children play near the edge while someone takes a photograph
+
+## By matatu
+
+It can be done if you choose **one** of the two. Start before seven. Keep the number of the boda rider who brought you, and agree on when he'll come back. The last matatus towards Thika leave earlier than you'd think.
+
 ## Next
 
 - [Hiking](/guides/hiking-near-nairobi)

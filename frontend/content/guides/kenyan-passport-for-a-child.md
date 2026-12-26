@@ -85,6 +85,43 @@ Sources: [Eastleigh Voice on children's passports](https://eastleighvoice.co.ke/
 [Kenya Embassy, Addis Ababa, on minors](https://www.kenyaembassyaddis.org/services/consular-services/passport-application-for-minors/).
 Check the list on eCitizen on the day, because it changes.
 
+## Three families
+
+**Both parents here.** Grace fills in the form on a Sunday, James signs the consent the same evening. A colleague who qualifies signs as recommender on Monday. Both go with the baby to the appointment. Nothing's missing.
+
+**Father working in Qatar.** He sends a signed letter with a copy of his passport. The mother asks immigration **before** the appointment if it has to be witnessed at the mission. It does. That takes two weeks, which she'd have lost otherwise.
+
+**Mother alone, no father on the birth certificate.** She brings the certificate as it is. Nobody can ask for the consent of someone who isn't on it, but she asks at the counter what else they'd like to see, and brings her own ID in original.
+
+These are examples. Your own case depends on your papers and on the officer's list.
+
+## When to begin
+
+Count back from the flight:
+
+| Before you fly | |
+| --- | --- |
+| 4 months | Birth certificate, names compared with your IDs |
+| 3 months | Application, consent, appointment |
+| 2 months | Passport in your hand. **Now** the visa. |
+| 1 month | Consent letter for the journey, vaccinations |
+
+Many countries want a passport that's valid for another six months and has empty pages. Don't buy tickets that can't be changed before you're holding it.
+
+## The day at Nyayo House
+
+- Originals in one folder, copies in another, in the order on the list.
+- Nappies, a bottle, a quiet toy. A pushchair is a nuisance in the lift.
+- Dress the child in something dark with a collar if the photo is taken there. Hair out of the eyes.
+- If the child cries, ask for five minutes. The officers have children too.
+- Before you leave, read the name, the date of birth and the spelling on the slip.
+
+## A consent letter for travelling
+
+> I, [name, ID], father of [child, date of birth, passport number], agree that she travels with her mother [name, passport] to [country] from [date] to [date]. They will stay at [address]. You can reach me on [number].
+
+Sign it, attach a copy of your ID, and ask the airline whether it has to be witnessed. Carry two copies.
+
 ## Next
 
 - [Getting a passport](/guides/applying-for-a-kenyan-passport)

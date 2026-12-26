@@ -56,6 +56,43 @@ There is everything from hostels on Kilifi creek to old-fashioned beach hotels a
 
 For an even slower coast, go on to [Lamu](/guides/lamu-from-nairobi).
 
+## Four days, two ways
+
+| | Slow | Curious |
+| --- | --- | --- |
+| Day 1 | Fly in, straight to the beach | Fly in, old town of Malindi, on to Watamu |
+| Day 2 | Snorkelling, hammock | Forest at six with a bird guide, Gede, beach |
+| Day 3 | Walk on the sandbank at low tide, Mida Creek at sunset | Marine park in the morning, Marafa at four |
+| Day 4 | Swim, lunch, flight | Kilifi creek for lunch, home from Mombasa |
+
+## What two people might spend
+
+An example for three nights outside the holidays: flights 30,000, room 24,000, food 15,000, boat with park fees 9,000, tuk-tuks and guides 7,000. **About 85,000.** By night bus and in a hostel in Kilifi, half of that or less. Look up fares and fees for your own dates.
+
+## Reading the tide
+
+Everything here hangs on it. Look at a table for the day and write two times on your hand.
+
+- **Two hours before to two after low tide:** snorkelling, sandbanks, rock pools
+- **Around high tide:** swimming, paddling, dhow
+- **At new and full moon** the difference is greatest: a long way out, and right up to the wall
+
+Ask your host which hour is best for their bay. They all know, and nobody puts it on the website.
+
+## On the boat
+
+Agree on the price for the whole boat, with or without park fee, masks and fruit. Count the life jackets before you get in. Wear a T-shirt in the water, because that's where backs burn. Don't stand on anything alive. Don't feed the fish, whatever the captain has brought. If you feel sick, look at the horizon and sit at the back.
+
+## With children
+
+Watamu is the easiest of the three. The bays are shallow, and there's sand to dig in, turtles and an ice cream. In the ruins at Gede they can climb about a bit and look for monkeys. Bring shoes for the reef, a net and a thin long-sleeved shirt. Save Marafa for those over seven: it's hot, and there are steps.
+
+## Questions people ask
+
+- **Is it safe?** In the towns, as elsewhere at the coast. Check your government's advice for the areas further north before you go on to Lamu by road.
+- **Do I need a car?** No. Tuk-tuks for short trips, a driver for a day.
+- **Kitesurfing?** Yes, in Kilifi and Watamu, when the wind's steady.
+
 ## Next
 
 - [Diani Beach](/guides/diani-from-nairobi)

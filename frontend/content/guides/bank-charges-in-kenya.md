@@ -72,6 +72,37 @@ Open the new account, move your salary and standing orders, leave a little in th
 one for two months to catch stragglers, then **close it in writing**. The [bank account
 finder](/tools/bank-account-finder) compares what the main banks offer.
 
+## A year of charges, added up
+
+An example of an ordinary account, with invented but realistic amounts:
+
+| | A month | A year |
+| --- | --- | --- |
+| Ledger fee | 150 | 1,800 |
+| Eight withdrawals at other banks' machines | 1,600 | 19,200 |
+| Six transfers to M-Pesa | 300 | 3,600 |
+| SMS alerts | 60 | 720 |
+| Yearly card fee | | 600 |
+| **Together** | | **25,920** |
+
+Two changes, using the bank's own machine twice a month and paying by till, would remove most of it. Look for **your** largest line and start there.
+
+## What to ask when you open an account
+
+1. What will this account cost me if I do nothing for a year?
+2. What happens if the balance goes below the minimum?
+3. How many withdrawals are free?
+4. What does a certified statement cost?
+5. Is there a fee to close it?
+
+Ask for the answers by email. "Free" on a poster usually means the monthly fee and nothing else.
+
+## Questions people ask
+
+- **Can they charge me when the balance is zero?** Some accounts go negative and collect later. Close what you don't use.
+- **Why two charges for one payment?** The second is often excise duty, or the other bank's own fee.
+- **Is a digital account safe?** Look at who holds the licence. If it's a bank supervised by the Central Bank, the same rules apply.
+
 ## Next
 
 - [Opening a bank account](/guides/opening-a-bank-account)

@@ -3,7 +3,7 @@ title: Visiting Kenya's national parks - fees and rules
 short_title: Visiting national parks
 description: How visiting a Kenya Wildlife Service park works - citizen and resident rates, paying cashless online or by M-Pesa, booking, park rules, and saving money.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya's national parks and reserves - from **Nairobi National Park** on the
@@ -87,6 +87,42 @@ or a permit for residents - as rangers check.
 ## If the car breaks down
 
 Stay inside, even if you can see a lodge. Call the number on your gate receipt, or ask the next vehicle to tell the rangers. People are hurt when they get out to push or to take a better photo.
+
+## What a day costs, for a car of four
+
+An example. Look up today's rates and put them in:
+
+| | Residents | Visitors |
+| --- | --- | --- |
+| Entry, four adults | 4 x resident rate | 4 x non-resident rate |
+| Vehicle | Once | Once |
+| Fuel | Shared | Shared, or in the tour price |
+| Guide, half a day | Optional | Often included |
+| Picnic | From home | From the hotel |
+
+For residents, fuel is often dearer than the entry. For visitors, the entry is the largest line. That's why **a third day in one park** isn't cheap for them, and two parks in one day is money wasted.
+
+## Hour by hour
+
+- **6:00** At the gate as it opens. Predators are still about, and the light is soft.
+- **9:30** Breakfast at a picnic site, with the food in a closed box because of the monkeys.
+- **11:00 to 15:00** Heat. Animals lie in the shade. Rest, or watch a waterhole.
+- **16:00** Second drive.
+- **18:00** Turn round in good time. You need to be **outside** when the gate shuts.
+
+## Seeing more
+
+Drive slowly. Stop often, engine off, and look for five minutes at one place. Look for what's wrong in the picture: an ear, a tail, all the antelopes staring one way. Ask the car coming towards you. Sit with elephants instead of
+hunting for a lion. If ten cars are already around a cheetah, don't be the eleventh.
+
+## Your own car: where is it enough?
+
+Nairobi, Nakuru and Hell's Gate are usually fine in a normal car when it's dry. Amboseli and the Tsavos want more ground clearance. After rain, or for the Mara, you want four-wheel drive and someone who can use it. Let a little air out of the
+tyres on sand, and carry a pump.
+
+## With small children
+
+Half a day is enough. A window seat, their own binoculars (a toy pair will do), a list of ten animals to tick, and something to eat every hour. Nobody hangs out of the roof. Walking safaris and night drives have a minimum age, so ask.
 
 ## Next
 

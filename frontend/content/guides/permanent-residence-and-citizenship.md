@@ -3,7 +3,7 @@ title: Permanent residence and citizenship in Kenya
 short_title: Permanent residence and citizenship
 description: How foreigners become permanent residents or citizens of Kenya - the main routes through work, marriage and descent, requirements, and applying on eFNS.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Long-term foreign residents, spouses of Kenyans and people of Kenyan descent
@@ -93,6 +93,41 @@ It's usually friendly and in English, with some Swahili. You may be asked about 
 ## After you apply
 
 Keep your existing permit valid while you wait. An application isn't permission to stay. Note the reference, check the portal monthly, and don't pay anyone who says they can move your file.
+
+## Three people, three routes
+
+**Anna, married to a Kenyan for four years.** She lives on a dependant's pass. She can apply for permanent residence now, and wait for citizenship until
+the seventh year. The first ends her dependence on a permit, so she does both, one after the other.
+
+**Ravi, on work permits for eight years.** He checks that there's no gap, that he wasn't away too long in the last three years, and that all his tax
+returns are in. He finds a missing return for 2021 and files it before he applies.
+
+**Grace, born in London to a Kenyan mother.** She may already be Kenyan **by birth**, through her mother. That isn't an application to become a citizen but to
+have it recognised. She needs her mother's Kenyan ID or birth certificate and her own.
+
+If you're like Grace, read [Dual citizenship for Kenyans](/guides/dual-citizenship-for-kenyans) first.
+
+## Check your own file
+
+- [ ] Passports, old and new, with every stamp
+- [ ] All permits and passes, in order, with **no day missing**
+- [ ] A list of trips out of Kenya, with dates
+- [ ] Police clearance from here, and from countries you lived in, if asked
+- [ ] Tax compliance certificate
+- [ ] Marriage certificate, registered
+- [ ] Two or three letters from people who know your work here
+- [ ] The CV of your life in Kenya, on one page
+
+## Will I lose my old nationality?
+
+Ask your **own embassy, in writing, before you apply**. Some countries end your citizenship on the day you take another. Others want to be asked first. A few
+don't mind. Think as well about inheritance, pension, military service and your children.
+
+## If it's refused, or nobody answers
+
+Ask for the reason and the way to appeal. Often a document is missing, or a gap in the permits wasn't explained. Correct that, and apply again. If there's no
+answer after many months, write to the Directorate with your reference, then to the Ombudsman. See
+[Complaining about a public office](/guides/nairobi-county-services#complaints-and-help).
 
 ## Next
 

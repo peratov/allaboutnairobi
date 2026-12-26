@@ -74,6 +74,43 @@ and check the access road is on the map, not just on the ground.
 Rent sources: [The Kenya Times, 2026](https://thekenyatimes.com/lifestyle/affordable-places-to-rent-outside-nairobi-with-easy-access-to-cbd/);
 [Money254](https://www.money254.co.ke/post/rent-prices-across-9-estates-along-thika-road-money-management).
 
+## A student's month: an example
+
+| KES | Alone in a bedsitter | Sharing a one-bedroom |
+| --- | --- | --- |
+| Rent | 7,500 | 5,500 |
+| Power, water | 1,000 | 700 |
+| Internet | 1,000 | 600 |
+| Food, mostly cooked at home | 7,000 | 6,000 |
+| Transport, printing | 1,500 | 1,500 |
+| **Together** | **18,000** | **14,300** |
+
+Over a semester of four months, sharing saves nearly 15,000. That's a used laptop. The price is somebody else's alarm clock.
+
+## An agreement between flatmates
+
+Write these down on the first evening, while you still like each other:
+
+1. Who's on the contract, and who paid how much of the deposit
+2. The day the rent goes into one hand
+3. Cooking together or separately, and who does the washing-up
+4. How often friends may stay the night
+5. Quiet hours in exam week
+6. What happens if one moves out in the middle of the semester
+
+## Finding a room in a day
+
+Come on a weekday outside term. Start at the gate you'll use most and walk outwards for 15 minutes. Read the boards, ring the caretakers, and look at eight rooms. In each one: tap, light switch, socket, lock, window, a picture of the meter. Drink a tea downstairs and ask the person selling it, "Which block would you send your
+daughter to?" Go back to the best two after dark.
+
+## For parents
+
+Ask to see the room, not the brochure. Pay the landlord's account or till, and keep the receipt. Get the caretaker's number, and one flatmate's. Agree on an amount for each month and on what it's for. And let them make small mistakes: running out of money on the 24th is a lesson that only costs a few plates of beans.
+
+## Living here without studying
+
+It works if your job's in Juja, Thika or at home. Look south of the highway or towards Kalimoni, away from the gates. You'll have cheap food, repairs and haircuts and lots of young people who'd be glad to earn something by tutoring your children. The long holidays are wonderfully quiet.
+
 ## Next
 
 - [Student accommodation](/guides/student-accommodation-in-nairobi)

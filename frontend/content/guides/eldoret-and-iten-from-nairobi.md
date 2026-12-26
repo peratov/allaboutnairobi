@@ -62,6 +62,50 @@ The main towns and Iten are calm. Some of the **northern Kerio Valley** has catt
 
 Two nights, so that you get two mornings. One of them should be a Tuesday, a Thursday or a Sunday.
 
+## A long weekend in Iten
+
+| | |
+| --- | --- |
+| Friday | Morning flight, taxi up, a **slow** walk to the viewpoint, early dinner |
+| Saturday | 6am at the junction, watch or jog, *chai* and *mandazi*, afternoon in the Kerio Valley |
+| Sunday | See the long run off, breakfast, flight home |
+
+If you can choose your days, come from Wednesday to Friday instead. Then you'll have the big *fartlek* on the Thursday.
+
+## Running with them, the right way
+
+- Ask your guest house for someone who runs with visitors. Agree on the pace: "**Seven** minutes a kilometre, please."
+- Start at the back and stay there. Nobody minds, and everybody's friendly.
+- Keep left, let groups pass, don't stop in the middle of the road.
+- No headphones, because you won't hear the lorries.
+- Pay for pacing or a massage. That's how many younger runners finance their dream.
+
+## What it costs: an example
+
+Two people, three nights, without flights: taxi both ways 7,000, camp with full board 27,000, a guide for two runs 3,000, day trip to the valley 8,000. **About 45,000.** In a simple guest house, eating at the junction, it's half that.
+
+## A first week for runners
+
+| Day | |
+| --- | --- |
+| 1 | Walk 40 minutes |
+| 2 | Jog 30, very slowly |
+| 3 | Jog 40, or rest |
+| 4 | 50 minutes easy, with others |
+| 5 | Rest, valley, food |
+| 6 | An hour, a few short hills |
+| 7 | Watch the long run. Join in for the first five kilometres. |
+
+If your resting pulse in the morning is much higher than at home, have a day off. If you've got a headache, feel sick or are short of breath **at rest**, stop, and go down if it doesn't pass.
+
+## If you don't run at all
+
+Come for the edge of the world. Sit at the viewpoint at five in the afternoon. Buy honey and mangoes down in the valley. Drink fermented milk with ash, *mursik*, which champions are given at the airport. Talk to the person beside you: chances are they've got a cousin with a medal.
+
+## Good to pack
+
+Two pairs of running shoes, as one will be wet. A fleece, a hat, sun cream. Cash. A present for your running partner, such as a good pair of socks. And patience with yourself: everyone there is faster than you. That's rather the point.
+
 ## Next
 
 - [Running](/guides/running-in-nairobi)

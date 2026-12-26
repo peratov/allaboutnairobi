@@ -3,7 +3,7 @@ title: Protests in Nairobi - your rights and safety
 short_title: Protests and demonstrations
 description: The right to protest in Kenya, notifying the police, joining a protest safely, getting around when demonstrations disrupt Nairobi, and if you're arrested.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenya's Constitution protects the right to **assemble, demonstrate, picket
@@ -78,6 +78,37 @@ Old videos circulate as new on every protest day. Look for a landmark, the weath
 ## Property damaged in unrest
 
 Ordinary home, shop and motor policies often exclude riot damage unless you paid for "political violence and terrorism" cover. Check yours before you need it. See [Business insurance](/guides/business-insurance-in-kenya) and [Car insurance](/guides/car-insurance-in-kenya).
+
+## You're in the CBD and it begins
+
+1. **Leave early**, not when you hear the first bang. Shops pulling their shutters down is the sign.
+2. Walk away from the crowd, sideways, not ahead of it. Uhuru Park, Parliament Road, Kenyatta Avenue and Moi Avenue are the usual places.
+3. Caught between them? Go into a building: a hotel, a bank, a mall. Stay away from the glass.
+4. Don't film the police from close by, and don't run.
+5. Message one person: where you are, which way you're going.
+6. Look for transport **outside** the centre. Walk to Ngara, Upper Hill or Westlands and take a ride from there.
+
+## Tear gas
+
+It burns the eyes, nose and throat, and feels worse than it is. Get out of the cloud into moving air, uphill if you can. Take out contact lenses, with clean
+hands. Rinse the eyes with plenty of **plain water**. Put the clothes in a bag and shower with cool water, not hot. Fifteen to thirty minutes later most
+people feel better. Someone with asthma, a baby or an older person should be seen by a doctor. In a flat, close the windows and put a wet towel along the
+door.
+
+## Parents of teenagers and students
+
+Forbidding it often just means they don't tell you. Agree on this instead: who they're with, a time to check in, an exit, and that they can call you **without a
+quarrel**. Write a phone number on their arm. If a child isn't home, ring friends first, then the nearest stations, then a legal aid line.
+
+## If somebody is arrested
+
+Note the name, the ID number, the time, the place and what they were wearing. Go to the station with their ID and, if you can, a lawyer. Ask for the entry in
+the Occurrence Book. If nobody will say where they are, contact IPOA and human rights groups at once, and keep a record of whom you spoke to.
+
+## At work
+
+A good employer decides the day before, not at noon. Agree on who can work from home, how people get back, and that nobody loses pay for staying away
+from danger. Send people home **before** the matatus stop.
 
 ## Next
 

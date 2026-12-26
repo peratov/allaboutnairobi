@@ -3,7 +3,7 @@ title: Coworking spaces in Nairobi and what they cost
 short_title: Coworking spaces
 description: Coworking in Nairobi - where the spaces are, day passes vs dedicated desks vs private offices, what's included, and what to check for reliable work.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi has a large coworking scene, driven by startups, remote workers and
@@ -83,6 +83,39 @@ A tour at 10am tells you nothing. On your trial day:
 A desk in Nairobi does not give you the right to work here. See
 [Class N permit](/guides/class-n-digital-nomad-permit) and
 [Working remotely](/guides/working-remotely-from-nairobi).
+
+## Which membership pays off?
+
+Work out the price per day you really go. With example prices of 2,000 for a day pass, 15,000 for a hot
+desk and 25,000 for your own desk:
+
+| Days a month | Sensible choice | A day costs |
+| --- | --- | --- |
+| 3 | Day passes | 2,000 |
+| 8 | Hot desk, just | 1,875 |
+| 16 | Hot desk | about 940 |
+| 20, with a monitor to leave there | Own desk | 1,250 |
+
+Then add the travel. A cheaper desk that needs two rides a day isn't cheaper.
+
+## Pick the space by the work
+
+- **Calls all day:** count the phone booths and ask how they're shared out at 4pm, when Europe and America are both awake.
+- **Writing or code:** ask for a quiet room, and sit in it for an hour.
+- **Meeting clients:** look at reception, the toilets and the parking with a client's eyes.
+- **A team of four:** compare a private room with a small office. The office is cheaper per metre, but you pay for internet, cleaning, power and furniture.
+- **Company address only:** ask whether the county and the bank accept a virtual office from them.
+
+## Meeting people there
+
+A coworking space sells company as much as internet. Go to the Thursday drinks or the founders' breakfast
+once. Say what you do in one sentence. Many people in Nairobi find their next client two desks away, and a
+quiet space where nobody speaks may be the wrong one if you've just arrived.
+
+## Small manners
+
+Take calls away from the desks. Don't book a room and leave it empty. Wash your cup. Use headphones, and
+lock your laptop when you go for lunch, even among friends.
 
 ## Next
 

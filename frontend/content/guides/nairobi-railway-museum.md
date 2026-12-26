@@ -56,6 +56,48 @@ Combine it with a look at the **1899 station**, still used by [commuter trains](
 
 It suits train lovers, children from about four, photographers and anyone who wants to know why the city is here. If you want polished displays, you may be disappointed. Go in the morning, when it is cool. In rain, half of it is a puddle.
 
+## A trail for children
+
+Give them this list and a pencil:
+
+1. Find an engine with **more than ten wheels** on one side.
+2. Where did the driver stand, and where did the man with the shovel?
+3. Find a bell, a lamp and a whistle.
+4. How many people could sleep in one compartment?
+5. Which engine has a name? Write it down.
+6. Look for the seat at the very front of an engine. Would you have sat there?
+7. In the hall: what did people eat off?
+
+Whoever has all seven chooses the lunch.
+
+## An easy morning in old Nairobi
+
+| Time | |
+| --- | --- |
+| 9.00 | Museum yard, while it's cool |
+| 10.00 | The hall |
+| 10.30 | A look at the old station |
+| 11.00 | August 7th Memorial Park, a sit-down and something to drink |
+| 12.00 | Up to the roof of the KICC, or lunch |
+
+Take a car between stops if you've got cameras or small children with you. It's all close together, but the pavements are full.
+
+## How to read an engine
+
+Look at the wheels. Big ones were for speed, and many small ones for pulling. A Garratt has two sets, one under the front and one under the back, with the boiler slung between them like a hammock. That's how it could be long, strong and still get round a bend. Put your hand on a rod as thick as your arm. Then think of it moving in the
+night up from the Rift Valley, with somebody shovelling all the way.
+
+## Why it's more than trains
+
+The camp at mile 327 was a swamp with a good stream. The railway put its workshops there, then came the traders, then the offices, and within a few years there was a capital. Where the streets run, who was allowed to live where, why Ngara and Parklands are as they are: you'll understand it better after an hour here.
+
+## Good to know
+
+- Bring small notes for a drink, even if entry's paid online.
+- The staff know far more than the labels. Ask, "Which one's your favourite?"
+- Wheelchairs manage the hall and part of the yard. There's rail and gravel.
+- For a group or school class, ring ahead and ask for a guide.
+
 ## Next
 
 - [Nairobi National Museum](/guides/nairobi-national-museum)

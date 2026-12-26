@@ -3,7 +3,7 @@ title: Receiving PayPal, Payoneer and Wise payments in Kenya
 short_title: PayPal, Payoneer and Wise
 description: How freelancers and online sellers in Kenya get paid from abroad - PayPal to M-Pesa, Payoneer, Wise and dollar bank accounts - with the fees and the tax.
 date_created: 2026-09-28
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 Freelancers, remote workers and online sellers in Kenya are paid from abroad
@@ -82,6 +82,41 @@ Income from foreign clients is taxable in Kenya if you live here. Keep records
 of every payment and fee: you declare the income on your annual return, and
 fees are allowable expenses. See [Freelancing in Kenya](/guides/freelancing-in-kenya)
 and the [turnover tax calculator](/tools/turnover-tax-calculator).
+
+## One payment, three routes
+
+A client owes you US$ 500. With example fees and a market rate of KES 130 to the dollar:
+
+| | PayPal to M-Pesa | Payoneer to bank | Bank transfer |
+| --- | --- | --- | --- |
+| Fee to receive | 25 | 5 | 15 |
+| Left | 475 | 495 | 485 |
+| Rate you get | 126 | 127 | 128 |
+| Withdrawal | Included here | 200 shillings | 0 |
+| **Reaches you, KES** | **59,850** | **62,665** | **62,080** |
+
+Your own fees will differ, so put them in. Two things usually hold: the **receiving fee and the rate** matter more than the withdrawal charge, and small
+payments suffer most from fixed fees. Send one invoice a month, not four.
+
+## Getting your invoice paid
+
+- Put the currency, the due date and **who pays the fees** on it. "US$ 500 net, all fees by sender" saves an argument.
+- Use a number for each invoice and ask the client to quote it.
+- Send it as a PDF, with your name exactly as on the account.
+- For a new client, ask for a third before you start.
+
+## When an account is frozen
+
+It happens when a large sum arrives suddenly, names don't match or a customer complains. Don't open a second account. Send what they ask for at once: ID, a
+proof of address, the invoice, the contract, a message showing that the work was delivered. Until then, don't keep all your money in one place. **Withdraw
+every week.** A payment service isn't a savings account.
+
+## Tricks to know
+
+- **"I've paid too much, send the rest back."** The first payment is then cancelled. Never refund to another account.
+- **An email says you've been paid**, but the app shows nothing. The app is right.
+- **"Friends and family"** gives a seller no protection, and may break the rules for business payments.
+- **Someone wants to rent your account.** That makes you responsible for whatever goes through it.
 
 ## Next
 

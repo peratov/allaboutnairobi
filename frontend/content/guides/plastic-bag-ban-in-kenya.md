@@ -3,7 +3,7 @@ title: Kenya's plastic bag ban and the fines
 short_title: Plastic bag ban
 description: Kenya's plastic bag ban explained - which bags are banned, plastics in parks and on beaches, the fines, packing for your trip, and what to use instead.
 date_created: 2026-11-15
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Since **August 2017** Kenya has banned plastic carrier bags - one of the
@@ -67,6 +67,41 @@ in markets, and NEMA runs periodic crackdowns. Report illegal bags to NEMA.
 - **A plastic bag already in my suitcase?** Empty it out before you land. Staff at the airport mostly just take bags away.
 - **Meat and fish?** Butchers wrap in paper. Bring a container with a lid if you walk home.
 - **Rubbish?** Most collectors give or sell the bags for it. See [Waste and recycling](/guides/waste-and-recycling-in-nairobi).
+
+## At the airport and in your suitcase
+
+| In your luggage | Likely to be fine? |
+| --- | --- |
+| Shoes in a cloth bag | Yes |
+| Toiletries in a zip-lock bag | Generally tolerated |
+| Shopping in the shop's thin carrier bag | No. Leave it behind. |
+| Clothes in vacuum or packing bags | Usually, but fabric cubes save the question |
+| Sealed duty-free | Ask staff on arrival, and be ready to unpack it |
+| Dirty laundry in a bin liner | Use a cotton bag |
+
+Do it at home, before you close the suitcase. Nobody wants to unpack at two in the morning in the arrivals hall.
+
+## Shopping without them
+
+Keep one folded bag in every handbag, in the car and at the office. For fish and meat, a lidded box. For the market, a basket and a few small cloth bags for
+tomatoes and beans. If you've forgotten, ask for a carton: supermarkets have them behind the tills. Woven bags last for years if you shake them out and
+wash them, because onions and rain rot the seams.
+
+## In the parks
+
+Rangers look into cars at some gates. Fill a large water container at the lodge or at home, and bring real cups. A picnic in tins, cloths and paper is
+no more work. Take your rubbish back out with you, including the orange peel: baboons learn quickly.
+
+## Why Kenya did it
+
+Bags blocked the drains, and the streets flooded. Cows and goats ate them and died. Farmers found them in their fields. Within months of the ban, trees
+and roadsides that had been grey with plastic were clear again. Many Kenyans are proud of it. That's a good reason not to ask for a bag at the till, quite
+apart from the fine.
+
+## Still a problem
+
+Bottles, sachets and wrappers are allowed and are what you'll see in the Nairobi River today. Buying larger packs, refilling water and giving bottles to
+someone who collects them makes a difference. See [Waste and recycling](/guides/waste-and-recycling-in-nairobi).
 
 ## Next
 

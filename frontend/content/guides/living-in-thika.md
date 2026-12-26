@@ -67,6 +67,51 @@ Thika has some of the country's best-known public secondary schools, and many pr
 Families who want a town rather than a dormitory, factory and hospital staff, and remote workers who go into the city once a week. If you must
 be in town by eight every day, look closer in, at [Ruiru](/guides/living-in-ruiru) or [Kahawa](/guides/living-in-kahawa).
 
+## Three households
+
+Made-up ones, to test yourself against:
+
+| | Lives in | Works in | Says |
+| --- | --- | --- | --- |
+| Teacher, two children | Ngoingwa | Thika | "I'm home at half past four." |
+| Machine operator | Makongeni | A factory, shifts | "I walk to work." |
+| Designer | Section 9 | At home, Tuesdays in Nairobi | "One bad day a week is fine." |
+
+If you don't fit one of these, ask yourself what brings you here.
+
+## One salary, two towns
+
+An example with KES 80,000 take-home pay and two children:
+
+| KES | Thika | Kasarani, working in town |
+| --- | --- | --- |
+| Rent, two or three bedrooms | 22,000 | 32,000 |
+| Transport | 3,000 | 11,000 |
+| Food | 20,000 | 23,000 |
+| **Left for school, savings, all else** | **35,000** | **14,000** |
+
+These are figures to think with, and not a survey. The difference comes less from the rent than from the road.
+
+## Viewing a home
+
+1. **Which way does the wind blow?** Come once in the morning and once in the evening. You'll smell the tannery or the feed mill, or you won't.
+2. How often does water flow, and how large is the tank?
+3. Is there a lorry route past the bedroom?
+4. In new estates in Ngoingwa: is the road a real road on the map?
+5. How do the children get to school in the rain?
+
+## Moving here from Nairobi
+
+You'll need a new doctor, a new mechanic and a new barber, and you'll find them faster than in the city, as everyone knows everyone. If you open a shop, the permit comes from **Kiambu County**. Go into the market on a weekday morning and ask the prices. After a month they'll start to be different ones.
+
+## For remote workers
+
+Test the line in the flat itself. Have two providers or a router with a SIM. Plan the day in the city for Tuesday or Wednesday: leave at half past nine, back after eight, with all the meetings in one place. That's a tolerable day. Mondays and Fridays aren't.
+
+## What you may miss
+
+A late-night pharmacy, sushi, big concerts, a wide choice of paediatricians. And what you won't: Thika Road at seven in the morning.
+
 ## Next
 
 - [Living in Juja](/guides/living-in-juja)

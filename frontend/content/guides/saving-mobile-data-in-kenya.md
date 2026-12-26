@@ -3,7 +3,7 @@ title: Saving mobile data in Kenya - bundles, settings and Wi-Fi
 short_title: Saving mobile data
 description: How to make mobile data last longer in Kenya - choosing bundles, stopping out-of-bundle charges, phone and app settings, Wi-Fi, and when home fibre is cheaper.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Mobile data is the main way most Kenyans get online, and it can eat a
@@ -90,6 +90,46 @@ thing, the video quality, before you worry about the rest.
 If you still think you were charged wrongly, complain to the network and keep the
 reference number. The Communications Authority takes complaints that the network
 hasn't solved.
+
+## How big a bundle?
+
+Watch your phone for a week, then multiply by four.
+
+| You | A month, roughly |
+| --- | --- |
+| Messages, M-Pesa, a little news | 1 to 2 GB |
+| Also social media without much video | 5 GB |
+| An hour of short videos a day | 25 to 30 GB |
+| Video calls for work, three a week | 12 GB more |
+| Children with a tablet | Get Wi-Fi |
+
+If you need more than about 30 GB a month at home, compare it with the cheapest **home fibre**. Shared between three people, the fixed line nearly always wins.
+
+## Daily, weekly or monthly?
+
+Small daily bundles feel cheap. KES 50 a day is 1,500 a month, and buys far less than a single monthly bundle at the same price. They're useful when money comes in
+daily, or for one long journey. Otherwise buy one big bundle on payday, and set a warning at half.
+
+## Wi-Fi that isn't yours
+
+Use it for updates, films and photos. For the bank and M-Pesa, switch to mobile data for a minute, which costs almost nothing. Turn off "connect automatically". If a café
+network asks for your email password or your ID number, it isn't worth it.
+
+## Older phones
+
+Remove apps you haven't opened for three months, because they still load things. Use the browser version of the big social networks. Clear the cache. Turn off "background
+refresh" altogether and see whether you miss anything. Often you won't, and the battery lasts longer as well.
+
+## Family rules that work
+
+- Videos on Wi-Fi only. Music downloaded on Sunday for the week.
+- One person holds the hotspot password.
+- Look together, once a month, at which app used most. No telling-off, just a guess beforehand. The surprise does the rest.
+
+## Working from a phone hotspot
+
+Close everything but the meeting, turn your camera off when you aren't speaking, stop the cloud from copying files, and set the laptop's connection to **metered**. An hour's
+call then uses a few hundred megabytes instead of more than a gigabyte.
 
 ## Next
 

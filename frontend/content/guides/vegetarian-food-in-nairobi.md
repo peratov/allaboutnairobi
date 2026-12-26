@@ -3,7 +3,7 @@ title: Vegetarian and vegan food in Nairobi
 short_title: Vegetarian food
 description: Eating vegetarian or vegan in Nairobi - Kenyan dishes without meat, Parklands' Indian vegetarian restaurants, cooking at home, and what to ask when eating out.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenyan food is famously meaty - [[nyama choma]] is a national pastime - but
@@ -88,6 +88,37 @@ Lodges manage well if you tell them **when you book** and again on arrival. On t
 road, stop at places with a buffet, and carry nuts and fruit. In a village home, tell
 your host kindly some days before. Refusing goat at the table is harder than
 explaining it on the phone.
+
+## A day for under KES 500
+
+| | |
+| --- | --- |
+| Morning | *Uji* (porridge) or tea with *mandazi*, 60 |
+| Eleven | A banana and groundnuts, 40 |
+| Lunch | *Chapo ndengu* with cabbage and avocado, 180 |
+| Four | Roast maize with chilli and lemon, 40 |
+| Evening, at home | *Ugali*, *sukuma wiki*, beans, 120 |
+
+Prices are examples from ordinary places. In a restaurant in Westlands, lunch alone may be 1,200.
+
+## A small shopping basket for a week
+
+Two kilos of maize flour, one of rice, half a kilo each of *ndengu*, beans and *njahi*, a tray of eggs if you eat them, a bunch of *sukuma* every other day, tomatoes, onions, a cabbage, carrots, avocados, groundnuts,
+bananas and whatever fruit is cheap this month. Look at [what's in season](/seasons). Soak the beans overnight and cook a big pot on Sunday. They keep in the freezer in small tins.
+
+## Eating with people who love meat
+
+At a *nyama choma* place, order **ugali, kachumbari, greens, roast potatoes and avocado** early, and ask for a clean part of the grill for maize or mushrooms. Say, "I don't eat meat, but I love the company." The jokes last ten
+minutes. If you're the host, *mukimo* with a good mushroom stew makes nobody ask where the goat is.
+
+## For strict Jains, Muslims, or people with allergies
+
+Restaurants in Parklands know what "no onion, no garlic" means. Many Indian and Somali kitchens are halal anyway. Groundnuts are in more dishes than you'd think, for instance in greens and in some stews. Say "*Nina mzio wa
+karanga, nitakuwa mgonjwa sana*": I'm allergic to groundnuts, I'll be very ill. And carry your medicine.
+
+## Vegetarian children and pregnancy
+
+It can be done well, with beans, eggs or milk, green vegetables, fruit, whole grains and fat at every meal. Iron and vitamin B12 need attention. Talk to the clinic about blood tests and supplements, above all if you eat no eggs or milk.
 
 ## Next
 

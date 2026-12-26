@@ -66,6 +66,46 @@ Zebra, giraffe and buffalo live on the lower slopes, and in the forest at the bo
 Lunch at the lake is 25 minutes away. If you are staying the weekend, do Longonot on Saturday and the [boat ride](/guides/lake-naivasha-from-nairobi) on Sunday. After Longonot, the usual next steps are Elephant Hill in the Aberdares, and then [Mount
 Kenya](/guides/climbing-mount-kenya).
 
+## Rim only, or all the way round?
+
+Be honest at the top. Sit down, drink and ask:
+
+| | Turn round here | Go on |
+| --- | --- | --- |
+| Time | After 10am | Before 9.30am |
+| Water left | One litre or less | Two litres or more |
+| Legs | Shaking on the steps | Warm |
+| Heights | You don't like it | You don't mind |
+| Sky | Dark clouds in the west | Clear |
+
+One "turn round" in the list is enough. The view from the rim is already the best part.
+
+## What it costs, for two
+
+An example without the entrance fee, which you should look up:
+
+| | By matatu | By own car |
+| --- | --- | --- |
+| Getting there and back | 1,600 for two | 2,800 in fuel |
+| Boda from the main road | 600 | 0 |
+| Food and water | 700 | 700 |
+| Lunch afterwards | 1,200 | 1,200 |
+| **Together** | **4,100** | **4,700** |
+
+With a club you pay one price, and there's somebody who knows the way and counts heads.
+
+## Getting your legs ready
+
+Four weeks before: the stairs in your building, ten times, twice a week. Two weeks before: a morning on the Ngong Hills or 10 kilometres in Karura with a rucksack. The day before: pasta, water, sleep, no football. If you get out of breath on the third floor, do the rim and enjoy it.
+
+## On the way down
+
+Most people fall here, on tired legs. Shorten your steps, bend your knees, put your feet sideways where it's loose, and don't run after the ones who do. Tighten your laces at the top so your toes don't hit the front. Take a stone out of your shoe at once, not at the bottom.
+
+## If something happens
+
+Stop, sit down in what shade there is, drink. Ring the rangers (ask for their number at the gate, and save it) and give the time and the last numbered or obvious point. Two people stay with the injured person and two go down. Heat makes people confused, so if somebody talks nonsense or stops sweating, cool them with water and get help **now**.
+
 ## Next
 
 - [Hiking](/guides/hiking-near-nairobi)

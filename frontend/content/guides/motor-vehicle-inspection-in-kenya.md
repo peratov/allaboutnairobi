@@ -3,7 +3,7 @@ title: Motor vehicle inspection in Kenya
 short_title: Vehicle inspection
 description: Which vehicles need NTSA inspection in Kenya - matatus, commercial vehicles and imports - the suspended rules for private cars, what is checked, preparing.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 The **National Transport and Safety Authority** ([[NTSA]]) inspects vehicles
@@ -84,6 +84,42 @@ You get a list of faults. Take the list to your mechanic and not a story about i
 ## Buying a matatu, van or taxi
 
 Ask for the current inspection certificate, and check that its chassis number matches the car. A sticker can be moved from one windscreen to another. Without a valid certificate you may not be able to insure it for hire or renew its licence.
+
+## A day at the inspection centre
+
+Arrive early, with the engine warm and the car **clean underneath as well**: an inspector who can't see the brake pipes may send you away.
+Bring the booking, the logbook copy, your ID and the insurance. Empty the boot, so the spare wheel, jack and triangles can be seen.
+
+You drive in, or an inspector does. They test the brakes on rollers or in the yard, look at the lights, go underneath, and compare the chassis number.
+Be polite, answer briefly and stay near the car. Allow half a day, although the inspection itself is short.
+
+## Faults, and roughly how hard they are to fix
+
+| Fault | Effort |
+| --- | --- |
+| Bulb, wiper, horn, number plate light | Minutes, at home |
+| Worn tyre | An hour; replace in pairs |
+| Brake pads | An hour or two |
+| Shock absorbers, ball joints | Half a day |
+| Oil leak, smoke | A mechanic must look; it varies a lot |
+| Chassis number unreadable or different | Stop. Take it up with NTSA. |
+
+## For owners of several vehicles
+
+Keep one page with each number plate, the date the inspection runs out, the insurance and the licences. Book **a month early**. A van that can't work for
+a week costs more than the fee. Give the driver a small checklist for Mondays: lights, tyres, oil, water, extinguisher. Most failures are found there.
+
+## Even if you don't have to
+
+If your private car is older than about eight years, pay a mechanic you trust for the same check once a year. Ask for brakes, steering, tyres and
+belts first. It costs little beside one accident, and when you sell the car, a folder of receipts is worth money.
+
+## Questions people ask
+
+- **Must I stick something on the windscreen?** Follow what your certificate says, and keep the paper in the car.
+- **I changed the engine.** Tell NTSA before the inspection. The numbers have to match.
+- **The car failed. May I drive it home?** Ask the inspector, and get the answer in writing. With bad brakes, don't.
+- **I've been stopped and asked for one for my private car.** Stay calm, and mention the High Court's suspension. Check that it still stands.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: "Kilimani vs Westlands vs Lavington - which suits you?"
 short_title: Kilimani, Westlands or Lavington
 description: A side-by-side comparison of three of Nairobi's most popular areas - rents, space, noise, commutes and who each suits - to help you shortlist.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most people moving to Nairobi with a mid-to-high budget end up choosing
@@ -93,6 +93,40 @@ the real hour, the supermarket on foot, and one Friday night. See
 **Where will you be at 8am and 6pm?** A cheaper flat on the wrong side of town
 can cost you two hours a day. Map the commute, then use the
 [commute cost calculator](/tools/commute-cost-calculator).
+
+## The full monthly cost, side by side
+
+An example for a couple in an ordinary two-bedroom flat, one working in Upper Hill and one at home:
+
+| KES a month | Kilimani | Westlands | Lavington |
+| --- | --- | --- | --- |
+| Rent | 85,000 | 115,000 | 95,000 |
+| Service charge, if not included | 8,000 | 12,000 | 8,000 |
+| Commute for one | 8,000 | 14,000 | 14,000 |
+| Rides for everything else | 6,000 | 3,000 | 12,000 |
+| **Together** | **107,000** | **144,000** | **129,000** |
+
+The rent in Lavington looks close to Kilimani's until you count the rides. With a car you already own, the gap gets smaller.
+
+## By stage of life
+
+- **Just arrived, single:** Kilimani, furnished, for three months. You'll find friends and learn the city.
+- **Works late, likes noise:** Westlands, but on a side street.
+- **Baby on the way:** Lavington or a quiet Kileleshwa street, with a garden and a lift that works.
+- **Two school-age children:** live near the **school**. It decides your mornings for years.
+- **Parents moving in:** ground floor, a hospital within twenty minutes, and a road flat enough to walk.
+- **Works from home:** wherever the building has two fibre providers and a generator that covers the flats.
+
+## One Saturday, three viewings
+
+Start in Lavington at nine, while the agents are fresh. Do Kilimani at eleven, and look out of the window for cranes. Eat in
+Westlands, see a flat at three, and come back at ten in the evening to hear it. Ask the same five questions everywhere: water,
+power backup, what the service charge covers, who else lives in the building, and what is being built next door.
+
+## Can I bargain?
+
+Yes. In all three areas there are more new flats than tenants at the upper end. Offer to pay on time, sign for two years, or take
+it as it is. Ask for a month free, painting, or curtains, if the rent itself won't move.
 
 ## Next
 

@@ -83,6 +83,39 @@ Rent source: [Kenya Property Centre's average prices](https://kenyapropertycentr
 
 {% with guide_slug="living-in-parklands" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
+## Old walk-up or new tower?
+
+| | Older block | New tower |
+| --- | --- | --- |
+| Rooms | Large, high ceilings, balcony | Smaller, fitted kitchen |
+| Service charge | Low | Can be a fifth on top |
+| When power goes | Candle and stairs | Generator, usually |
+| Water | Ask twice | Borehole, usually |
+| Neighbours | Have been there for twenty years | Change every year |
+| Parking | On the street or in the yard | A numbered bay |
+
+People who cook a lot and own books often end up happier in the old one.
+
+## What a flat really costs: an example
+
+Rent 90,000, service charge 15,000, power 6,000, water 2,000, internet 4,000, second parking space 5,000. That's **122,000**, a third more than the advert. Ask for the last three bills before you bargain. Then say, "If the service charge is included, I'll sign for two years."
+
+## A Saturday to try it out
+
+Breakfast *dosa* in Highridge. Look at two flats before eleven. Buy vegetables and spices. Walk under the trees at City Park with someone else, in daylight. Lunch at Diamond Plaza. In the afternoon, drive from the flat to your office or the children's school. In the evening, stand on the balcony at eight: can you hear the generator, the
+temple, the ambulance?
+
+## Good to know if you work nights
+
+Many nurses and doctors live here for the walk to work. Choose a street that's lit all the way, ask the hospital about escorts, and get a room at the back. Guards in the older blocks know everyone, so introduce yourself on the first day.
+
+## Questions people ask
+
+- **Do I have to be vegetarian?** No, but a few private landlords ask that no meat be cooked. It's better to ask before you view.
+- **Is it safe to walk?** By day, yes, on the avenues. After dark take a ride, even for one kilometre, near Ngara and the park.
+- **Is there somewhere to run?** Early, along the upper avenues, or drive to Karura.
+- **Are there houses?** A few, behind hedges, and mostly by word of mouth.
+
 ## Next
 
 - [Living in Westlands](/guides/living-in-westlands)

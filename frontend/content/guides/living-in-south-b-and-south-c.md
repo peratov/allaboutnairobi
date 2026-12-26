@@ -3,7 +3,7 @@ title: Living in South B and South C, Nairobi - rents and commutes
 short_title: South B and South C
 description: What it is like to live in South B, South C, Nairobi West and Madaraka - good-value rents, estates, commutes to the CBD and JKIA, and daily life.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 South of the city centre, **South B**, **South C**, **Nairobi West** and
@@ -89,6 +89,51 @@ People treat them as one place, but they feel different once you live there.
 ## How people live here, by the census
 
 {% with guide_slug="living-in-south-b-and-south-c" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
+
+## A month in South C, for a small family
+
+An example with one child, both parents working in town:
+
+| | KES |
+| --- | --- |
+| Two bedrooms | 45,000 |
+| Service charge, water, rubbish | 5,000 |
+| Electricity and gas | 5,000 |
+| Internet and phones | 4,500 |
+| Matatus, two people | 7,000 |
+| Food | 30,000 |
+| **Before school fees** | **96,500** |
+
+South B is often a little cheaper for the same size. Nairobi West has the most single rooms and studios.
+
+## Food, any day of the week
+
+South C is one of the best places in the city for **pilau, biryani, camel milk and fresh mahamri**. Go after sunset in Ramadan, when the
+streets fill with stalls. In South B, look for fish and *ugali* at lunchtime where the Industrial Area eats, and for *nyama choma* in Nairobi
+West in the evening. Almost everything can be reached on foot.
+
+## Rain and old pipes
+
+Parts of South B and South C flood when it pours. In 2024 the city saw it badly. Ask the neighbours how high the water came, look at the
+lower walls for a line, and don't take a ground-floor flat near an open drain without an honest answer. Move the car before the storm, not
+during it. See [Floods and the rainy season](/guides/floods-and-the-rainy-season-in-nairobi).
+
+## Court or tower?
+
+| | Old court | New tower |
+| --- | --- | --- |
+| Rooms | Larger | Smaller, brighter |
+| Children | Play in the yard | Play in the corridor |
+| Water | Tank, sometimes dry | Borehole, usually |
+| Parking | A squeeze | One space each, perhaps |
+| Neighbours | Know your name | Change every year |
+| Repairs | Often, and slow | New, until they aren't |
+
+## Buying here
+
+Maisonettes in the old courts are sought after and rarely advertised. Ask the court's committee. Check the lease: how many years are left, and
+whether any extension on the back was approved. A flat in a new block should come with a sectional title. See
+[Buying property](/guides/buying-property-in-kenya).
 
 ## Next
 

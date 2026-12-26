@@ -80,6 +80,38 @@ If you only want to split bills, a shared list and two standing orders do the jo
 Open the joint account when there is a real shared cost, such as rent or a
 [mortgage](/guides/mortgages-in-kenya).
 
+## Sharing by percentage: an example
+
+Amina takes home 90,000 and David 60,000. Together that's 150,000, so she earns 60% and he earns 40%. Their shared costs are 75,000:
+
+| | Share | Pays in | Left for themselves |
+| --- | --- | --- | --- |
+| Amina | 60% | 45,000 | 45,000 |
+| David | 40% | 30,000 | 30,000 |
+
+Half and half would have left David with 22,500 and Amina with 52,500. Neither way is wrong. Look at both, and choose together. Do the sum again when somebody's pay changes, a baby comes or one of you stops work.
+
+## A one-page agreement
+
+- what the account is for, and what it isn't for
+- how much each pays in, and on which day
+- up to what amount each may spend without asking
+- who checks the statement, and when
+- what we do if one of us can't pay for a month
+- how we'd divide it if we closed it
+
+Two signatures and a date. It takes a quarter of an hour, and you'll probably never need it.
+
+## For a parent who is getting older
+
+Ask first what they want help with. Often a **mandate** and two standing orders for electricity and the house help are enough. Tell your brothers and sisters, and send all of them the statement each month. More families fall out over a secret than over the money.
+
+## Questions people ask
+
+- **Can I take someone off the account?** Only with them. Otherwise open a new one and move the payments.
+- **My partner has debts. Is joint a good idea?** Wait. Keep the savings in your own name and pay the shared bills by standing order.
+- **Does it need both of us to close it?** Follow the mandate, and ask the branch what they want to see.
+
 ## Next
 
 - [Opening a bank account](/guides/opening-a-bank-account)

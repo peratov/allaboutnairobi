@@ -3,7 +3,7 @@ title: Daycare and preschool in Nairobi - costs and choosing
 short_title: Daycare and preschool
 description: Childcare in Nairobi for babies and young children - daycares, playgroups, preschools and nannies, what they cost, and what to check when choosing.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Working parents in Nairobi use a mix of **nannies**, **daycares** and
@@ -89,6 +89,41 @@ In the estates, a trusted neighbour often minds four or five children. It can be
 and good. Check the same things: water, a safe cooking place away from children, one
 adult who never leaves, and few enough babies. Some community centres are supported by
 NGOs and trained by the county. Ask at your health centre.
+
+## Nanny or daycare? Do the sum for your family
+
+An example for a couple with one toddler, both working in Upper Hill:
+
+| | Nanny at home | Daycare near work |
+| --- | --- | --- |
+| Pay or fee | 20,000 | 18,000 |
+| Statutory contributions | On top | None |
+| Food | At your house | Often extra |
+| When someone is ill | You need a plan B | They have other staff |
+| When the child is ill | Stays at home | You stay at home |
+| With a second child | Nearly the same | Nearly double |
+| Hours | By agreement | Ends at six, with a fine |
+
+Many families start with a nanny and change to a preschool at about three, when children want company.
+
+## What your child needs in the bag
+
+Two changes of clothes, nappies and wipes if used, a labelled water bottle, a sun hat, a warm top for the
+morning, one comfort toy, and a card with your numbers, allergies and the name of the clinic. Label
+everything. Everybody has the same blue jumper.
+
+## Ready for PP1?
+
+Teachers care less about the alphabet than you'd think. It helps if a child can use the toilet, open their own
+lunch box, sit for a short story, say what's wrong, and leave you without fear. Letters come quickly after that.
+Be wary of a school that gives four-year-olds an hour of homework.
+
+## Changing a place that isn't working
+
+Talk to the carer first, then the owner, with one example and a date. Give it two weeks. If you move, ask for the
+deposit in writing, collect the health and progress notes, and tell your child about the new place a few days
+before, not months. If a child has been hurt or neglected, call **Childline on 116**, free, and report it to the
+county or the police.
 
 ## Next
 

@@ -3,7 +3,7 @@ title: Living in Runda, Gigiri and Muthaiga
 short_title: Runda, Gigiri and Muthaiga
 description: What it is like to live in Runda, Gigiri, Muthaiga and Rosslyn - rents, the UN and embassies, international schools, commutes and security.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 North of the city centre, **Runda, Gigiri, Muthaiga and Rosslyn** are
@@ -97,6 +97,45 @@ before you buy, not only the county's.
 ## How people live here, by the census
 
 {% with guide_slug="living-in-runda-gigiri-and-muthaiga" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
+
+## A year in a big house, added up
+
+An example for a four-bedroom house with a garden at KES 300,000 a month:
+
+| | KES a month |
+| --- | --- |
+| Rent | 300,000 |
+| Guards, day and night, through a company | 60,000 |
+| Gardener and house help, with contributions | 50,000 |
+| Electricity, water, borehole | 35,000 |
+| Generator and diesel | 10,000 |
+| Alarm, internet, rubbish | 15,000 |
+| **Together** | **470,000** |
+
+A townhouse at 330,000 with guards, garden and generator shared can come out well below that. Get the figures from the present tenant,
+not from the agent.
+
+## Which one?
+
+- **Gigiri:** walk to work, if you're with the UN. Quiet at weekends. Few shops on foot apart from Village Market.
+- **Runda:** gardens, children on bikes, a strong residents' association with rules on nearly everything.
+- **Muthaiga:** trees, history, nearest to town, with Karura next door.
+- **Rosslyn:** townhouses near two international schools. The school run can be five minutes.
+- **On a smaller budget:** Ruaka, Ridgeways and Garden Estate are close, and cost a fraction.
+
+## Arriving with a family
+
+1. Take a furnished flat near Village Market for six weeks.
+2. Settle the **school** first. Places are what's scarce, not houses.
+3. See houses on weekdays, and look at the generator, the tank and the roof, not only the garden.
+4. Ask for the names of the last tenant's staff. Good people often stay with a house, with a new contract from you.
+5. Have your organisation's security people look before you sign.
+
+## It can be lonely
+
+High walls, long drives and no pavement. People who like it here usually found three things in the first month: a walking group in
+Karura, a parents' group at school and one neighbour. If you don't have a car, or a partner stays at home all day, look at Westlands or
+Parklands too, where you can step outside and meet somebody.
 
 ## Next
 

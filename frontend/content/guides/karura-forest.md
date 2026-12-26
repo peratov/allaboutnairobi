@@ -65,6 +65,31 @@ Trainers are fine when dry. After rain the red paths are slippery and stick to e
 
 Go on a **weekday morning** for peace, or before eight at the weekend. In April, May and November, take a jacket and enjoy having it to yourself.
 
+## Four walks to choose from
+
+| You have | Walk |
+| --- | --- |
+| An hour, with a pushchair | Round Lily Lake, from Limuru Road |
+| Two hours, first visit | From Kiambu Road to the waterfall and caves and back |
+| Half a day | 10-kilometre loop, with breakfast afterwards |
+| A quiet hour with the dog | The Sigiria side, at seven in the morning |
+
+## With children
+
+Give them a list: a monkey, a butterfly, a mushroom, a tree wider than Dad, a bird with a red wing. Hire small bikes at the gate, early, because they run out by ten. At the waterfall the ground is slippery, so hold hands. Bring twice as much water and three times as many snacks as you think. There are toilets at the gates and few in between.
+
+## Getting there without a car
+
+Matatus along Limuru Road and Kiambu Road pass close to the gates. Ask to get off at "Karura gate" and check the side of the road. For the way home, order the ride **inside**, near the gate, since the road outside is fast and has no shade. In a group of four, a ride there and back often costs less than you'd spend on parking and fuel.
+
+## Birds and trees
+
+Come at half past six, stand still at the lake for ten minutes and let it happen. Hartlaub's turaco flashes red wings high in the trees, and there are kingfishers at the water. Free apps can help you to name a call. A guide from one of the bird clubs will show you more in one morning than you'd find in a year.
+
+## Being a good guest
+
+Take your rubbish home. Music through headphones only. Runners and cyclists call out before they overtake; walkers keep left. Don't carve names in the bamboo. And if you come often, join the **Friends of Karura** or plant a tree on one of their days. That's how the forest was saved the first time.
+
 ## Next
 
 - [Parks and green spaces](/guides/parks-and-green-spaces-in-nairobi)

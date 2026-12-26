@@ -56,6 +56,45 @@ everything.
 
 Be careful with websites that sell "tickets" at a much higher price. Tour companies can take you, but the booking still has to be made with the Trust.
 
+## What two people pay: an example
+
+Two resident citizens, using the donation reported above and the park's citizen fee:
+
+| | KES |
+| --- | --- |
+| Donation to the Trust, 2 × 2,000 | 4,000 |
+| Park entry, 2 × {{ NNP_FEE_CITIZEN|shillings }} | {{ (2 * NNP_FEE_CITIZEN)|shillings }} |
+| **Together** | **{{ (4000 + 2 * NNP_FEE_CITIZEN)|shillings }}** |
+
+Add the ride there and the waiting time. For visitors from abroad the park fee is the larger part, so it makes sense to use the same ticket for a drive.
+
+## A morning, hour by hour
+
+| Time | |
+| --- | --- |
+| 9.15 | Leave Westlands or Kilimani |
+| 10.15 | Mbagathi gate: booking, park receipt, IDs ready on the phone |
+| 10.35 | Toilets, sunscreen, find a place at the rope |
+| 11.00 | First group |
+| 11.30 | Second group |
+| 12.00 | Leave. Lunch in Karen, or into the park. |
+
+## Booking without tears
+
+1. Decide on **three** dates that would suit, not one.
+2. Look for them before you book your flight or hotel, if you're travelling in July, August or December.
+3. Put in the names exactly as they are on the IDs.
+4. Save the confirmation as a picture. The signal at the gate isn't good.
+5. Pay the park fee the evening before. Doing it in the queue costs you the front row.
+
+## With children
+
+Tell them in advance: we stand still, we whisper, we may not feed. Let them pick one elephant and remember its name. At home they can follow it on the Trust's website for years. Under about three, an hour without moving is long. Stand at the edge, where you can slip out.
+
+## Why they stay behind a rope
+
+These calves have lost their mothers, to drought, wells, poachers or quarrels with farmers. The keepers sleep beside them and feed them round the clock, because a young elephant can die of loneliness as well as hunger. The more people they get used to, the harder the wild is later. An hour a day is the compromise that pays for the milk.
+
 ## Next
 
 - [Giraffe Centre](/guides/giraffe-centre)

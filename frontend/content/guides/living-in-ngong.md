@@ -66,6 +66,49 @@ escort.
 
 Families who want a house and garden, teachers and NGO staff working in Karen, runners and hikers, and people building for retirement.
 
+## Ngong or Rongai? For the same family
+
+| | Ngong | Rongai |
+| --- | --- | --- |
+| Rent for a small house | Higher | Lower |
+| Way into town | Ngong Road, two lanes | Magadi Road, one bottleneck |
+| Climate | Cool, windy | Warmer, drier |
+| Shopping in the evening | Good | Better and later |
+| At weekends | The hills | The park, the gorge |
+| To Karen | 15 minutes | 25, on a good day |
+
+Families who work in Karen usually choose Ngong. Those who go into town late or early and need a low rent choose Rongai.
+
+## Viewing a house: a list for Ngong
+
+1. Drive the **last kilometre** yourself. If it's dry, look for deep ruts.
+2. Stand on the terrace for five minutes. Is the wind pleasant, or does it take your hat?
+3. Ask for the water test. Not older than a year. What does it say about fluoride?
+4. Turn on the tap, and look at the tank and the pump.
+5. Where does the sun come from at eight in the morning?
+6. Who lives next door, and who owns the empty plot?
+7. How do you turn off the alarm, and who comes when it rings?
+
+## Fluoride, and what you can do
+
+Too much stains children's teeth while they're growing. An ordinary jug filter doesn't take it out. What helps is reverse osmosis, a bone-char filter, or rainwater from a clean roof for drinking and cooking. Bottled water for a baby's milk. Have it tested again if the borehole gets deeper or the colour changes.
+
+## The commute, in three versions
+
+- **To Karen, with children for school:** leave at 6.45, there by 7.15.
+- **To Upper Hill:** leave at 6.00, or not until 9.00.
+- **To Westlands:** by the Southern Bypass and Waiyaki Way. Longer, often faster.
+
+Two days a week at home makes the difference between "lovely" and "never again".
+
+## Making friends here
+
+The Saturday walkers, the school gate, the churches, the riding stable, a coffee place that opens at seven. Buy vegetables from the same woman twice, and she'll know your name. If your court has a tree-planting day, go. The wind takes half of the seedlings, but the neighbours stay.
+
+## With a dog
+
+A garden, cool air, long lanes. There are other dogs, and sometimes jackals and leopards near the hills, so bring yours in at night. Keep rabies vaccinations up to date, and use a lead near sheep and goats.
+
 ## Next
 
 - [Karen and Lang'ata](/guides/living-in-karen-and-langata)

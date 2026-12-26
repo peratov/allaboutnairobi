@@ -59,6 +59,42 @@ It is warm and dry for most of the year. The hills are **green in December and M
 
 If you like it enough to stay, remember people do commute, from [Kitengela and Syokimau](/guides/living-in-syokimau-mlolongo-and-kitengela) at least.
 
+## A Saturday with children
+
+| Time | |
+| --- | --- |
+| 8.00 | Leave, before Mombasa Road fills up |
+| 9.30 | Gravity hill. Try it with a water bottle, and then with the car. |
+| 10.30 | Iveti forest: an hour's walk, a snack |
+| 12.30 | Lunch in town, *muthokoi* or chicken |
+| 2.00 | People's Park until everyone's tired |
+| 4.00 | Home |
+
+## What it costs: an example
+
+A family of four by car: fuel 2,500, lunch 2,400, forest guide 500, park and playground 800, fruit and a basket 1,500. **About 7,700.** By matatu, with a boda for the hill, about the same, but with fewer places to stop.
+
+## The hill that's upside down
+
+Park safely off the road first and look round for traffic. One adult stays outside. Put the car in neutral, foot off the brake, and it rolls "up". Now lay a long spirit level or a phone with a level app on the road. It'll tell you the truth: what looks like uphill is really a gentle downhill, and the slope of the land around tricks your eyes. Children who
+work this out for themselves never forget it.
+
+## Buying from a carver in Wamunyu
+
+Ask to see how it begins, as a block. A good giraffe is one piece, with ears and legs that aren't glued on. Look underneath for cracks filled with wax and dust. Ask what kind of wood it is, and how long it has dried. Small bowls and spoons travel best. If you order something, agree on the size, wood, price, deposit and date, and take a picture of the drawing with both of you in it.
+
+## A night on the plains
+
+Lodges on the way back give you zebras at breakfast without a park fee. Ask if day guests may use the pool, what a child pays, and at what hour the walk among the giraffes begins. Midweek it's often much cheaper, and in school holidays full.
+
+## Market day
+
+Mondays and Fridays, best before eleven. Look for *kiondo* baskets whose bottoms are woven tight and round, for honey, dried beans in ten colours, mangoes by the bucket. Bring small notes and a bag. "*Wĩ mũseo?*" is a greeting in Kikamba, and it'll get you a smile and a slightly better price.
+
+## Worth a second trip?
+
+For the gravity hill, once is enough. Iveti, Mua and the carvers are the reason to come back.
+
 ## Next
 
 - [Day trips](/guides/day-trips-from-nairobi)

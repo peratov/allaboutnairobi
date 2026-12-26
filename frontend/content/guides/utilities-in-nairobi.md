@@ -3,7 +3,7 @@ title: Electricity, water, internet and gas in Nairobi
 short_title: Utilities
 description: How to pay for power with tokens, what to do about water rationing, which internet to get, and how cooking gas works.
 date_created: 2026-09-22
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 ## Electricity
@@ -73,6 +73,49 @@ check the seal. Illegally refilled cylinders are a real hazard.
 
 Collection is usually arranged by the building or estate with a private
 collector for a monthly fee, sometimes included in the service charge.
+
+## A normal month
+
+An example for two people in a two-bedroom flat with a prepaid meter:
+
+| | KES |
+| --- | --- |
+| Electricity, shower used briefly | 3,000 |
+| Water and sewerage | 1,000 |
+| Drinking water, four large bottles | 1,000 |
+| Fibre | 3,000 |
+| Gas, half a 13 kg cylinder | 1,600 |
+| Rubbish | 500 |
+| **Together** | **10,100** |
+
+An instant electric shower used by a whole family can double the first line. A flat with a borehole may include water in the service charge, or sell it to you by the unit.
+
+## Moving in: the first hour
+
+1. Photograph the electricity and water meters with the readings.
+2. Ask for the **meter number**, and buy KES 200 of tokens to see that it's the right one.
+3. Turn on every tap, and ask which are council water and which borehole.
+4. Find the main switch and the stopcock.
+5. Ask the caretaker which internet company is already in the building.
+6. Smell for gas, and look at the date on the hose.
+
+An old debt on the meter can eat your first tokens. That's the last tenant's or the landlord's, not yours. Say so in writing the same day.
+
+## Whose job is it?
+
+| Problem | Ask |
+| --- | --- |
+| No light in your flat only | Look at the tokens and switches, then the caretaker |
+| The whole street is dark | Kenya Power, with your meter number |
+| No water in the building | The caretaker: is it the pump, or the supply? |
+| A burst pipe in the road | The water company, with the place |
+| Internet down | The provider. Restart the router first. |
+| A shock from the tap or shower | Turn off the main switch, don't touch it, call an electrician **now** |
+
+## Using less
+
+Shorter showers save more than all the light bulbs together. Boil only the water you need. Put a lid on the pan. Fridge a hand's width from the wall. A leaking toilet can waste hundreds of litres a day: put a little food colouring in the
+tank, wait half an hour, and see if the bowl changes colour.
 
 ## Next
 

@@ -85,6 +85,39 @@ transport.
 Sources: [Safaricom, M-Pesa statement](https://www.safaricom.co.ke/personal/m-pesa/do-more-with-m-pesa/m-pesa-statement);
 [People Daily on opening one](https://peopledaily.digital/business/safaricom-explains-how-to-open-an-m-pesa-statement-safely).
 
+## What they want it for, and how much to send
+
+| For | Usually | Add |
+| --- | --- | --- |
+| Visa | 6 months | A bank statement as well |
+| Rent | 3 months | A payslip or letter from work |
+| Loan at a bank or SACCO | 6 to 12 months | Your business till's statement |
+| Proof that you paid | One day | Mark the line |
+| Your tax return | The whole year | Your own list of what was business |
+
+## Read your own in ten minutes
+
+1. Look at the totals: how much came in, how much went out?
+2. Add up the **charges**. Many people find a day's pay.
+3. Count the withdrawals. Would paying by till have been free?
+4. Look for bets, and loans from apps.
+5. Search the three people you send most to.
+6. Compare the balance on the 25th of each month.
+
+You needn't change anything today. Do it again in three months.
+
+## Fixing the usual problems
+
+- **The email doesn't arrive.** Look in spam. Check the spelling. Try another address.
+- **The file won't open on the phone.** Open it on a computer, or install a PDF reader.
+- **The months I need aren't there.** Ask at a Safaricom shop, with your ID, for older ones.
+- **The name is wrong.** The line is registered to someone else. An embassy won't accept that. Register your own line today: the next six months start now.
+- **My statement looks bad.** Don't touch it. Write a short explanation, for example that a brother's fees went through your phone.
+
+## Privacy
+
+Before you send it to a landlord, ask if a letter from your employer would do. If it must be the statement, you can cover up the names of people that have nothing to do with it. Say that you've done so.
+
 ## Next
 
 - [M-Pesa](/guides/mpesa-and-mobile-money)

@@ -63,6 +63,39 @@ Compare it with [Ruaka](/guides/living-in-ruaka-and-thika-road), across the vall
 
 Source: [Kenyans.co.ke on Kiambu Road](https://www.kenyans.co.ke/news/129736-ruto-launch-construction-four-lane-kiambu-road-2027).
 
+## Thindigua or Kiambu town?
+
+| | Thindigua | Kiambu town |
+| --- | --- | --- |
+| Rent for the same flat | Higher | Lower |
+| To Nairobi in the morning | Bad | Worse |
+| Shops on foot | Some | Everything, and a market |
+| Evenings | Bars and cafés | Quiet by nine |
+| County offices | A drive | Round the corner |
+| Feels like | New, young, short of parking | A town that knows itself |
+
+## Test the road before you sign
+
+Do it for real: on a **Tuesday in term time**, leave from the gate of the flat at the time you'd have to. Drive or take the matatu to your desk. Do the way back too, at half past five. Write down both. Multiply by twenty days. A flat that's 8,000 cheaper but takes you 20 more hours a month pays you 400 an hour for sitting in traffic. That may be fine, or
+it may not.
+
+## While the road is being built
+
+- Which side of the road will be dug up, and where will your entrance be?
+- Is your bedroom towards the road? Dust and night work can go on for months.
+- Has a strip in front of the block been marked? Is the wall or the septic tank on it?
+- Could you go by the Northern Bypass instead?
+
+Ask for a **shorter** contract, or for a clause that lets you leave if the entrance is closed for weeks.
+
+## Viewing in Thindigua
+
+Many blocks were put up quickly. Look for damp along the outer walls, open every window, count the parking spaces against the number of flats, and ask to see the borehole and the generator, not just to hear about them. Ring two bells and ask, "Would you rent here again?"
+
+## Weekends out here
+
+Coffee farms and picnic lawns, a football ground, goat at Kirigiti, cycling on the back roads before eight, and the Saturday market in town, where a bag of vegetables costs about half as much as in a mall. From Ndumberi on, you'll be greeted by people you've never met.
+
 ## Next
 
 - [Ruaka and Thika Road](/guides/living-in-ruaka-and-thika-road)

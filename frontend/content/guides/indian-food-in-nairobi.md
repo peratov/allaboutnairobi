@@ -71,6 +71,42 @@ Sunday lunch and dinner are for families, so book. For **Diwali**, around Octobe
 
 Restaurants open and close. Look at this month's reviews before you cross town.
 
+## Order like this: a meal for four
+
+**First visit, food court:** one *masala dosa*, one plate of *bhel puri*, one *pani puri* (six pieces, for courage), *mishkaki*, chilli garlic *mogo*, two breads, one *dal*. Four fresh juices, price agreed first. Share everything.
+
+**In a restaurant:** *paneer tikka* to start, one butter chicken, one *dal makhani*, one *bhindi* (okra) or aubergine, two rice, four breads, *raita*. That's enough. Add *gulab jamun* with four spoons.
+
+## Bread or rice?
+
+| Name | What it is |
+| --- | --- |
+| *Rotli* or *chapati* | Thin, no yeast, everyday |
+| *Naan* | Soft, from the clay oven, with yoghurt |
+| *Paratha* | Layers with butter, often filled |
+| *Puri* | Fried, puffs up like a balloon |
+| *Dosa* | Fermented rice and lentils, crisp |
+| *Biryani* | Rice as a dish of its own |
+
+One bread for each person and one rice for two is about right.
+
+## With allergies and rules
+
+Say it clearly, and say it twice: "No nuts, not even ground in the sauce." Cashews thicken many creamy dishes. *Atta*, *naan* and *samosa* contain wheat, while *dosa* and *dhokla* are usually made without, but ask about the pan. *Hing* can be mixed with wheat flour. Jains don't eat onions, garlic or potatoes. Kitchens here know all of this and don't mind the question.
+
+## A first curry at home
+
+For four: soften two onions in oil until they're **really** brown, 15 minutes. Add garlic, ginger, a chilli. A teaspoon each of cumin, coriander and turmeric, one minute. Two tomatoes, until the oil separates. Then two tins of chickpeas or 500 g of chicken, a cup of water, 20 to 30 minutes. Salt, lemon, coriander on top. The onions are the
+secret. Everything else is patience.
+
+## Diwali and other feasts
+
+Around Diwali, order boxes of sweets a week ahead. Neighbours give each other plates, and one never goes back empty. If you're invited, bring fruit, flowers or good sweets (without egg or gelatine) and take off your shoes. A few weeks earlier, over the nine nights of *Navratri*, there's dancing in large halls, and guests who've learnt two steps are welcome.
+
+## What makes it Kenyan
+
+Look at the table next to yours: *chips masala*, a *samosa* with chilli sauce, *chapati* with beans, tea boiled with ginger. Nobody could say any more whose food it is. That's rather the best thing about it.
+
 ## Next
 
 - [Vegetarian food](/guides/vegetarian-food-in-nairobi)

@@ -72,6 +72,46 @@ It is a **rainforest**, and it rains most afternoons for most of the year. The d
 
 Two nights and one full day in the forest. With flights through Kisumu, that is a perfect long weekend.
 
+## A long weekend, by the hour
+
+**Friday.** Morning flight to Kisumu, lunch by the lake, at the forest by four. A first short walk with the guide. Early night.
+
+**Saturday.** 4.45am: tea, torch, up Lirhanda Hill. Back for breakfast. From nine, three hours of birds and giant trees. Sleep while it rains. At eight in the evening, the night walk.
+
+**Sunday.** A last hour among the monkeys, the Crying Stone, fish in Kisumu, evening flight.
+
+By night bus you gain a day and lose some sleep.
+
+## What it might cost
+
+An example for two, without the flights: road transfer from Kisumu and back 9,000, two nights in a simple room 8,000, food 5,000, forest entry and two guides over the days 7,000. **About 29,000.** In a comfortable house with full board, about double that. Ask for the current entry fee on the side you choose.
+
+## Asking the guide the right things
+
+"What's in flower or in fruit just now?" tells you where the monkeys and turacos are. "Can we stand here for ten minutes?" is the best sentence in any forest. Say when you're tired. If you'd like to photograph butterflies, go at eleven, when the sun reaches the path. For birds go at half past six.
+
+Agree on the price for each walk and for the whole group beforehand, and tip separately if you were happy.
+
+## What you'll hear
+
+First the colobus, like a motorbike that won't start, long before dawn. Then hornbills, with wings that sound like a steam engine. Tree hyraxes scream at night as if somebody were being murdered. Nobody is. Take a minute with your eyes shut.
+
+## Getting dressed
+
+- socks **over** your trousers. It looks silly, and safari ants can't get in.
+- a thin raincoat rather than an umbrella
+- shoes that may stay wet for two days, and a dry pair for the evening
+- everything electronic in a zip bag
+- a small towel
+
+## Is it right for you?
+
+Yes, if you like walking, listening and small things. No, if you're after lions, a pool or a tan. With children from about seven it's an adventure, above all the night walk. Younger ones can do a one-hour stroll, but not the hill at five in the morning.
+
+## Why it matters
+
+Only a part of the old forest is left, and people live right up to its edge. They need firewood, grass and medicine. What you pay to guides, cooks and basket makers is a reason to leave a tree standing.
+
 ## Next
 
 - [Kisumu from Nairobi](/guides/kisumu-from-nairobi)

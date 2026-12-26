@@ -65,6 +65,39 @@ bypass. It is less good for anyone working on Mombasa Road without a car.
 Rent sources: [The Kenya Times, 2026](https://thekenyatimes.com/lifestyle/affordable-places-to-rent-outside-nairobi-with-easy-access-to-cbd/);
 [Kenya Property Centre, Kikuyu](https://kenyapropertycentre.com/market-trends/average-prices/for-rent/flats-apartments/kiambu/kikuyu?bedrooms=1).
 
+## Uthiru, Kinoo or Kikuyu? With KES 18,000
+
+| | What it might get you | To Westlands at seven |
+| --- | --- | --- |
+| Uthiru | One bedroom in an older block | 40 minutes |
+| Kinoo | Newer one-bedroom, two streets back | 50 minutes |
+| Kikuyu town | Larger one-bedroom, perhaps a balcony | 65 minutes |
+
+Examples to give you an idea. What's worth more to you: 25 minutes or another room?
+
+## Living with the highway
+
+- Sleep towards the back. If it can't be done, look for heavy curtains and a rug, and test it by leaving the window open during the viewing.
+- Cross by the **footbridge**, even if you see others running. Teach children that first.
+- Dust: wipe the window sill at the start of the viewing and look at your finger.
+- During the widening, ask which exits will be shut and where the stage is moving to.
+
+## A cool, damp winter
+
+From June to August, keep furniture a hand's width away from outside walls. Air for ten minutes twice a day, even if it's cold. Dry clothes under a roof outside. A second blanket is cheaper than a heater, and a hot-water bottle cheaper than both. If you've got a baby or asthma, choose an upper floor that gets the morning sun.
+
+## If you drive
+
+The Southern Bypass makes Karen, Lang'ata and the airport possible, but not at five in the afternoon near the junctions. Work out fuel and wear honestly: 25 kilometres each way is about 1,000 a month, **times** the price per kilometre of your car. At KES 25 that's 25,000. The matatu costs a third of it.
+
+## Life in Kikuyu town
+
+A market with vegetables from the fields round about, tailors, a hospital that people drive to from Mombasa, churches with choirs, and evenings when you hear crickets. People greet each other. On Saturdays you can walk around the wetland at Ondiri with someone who lives there. If you come from the city, it'll take you a month to slow down.
+
+## Before you sign
+
+Ask three neighbours: "Which days is there water? What was July like? Would you move here again?" Then compare what the flat costs **including** transport with one in [Westlands](/guides/living-in-westlands) that's smaller. Sometimes the gap's less than you'd think.
+
 ## Next
 
 - [Living in Westlands](/guides/living-in-westlands)

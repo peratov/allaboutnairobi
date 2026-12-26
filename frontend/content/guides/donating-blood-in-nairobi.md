@@ -3,7 +3,7 @@ title: Donating blood in Nairobi - who can give and where
 short_title: Donating blood
 description: Who can give blood in Kenya, where to donate in Nairobi, what happens when you donate, how often you can give, and why Kenya's hospitals need donors.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Kenyan hospitals regularly run short of blood - for mothers in childbirth,
@@ -84,6 +84,43 @@ You will learn your group, which is worth keeping on your phone. People with **O
 ## When a hospital asks your family for donors
 
 Relatives are often asked to bring donors before or after surgery. Donors don't need the same blood group as the patient, because the units go into the general stock. Blood itself is not sold. The hospital may charge for testing and transfusing it, so ask for that on the bill. Report anyone who offers to sell you a "donor" outside the gate.
+
+## Your first time, minute by minute
+
+| | |
+| --- | --- |
+| 0 | You arrive, fed, with ID and a sleeve that rolls up |
+| 5 | The form. Answer honestly: it protects a stranger. |
+| 15 | Finger-prick and blood pressure |
+| 20 | You lie back. The needle is a sharp pinch for two seconds. |
+| 30 | Done. Press on the cotton wool, arm straight. |
+| 35 | Juice and biscuits. Sit, even if you feel fine. |
+| 50 | Home |
+
+Drink more than usual that day, skip the gym, and keep the plaster on for a few hours. A bruise is common and
+harmless. Call the centre if the arm swells, goes numb or keeps bleeding.
+
+## What one donation does
+
+A unit can be separated into red cells, plasma and platelets, so it can help more than one person. Platelets last
+only days and red cells a few weeks. That's why centres would rather see you **every few months** than once in a
+crowd after a disaster. The quietest weeks are the school holidays and December, when students are at home and
+accidents go up.
+
+## Running a drive at work or church
+
+1. Contact the blood service a month or more ahead and ask what numbers they need to send a team.
+2. Offer a clean room with shade, power, water, tables and a place to lie down.
+3. Collect names beforehand. Expect about half to come.
+4. Tell people to eat breakfast. It prevents most fainting.
+5. Announce the result: "Forty-two people gave." They'll come again.
+
+## Worries people have
+
+- **Can I catch something?** The needle is new, opened in front of you and thrown away.
+- **Will I be weak?** Most people feel normal within hours. Drivers and people who work at heights should rest longer.
+- **Is it sold?** Donated blood isn't meant to be sold. Tests and transfusion may be charged.
+- **I'm afraid of needles.** Say so. They'll talk to you, and you needn't look.
 
 ## Next
 

@@ -72,6 +72,47 @@ The **Kenya Bird Map** has volunteers list what they find in each square of the 
 
 Give them a list of five to find, and a prize. The **marabou** nearly always wins. See [Nairobi with kids](/guides/nairobi-with-kids).
 
+## Your first morning
+
+1. Choose one place, such as the arboretum. Be there when it opens.
+2. Sit down on a bench for **ten minutes**. Don't walk yet.
+3. Look for movement first, and then lift the binoculars to your eyes **without looking away**.
+4. Ask yourself four things: how big, compared with a dove? What shape of beak? What colour is the chest? What is it doing?
+5. Now look in the book.
+6. Write down five names. Go for breakfast.
+
+After ten such mornings you'll know fifty birds.
+
+## Which pairs people mix up
+
+| | One | The other |
+| --- | --- | --- |
+| Overhead in town | Black kite: forked tail | Augur buzzard: short red tail, broad wings |
+| Big and brown on the lawn | Hadada ibis: long curved beak | Hamerkop: head like a hammer |
+| Yellow in the bush | Weaver: strong beak | Yellow warblers: thin beak, small |
+| Tiny and shiny | Male sunbird: colour | Female: grey-brown, same curved beak |
+| Loud in the tree at night | Owl | Bats, tree hyrax, a neighbour's alarm |
+
+## A year of birds
+
+- **January and February:** ducks and waders at the ponds, eagles over the park
+- **March and April:** the visitors leave, thousands at a time, after rain
+- **May and June:** weavers build. Watch one nest from start to finish.
+- **July and August:** quiet and cool. Good for forest birds.
+- **October:** the first swallows and bee-eaters are back
+
+## Birds in your garden
+
+A shallow dish of water on a stand, changed **daily**, brings more than any seed. Plant aloes, bottlebrush or red-hot pokers for sunbirds. Leave one corner untidy. Don't spray. Keep the cat in for the first two hours of the morning. On a balcony, a pot of aloe and a saucer will do.
+
+## Is it an expensive hobby?
+
+It needn't be. Entry to a small park, a borrowed pair of binoculars and a free app cost less than a lunch. Later, about KES 10,000 to 20,000 will buy decent new binoculars, and they last for half a lifetime. Look through three pairs in the shop doorway, not under the lamp inside.
+
+## For someone who can't walk far
+
+The national park from a car is ideal, and so is a table by the water at Naivasha. Many people have seen a hundred kinds without getting up.
+
 ## Next
 
 - [Parks and green spaces](/guides/parks-and-green-spaces-in-nairobi)

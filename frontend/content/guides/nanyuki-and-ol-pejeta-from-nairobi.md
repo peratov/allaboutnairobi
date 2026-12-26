@@ -55,6 +55,45 @@ It is dry and clear in **January to early March and July to October**. Mount Ken
 
 With more time, carry on north to [Samburu](/guides/samburu-from-nairobi), only two hours away and a different world.
 
+## A weekend for four: an example
+
+Two nights in a cottage, one day in Ol Pejeta with your own car, as residents. Leave the entry blank, and fill it in from the current tariff:
+
+| | KES |
+| --- | --- |
+| Fuel, about 480 kilometres | 8,500 |
+| Cottage, two nights | 24,000 |
+| Shopping, cooking for yourselves | 9,000 |
+| Lunch on the way, twice | 6,000 |
+| Ngare Ndare: entry and guide | 6,000 |
+| **Before Ol Pejeta's entry** | **53,500** |
+
+## A day in Ol Pejeta, by the clock
+
+- **6.45** At the gate with your booking. Toilet, map, the question: "Where were the lions yesterday?"
+- **7 to 10** Drive slowly on the open plains. Rhinos stand about like boulders.
+- **10** Breakfast from the cool box at a picnic site
+- **11** Whatever you've booked
+- **1 to 3** Shade by the river, and a sleep. Hippos do the same.
+- **3 to 5.30** Second drive, towards the gate
+- **6** Out
+
+## Two rhinos you shouldn't miss
+
+Najin and Fatu are mother and daughter. When they die, the northern white rhino is gone, unless scientists succeed with embryos carried by other rhinos. They live behind a fence, with guards. A visit has to be booked, and part of the price goes to their care. Tell children beforehand what they're about to see. It's quiet there, and most people leave quieter.
+
+## By public transport
+
+It works. Shuttle to Nanyuki, room in town, and then a taxi or tour van for the day in the conservancy, which costs less if you share it. Ask at your guest house in the evening. The forest walk and the equator can be done by taxi in half a day.
+
+## With a cold night in mind
+
+Ask, "Is firewood included?" and "Are there hot-water bottles?" Bring pyjamas you'd wear in July in Limuru. In the morning the car will be covered in dew. And then the cloud lifts, and there it is: the mountain, for half an hour. Set the alarm.
+
+## Altitude
+
+Most people notice nothing at 2,000 metres. If you're going up the Sirimon track for the day, go slowly, drink, and turn round if you get a bad headache or feel sick.
+
 ## Next
 
 - [Climbing Mount Kenya](/guides/climbing-mount-kenya)

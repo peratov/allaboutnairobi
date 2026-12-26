@@ -3,7 +3,7 @@ title: How to file your KRA return with a P9 in Kenya
 short_title: Filing with a P9
 description: Step by step for employees - getting your P9, filing the employment income return on iTax, claiming reliefs, and what to do if it says you owe tax.
 date_created: 2026-09-28
-date_updated: 2026-12-22
+date_updated: 2026-12-26
 ---
 
 If you had a salary last year, PAYE was taken off every month, but you still
@@ -87,6 +87,38 @@ can take a long time; keep your documents in case they ask.
 Filing late costs KES {{ LATE_FILING_PENALTY|shillings }} or 5% of the tax
 due, whichever is higher. Paying late adds a further penalty and monthly
 interest.
+
+## Two employers: a worked example
+
+Achieng worked for one company from January to July and joined another in June. In June and July she was on both
+payrolls. She needs **two P9s**, and enters both employers. If each of them gave her the full personal relief of
+KES {{ PERSONAL_RELIEF_MONTHLY|shillings }} in a month when both paid her, she received one too many. The return
+finds it, and shows that amount as tax due. It isn't a fine. It's tax that nobody took off at the time.
+
+Starting somewhere new? Give the second employer your last payslip, so that payroll can get it right.
+
+## Check these before you submit
+
+- [ ] Every month you worked is there
+- [ ] Gross pay on the P9 is the same as in iTax
+- [ ] PAYE on the P9 matches December's payslip, if it shows the year so far
+- [ ] Reliefs are in once, not twice
+- [ ] Bank account for a refund is yours and is still open
+- [ ] The email address is one you read
+
+## The employer hasn't given me a P9
+
+Ask in writing, with a date. The payslips have the same figures, so you can add them up and be ready. If the company
+has closed or won't answer, log in to iTax and see what it declared. No record of your PAYE at all? Take your payslips
+to KRA. They show that the money was taken from **you**.
+
+## Questions people ask
+
+- **My pay is too low for PAYE.** You still file. It will come out at zero.
+- **I also did a little freelance work.** Then this short form isn't enough. File the full return.
+- **I was on maternity leave.** Paid leave is salary and is already on the P9.
+- **Can I correct it later?** Yes, with an amended return. Keep both receipts.
+- **I left Kenya in August.** File for the months here, and tell KRA that you've gone. See [Leaving Kenya](/guides/leaving-kenya).
 
 ## Next
 

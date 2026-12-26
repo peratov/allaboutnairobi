@@ -3,7 +3,7 @@ title: Live music in Nairobi - genres, venues and festivals
 short_title: Live music
 description: Where to hear live music in Nairobi - benga, rhumba and ohangla to gengetone, afrobeats, jazz and gospel - plus venues, festivals and theatres.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is one of East Africa's music capitals. On any weekend you can find
@@ -78,6 +78,42 @@ A rhumba or *zilizopendwa* night starts around eight. The band plays long sets, 
 ## If you play
 
 Bring your instrument to an open mic, often midweek in Kilimani, Westlands or at a cultural centre. Players are generous, and most bands need a bass player.
+
+## A week of music, if you want it
+
+| Day | Likely to find |
+| --- | --- |
+| Monday | Quiet. Rehearsals, and radio. |
+| Tuesday | Open mic, poetry |
+| Wednesday | Jazz or acoustic in a restaurant |
+| Thursday | Rhumba, or an old-school DJ |
+| Friday | Bands and clubs, from ten |
+| Saturday | Everything, all over town |
+| Sunday | Gospel in the morning, garden jazz in the afternoon |
+
+Places change their nights without notice. Look at the venue's page that same day, and call if you're coming from far.
+
+## What to budget
+
+Many bars let you in free on band nights and make it back on drinks. Others charge a cover at the door. Big concerts have several
+prices, and the cheapest is usually standing and perfectly good. Put aside as much again for the ride home. Pay by M-Pesa to the
+**till number on the wall**, and settle the bill as you go: long tabs grow.
+
+## Taking your parents, or visitors
+
+Choose a restaurant with a band from seven, so you can eat and talk. Ask for a table that isn't beside the speakers. Rhumba and
+*zilizopendwa* suit every age. For something they'll tell people about at home, look for a Luo *nyatiti* player or a coastal taarab
+group at a cultural centre.
+
+## Looking after your ears
+
+If you have to shout to someone an arm's length away, it's loud enough to do harm over an evening. Foam earplugs from a
+pharmacy cost very little. Stand away from the speakers, and give your ears a quiet day afterwards.
+
+## Buying the music
+
+Streams pay a musician very little. Buying a ticket, a T-shirt or a CD at the table, or sending something to the till on the stage,
+helps far more. Ask before you film a whole set, and name the band when you post it.
 
 ## Next
 

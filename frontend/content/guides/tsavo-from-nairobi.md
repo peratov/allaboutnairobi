@@ -67,6 +67,48 @@ Both are KWS parks, each with its **own fee**, paid online in advance. KWS has o
 
 Many people do Nairobi, one or two nights in Tsavo, then the coast. From Voi it is three hours to [Diani](/guides/diani-from-nairobi), and there is a road from the eastern side to [Malindi and Watamu](/guides/watamu-and-malindi-from-nairobi).
 
+## Two trips to copy
+
+**By train, two nights, Tsavo East**
+
+| | |
+| --- | --- |
+| Day 1 | Morning train, Voi in the afternoon, lodge fetches you, sunset at the waterhole |
+| Day 2 | Drive at 6am, breakfast, sleep, drive at 4pm by Aruba or Mudanda Rock |
+| Day 3 | Short early drive, train home |
+
+**By car, three nights, West**
+
+| | |
+| --- | --- |
+| Day 1 | To Mtito Andei by noon, Mzima Springs in the afternoon |
+| Day 2 | Shetani lava early, rhino sanctuary, Poacher's Lookout at sunset |
+| Day 3 | A slow day at the waterhole, or across to Amboseli |
+| Day 4 | Home before dark |
+
+## What to agree with the lodge
+
+1. How much is it to be fetched from the station, for the whole vehicle?
+2. What does a game drive cost: per person or per car, and for how many hours?
+3. Are the **park fees** included? For how many days?
+4. Is the vehicle open or closed, and who has the window seats?
+5. Which meals, and what does water cost?
+
+Two couples who share a car halve the largest cost. Ask at the lodge on the first evening who else is going.
+
+## Making the most of the heat
+
+Between eleven and four hardly anything moves, and you shouldn't either. Pick a lodge with a **view of water**: elephants come to you while you're having a cold drink. Take twice the water you think you need, a wet cloth for your neck, and something salty to nibble. Phones switch themselves off in the sun, so keep them in the cool box.
+
+## Seeing more
+
+Look for shapes, not animals: a straight line among bushes is a back. Drive slowly, and switch off the engine at water. If other cars are standing still, there's a reason. Early on, look at the road itself for lion tracks. Ask the rangers at the gate, "What did you see this morning?" In the East the red dust gets into everything, so put cameras in a
+plastic bag.
+
+## Self-drive rules worth repeating
+
+Stay in the car except where a sign allows it. Elephants have right of way, always. If one spreads its ears and shakes its head, reverse slowly. Be at your lodge or at the gate by six. Tell the lodge which way you're going.
+
 ## Next
 
 - [Amboseli](/guides/amboseli-from-nairobi)

@@ -88,6 +88,37 @@ plan, saving through a [chama](/guides/chamas-in-kenya) is safer.
 Sources: [Kenya News Agency on NYOTA phase two](https://www.kenyanews.go.ke/govt-opens-nyota-phase-two-applications-targeting-243600-youth/);
 [MSEA on the NYOTA project](https://msea.go.ke/?p=2477).
 
+## Which one fits you?
+
+- **You're 23, with a small phone-repair table and no group:** NYOTA when it's open, and the Hustler Fund for stock.
+- **Eight women who already save together:** Women Enterprise Fund or Uwezo, through the constituency office.
+- **You're 31 and want a second machine:** Youth Fund as an individual, or a SACCO loan.
+- **You've an idea but haven't sold anything:** start with a week of selling. No fund likes an idea on its own.
+
+## A simple business plan on one page
+
+| Question | An example |
+| --- | --- |
+| What do we sell? | School uniforms, made to measure |
+| To whom? | Four primary schools within walking distance |
+| What have we sold already? | 61 pieces in the last term |
+| What does one cost, and what do we charge? | 420, and 700 |
+| What do we need? | One overlock machine, KES 38,000, quote attached |
+| What will change? | From 5 pieces a day to 9 |
+| Who does what? | Two sew, one sells, one keeps the book |
+| How do we repay? | KES 4,000 a month out of about 11,000 left over |
+
+That page does more than ten typed by a cyber café.
+
+## At the constituency office
+
+Go in the morning, with the group certificate, minutes, bank statement and all the IDs. Ask for the officer by title, and ask, "**What's missing from this file?**" Write the answer down in front of them. Go back with it, not with a new question. If you hear nothing for a month,
+ask for the reason in writing.
+
+## If it doesn't work out
+
+Tell the fund before you miss a payment, and bring the book. A loan that's been rearranged is far better than one that's been forgotten, and the next group in your ward will be judged by it as well.
+
 ## Next
 
 - [Hustler Fund](/guides/hustler-fund)

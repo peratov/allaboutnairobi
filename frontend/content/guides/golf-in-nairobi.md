@@ -3,7 +3,7 @@ title: Golf in Nairobi - clubs, playing as a visitor and learning
 short_title: Golf in Nairobi
 description: Golf in Nairobi - the city's historic clubs, playing as a visitor or guest, membership, learning to play, caddies, and golf trips around Kenya.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi has some of the oldest golf courses in East Africa, with tree-lined
@@ -73,6 +73,41 @@ Start with lessons on a driving range and don't buy anything yet. A half set of 
 ## Manners that matter
 
 Let faster groups play through, rake bunkers, repair marks on the green, and keep phones silent. Many clubhouses have rules on hats, phones and shorts indoors. Ask at reception, because the rules differ from club to club. Playing in a corporate day or charity event is often the easiest way onto a private course.
+
+## A first year in golf, on a budget
+
+| When | What | Cost |
+| --- | --- | --- |
+| Months 1 and 2 | Six lessons on the range, borrowed clubs | Lessons and balls only |
+| Month 3 | Second-hand half set, a glove | Once |
+| Months 4 to 6 | Nine holes on a quiet weekday with a caddie | Green fee and caddie |
+| After that | Decide whether to join, and where | The large sum |
+
+Try at least three courses as a guest before you pay an entrance fee. The best club for you is the one you can reach on a
+Wednesday at four, not the most famous.
+
+## Working with a caddie
+
+Say hello by name, and tell them truthfully how far you hit. Ask for the **line** on the greens, which break in ways a
+visitor can't see. They'll find balls you'd have given up. Agree on the fee at the caddie master's desk before you start,
+and tip at the end, more for a hot day or a long round. Many of the best Kenyan players started as caddies.
+
+## Playing with work
+
+You'll be invited to a company day sooner or later. You needn't be good. Be on time, be quick, and pick your ball up after
+a few bad shots. Leave the phone in the bag. The formats are often friendly ones, where your team uses the best ball. Prizes
+and speeches come after lunch, so keep the afternoon free.
+
+## Rain, ants and monkeys
+
+In April and November, book early tee times and look at the sky by one o'clock. If you hear thunder, **leave the course at
+once**, and don't stand under a tree. Look before you reach into long grass. Some courses have monkeys that open bags, so
+close the zip on your lunch.
+
+## Children
+
+Ask for the junior programme in the school holidays. A child needs three clubs that are the right length, not a cut-down set
+of yours. An hour is plenty. Let them stop while it's still fun.
 
 ## Next
 

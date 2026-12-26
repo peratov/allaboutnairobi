@@ -63,6 +63,48 @@ With more days, add [Kakamega Forest](/guides/kakamega-forest-from-nairobi).
 
 The road between Mau Summit and Kericho has bad bends, fog and a sad record of crashes, including at **Londiani junction**. Do it in daylight, keep a long way behind lorries, and do not stop on the shoulder.
 
+## A day in Kericho
+
+| Time | |
+| --- | --- |
+| 7.00 | Breakfast, while the mist lifts off the tea |
+| 8.30 | Walk on a farm, with a guide |
+| 10.30 | Factory, if one's open to visitors |
+| 12.30 | Lunch: the free meal at the gurdwara, with a donation |
+| 2.00 | Chagaik, before the rain |
+| 3.00 | Rain. Tea by a window. |
+| 5.00 | It's clearing. Best light of the day for photographs. |
+
+## What it costs: an example
+
+Two people, one night, by car as a stop between Nakuru and Kisumu: room 7,000, meals 5,000, guided walk and tips 3,000, arboretum and small things 1,000, tea to take home 1,500. **About 17,500**, plus fuel.
+
+## At the factory: follow the leaf
+
+Ask to see it in order. First it lies in long troughs with air blown through, until it's limp. Then it's cut and rolled. Then it turns from green to copper, and the whole hall smells of apples. Then the dryer, and last the sieves, which sort it by size. The small, strong grains go into tea bags. Now ask, "Which one do **you** drink?"
+
+## Questions for a smallholder
+
+- How many bushes have you got, and who planted them?
+- How often do you pluck, and how much is it on a good day?
+- When does the bonus come, and what's it for?
+- What do you grow besides tea?
+- Would you like your children to do this?
+
+You'll come away with more than you would from any brochure. Pay for the time, and buy something.
+
+## Driving there in one piece
+
+Start early, so that you've passed Mau Summit before noon. Lights on, even by day. In fog or hail, don't stop on the road. Turn off at a petrol station and wait. Lorries lose their brakes on the long descents, so look in your mirror on the way down and never stand at the bottom of a hill. If you're tired, change drivers in Nakuru.
+
+## If it rains all day
+
+It does happen. Then it's a day for the factory, the temple, a long lunch, the market hall and a book. Or drive to Kisumu, two hours away and several degrees warmer.
+
+## Who'll love it?
+
+Photographers, tea drinkers, people on the way to the west with a day to spare. With children, the monkeys and the rolling hills are good for an afternoon. For a weekend on its own from Nairobi it's a long way. As part of a loop it's one of the best stops.
+
 ## Next
 
 - [Tea farms in Limuru](/guides/tea-farm-visits-in-limuru)

@@ -72,6 +72,45 @@ Strathmore students, health workers, young professionals in town and Upper Hill,
 
 {% with guide_slug="living-in-nairobi-west-and-madaraka" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
+## Sharing a flat in Madaraka: an example
+
+A three-bedroom flat for KES 48,000:
+
+| | KES each, for three |
+| --- | --- |
+| Rent | 16,000 |
+| Water, rubbish, guard | 900 |
+| Power and gas | 1,500 |
+| Internet | 1,000 |
+| A cleaner once a week | 700 |
+| **Each** | **20,100** |
+
+The biggest room pays a little more, the one by the kitchen a little less. All **three** names go on the contract. Otherwise the one who signed owes the lot when the other two leave.
+
+## Is the person really the owner?
+
+1. Ask for the name on the title or the lease, and an ID.
+2. Ask the caretaker and the neighbours whom they pay.
+3. If it's a tenant letting it on, get the owner's written consent.
+4. Pay to an account in **that** name.
+5. If you aren't allowed to ask, that's an answer.
+
+## Friday night test
+
+Walk through Nairobi West at eleven. Start at the shops and count your steps until it's quiet enough to talk softly. Look at the flats from there on. Ask a guard, "Until when, on Saturdays?" and "What's it like when Nyayo Stadium has a match?" Then go up to the flat and shut the bedroom window. If you can still hear the bass, no curtain will help.
+
+## Match days
+
+Look at the fixtures for the month on the first. On those days: be home before two or after nine, move the car into the yard, order your shopping the day before. If you've got a hospital shift, leave an hour and a half early and go by Mbagathi Way.
+
+## Old flats, good flats
+
+The ones in Madaraka have thick walls, big windows and yards where children play. Ask when the pipes were last replaced, and if the water has enough pressure on the third floor. Look under the sink. Switch on the shower and the kettle together. A landlord who keeps up a fifty-year-old block will be pleased to show you what's been done.
+
+## For families
+
+The nearest playgrounds, primary schools and quiet streets are more in South C and towards Lang'ata. But if both of you work in Upper Hill or at the hospitals, you'll save more than an hour a day each here. For a child in kindergarten, that's worth more than a bigger garden.
+
 ## Next
 
 - [South B and South C](/guides/living-in-south-b-and-south-c)

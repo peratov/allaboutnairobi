@@ -78,6 +78,40 @@ claim further gives the owner a good argument for having it removed.
 Source: the [Land Registration Act](https://new.kenyalaw.org/akn/ke/act/2012/3),
 sections 71 to 76. This is general information, not advice on your own land.
 
+## Would a caution fit? Six cases
+
+| Situation | Caution? |
+| --- | --- |
+| I paid a deposit, and now I hear the seller is showing the plot to others | Yes, quickly |
+| My husband wants to sell the home without telling me | Yes, and see a lawyer |
+| My uncle is selling Grandfather's land before succession | Yes |
+| My cousin owes me 200,000 and owns a plot | No. The debt isn't about the land. |
+| My neighbour's fence is over the line | No. That's a boundary dispute. |
+| I'd like to buy it, and we've only talked | No. There's no interest yet. |
+
+## The statement: what belongs in it
+
+- the title number, exactly as in the search
+- who you are, and what your interest is: "buyer under the agreement of 3 March 2027"
+- what you've paid, when and how, with copies
+- why you're afraid the land might be sold
+- an address, phone **and** email at which you can be reached in a year's time
+
+Stay with facts you can prove. What you swear to can be tested in court.
+
+## How it plays out: an example
+
+Day 1: Beatrice hears from a neighbour that "her" plot is being shown. Day 2: new search, still clean. Day 3: her advocate lodges the caution. Day 8: another search shows it's there. Day 10: the seller calls, furious. Day 20: they meet, he's found a buyer who'd pay more. Day 45: with the caution in the way, he completes the sale to
+her. Then she withdraws it, and does one more search to see that it has gone.
+
+## If there's a caution on your own land
+
+Don't shout. Get a copy of the statement: who, and why? If it's a mistake, a letter with proof may be enough. If it's unfair, apply to the registrar, and note any loss it causes you, such as a buyer who left. If there's something in it, talk. A caution that's solved in a month costs less than one that's fought for three years.
+
+## Three habits for buyers
+
+Search **before** the deposit, again before the balance, and once more after the transfer. Keep the time between them short. And pay nothing on the day when somebody says, "It'll be lifted tomorrow."
+
 ## Next
 
 - [Land search on Ardhisasa](/guides/land-search-on-ardhisasa)

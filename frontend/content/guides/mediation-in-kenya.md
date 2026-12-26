@@ -80,6 +80,43 @@ was offered.
 Sources: [the Judiciary on court-annexed mediation](https://judiciary.go.ke/court-annexed-mediation/);
 [World Bank on the results](https://www.worldbank.org/en/news/feature/2017/10/05/court-annexed-mediation-offers-alternative-to-delayed-justice-for-kenyans).
 
+## An afternoon with a mediator: an example
+
+A builder wants KES 380,000. The client says the roof leaks and won't pay.
+
+| Time | What happens |
+| --- | --- |
+| 2.00 | Both tell their side. Nobody interrupts. |
+| 2.45 | The mediator speaks with each alone. The builder needs money by Friday for wages. The client is afraid of the rains. |
+| 3.45 | First offers: 380,000 and 100,000 |
+| 4.30 | The client would pay more if the roof were done first |
+| 5.15 | Agreed: 150,000 on Friday, roof repaired in ten days, 170,000 after an inspection |
+| 5.40 | Written down, read aloud, signed |
+
+Neither got everything. But both had what they needed, and neither had to wait two years to find out who was right.
+
+## How to suggest it
+
+> Dear Mr Kamau, we see the matter of the roof differently. Before either of us goes to court, I'd like to suggest a mediator. We'd share the cost. I've found two who are accredited, [names]. Would the 14th or 16th suit you? This isn't an admission on either side.
+
+Send it by email, and give a week. Even if they say no, a court will see that you tried.
+
+## Before you go in: three numbers
+
+1. What you'd **like**.
+2. What would be **fair**, if you were a stranger.
+3. The point at which you'd rather go to court. Tell nobody but your lawyer.
+
+Then count what court would cost: fees, days off work, sleep. Take that off number one.
+
+## Sentences that help
+
+"What would you need in order to finish this today?" "What worries you most?" "If I did this, could you do that?" "Let me say back to you what I've heard." And sometimes the cheapest one of all: "I'm sorry it came to this."
+
+## Families
+
+With children, talk about **weeks**, not about guilt: who takes them to school, holidays, fees, the phone call on Sunday. Put it in a calendar that a ten-year-old could read. Agree when you'll look at it again. If one of you is afraid of the other, say so to the mediator before the meeting. Then it's the wrong way.
+
 ## Next
 
 - [Small Claims Court](/guides/small-claims-court-in-kenya)

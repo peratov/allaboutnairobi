@@ -73,6 +73,39 @@ Young families, first-time buyers, and anyone whose work is along Thika Road or 
 Rent sources: [The Kenya Times, affordable places outside Nairobi, 2026](https://thekenyatimes.com/lifestyle/affordable-places-to-rent-outside-nairobi-with-easy-access-to-cbd/);
 [Money254, Thika Road estates](https://www.money254.co.ke/post/rent-prices-across-9-estates-along-thika-road-money-management).
 
+## A couple's sums
+
+An example: she works at a hospital on Thika Road, he in Industrial Area.
+
+| KES a month | Ruiru, two bedrooms | Kasarani, one bedroom |
+| --- | --- | --- |
+| Rent | 25,000 | 25,000 |
+| Water, tank refills | 2,500 | 1,500 |
+| Transport, both | 14,000 | 11,000 |
+| **Together** | **41,500** | **37,500** |
+
+For 4,000 more they get another room. If a baby's on the way, that's cheap. If not, they might stay nearer. Put your own figures in: transport for **two** people is what decides it.
+
+## Living by the train
+
+If your job is near Central Station, the train is hard to beat. What to look at: can you walk to the station in 15 minutes, also in the rain? Where would you leave a bicycle? Are you done in time for the evening train, or would you miss it twice a week? It runs on working days only, so weekends are by road.
+
+## Before you rent on the bypass
+
+1. Stand outside at **eleven at night**. Lorries, grills, music?
+2. Look at the lane in the rain, or ask for a video from April.
+3. How big is the tank, and how many flats share it?
+4. Is there a pavement to the stage, or will you walk on the edge of the road?
+5. Which school does the bus go to, and when does it leave?
+
+## Building here in steps
+
+A plot, a fence, a tank, then a small house at the back while you save for the large one at the front. That's how half of Ruiru was built. Ask neighbours for a mason they'd use **again**. Buy cement as you need it. Get the county's approval before the first trench, because a red X on a finished wall is the dearest thing you can own.
+
+## A Sunday in Ruiru
+
+Church, then the market. Kamakis before noon, when there's still a table: choose the meat, agree on the weight and price, and wait an hour with *kachumbari* and a soda. Home before four, when the whole of Nairobi is trying to leave. If you live here, that's the moment you'll feel you've won.
+
 ## Next
 
 <!-- release: guides/living-in-juja.md -->

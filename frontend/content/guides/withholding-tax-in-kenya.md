@@ -79,6 +79,41 @@ businesses](/guides/etims-for-small-businesses).
 Source: [KRA, types of taxes](https://kra.go.ke/individual/filing-paying/types-of-taxes).
 Finance Acts change the rates, usually from July.
 
+## An invoice, from beginning to end
+
+A resident designer charges KES 100,000 and isn't registered for VAT:
+
+| | KES |
+| --- | --- |
+| Invoice | 100,000 |
+| Withheld at {{ WHT_PROFESSIONAL_RESIDENT }}% | {{ (100000 * WHT_PROFESSIONAL_RESIDENT / 100)|shillings }} |
+| **Arrives in the bank** | **{{ (100000 - 100000 * WHT_PROFESSIONAL_RESIDENT / 100)|shillings }}** |
+| Goes into the tax return as income | 100,000 |
+| Comes off the tax bill | {{ (100000 * WHT_PROFESSIONAL_RESIDENT / 100)|shillings }} |
+
+If the tax on the whole year comes to 60,000 and clients have withheld 45,000, only 15,000 is left to pay.
+
+## Keep this list
+
+| Invoice | Date | Client | Amount | Withheld | Certificate? |
+| --- | --- | --- | --- | --- | --- |
+| 014 | 3 Feb | Hotel A | 80,000 | 4,000 | Yes, 18 Feb |
+| 015 | 20 Feb | School B | 120,000 | 6,000 | **No. Asked 5 March.** |
+
+It takes a minute for each invoice, and in April it's worth days.
+
+## A reminder that works
+
+> Dear Jane, you withheld KES 6,000 from invoice 015 of 20 February. I can't find the certificate in iTax yet. My PIN is A00... Could you please check that it was paid to KRA under this PIN? Thank you.
+
+Usually it's a wrong PIN or a payment that was forgotten. Write to the **accounts department**, not to the person who booked you.
+
+## Questions people ask
+
+- **They withheld it, but my invoice was below the limit.** Then ask for a correction, or claim it with the certificate.
+- **My client is abroad.** They normally withhold nothing for Kenya. You declare the income here yourself.
+- **I hardly earned anything this year.** File all the same, and ask for the refund. Without a return there isn't one.
+
 ## Next
 
 - [Freelancing](/guides/freelancing-in-kenya)

@@ -77,6 +77,47 @@ and [Nairobi Leo](https://nairobileo.co.ke/features/article/24908/6-affordable-e
 
 {% with guide_slug="living-in-kasarani-and-mwiki" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
+## How far down the road?
+
+An example with two flats at different ends:
+
+| | Near the stadium | Mwiki |
+| --- | --- | --- |
+| Rent, one bedroom | 22,000 | 13,000 |
+| Transport a month | 5,000 | 8,500 |
+| Hours on the road a month | 45 | 75 |
+| **Money** | **27,000** | **21,500** |
+
+Mwiki saves 5,500 and costs 30 hours. That's about 180 shillings an hour. If you have the time and need the money, take it. If you've got a second job or a baby, don't.
+
+## The morning
+
+Before six it flows. From half past six it stands. What people do:
+
+- leave at 5.40, have breakfast in town, start early and go home early
+- take a boda for the first part and a matatu from Thika Road
+- share a car with three neighbours from the same court
+- ask for two days at home, if the job allows it
+
+In the evening the wave comes back between five and eight. Those who can, shop first at Garden City or stay for the gym.
+
+## Match days and concerts
+
+Put the fixtures in your calendar. On such a day leave the car at home, shop the day before, and tell visitors to come tomorrow. If you live by the stadium, carry something that shows your address, in case the police have closed the road. During AFCON in 2027 that'll go on for weeks. It's also a chance: rooms, food, parking, juice.
+
+## Seeing a flat in Clay City or Hunters
+
+1. Which floor, and how high does the water get on a dry Thursday?
+2. Is there a borehole, and what does the pump cost each flat?
+3. Which way does the bedroom face: the bar or the court?
+4. What's the lane like in April?
+5. How long does it take on foot to a stage with light?
+6. Who decides when the generator runs?
+
+## Things to do near home
+
+An early swim at the sports centre, a run on the quieter streets behind it, five-a-side in the evening, a film at the mall on a Tuesday. Ask at the stadium's office for the **public hours** and prices, since they change when there are events.
+
 ## Next
 
 - [Living in Roysambu](/guides/living-in-roysambu-and-zimmerman)

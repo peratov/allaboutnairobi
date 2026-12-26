@@ -65,6 +65,50 @@ They suit people after a stroke, a hip operation or with severe pain. They cost 
 
 Your employer's cover may pay for treatment. Report it, and see [Work injury insurance](/guides/work-injury-insurance-wiba).
 
+## What it might add up to: an example
+
+A sprained ankle that needs six visits at a mid-range clinic:
+
+| | KES |
+| --- | --- |
+| First visit with examination | 3,500 |
+| Five more at 2,500 | 12,500 |
+| Band and support | 1,500 |
+| **Together** | **17,500** |
+
+At a public hospital you'd pay far less and wait longer. Ask after the **third** visit, "Could I go on by myself now, and come once more in a month?" A good therapist is glad to hear that.
+
+## Before your first appointment
+
+Write down: since when, what makes it worse, what helps, how it is at night, what you'd like to be able to do again. "Carry my daughter upstairs" is a better goal than "no pain". Bring shorts or a loose top, any scans you have, a list of your medicines and your insurance card. Ask on the phone who'll be treating you.
+
+## Doing the exercises, really
+
+- Tie them to something you do anyway: while the kettle boils, during the news.
+- Film the therapist showing it to you, on your own phone.
+- Ten minutes daily beats an hour on Sunday.
+- Give pain a number out of ten. Up to about three while exercising is usually fine. If it's still worse the next morning, do less.
+- Put a tick on the calendar. After two weeks, you'll see why it's better, or why it isn't.
+
+## After a stroke
+
+The first weeks and months count most. Ask in hospital, **before you're sent home**, who'll carry on, how often, and what the family can do. Practise getting up from a chair, washing and walking to the door rather than working a machine. Take away rugs, put a rail by the toilet. Somebody who's looking after a parent also needs to learn how to lift without
+hurting their own back.
+
+## Is it helping?
+
+| After | You should notice |
+| --- | --- |
+| 2 visits | You understand what it is and what to do |
+| 4 weeks | Something's easier: sleep, stairs, distance |
+| 6 to 8 weeks | Clear progress, fewer visits |
+
+If not, say so. Ask what else it might be, and whether a doctor should have a look. Changing therapists isn't an insult.
+
+## At your desk
+
+Feet on the floor, screen at eye level, elbows at your side. A box under the laptop and a cheap keyboard will do. And the best posture is the next one, so get up for each phone call.
+
 ## Next
 
 - [Hospitals in Nairobi](/guides/hospitals-in-nairobi)

@@ -79,6 +79,38 @@ Rent sources: [Nairobi Leo, affordable estates in 2026](https://nairobileo.co.ke
 
 {% with guide_slug="living-in-roysambu-and-zimmerman" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
+## Three flats, one budget
+
+What about KES 15,000 could get you, as an example:
+
+| | Roysambu | Mirema | Zimmerman |
+| --- | --- | --- | --- |
+| Size | Small one-bedroom | Good bedsitter | Bigger one-bedroom |
+| Lift | Perhaps | Likely | No |
+| To the superhighway | 5 minutes on foot | 15, or a boda | 15 to 20 |
+| At night | Loud | Quieter, but suitcases | Neighbours' radios |
+
+If you leave at five each morning, take the first. If you work from home, take the second and test the internet. If you've got furniture, take the third.
+
+## An evening visit
+
+Come at eight. Which lamps work on the way from the stage? How long do you wait for the lift? Is there a queue for water? Put your ear to the bedroom wall. Look at the gate: does the guard ask who you are, or does he wave? That one evening tells you more than any viewing on Saturday morning.
+
+## Remote workers
+
+Get the exact speed from someone **on your floor**, at nine in the evening and not at noon. Ask if there are two providers in the building. Have a data bundle ready as a spare. Look at how the desk would stand, because many new one-bedrooms have a window only at one end. There are cafés and shared offices along Thika Road for the day the power goes.
+
+## Living beside short-stay flats
+
+It can go well if there are rules: guests sign in, no parties after ten, the host's number is on the notice board. Ask the caretaker for all three. If a lift is broken every month, or if strangers have keys to the gate, it'll be like that all year. You could also agree on a shorter notice period, just in case.
+
+## A plan for your first year here
+
+- **Month 1:** know the caretaker, the guard, a boda rider and the nearest clinic.
+- **Month 3:** compare what you spend with your budget. Is eating out eating the rent?
+- **Month 6:** ask what's free in the building, if yours is too loud.
+- **Month 11:** don't let the contract simply run on. Look at two others, then bargain.
+
 ## Next
 
 <!-- release: guides/living-in-kasarani-and-mwiki.md -->

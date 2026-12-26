@@ -67,6 +67,40 @@ Mountain bikers also use the ridge. See [Cycling in Nairobi](/guides/cycling-in-
 
 If you walk the full ridge and still have legs, [Mount Longonot](/guides/mount-longonot-hike) will be fine.
 
+## Which walk for whom?
+
+| You are | Walk | Leave home |
+| --- | --- | --- |
+| A family with a six-year-old | To the second hill, picnic, back | 8am |
+| Visiting from sea level, day three | To the third or fourth hill, slowly | 7am |
+| Training for something higher | All seven, end to end | 6am |
+| Not a walker, but fond of views | The turbines, then tea by the gate | 9am |
+
+## The full ridge, step by step
+
+1. **The night before:** agree on the driver, the place and the time at the far end. Send them a pin. There is little signal in places.
+2. **7.30 at the gate:** pay, find the ranger, agree on the fee and where they turn back.
+3. **First two hills:** the steepest climbs come early. Go at a pace at which you can still talk.
+4. **Middle:** eat something behind a hill, out of the wind. Put the jacket on **before** you're cold.
+5. **Last hills:** the grass is long and the path splits. Follow the ranger, not your nose.
+6. **Down to the road:** knees hurt here more than lungs. Shorten your steps.
+
+## What it costs a group of six
+
+Entry for six, parking, one ranger, fuel shared, and lunch at the gate. The ranger's fee is the same for one person or for eight, so for six people it's often less each than a coffee. Ring a friend or two.
+
+## Mistakes people make
+
+- **Shorts and a T-shirt**, because it was 26 degrees in Kilimani
+- Starting at eleven, and meeting the clouds at two
+- Leaving the car at the gate and then finishing at the other end without a lift
+- Thinking "it's only hills". Seven climbs add up to a proper mountain.
+- Forgetting cash for the boda, the maize and the tip
+
+## If the weather turns
+
+If you see lightning over Kajiado or hear thunder, leave the ridge at once on the side you came from. Don't shelter under a lone tree or a turbine. In cloud, stay on the path and stop if you lose it: the ground falls away steeply to the west.
+
 ## Next
 
 - [Hiking](/guides/hiking-near-nairobi)

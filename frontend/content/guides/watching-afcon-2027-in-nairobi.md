@@ -3,7 +3,7 @@ title: Watching AFCON 2027 in Nairobi - fan zones, bars and TV
 short_title: Watching AFCON in Nairobi
 description: Where to watch AFCON 2027 in Nairobi without a stadium ticket - fan zones, sports bars, TV and streaming - plus how to stay safe in the crowds and celebrations.
 date_created: 2026-09-28
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Most of Nairobi will follow AFCON 2027 on a screen. When the Harambee Stars
@@ -45,8 +45,8 @@ streams are unreliable and often full of scams and malware.
 
 ## In the office
 
-Many workplaces relax for big Kenya matches. If you manage a team, agree a plan
-- a screen in the office, or flexible hours - before the fixtures come out.
+Many workplaces relax for big Kenya matches. If you manage a team, agree a plan,
+such as a screen in the office or flexible hours, before the fixtures come out.
 
 ## Staying safe in the crowds
 
@@ -85,6 +85,42 @@ Choose afternoon matches and a restaurant with a garden, not a bar. For a fan zo
 ## If you don't like football
 
 Do your shopping, swim or drive across town during a Kenya match. The roads are as empty as on Christmas Day. Be home before the end.
+
+## What an evening costs
+
+Example prices for one person:
+
+| | Home | Fan zone | Sports bar |
+| --- | --- | --- | --- |
+| Getting in | 0 | 0 to 500 | 0, or a minimum spend |
+| Food | 300 | 500 | 1,200 |
+| Drinks | 200 | 400 | 1,000 |
+| Way home | 0 | 600 | 800 |
+| **Together** | **500** | **about 1,750** | **3,000** |
+
+Over a month of football, that adds up quickly. Pick three matches to go out for.
+
+## A home screening that people remember
+
+- One person per dish: meat, *kachumbari*, *chapati*, fruit, ice.
+- Chairs in rows, children on the mat in front, the noisy uncle at the back.
+- A sheet for guesses, 50 shillings each, the winner buys breakfast.
+- A second way to watch, on somebody's phone, in case the power goes.
+- Turn the sound down after ten. Neighbours have work.
+
+## For small businesses
+
+If you show matches to customers, ask your TV provider about a **business subscription**, since a home package doesn't cover a bar. Think about the music licence, noise, and what your county permit allows. Order drinks and gas early. Take payment
+with the order on Kenya nights. See [AFCON for Nairobi businesses](/guides/afcon-2027-for-nairobi-businesses).
+
+## Visiting fans
+
+Wear your colours. People will talk to you, tease you and buy you a drink. Learn "*Kila la heri*" (good luck) and "*Hongera*" (congratulations). Go to a local place once as well, not only to Westlands: ask your host or driver where they watch.
+Take only what you need, and keep the passport in the hotel, with a copy on you.
+
+## After the whistle
+
+If Kenya wins, nothing moves for an hour. Stay where you are, order another round and walk only in a group. Bodas carrying three people with flags aren't the way home. If Kenya loses, it's quiet, and rides are cheaper.
 
 ## Next
 

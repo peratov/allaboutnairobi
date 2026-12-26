@@ -3,7 +3,7 @@ title: How to check your CRB status in Kenya and clear a listing
 short_title: CRB status
 description: How to know if you are listed by a CRB in Kenya - getting your free report from all three bureaus, clearing a listing, disputes and clearance.
 date_created: 2026-09-28
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 Kenya has three licensed **credit reference bureaus (CRBs)**: **Metropol**,
@@ -79,6 +79,38 @@ unresolved negative listing. See
 
 Nobody can "remove" a genuine listing for a fee. Deal only with the bureaus and
 the lender.
+
+## Reading the report, line by line
+
+| You see | It means | Do |
+| --- | --- | --- |
+| Performing | You're paying on time | Nothing |
+| Closed or settled | Finished | Check the date and that the balance is zero |
+| Non-performing | A lender says you defaulted | Ask that lender for the figure today |
+| Written off | The lender has given up expecting it | You may still owe it; agree a settlement |
+| An enquiry you don't recognise | Somebody checked you, perhaps for a loan | Ask the bureau who it was |
+| A lender you've never heard of | The company behind an app, or fraud | Look the company up before you panic |
+
+## A small debt, start to finish
+
+Kevin finds a loan-app debt of KES 1,800 from 2023, now shown as 3,100. He asks the lender for a
+statement, pays through its official paybill and asks for a **clearance letter**. He sends the
+letter to all three bureaus and looks again after a month. One of them still shows the default, so
+he files a dispute and attaches the letter. Paying took five minutes; the letter was what fixed it.
+
+## Building a better record
+
+- Pay on the date, even when the amount is small.
+- Clear old mobile loans before you ask for a big one.
+- Don't apply to five lenders in one week. Each check can show.
+- Don't guarantee a loan you couldn't pay yourself.
+- Look at your free reports **three months before** you want a mortgage or car loan. That leaves time to correct mistakes.
+
+## Questions people ask
+
+- **Will I be refused a job?** That's up to the employer. A letter showing you're paying it off often helps.
+- **Can I still get a loan?** Some lenders will, at a higher price. Clearing the listing first is nearly always cheaper.
+- **Does checking my own report harm me?** Asking for your own record isn't an application for credit.
 
 ## Next
 

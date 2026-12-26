@@ -89,6 +89,33 @@ Ten minutes every Sunday with the M-Pesa app open. Look at two things only: food
 "everything else". Fix next week, not the whole year. Give it three months before you
 judge it.
 
+## The same plan on 30,000 and on 120,000
+
+| KES | Take home 30,000 | Take home 120,000 |
+| --- | --- | --- |
+| Rent and water | 9,000 | 35,000 |
+| Food | 8,500 | 22,000 |
+| Transport | 4,000 | 12,000 |
+| Power, phone, internet | 1,800 | 8,000 |
+| Family | 2,500 | 12,000 |
+| Savings | 1,500 | 18,000 |
+| Fun, clothes | 1,200 | 8,000 |
+| "Something always happens" | 1,500 | 5,000 |
+
+On 30,000, the last line isn't a luxury. It's what keeps you away from the loan app. On 120,000, the danger is different: each pay rise turns into a bigger flat, and the savings stay where they were. When your pay goes up, send **half the increase** to savings before you've got used to it.
+
+## Costs that come once a year
+
+School fees in January, May and September. Insurance. Christmas upcountry. Shoes. Add up a year, divide by twelve, and put that aside as if it were a bill. For KES 60,000 a year, that's 5,000 a month. December then costs what it costs, and January isn't the longest month any more.
+
+## Two people, one budget
+
+Sit down on the same evening each month, with tea and without phones. Say first what went well. Show each other **all** the debts. Each gets a sum nobody asks about. If you disagree over money for parents, decide on a figure for each side of the family and keep it the same.
+
+## When it has gone wrong
+
+It will, probably in month two. Don't throw the plan away. Ask only, "Which line, and why?" If food is too high three times running, the line was wrong, not you. Change it.
+
 ## Next
 
 - [Cost of living](/guides/cost-of-living-in-nairobi)

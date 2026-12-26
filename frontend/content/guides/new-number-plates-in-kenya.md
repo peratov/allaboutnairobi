@@ -77,6 +77,39 @@ As **camera fines** spread, a dirty or wrong plate costs money. See [Traffic off
 
 Source: [The Standard on green plates](https://www.standardmedia.co.ke/business/amp/motoring/article/2001540319/what-the-new-green-number-plates-for-electric-vehicles-mean).
 
+## Where are you?
+
+| Your situation | First step |
+| --- | --- |
+| Bought it two years ago, still in the seller's name | Logbook transfer, then plates |
+| Bank is on the logbook | Ask the bank for a letter |
+| Lost one plate in a flood | Police abstract, then a single plate |
+| Motorbike for work | The same portal, plate for a motorcycle |
+| Company car | Company's eCitizen account, letter for whoever collects |
+| Owner has died | Finish the succession for the car first |
+
+## On the day you collect
+
+Allow half a morning. Go early in the week and not in the last days before a deadline. In a folder: ID, logbook copy, receipt, message that they're ready. Take the old plates off **at home**: rusty screws can take an hour. Bring a screwdriver, new screws and a cloth. Before you leave the counter, read each letter and digit on both plates,
+and compare with the logbook.
+
+## If it doesn't move forward
+
+1. Paid, but the status hasn't changed: wait three working days, then write to NTSA with the invoice number.
+2. "Not found": is the chassis number the same in the logbook and on the car?
+3. Message says ready, but the counter has nothing: ask **which** Huduma Centre is on the system.
+4. Weeks go by: go with a printed receipt, ask for the supervisor, note a name.
+
+Keep the receipt in the car meanwhile. It shows an officer that you've applied.
+
+## For buyers and sellers
+
+As the seller, hand over the plates **with** a signed agreement, the date and the time, and start the transfer the same day. Otherwise the fines come to you. As the buyer, compare plate, logbook, windscreen etching and chassis number. If one of the four differs, don't discuss the price. Leave.
+
+## Caring for them
+
+Wash them when you wash the car. Don't use polish or a wire brush, which take off the reflective layer. A frame with a dealer's name mustn't cover any figure. If you get a dent, straighten it by hand or replace it. And look at both plates once a week as you walk to the car: a stolen front plate is often noticed only with the first fine.
+
 ## Next
 
 - [Transferring a logbook](/guides/transferring-a-car-logbook)

@@ -80,6 +80,35 @@ their stamp and others after.
 Sources: [Ministry of Foreign Affairs, authentication](https://mfa.go.ke/authentication/);
 [The Kenya Times on Spain's rule](https://thekenyatimes.com/latest-kenya-times-news/spain-embassy-in-kenya/).
 
+## Three cases
+
+| You're | Your papers | The way |
+| --- | --- | --- |
+| A nurse going to a hospital in the Gulf | Diploma, licence, good conduct | College or council, ministry, embassy or online attestation |
+| Marrying in Europe | Birth certificate, proof you're single | Civil registration or registrar, ministry, embassy, translation |
+| A master's student | Degree, transcript | Often only the university, sealed; ask before you pay for more |
+
+## Plan backwards
+
+If the papers must be there on 1 June, start in **February**:
+
+- **February:** ask the other side in writing; order fresh originals.
+- **March:** issuing body. Universities can take weeks, and longer during strikes and graduation.
+- **April:** ministry, then the embassy. Look at the calendar for **both** countries' holidays.
+- **May:** translation, courier with tracking, and two weeks to spare.
+
+## What it costs
+
+Add up a fee for each paper at each stop, copies, translation by the page, transport and courier. With four documents and three stops, that's twelve small fees. So ask which papers they **really** need. Two copies of each original, ordered at once, are cheaper than starting again.
+
+## Agents
+
+A good one saves you queues, and a bad one glues on a false stamp. Ask for the fee and the official charges separately, take photographs before you hand anything over, and never leave your only degree certificate without a signed receipt. Check the result: does the ministry's number come up when you look it up online?
+
+## Keep them safe
+
+Scan everything in colour, front and back, stamps included. Send the scans to yourself. Carry originals in your hand luggage, flat, in a plastic folder, never laminated.
+
 ## Next
 
 - [Working abroad](/guides/working-abroad-from-kenya)

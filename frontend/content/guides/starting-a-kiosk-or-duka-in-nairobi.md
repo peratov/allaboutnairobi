@@ -70,6 +70,54 @@ Grille with a hatch at night, light outside, float out of sight. Expiry dates: o
 
 Add **one** thing at a time and watch for a month: gas refills, boiled eggs and *smokies*, printing, laundry drop-off, parcels. A fridge from a soda company may be free if you sell enough. When you work out you can pay a person and still earn, look for the second shop.
 
+## What it takes to open: an example
+
+A small room at the front of a block:
+
+| | KES |
+| --- | --- |
+| Rent, two months and deposit | 24,000 |
+| Shelves, counter, grille | 25,000 |
+| Permit and papers | 12,000 |
+| Scales, drums, lamp, bulbs | 9,000 |
+| First stock | 45,000 |
+| Kept back for week three | 15,000 |
+| **Together** | **130,000** |
+
+If you've got 60,000, begin with a table and eight items and not with an empty shop.
+
+## A day's sums
+
+Sales of 11,000 at an average margin of 10%:
+
+| | KES |
+| --- | --- |
+| Margin | 1,100 |
+| Rent, power, permit, a day's share | -400 |
+| Broken, expired, missing | -100 |
+| **Yours** | **600** |
+
+That's about 18,000 a month for being there from six till ten. With snacks and small packs at a higher margin, say 14% on average, the same sales leave 1,040 a day. So don't only ask, "How much did I sell?" Ask, "**What** did I sell?"
+
+## Your notebook
+
+One page a day, five lines: cash in the morning, bought, sold (till and cash), given on credit, cash in the evening. If the last line doesn't match, look for it **today**. On Sunday, write down which three things ran out and which three nobody touched. Order more of the first, and don't order the second again.
+
+## The first three months
+
+- **Week 1:** greet everyone by name. Give a boiled sweet to every child, once.
+- **Week 3:** the first person asks for credit. Your rule is already on the wall.
+- **Month 2:** the shelves look empty, and you want a loan. Wait. Put the profit back into stock.
+- **Month 3:** work out what's left, after paying yourself. Go on, change something, or stop?
+
+## If a supermarket opens nearby
+
+You won't win on the price of sugar. You win at half past nine at night, with one egg, with half a loaf, by knowing what somebody's grandmother takes in her tea, and with a delivery to the fourth floor. Drop the large packs. Do more of what's hot, small and right now.
+
+## When you can't be there
+
+Agree on a fixed wage with a helper, and on what they may take for themselves. Count the stock of ten expensive items morning and evening, every day, and **with** them. That's not mistrust. It protects both of you.
+
 ## Next
 
 - [Buying wholesale](/guides/buying-wholesale-in-nairobi)

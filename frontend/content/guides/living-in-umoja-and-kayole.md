@@ -75,6 +75,39 @@ Rent source: [The Kenya Times, cheapest places to live, 2026](https://thekenyati
 
 {% with guide_slug="living-in-umoja-and-kayole" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
+## Starting with KES 25,000
+
+An example of what a first month alone can look like, with rent of 7,000:
+
+| | KES |
+| --- | --- |
+| First rent | 7,000 |
+| Deposit | 7,000 |
+| Mattress, second-hand | 3,000 |
+| Gas burner and small cylinder, used | 4,000 |
+| Two pots, plate, bucket, jerrican | 1,500 |
+| Handcart and porter | 1,000 |
+| Food for the first week | 1,500 |
+| **Together** | **25,000** |
+
+Bed, table and curtains come later, one each month. Don't take an app loan to have them all at once.
+
+## Living without your own tap
+
+Two 20-litre jerricans last one person about a day and a half. Fill **on the days it flows**, not on the days you need it. Cover them. Boil or treat what you drink. Learn from the woman downstairs when the lorry comes and what's fair. For 20 litres, carrying it up four floors, you may pay as much again as for the water.
+
+## A room that stays healthy
+
+Open the window every morning, even when it's cool. Cook by the window or outside the door, never with charcoal in a closed room. Hang clothes on the roof, not over the bed. If black spots appear on the wall, wash them off, move the bed away from it and tell the caretaker. Keep food in tins. Take the rubbish down daily.
+
+## Getting on with twenty neighbours
+
+Greet everyone. Take your turn at cleaning the corridor. Music down after ten. Lend a bucket, and give it back clean. Agree on who has a key. When someone's sick or there's a funeral, put something in the envelope, even if it's little. The day your door is forced, these are the people who shout.
+
+## When you're ready for the next step
+
+You'll notice it: you've saved three rents, and you're paying a boda twice a week to get some peace. Look on a Sunday in Buruburu, Donholm or along Thika Road. Give a full month's notice here, in writing. Clean, take photographs, and collect your deposit in person.
+
 ## Next
 
 - [Living in Eastlands](/guides/living-in-eastlands)

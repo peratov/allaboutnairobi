@@ -82,6 +82,48 @@ NSE](/guides/investing-on-the-nse).
 Sources: [CMA, list of licensees](https://licensees.cma.or.ke/licenses/5);
 [Business Radar on buying US stocks](https://businessradar.co.ke/buy-us-stocks-from-kenya/).
 
+## What the exchange costs: an example
+
+You put in KES 10,000. Say the platform changes at a rate 2% worse than the bank's, charges US$1 for the purchase, and the dollar stands at 130:
+
+| | KES |
+| --- | --- |
+| Paid in | 10,000 |
+| Lost in the exchange, 2% | -200 |
+| Fee for buying | -130 |
+| **At work for you** | **9,670** |
+
+When you take it out you'll pay something again. So the fund has to go up by about 6 to 7% before you're back where you began. With KES 50,000 at once, the fixed fee hardly counts, and it's nearer 4 to 5%. Do this sum with the **real** charges of any platform before you open an account.
+
+## The shilling is part of it
+
+If shares rise by 8% and the shilling gets 5% stronger against the dollar, you've gained about 3% in shillings. If it gets weaker, you gain more. You can't know which. That's a reason not to put school fees for next January into it.
+
+## Questions for the platform
+
+1. In whose name are the shares held, and at which broker?
+2. What happens to them if **you** close down?
+3. How long does a withdrawal take, and to which account?
+4. What does it cost to do nothing for a year?
+5. Can I get a yearly statement for my tax return?
+6. Which complaints office can I go to?
+
+Real firms answer in writing. Ask before you pay in the first shilling.
+
+## When the market falls
+
+It will, at some point, and by a fifth or a third in a bad year. Decide **today** what you'll do: nothing, look again in three months. People who sold on the worst day lost most. People who'd borrowed to buy had no choice. That's why you need the emergency fund first.
+
+## Signs that it's a trap
+
+- a "mentor" who shows you screenshots of profits
+- a balance that grows daily, but withdrawals that need "a tax payment first"
+- pressure to bring friends
+- an app that isn't in the official store
+- "S&P 500, 5% a week, guaranteed"
+
+Tried a small withdrawal and it didn't come? Pay **nothing** more. Save the messages, tell your bank or Safaricom, and report it.
+
 ## Next
 
 - [Investing on the NSE](/guides/investing-on-the-nse)

@@ -76,6 +76,36 @@ beneficiary.
 - Forgetting **bursaries and scholarships**. See [Bursaries and
   scholarships](/guides/bursaries-and-scholarships-in-kenya).
 
+## Two targets, worked out
+
+**Fees next year: KES 90,000.** Divided by twelve, that's 7,500 a month. Start in January and you're ahead of the third term.
+
+**College in ten years: KES 1,000,000.** What you'd need to set aside each month:
+
+| If it earns, after tax | A month |
+| --- | --- |
+| 0% | 8,333 |
+| 6% | about 6,100 |
+| 9% | about 5,170 |
+
+The return helps. **Starting now** helps more: with only five years left, at 9% it would be about 13,260 a month.
+
+## If money is short
+
+Begin with 500 a month. Raise it by the same amount every birthday. Put half of any bonus, *chama* payout or gift in the child's name straight into it. When a fee year ends, go on paying the same sum into the savings. You're already used to living without it.
+
+## By the child's age
+
+- **Baby:** get the birth certificate, name a guardian in your will, begin the long pot.
+- **At six:** three glass jars, to spend, to save and to give. Children understand jars.
+- **At twelve:** show them one school invoice and what you earn. It changes how they switch off lights.
+- **At sixteen:** let them manage their own pocket money for a term, mistakes included.
+- **At eighteen:** ID, own account, and a talk about loan apps **before** the first message comes.
+
+## Grandparents, aunts and uncles
+
+A thousand shillings for the college pot beats another plastic car. Give the family one till or account number and send a picture once a year of how it has grown. If someone wants to pay the fees directly, the school can take it, with the child's name and admission number as the reference.
+
 ## Next
 
 - [Money market funds](/guides/money-market-funds-in-kenya)

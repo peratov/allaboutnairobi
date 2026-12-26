@@ -88,6 +88,39 @@ online](/guides/checking-a-court-case-in-kenya).
 Sources: [the Bail and Bond Policy Guidelines](https://www.klrc.go.ke/index.php/mandate/bail-and-bond-policy-guidelines/622-4-bail-and-bond-decision-making),
 Kenya Law Reform Commission; [the Judiciary on cash bail](https://judiciary.go.ke/?p=5690).
 
+## An evening at the station: what the family does
+
+1. Go with two adults. One speaks, and one writes down names and times.
+2. Ask for the OB number and the offence.
+3. Ask the officer in charge, "Can he be released on **police bond** tonight?"
+4. Offer facts: he lives here, works there, has two children, and I'm his sister.
+5. If it's cash bail, pay the official way and read the receipt: name, amount, station, court date.
+6. If it's no: which court, at what time tomorrow? Be there by eight.
+
+Bring food, water, any medicine and a jumper. Stay polite, even at two in the morning.
+
+## What to tell the magistrate
+
+A few sentences are enough, from the lawyer or from the accused:
+
+> "I've lived in Umoja for eleven years, with my wife and children. I work at a garage; the owner is in court. I've never missed a date. I can raise KES 20,000. The amount of 100,000 would mean that I stay inside."
+
+Papers help: a lease, a payslip, the children's birth certificates.
+
+## Which kind is best for us?
+
+| | Good | Think about |
+| --- | --- | --- |
+| Free bond | Costs nothing | Only a promise, but a real one |
+| Cash bail | Quick | The money is tied up, often for years |
+| Surety with a title deed | No cash needed | Checks take days; the land is at risk |
+
+## Never do this
+
+Don't borrow the bail from a moneylender against the only plot. Don't pay "someone who knows the clerk". Don't sign as surety for somebody you met last month. And don't let the accused travel upcountry the day before a hearing.
+
+Write the next court date on the fridge, in two phones and on a relative's calendar.
+
 ## Next
 
 - [If you are arrested](/guides/your-rights-if-arrested-in-kenya)

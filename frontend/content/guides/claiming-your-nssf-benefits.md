@@ -84,6 +84,40 @@ own account, in writing, before you make plans for the money.
 Sources: [NSSF, benefits](https://www.nssf.or.ke/benefits);
 [Kenyans.co.ke on claims after losing a job](https://www.kenyans.co.ke/news/123346-nssf-clarifies-rules-withdrawing-savings-after-job-loss).
 
+## Four people, four answers
+
+| Who | Can they claim? | What they do |
+| --- | --- | --- |
+| Joyce, 61, has just retired | Yes, age benefit | Employer's letter, ID, bank details |
+| Peter, 52, was made redundant | Yes, early withdrawal | Proof that he's no longer employed |
+| Ann, 35, resigned | No | The money stays. She checks her statement. |
+| Said's widow, with two children | Yes, survivors | Death certificate, marriage, children's papers |
+
+## A calendar before you retire
+
+- **Three years before:** print the statement. Note the missing months and write to the employers.
+- **One year before:** compare the name and date of birth with your ID. Correct them now.
+- **Three months before:** ask HR for the letter. Is the bank account active, and in your own name?
+- **The month itself:** file, keep the claim number, photograph every paper.
+- **Three weeks after:** ask how it stands, politely, in writing.
+
+## When months are missing
+
+Gather payslips on which NSSF was deducted, your contract, and a letter from a colleague who worked there. Hand copies to NSSF and ask for the employer to be followed up. If the company no longer exists, say so and hand in what you've got. Don't hold back the whole claim because of three months in 1998: ask if you can
+claim the rest and have those added later.
+
+## For families
+
+Look in the metal box for the card, old payslips and letters. You may find other claims there too: SACCO, a private pension, insurance. Agree in the family **who** goes to the offices, and give the others copies. If there are children under 18, ask how their part will be kept safe. If two people say that they're the widow, get legal advice before
+anybody signs.
+
+## Questions people ask
+
+- **Do I pay tax on it?** Ask NSSF and your tax adviser about your own case. The rules differ for age and amount.
+- **Can I leave it in?** Ask what it goes on earning, and compare.
+- **I was self-employed and paid in myself.** The same categories apply. Bring your receipts.
+- **I work again after 60.** Tell them. It can affect what you may take now.
+
 ## Next
 
 - [NSSF statement and benefits](/guides/checking-your-nssf-statement)

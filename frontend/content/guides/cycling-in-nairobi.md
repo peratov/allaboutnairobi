@@ -3,7 +3,7 @@ title: Cycling in Nairobi - routes, bikes and safety
 short_title: Cycling in Nairobi
 description: Cycling in Nairobi - forest trails, weekend road and gravel routes, group rides, commuting by bike, buying and hiring bikes, and staying safe in traffic.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Nairobi is not built for bicycles, but cycling is growing - on forest
@@ -74,6 +74,45 @@ Nairobi's bike thieves mostly take bikes left "for a minute". Use a D-lock throu
 ## Looking after it
 
 Red dust and rain wear out chains fast. Wipe and oil the chain weekly, check the tyre pressure before every ride, and carry a pump, two tyre levers and a spare tube. Estate bike fundis can true a wheel or fix a puncture cheaply while you wait. Take disc brakes and gears with electronics to a proper shop.
+
+## What bike for which ride?
+
+| You want to | Look for |
+| --- | --- |
+| Ride in Karura at the weekend | A basic mountain bike with front suspension |
+| Commute on broken tarmac | A hybrid or an old mountain bike with smoother tyres |
+| Keep up with a road club | A road bike with wide tyres |
+| See the tea farms and Magadi side roads | A gravel or mountain bike |
+| Try before you spend | Hire one, three times |
+
+**Fit matters more than the brand.** Standing over the frame, you should have a little room. Sitting with
+your heel on the pedal, the leg should be almost straight.
+
+## Checking a second-hand bike in five minutes
+
+1. Look for cracks where the tubes meet, and paint that hides something.
+2. Lift the front and spin the wheel. It shouldn't rub or wobble.
+3. Squeeze the front brake and rock the bike. A knock means a loose headset.
+4. Go through every gear, on a hill.
+5. Ask for a receipt and the seller's ID. Turn the bike over and compare the serial number.
+
+## Getting there without the main road
+
+A route by car isn't a route by bike. Look for estate roads that run beside the highway, and accept two
+extra kilometres. At big roundabouts, get off and cross as a pedestrian: nobody is timing you. In the rain,
+puddles hide potholes and painted lines are slippery, so ride where you can see the tarmac.
+
+## With children
+
+Start where there are no cars at all: Karura, a school field on Sunday, or a quiet closed estate. Bring water
+and snacks, and keep the child in front of you where you can see them. A helmet that sits level, two fingers
+above the eyebrows, is the only kit that really matters.
+
+## If a car hits you
+
+Get off the road, call for help if you're hurt, and photograph the number plate before anything else. Report
+it to the police even if you feel fine, because pain often comes the next day and the insurer will want the
+report. See [After a car accident](/guides/after-a-car-accident-in-kenya).
 
 ## Next
 

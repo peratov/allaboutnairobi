@@ -3,7 +3,7 @@ title: Sheng - a beginner's guide to Nairobi slang
 short_title: Sheng
 description: What Sheng is and how it's used in Nairobi - common greetings, money, transport and everyday words - and when to stick to Swahili or English instead.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 [[Sheng]] is Nairobi's street language - a fast-changing mix of **Swahili**
@@ -105,6 +105,46 @@ grammar: *nime-park*, "I have parked".
   don't use it.
 - Nobody expects a visitor to speak Sheng, and older people may reply in English on
   purpose. Take the hint.
+
+## Sentences you can use
+
+| Sheng | In English |
+| --- | --- |
+| Form ni gani? | What's the plan? |
+| Niko area | I'm around |
+| Nicheki baadaye | Call or text me later |
+| Uko wapi saa hii? | Where are you now? |
+| Leo niko chini | I'm low today, or out of money |
+| Nimesota | I'm broke |
+| Hiyo ni noma | That's bad, or that's amazing |
+| Nimejam | I'm annoyed |
+| Twende tukamange | Let's go and eat |
+| Tuko pamoja | We're together on this |
+
+*Noma* shows how it works: the word can go either way, and the face tells you which.
+
+## Food and drink
+
+*Chapo* is chapati, *madondo* beans, *smokie pasua* a split sausage with salad, *mutura* the grilled blood sausage on the corner, and
+*keroro* or *mzinga* alcohol, the second one a whole bottle. If someone says "*Tupatane base*", they mean the place where everyone always sits.
+
+## Where it comes from
+
+Sheng grew in the estates of Eastlands, where children with different mother tongues shared one yard. It was a way of talking without parents understanding, and it still is.
+That's why it has to change all the time: as soon as a word is in an advert, the young have a new one. Someone from Umoja and someone from Kibera can tell from a single word
+where the other grew up.
+
+## Is it bad for Swahili?
+
+Teachers argue about that. Examiners mark it down, so pupils have to know where the line is. Politicians, banks and churches use it all the same, because it reaches people. Most
+Nairobians switch between three languages in one sentence without noticing.
+
+## Practise like this
+
+1. Learn five words, not fifty.
+2. Listen to one song with the words in front of you.
+3. Use *poa*, *sawa* and *niaje* for a week with people your own age.
+4. When they laugh, laugh too, and ask, "What do *you* say?" It'll be the new word.
 
 ## Next
 

@@ -83,6 +83,41 @@ Check live listings, since figures for Embakasi vary widely.
 
 {% with guide_slug="living-in-embakasi-and-pipeline" %}{% include "_blocks/areaCensus.html" %}{% endwith %}
 
+## Two monthly budgets
+
+Examples, for one person in Pipeline and a family of four in Fedha:
+
+| KES | Pipeline, bedsitter | Fedha, two rooms |
+| --- | --- | --- |
+| Rent | 8,000 | 25,000 |
+| Water, rubbish | 700 | 2,500 |
+| Power and gas | 1,500 | 4,500 |
+| Food | 9,000 | 24,000 |
+| Transport | 4,000 | 9,000 |
+| Internet and phone | 1,200 | 3,500 |
+| **Together** | **24,400** | **68,500** |
+
+Yours will differ. The useful line is transport: a room that's 1,500 cheaper but needs a second matatu saves nothing.
+
+## Working shifts at the airport
+
+- Look for a stage where there are matatus at **four in the morning**, not only at seven.
+- Ask your employer which estates the staff van passes. Then rent on that road.
+- For sleeping by day you need thick curtains, a room away from the stairs and a neighbour you can talk to.
+- Two people on opposite shifts share a flat very well.
+
+## Ten minutes on the staircase
+
+Walk from the ground to your floor and count. Is there light on every landing? Are the railings firm? Is anyone storing gas cylinders or charcoal on the stairs? Is there a second way down, and is the door to it unlocked? Can you get to the roof? If the only exit is through a shop's back room, thank them and leave.
+
+## Moving in Pipeline
+
+Go on a weekday morning. A handcart is often faster than a lorry, as the lanes are narrow. Agree on a price for the whole load **including the stairs**. Photograph the room empty, the meter with its number, and the walls. Pay the first token yourself, and see that it lights up your room and not next door's.
+
+## After a year
+
+You'll probably still like having everything on the doorstep, and somebody always awake. You may be tired of carrying water and of the noise. So put a date on it from the start: a year, a savings target, and then look again.
+
 ## Next
 
 - [Living in Eastlands](/guides/living-in-eastlands)

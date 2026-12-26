@@ -84,6 +84,43 @@ the [Judiciary of Kenya](https://judiciary.go.ke/). For your own case, see a
 lawyer. [Free legal aid](/guides/free-legal-aid-in-kenya) is possible if you cannot
 pay.
 
+## Three quarrels, and where they ended
+
+**The fence.** A neighbour's new fence stood a metre inside Ruth's plot. She didn't touch it. She wrote to him, then to the land registrar. The surveyor came, both were present, and the old corner stone turned up under the grass. The fence moved. It took five months and cost less than a lawyer.
+
+**The brothers.** Three men, one farm, father dead for ten years, and no succession. The eldest had sold half an acre. The chief couldn't help, since the land was still in the father's name. They had to go to the succession court first, and only then could they share it.
+
+**The double sale.** Two buyers, two agreements, one plot. That went to the Environment and Land Court. The one who had searched, paid by bank and registered first was far better off.
+
+They're examples, but every registrar will know them.
+
+## Someone's building on my land. Today.
+
+1. Take photographs with the date, from several sides, and a video that shows the road.
+2. Print a new search.
+3. Speak to them calmly, with a witness. Perhaps they too were cheated.
+4. Report it at the police station, and get the OB number.
+5. Go to a lawyer **today** and ask for an order to stop the work. Courts look at how fast you acted.
+6. Don't pull anything down.
+
+## Your file
+
+Put these in one folder, in order of date: agreement, payments, transfer, title, searches, rates receipts, map, photos, letters, names of witnesses with numbers. Write one page on top: who, which plot, what happened, what you want. Any lawyer will work faster, and charge you less, with that page.
+
+## How long and how much?
+
+| | Rough idea |
+| --- | --- |
+| Elders or mediation | Weeks, small costs |
+| Land registrar | Months, official fees and a surveyor |
+| Environment and Land Court | Years, lawyer's fees |
+
+Before you choose the third, compare the cost with the value of the strip of land. Sometimes a fair offer over tea is the best investment.
+
+## So that it never happens
+
+Fence it. Plant trees along the edge. Pay the rates each year. Search once a year. Go there. And tell your children where the beacons are.
+
 ## Next
 
 <!-- release: guides/cautions-and-caveats-on-land-in-kenya.md -->

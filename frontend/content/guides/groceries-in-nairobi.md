@@ -67,6 +67,40 @@ Supermarkets, apps and farm-box companies deliver over most of the city. Compare
 
 Most families that do this save a fifth without eating less. For what things cost overall, see [Cost of living in Nairobi](/guides/cost-of-living-in-nairobi), and put your figure in the [budget planner](/tools/budget-planner).
 
+## One basket, three places
+
+An example, to show the principle. Prices move every week:
+
+| | Supermarket | Mama mboga | Big market |
+| --- | --- | --- | --- |
+| 2 kg tomatoes | 240 | 200 | 130 |
+| 1 kg onions | 140 | 120 | 80 |
+| Sukuma, 4 bunches | 120 | 80 | 50 |
+| 5 avocados | 200 | 125 | 75 |
+| 2 kg potatoes | 200 | 180 | 120 |
+| **Together** | **900** | **705** | **455** |
+
+The big market saves nearly half, but a return fare of 200 for one person eats most of it. It pays when you buy for a week, or with a neighbour.
+
+## What two people need for a week
+
+For about KES 3,500 if you choose well: 2 kg flour, 1 kg rice, 500 g beans, 500 g *ndengu*, half a tray of eggs, 1 kg beef or a chicken, 3 litres of milk, tomatoes, onions, *sukuma*, cabbage, carrots, potatoes, bananas, whatever fruit is in season, half a litre of oil, tea, sugar.
+
+From that you can make *githeri*, beans with *chapati*, beef stew with rice, eggs and *ugali*, vegetable curry, potato soup, and chicken on Sunday.
+
+## Making it last
+
+- Tomatoes on the table, stem down, not in the fridge.
+- *Sukuma* and coriander in a damp cloth.
+- Onions and potatoes apart, and dark.
+- Bread sliced in the freezer.
+- Flour, rice and beans in tins with lids, against weevils.
+- Avocados: one hard, one nearly, one for today. She'll choose them for you if you ask.
+
+## New to Nairobi?
+
+Imported cheese, cereals and berries are what make a bill double. Try the Kenyan yoghurt, cheese from Limuru or Brown's, honey, coffee and porridge flour. After a month you'll notice you've been eating better for less.
+
 ## Next
 
 - [Markets in Nairobi](/guides/markets-in-nairobi)

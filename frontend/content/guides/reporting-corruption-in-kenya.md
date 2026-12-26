@@ -79,6 +79,41 @@ In practice:
 Sources: [EACC, how to report](https://beta.eacc.go.ke/faq/how-can-one-report-corruption/);
 [EACC, anonymous reporting](https://eacc.go.ke/en/default/report-corruption/anonymous/).
 
+## What to say at the counter
+
+It helps to have a sentence ready:
+
+- "I only have what's on the invoice. May I have the invoice, please?"
+- "I'd rather wait. When should I come back?"
+- "Could you write down what's missing?"
+- "May I speak to your supervisor about the fee?"
+
+Said in a friendly voice, with somebody next to you, that's often the end of it. Going with a second person is the best protection there is.
+
+## Is this corruption?
+
+| | |
+| --- | --- |
+| "Tea" for a stamp that's free | Yes |
+| An express service with an official price and receipt | No |
+| A manager employs his nephew without an advert | Yes, probably |
+| A thank-you chicken weeks later | Careful. Officials have rules about gifts. |
+| The road was paid for but not built | Yes, report it |
+| An official is rude and slow | No. That's for the Ombudsman. |
+| A supplier gives a private buyer a share | It can be. The Bribery Act covers companies too. |
+
+## If it's in your own workplace
+
+1. Note facts, dates and document numbers at home, on paper.
+2. Look in the staff handbook: is there a confidential line?
+3. Get legal advice before you copy anything.
+4. Report it once, clearly, to the right place. Don't discuss it in the canteen.
+5. Go on doing your work well. Your record is your defence.
+
+## Small things that help everybody
+
+Ask for receipts. Go to the meeting where the county shows its budget. Read what the Auditor-General wrote about your school, hospital or road. Pay your own fines properly. It's slow, and it's how it changes.
+
 ## Next
 
 - [Police complaints](/guides/complaining-about-the-police-in-kenya)

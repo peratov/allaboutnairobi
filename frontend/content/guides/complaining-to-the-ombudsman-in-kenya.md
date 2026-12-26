@@ -41,7 +41,7 @@ The Ombudsman will usually ask what you have already tried. So:
 
 - **Online or by email**: the details are on ombudsman.go.ke, and
   info@ombudsman.go.ke takes general enquiries
-- **In person** at its Nairobi office, a branch, or a desk at some [[Huduma Centre|Huduma Centres]]
+- **In person** at its Nairobi office, a branch, or a desk at some [[Huduma Centre]]s
 - **By letter**: P.O. Box 20414-00200, Nairobi
 
 Say who you are and how to reach you, which office it is about, what happened
@@ -76,6 +76,37 @@ which has short deadlines.
 
 Source: [Commission on Administrative Justice, service
 charter](https://www.ombudsman.go.ke/sites/default/files/2023-09/CAJ%20SERVICE%20DELIVERY%20CHARTER%20FINAL%202023%20%20OPTION%20TWO.pdf).
+
+## A letter that gets a reply
+
+> **My mother's pension, file APN/PC 12345, waiting since 4 February 2026**
+>
+> My mother retired on 31 January 2026. All the papers were handed in on 4 February (stamped copy attached). The service charter promises 60 days. We've written on 10 May, 2 July and 9 September, and had no answer. We ask you to find out where the file is, and to have the pension paid with
+> arrears. She has no other income.
+
+Subject, number, date, what was promised, what you did, what you want. All on one page.
+
+## Your timetable
+
+| When | What |
+| --- | --- |
+| Day 0 | Hand in the application, get a copy stamped |
+| When the time in the charter is up | First polite question, by email |
+| Three weeks later | Letter to the head of the office, with a deadline |
+| After that deadline | The Ombudsman, with copies of everything |
+| Every four weeks | Ask how it stands, with the reference |
+
+## What people write about most
+
+Pensions that don't start. Title deeds and transfers "with the registrar". ID cards for people from border counties. Salaries of teachers and county staff. Compensation for land taken for a road. For all of these, a **stamped receipt** is the most valuable thing you can own.
+
+## What it can't do
+
+It can't give you a job, change a court's judgment or decide who owns a plot. It won't write your application for you. If a deadline for an appeal or a court case is running, it **keeps running** while you complain, so ask a lawyer about that first.
+
+## Helping someone else
+
+You can write for a parent or neighbour. Attach a short signed permission and a copy of their ID. Leave your own number as well, if you're the one who picks up the phone.
 
 ## Next
 

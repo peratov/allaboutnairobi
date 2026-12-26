@@ -65,6 +65,40 @@ Wash, put something cold on it, and use an antihistamine cream or calamine. Do n
 
 If you have cleared the water and they still come in clouds, there is a hidden source, often a flooded basement, septic tank or lift shaft. The building's management should have it treated. See [Pest control](/guides/pest-control-in-nairobi) for who to call and what to ask.
 
+## Your weekend plan
+
+**Saturday, 20 minutes.** Walk round the home with a bucket. Tip out everything that holds water: saucers, tins, the tray under the fridge, the watering can. Look on the roof as well, or ask the caretaker to.
+
+**Saturday, one hour.** Measure the windows. Check the net for holes by holding it to the light. Mend them with a needle and thread, or tape for tonight.
+
+**Sunday, 20 minutes.** Look into the manhole and gutters. Tell the caretaker what you found, with a photo.
+
+**Every Sunday from now on:** five minutes with the bucket. It has to be weekly, because they need about ten days.
+
+## What it costs to screen a flat
+
+Say you've four windows of 1.2 by 1.2 metres. That's about 6 square metres of mesh, plus frames, magnets or velcro, and half a day of a fundi. Get a price per window **including** fitting. Mesh with velcro is the cheapest, can be washed, and comes off when you move. For the balcony door, a magnetic curtain does the job.
+
+## Where are they coming from?
+
+| You notice | Look at |
+| --- | --- |
+| Most in the bathroom | Floor drain that isn't used, toilet cistern without a lid |
+| Most in the kitchen | Fridge tray, under the sink, plants on the sill |
+| On every floor of the block | Tank, basement, lift shaft |
+| Only at the back | Neighbour's yard, open drain |
+| Suddenly, after rain | Gutters, old tyres, building site |
+
+Pour a jug of water into an unused floor drain each week and put a plate on it.
+
+## With a baby
+
+Net over the cot, tucked in, nothing to pull at. Long, thin sleeves. No sprays, coils or oils near a baby, and no repellent on hands that go into the mouth. Read the label for the youngest age. In a pram, use a net as well.
+
+## Before a trip to the coast
+
+Buy the repellent here, and see a clinic about malaria tablets a week or two ahead. After you come back, remember for a few weeks: **fever means a test the same day**.
+
 ## Next
 
 - [Pest control](/guides/pest-control-in-nairobi)

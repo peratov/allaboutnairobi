@@ -65,6 +65,48 @@ Found early, it is usually **cured** with an operation or radiotherapy. Kenyatta
 
 Pay for your sister's test, drive your wife there, get your daughter vaccinated. And use condoms, which lower the risk though they do not remove it. HPV also causes cancers in men.
 
+## A test, minute by minute
+
+1. You sit and talk: age, last period, children, earlier tests. You can say, "It's my first time. Please explain as you go."
+2. You undress from the waist down, and get a cloth.
+3. You lie on your back with your knees apart. Breathe out slowly.
+4. A plastic or metal **speculum** goes in. Pressure, not pain. If it hurts, say "stop". They must.
+5. Swab, brush or vinegar: a few seconds.
+6. Done. You may bleed a drop or two that day.
+
+Where there's an HPV test, you may be able to take the swab yourself, behind a curtain.
+
+## Questions to take with you
+
+- Which test is this, and when do I get the result?
+- How will you reach me? Is this number private?
+- What does it cost, and what if I need treatment?
+- If you find something, can you treat it **today**?
+- When should I come again? Write it on my card.
+
+## Talking to your daughter about the vaccine
+
+Keep it short: "It's an injection that protects you against a cancer that women get. It pinches. You'll sit down for 15 minutes afterwards." She needn't hear more than she asks. If other parents say it makes girls infertile, tell them that studies in millions of girls have found no such thing, and offer to go to the nurse together.
+
+## What stops people, and what helps
+
+| "I..." | |
+| --- | --- |
+| feel healthy | That's exactly when it's found early |
+| am embarrassed | Ask for a female nurse. They do twenty a day. |
+| am afraid of the result | Most are normal, and most others can be treated in minutes |
+| have no time | Less time than at the hairdresser's |
+| am past all that | The risk goes on after menopause |
+| am married | The virus can have been there for years |
+
+## Go together
+
+Pick a date with two friends or your sister, for example the Saturday after payday. Go, and then have lunch. In your *chama*, put it on the agenda once a year. Ask a nurse to come and speak. Women go when somebody says, "Come, I'll go with you."
+
+## Take the result seriously, but don't panic
+
+If it says anything other than "normal", ask for the name of the finding, the next step and a **date**. Write all three down. If you've heard nothing after four weeks, go there. Silence isn't a good result. It's no result.
+
 ## Next
 
 - [Cancer care](/guides/cancer-care-in-nairobi)
