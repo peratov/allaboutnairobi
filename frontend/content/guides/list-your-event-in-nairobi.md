@@ -15,7 +15,11 @@ site, and the habits that get any listing noticed.
 ## How the calendar works
 
 The [events calendar](/events) shows what is coming up in Nairobi, soonest
-first. Each event drops off by itself the day after it ends. Readers can add
+first. Every event also gets **a page of its own**, with the date, the venue,
+directions and your ticket link, and appears on the page for its month and on
+[this weekend](/events/this-weekend). That page is the link to send people.
+
+Each event drops off the calendar by itself the day after it ends. Readers can add
 one event to their phone's calendar, or subscribe to all of them, so a new
 listing reaches subscribers without another post from you.
 

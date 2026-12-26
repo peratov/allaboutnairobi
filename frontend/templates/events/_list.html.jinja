@@ -1,0 +1,111 @@
+{#
+	Events gathered by day, month or kind: /events/this-weekend, /events/january,
+	/events/concerts and the rest. What each holds is decided in
+	extensions/event_pages.py. The markup is a list of links: each event's own
+	page carries its Event markup.
+#}
+{% extends "_layout.html" %}
+{% set page_styles = ['events', 'event-pages'] %}
+{% set updated_on = EVENTS.updated %}
+{% if not page.index %}{% set page_robots = "noindex, follow" %}{% endif %}
+
+{% from "_blocks/eventCard.html" import event_card, holiday_card with context %}
+{% set listed = page.sections|map(attribute='events')|sum(start=[]) %}
+
+{% block postHead %}
+	{{ super() }}
+	<script type="application/ld+json">
+	[
+		{
+			"@context": "https://schema.org",
+			"@type": "CollectionPage",
+			"name": {{ page.h1|tojson }},
+			"description": {{ page.description|tojson }},
+			"url": "{{ canonical_url }}",
+			"isPartOf": { "@id": "{{ CANONICAL_ORIGIN }}/#site" },
+			"mainEntity": {
+				"@type": "ItemList",
+				"numberOfItems": {{ listed|length }},
+				"itemListElement": [{% for event in listed %}{ "@type": "ListItem", "position": {{ loop.index }}, "url": "{{ CANONICAL_ORIGIN }}{{ event.path }}", "name": {{ event.title|tojson }} }{% if not loop.last %}, {% endif %}{% endfor %}]
+			}
+		},
+		{
+			"@context": "https://schema.org",
+			"@type": "BreadcrumbList",
+			"itemListElement": [
+				{ "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ CANONICAL_ORIGIN }}/" },
+				{ "@type": "ListItem", "position": 2, "name": "Events in Nairobi", "item": "{{ CANONICAL_ORIGIN }}/events" },
+				{ "@type": "ListItem", "position": 3, "name": {{ page.label|tojson }} }
+			]
+		}
+	]
+	</script>
+{% endblock %}
+
+{% block main %}
+	<main id="main" google-side-rail-overlap="false" class="wide-column" aria-label="Main page" data-event-links="page">
+		<article class="section evl">
+			<p class="evp-crumbs"><a href="{{ SITE_URL }}/events">Events in Nairobi</a></p>
+			<h1>{{ page.h1 }}</h1>
+			{% if page.lede %}<p class="evl-lede">{{ page.lede }}</p>{% endif %}
+			{% if page.note %}<p class="evl-lede">{{ page.note }}</p>{% endif %}
+			{% if page.month %}
+				<p class="evl-lede">Expect about {{ page.weather.high }}&deg;C by day, {{ page.weather.low }}&deg;C at night and rain on around {{ page.weather.days }} days. <a href="{{ SITE_URL }}/guides/weather-in-nairobi">Nairobi's weather, month by month</a>.</p>
+			{% endif %}
+
+			{% for section in page.sections %}
+				<section class="event-month-group"{% if section.day %} data-ev-day="{{ section.day.isoformat() }}"{% endif %} data-ev-section>
+					<h2 class="event-month-heading">{{ section.heading }}</h2>
+					<ul class="event-list">{% for event in section.events %}{{ event_card(event, eager=loop.index <= 2 and loop.first) }}{% endfor %}</ul>
+				</section>
+			{% endfor %}
+			<p class="evl-none" data-ev-none{% if page.sections %} hidden{% endif %}>
+				Nothing with a confirmed date is listed yet. We add events as organisers announce them, and do not guess.
+				<a href="{{ SITE_URL }}/events">See everything coming up in Nairobi</a>.
+			</p>
+		</article>
+
+		{% if page.holidays %}
+			<article class="section">
+				<h2>Public holidays</h2>
+				<ul class="evl-plain">
+					{% for off in page.holidays %}<li><strong>{{ off.starts.strftime('%A') }} {{ off.starts.day }} {{ off.starts.strftime('%B') }}</strong>: {{ off.title }}.{% if off.get('description') %} {{ off.description }}{% endif %}</li>{% endfor %}
+				</ul>
+				<p><a href="{{ SITE_URL }}/guides/public-holidays-in-kenya">All of Kenya's public holidays, and what closes &#10142;</a></p>
+			</article>
+		{% endif %}
+
+		{% if page.annual %}
+			<article class="section is-later">
+				<h2>Comes round every year</h2>
+				<p>The next dates are not announced yet, as far as we have found.</p>
+				<ul class="event-list">{% for event in page.annual %}{{ event_card(event) }}{% endfor %}</ul>
+			</article>
+		{% endif %}
+
+		{% if page.past %}
+			<article class="section is-later">
+				<h2>{{ page.past_heading }}</h2>
+				<ul class="evl-plain">
+					{% for event in page.past %}<li><a href="{{ SITE_URL }}{{ event.path }}">{{ event.title }}</a>, {{ event.starts.day }} {{ event.starts.strftime('%B') }}{% if event.get('venue') %}, {{ event.venue }}{% endif %}</li>{% endfor %}
+				</ul>
+			</article>
+		{% endif %}
+
+		<article class="section is-later">
+			{% if page.links %}
+				<h2>Read next</h2>
+				<p>{% for uri, label in page.links %}<a href="{{ SITE_URL }}/{{ uri }}">{{ label }} &#10142;</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+			{% endif %}
+			{% include "_blocks/eventsNav.html" %}
+			<p class="tool-note">A person checks every event before it is listed, and says when. Dates in Nairobi move, so look at the organiser's own page before you travel. Running something? <a href="{{ SITE_URL }}/events/submit">List it here, free</a>.</p>
+		</article>
+	</main>
+{% endblock %}
+
+{% block postFooter %}
+	{% queueJs %}
+		import '/js/components/event-pages.mjs';
+	{% endqueueJs %}
+	{{ super() }}
+{% endblock %}

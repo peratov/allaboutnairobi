@@ -91,7 +91,7 @@ def _description(event: dict, origin: str) -> str:
         parts.append(f"Organiser: {event['organiser']}")
     if event.get("url"):
         parts.append(f"More: {event['url']}")
-    parts.append(f"Check the organiser's own page before travelling: dates in Nairobi move. {origin}/events")
+    parts.append(f"Check the organiser's own page before travelling: dates in Nairobi move. {origin}{event.get('path') or '/events'}")
     return "\n\n".join(parts)
 
 

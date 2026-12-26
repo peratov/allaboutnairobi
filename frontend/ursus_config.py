@@ -838,6 +838,10 @@ config.renderers.append("extensions.renderers.glossary_json.GlossaryJsonRenderer
 config.renderers.append("extensions.renderers.feed.AtomFeedRenderer")
 # /calendar/*.ics, for readers who subscribe to every event.
 config.renderers.append("extensions.renderers.calendar_feed.CalendarFeedRenderer")
+# Their posters, cut to fit the cards. See extensions/event_pictures.py.
+config.renderers.append("extensions.renderers.event_pictures.EventPicturesRenderer")
+# A page for each event, and by day, month and kind. Before the sitemap.
+config.renderers.append("extensions.renderers.event_pages.EventPagesRenderer")
 # Each published newsletter issue as email, for the admin to send.
 config.renderers.append("extensions.renderers.newsletter_issues.NewsletterIssuesRenderer")
 # Constants and data files by expiry date, for the admin's Site page.

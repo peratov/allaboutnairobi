@@ -11,8 +11,9 @@
 // Every change is written to lf_admin_log, its own collection so the log is
 // read in date order with no index of its own.
 
+import { createHash } from 'node:crypto';
 import { HttpError } from '../_lostfound/http.mjs';
-import { forgetSettings, issuePortal, rules, settingsOf } from '../_lostfound/handlers.mjs';
+import { cleanPoster, forgetSettings, issuePortal, rules, settingsOf } from '../_lostfound/handlers.mjs';
 import { OWNER_EMAIL } from './owner.mjs';
 import { guarded, live as liveVisitors, lostFoundStats, rangeOf, ratings, search, traffic } from './analytics.mjs';
 import { CATEGORIES as EVENT_CATEGORIES, applyChange, commitCalendar, commitFile, readCalendar, validEvent } from './events.mjs';
@@ -28,6 +29,7 @@ const { pick, text, publicText, date, live, placesById, CATEGORIES, PLACE_KINDS,
 // is shown here: checking that an event is real is the admin's job, as it is
 // for a place, and the outcome is emailed to them.
 const SUBMISSION_FIELDS = ['ref', 'title', 'starts', 'ends', 'time', 'venue', 'area', 'organiser', 'category', 'price', 'url', 'description', 'poster', 'contact_name', 'contact_phone', 'contact_email', 'status', 'created_at', 'decided_at', 'reason', 'commit'];
+const slugOf = (title) => String(title || 'event').normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').slice(0, 60).replace(/^-+|-+$/g, '') || 'event';
 const SUBMISSION_STATUSES = new Set(['pending', 'approved', 'rejected']);
 
 /** The calendar entry a submission would become, before the admin's edits. */
@@ -381,12 +383,18 @@ export const routes = {
 	async saveEvent({ env, store, body }) {
 		const action = body.action;
 		const index = Number.isInteger(body.index) ? body.index : null;
-		const event = action === 'remove' ? null : validEvent(body.event || {});
+		// A picture added here for any event. Its name carries a hash of it, so a
+		// replacement is a new address and no cache shows the old one.
+		const poster = action === 'remove' ? null : cleanPoster(body.poster);
+		const image = poster && `/staticimages/events/${slugOf(body.event?.title)}-${createHash('sha1').update(poster.data).digest('hex').slice(0, 8)}.${poster.type === 'image/webp' ? 'webp' : 'jpg'}`;
+		const event = action === 'remove' ? null : validEvent({ ...(body.event || {}), ...(image ? { image } : {}) });
 		const { text: current, sha } = await readCalendar(env);
 		if (body.sha && body.sha !== sha) throw new HttpError(409, 'The calendar changed since you opened it. Reload and make the change again.', 'stale');
 		const next = applyChange(current, { action, index, event });
 		const title = event?.title || body.title || 'an event';
 		const verb = { add: 'Add', edit: 'Update', remove: 'Remove' }[action];
+		// The picture first, so no build has the calendar naming a file it does not hold.
+		if (image) await commitFile(env, { path: `frontend/templates${image}`, base64: poster.data, message: `events: Add a picture for ${title}\n\nFrom the admin, by ${OWNER_EMAIL}.` });
 		const result = await commitCalendar(env, { text: next, sha, message: `events: ${verb} ${title}\n\nFrom the admin, by ${OWNER_EMAIL}.` });
 		await log(store, `event.${action}`, title, result.commit.slice(0, 7));
 		return { ...(await routes.events({ env })), commit: result };

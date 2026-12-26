@@ -17,7 +17,7 @@
 	{%- set page_updated = entry.date_updated|default(none) or entry.date_created|default(none) -%}
 {%- elif canonical_path|default(none) -%}
 	{%- set page_path = canonical_path -%}
-	{%- set page_updated = none -%}
+	{%- set page_updated = updated_on|default(none) -%}
 {%- else -%}
 	{%- set page_path = none -%}
 	{%- set page_updated = none -%}
@@ -252,14 +252,19 @@
 		{#
 			One card image for the whole site rather than one per page. A
 			per-page image would be better and is not free: it needs a render
-			step, and 181 of them is 181 more things that can be stale.
+			step, and 181 of them is 181 more things that can be stale. A page
+			with a drawing of its own names it: `image:` in the front matter,
+			a 1200x630 JPEG, with `image_alt:`. An event's page sets
+			`share_image`, cut from its poster at build time.
 		#}
-		<meta property="og:image" content="{{ CANONICAL_ORIGIN }}/staticimages/og-image.png">
-		<meta property="og:image:type" content="image/png">
+		{% set own_image = share_image|default('') or (entry.image|default('') if entry is defined and entry else '') %}
+		{% set card_image = own_image or '/staticimages/og-image.png' %}
+		<meta property="og:image" content="{{ CANONICAL_ORIGIN }}{{ card_image }}">
+		<meta property="og:image:type" content="image/{{ 'jpeg' if own_image else 'png' }}">
 		<meta property="og:image:width" content="1200">
 		<meta property="og:image:height" content="630">
-		<meta property="og:image:alt" content="{{ SITE_NAME }} - {{ SITE_TAGLINE }}">
-		<meta name="twitter:image" content="{{ CANONICAL_ORIGIN }}/staticimages/og-image.png">
+		<meta property="og:image:alt" content="{{ (share_alt|default('') or entry.image_alt) if own_image else SITE_NAME ~ ' - ' ~ SITE_TAGLINE }}">
+		<meta name="twitter:image" content="{{ CANONICAL_ORIGIN }}{{ card_image }}">
 	{% endblock %}
 
 	<meta name="git-commit-hash" content="{{ commit_id }}">

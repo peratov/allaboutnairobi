@@ -31,6 +31,12 @@ Nigerian Afrobeats, amapiano and East African bongo. Live bands play in many
 bars at weekends, and there are regular concerts and festivals. See
 [Events](/events).
 
+## The next concerts and parties
+
+From our events calendar, soonest first:
+
+{% with events_kind = 'music' %}{% include "_blocks/eventsSoon.html" %}{% endwith %}
+
 ## The rules
 
 - **The legal drinking age is 18**, and bouncers may ask for ID.

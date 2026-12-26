@@ -1,326 +1,237 @@
-// The events page, the home page's "Coming up", and listing an event.
+// Events: the picture cards /events and the home page's "Coming up" share,
+// listing an event, and the Add to calendar sheet. What only /events has - the
+// moving banner, the strip of days, the month view - is _events-page.scss.
 //
-// A calendar-page convention: a fixed date block on the left, everything else
-// to the right of it. The date is the thing a reader scans for, so it gets the
-// strongest position and the tabular figures.
+// Redesigned 2026-12 around the organisers' own posters: a picture, the date
+// written on it, then the name and the place. Everything else the calendar
+// knows about an event is a tap away in js/components/event-sheet.mjs.
 //
-// Each category has its own accent - the edge of the card, the tint of the date
-// block, the tag - so a page of music reads differently from a page of sport
-// before a word is read. The word is always there too; colour only helps.
+// Each category still has its accent, and always its word beside it.
 
-.event {
+.event,
+.ev-slide,
+.event-chip {
 	--event-accent: var(--c-laterite);
 }
 
-.event[data-category="music"] { --event-accent: var(--c-rain); }
-.event[data-category="tech"] { --event-accent: var(--c-forest); }
-.event[data-category="business"] { --event-accent: var(--c-gold); }
-.event[data-category="sport"] { --event-accent: color-mix(in srgb, var(--c-forest) 55%, var(--c-rain)); }
-.event[data-category="food"] { --event-accent: color-mix(in srgb, var(--c-gold) 70%, var(--c-laterite)); }
-.event[data-category="family"] { --event-accent: color-mix(in srgb, var(--c-laterite) 55%, var(--c-gold)); }
-.event[data-category="civic"] { --event-accent: var(--c-text-light); }
-
-// With scripting, paint "Next up" and the chips from the first frame, as
-// events-filter.mjs will, and not the next event's own card in the list.
-// Adding them above the list when the script ran was layout shift 0.23 on a
-// phone (2026-11). !important to beat the reset's [hidden] rule.
-html.js:not(.events-ready) {
-	.event-next.is-built { display: block !important; }
-	.event-filters { display: flex !important; }
-	.event[data-featured-build] { display: none; }
-}
-
-// --- the filter chips ---------------------------------------------------------------
-
-.event-filters {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: var(--s) var(--m);
-	margin: var(--l) 0 var(--m);
-}
-
-.event-filters-label {
-	font-size: var(--f-s);
-	color: var(--c-text-light);
-}
-
-.event-filter-chips {
-	display: flex;
-	flex-wrap: wrap;
-	gap: var(--xs);
-}
-
-.event-chip {
-	min-height: 2.5rem;
-	padding: 0 var(--m);
-	font: inherit;
-	font-size: var(--f-s);
-	font-weight: 600;
-	color: var(--c-text);
-	background: var(--c-bg-page);
-	border: 1px solid var(--c-border-strong);
-	border-radius: 2rem;
-	cursor: pointer;
-	transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
-
-	&:hover { border-color: var(--c-text-heading); }
-	&.is-on { color: var(--c-bg-on-accent); background: var(--c-text-heading); border-color: var(--c-text-heading); }
-	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
-}
-
-.event-chip-count {
-	font-size: var(--f-xs);
-	font-weight: 600;
-	opacity: 0.7;
-	font-variant-numeric: tabular-nums;
-}
-
-// --- months and lists ------------------------------------------------------------------
-
-.event-month-heading {
-	display: flex;
-	align-items: center;
-	gap: var(--s);
-	margin: var(--xl) 0 var(--m);
-	font-size: 1.05rem;
-	color: var(--c-text-heading);
-	// The month is a signpost, not a title competing with the h1.
-	font-variant-caps: all-small-caps;
-	letter-spacing: 0.06em;
-
-	// A rule that runs from the month to the edge, like a calendar's.
-	&::after {
-		content: "";
-		flex: 1;
-		height: 1px;
-		background: var(--c-border);
-	}
-}
+[data-category="music"] { --event-accent: var(--c-rain); }
+[data-category="tech"] { --event-accent: var(--c-forest); }
+[data-category="business"] { --event-accent: var(--c-gold); }
+[data-category="sport"] { --event-accent: color-mix(in srgb, var(--c-forest) 55%, var(--c-rain)); }
+[data-category="food"] { --event-accent: color-mix(in srgb, var(--c-gold) 70%, var(--c-laterite)); }
+[data-category="family"] { --event-accent: color-mix(in srgb, var(--c-laterite) 55%, var(--c-gold)); }
+[data-category="civic"] { --event-accent: var(--c-text-light); }
 
 .event-list {
-	display: flex;
-	flex-direction: column;
-	gap: var(--m);
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--l) var(--m);
 	margin: 0;
 	padding: 0;
 	list-style: none;
 }
 
-// Two across on a wide screen: one column of 1,100px cards was mostly air.
-@media (min-width: 60rem) {
-	.events-page .event-month-group .event-list,
-	.events-annual .event-list {
-		display: grid;
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-		align-items: start;
-	}
+@media (min-width: 40rem) {
+	.event-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--xl) var(--l); }
 }
 
-// --- the card -----------------------------------------------------------------------------
+@media (min-width: 64rem) {
+	.event-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+// --- the card ------------------------------------------------------------------------------
 
 .event {
 	position: relative;
-	display: flex;
-	gap: var(--m);
-	padding: var(--m) var(--m) var(--m) calc(var(--m) + 4px);
-	background: var(--c-bg-page);
-	border: 1px solid var(--c-border);
-	border-radius: 10px;
-	box-shadow: var(--shadow-card);
-	transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+	min-width: 0;
+	margin: 0;
+	list-style: none;
+	// The pinned strip of days on /events, when a link lands on a card.
+	scroll-margin-top: calc(var(--h-header) + 6rem);
+}
 
-	// The category's edge.
-	&::before {
+// The picture. Its 20px copy is the background until it arrives, so a slow
+// phone sees the poster's colours at once rather than an empty box.
+.event-pic {
+	position: relative;
+	aspect-ratio: 4 / 5;
+	overflow: hidden;
+	background-color: var(--c-bg-widget-opaque);
+	background-size: cover;
+	border-radius: 14px;
+	box-shadow: var(--shadow-card);
+	transition: box-shadow 220ms ease;
+
+	img {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		transition: transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1);
+	}
+
+	// A hairline, so a white poster still has an edge on a white page.
+	&::after {
 		content: "";
 		position: absolute;
-		top: -1px;
-		bottom: -1px;
-		left: -1px;
-		width: 5px;
-		background: var(--event-accent);
-		border-radius: 10px 0 0 10px;
-	}
-
-	&:hover {
-		transform: translateY(-2px);
-		border-color: color-mix(in srgb, var(--event-accent) 45%, var(--c-border));
-		box-shadow: 0 12px 28px -18px rgba(0, 0, 0, 0.5);
+		inset: 0;
+		border: 1px solid #00000021;
+		border-radius: inherit;
+		pointer-events: none;
 	}
 }
 
-.event-side {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	flex: 0 0 3.75rem;
-	align-self: flex-start;
+@media (hover: hover) {
+	.event:hover .event-pic { box-shadow: 0 18px 34px -20px #000000a6; }
+	.event:hover .event-pic img { transform: scale(1.045); }
+	.event:hover .event-open { text-decoration: underline; text-decoration-thickness: 2px; }
 }
 
+// On the picture, so its colours are its own and do not follow the theme.
 .event-date {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	justify-content: center;
-	align-self: flex-start;
-	flex: 0 0 3.75rem;
-	width: 100%;
-	padding: var(--xs) 0 0.35rem;
-	text-align: center;
-	background: color-mix(in srgb, var(--event-accent) 12%, var(--c-bg-page));
-	border: 1px solid color-mix(in srgb, var(--event-accent) 28%, var(--c-bg-page));
-	border-radius: 8px;
-	// Dates line up down the column only if the digits are the same width.
-	font-variant-numeric: tabular-nums;
-}
-
-.event-weekday {
-	font-size: 0.7rem;
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: 0.08em;
-	color: var(--event-accent);
-}
-
-.event-day {
-	// The body face: the heading face's old-style figures sit a 1 and a 7 low.
-	font-size: 1.6rem;
-	font-weight: 700;
-	line-height: 1.05;
-	color: var(--c-text-heading);
-}
-
-.event-month {
-	font-size: 0.72rem;
-	font-weight: 600;
-	text-transform: uppercase;
-	letter-spacing: 0.08em;
-	color: var(--c-text-light);
-}
-
-.event-date-annual .event-day {
-	// The infinity glyph sits high and small next to a numeral of the same size.
-	font-size: 1.75rem;
-	line-height: 1;
-}
-
-.event-body { flex: 1; min-width: 0; }
-
-.event-title {
-	margin: 0 0 var(--xs);
-	font-size: 1.12rem;
-	line-height: 1.3;
-
-	a { color: var(--c-text-heading); text-decoration: none; }
-	a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
-}
-
-.event-meta {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: var(--xs) var(--s);
-	margin: 0 0 var(--xs);
-	font-size: var(--f-s);
-	color: var(--c-text-light);
-}
-
-.event-tag {
-	padding: 0.1rem var(--s);
-	font-size: 0.72rem;
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: 0.05em;
-	color: var(--c-text-heading);
-	background: color-mix(in srgb, var(--event-accent) 16%, transparent);
-	border-radius: 2rem;
-}
-
-// A public holiday is a different kind of thing from a festival: it tells you
-// what is shut, not what to go to. It gets the quieter treatment.
-.event-tag-civic {
-	background: transparent;
-	border: 1px solid var(--c-border);
-	color: var(--c-text-light);
-}
-
-// How far away, against the reader's clock. Added by events-filter.mjs.
-.event-relative {
-	padding: 0.1rem var(--s);
-	font-size: 0.78rem;
-	font-weight: 700;
-	color: var(--c-text-heading);
-	background: var(--c-bg-widget-opaque);
-	border-radius: 2rem;
-
-	&.is-soon { color: var(--c-bg-on-accent); background: var(--c-laterite); }
-}
-
-// Where and how much, as running text. The dot follows an item rather than
-// leading the next, so a wrapped line ends with one instead of starting with
-// one - it used to put "· Paid entry" on a line by itself.
-.event-where {
-	margin: 0 0 var(--xs);
-	font-size: var(--f-s);
-	font-weight: 600;
-	color: var(--c-text);
-
-	> span:not(:last-child)::after {
-		content: " \00b7";
-		color: var(--c-border-strong);
-	}
-}
-
-.event-description {
-	margin: 0;
-	font-size: var(--f-s);
-	line-height: 1.55;
-	color: var(--c-text-light);
-	max-width: 62ch;
-}
-
-.event-links {
-	margin: var(--s) 0 0;
-	font-size: var(--f-s);
-	font-weight: 700;
-
-	a { text-decoration: none; }
-	a:hover { text-decoration: underline; }
-}
-
-.event-empty {
-	margin: var(--l) 0;
-	color: var(--c-text-light);
-}
-
-// Add to calendar: in the card's corner, so it costs no height. An icon with a
-// word, because a calendar icon alone is not obviously "add this to mine".
-.event-calendar {
 	position: absolute;
-	top: var(--s);
-	right: var(--s);
+	top: 0.5rem;
+	left: 0.5rem;
 	z-index: 1;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	justify-content: center;
-	gap: 0.1rem;
-	width: 2.9rem;
-	min-height: 2.9rem;
-	padding: var(--xs) 0;
-	font: inherit;
+	min-width: 2.9rem;
+	padding: 0.25rem 0.35rem 0.3rem;
+	line-height: 1.05;
+	text-align: center;
+	color: #14110d;
+	background: #fffdf9;
+	border-radius: 9px;
+	box-shadow: 0 2px 8px -2px #00000073;
+	font-variant-numeric: tabular-nums;
+}
+
+.event-weekday,
+.event-month {
 	font-size: 0.68rem;
 	font-weight: 700;
-	color: var(--c-text-link);
-	background: var(--c-bg-page);
-	border: 1px solid var(--c-border);
-	border-radius: 8px;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.event-weekday { color: #9c4113; }
+.event-month { color: #4f4941; }
+
+// The body face: the heading face's old-style figures sit a 1 and a 7 low.
+.event-day { font-size: 1.4rem; font-weight: 800; }
+
+// How far away, against the reader's clock. Added by events-filter.mjs.
+.event-relative {
+	position: absolute;
+	bottom: 0.5rem;
+	left: 0.5rem;
+	z-index: 1;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	max-width: calc(100% - 1rem);
+	padding: 0.22rem 0.6rem;
+	font-size: 0.78rem;
+	font-weight: 700;
+	line-height: 1.35;
+	color: #fffdf9;
+	background: #14110dd9;
+	border-radius: 2rem;
+
+	&.is-soon { background: #9c4113; }
+}
+
+// "On now", beating.
+.event-relative.is-now::before {
+	content: "";
+	flex: none;
+	width: 0.5rem;
+	height: 0.5rem;
+	background: #ffd166;
+	border-radius: 50%;
+	animation: event-beat 1.8s ease-in-out infinite;
+}
+
+@keyframes event-beat {
+	0%, 100% { transform: scale(0.75); opacity: 0.65; }
+	50% { transform: scale(1.25); opacity: 1; }
+}
+
+.event-body { min-width: 0; padding: 0.6rem 0.15rem 0; }
+
+.event-tag {
+	display: flex;
+	align-items: center;
+	gap: 0.35rem;
+	margin: 0 0 0.15rem;
+	font-size: 0.78rem;
+	font-weight: 600;
+	line-height: 1.4;
+	color: var(--c-text-light);
+
+	&::before {
+		content: "";
+		flex: none;
+		width: 0.5rem;
+		height: 0.5rem;
+		background: var(--event-accent);
+		border-radius: 2px;
+	}
+}
+
+.event-title {
+	margin: 0 0 0.2rem;
+	font-size: 1.05rem;
+	line-height: 1.28;
+	overflow-wrap: break-word;
+}
+
+a.event-open,
+a.event-open:visited {
+	color: var(--c-text-heading);
+	text-decoration: none;
+
+	// The whole card opens it; the calendar button sits above.
+	&::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 14px; }
+	&:focus-visible { outline: none; }
+	&:focus-visible::after { outline: 3px solid var(--c-highlight); outline-offset: 3px; }
+}
+
+// When it starts and where. The dot follows an item, so a wrapped line ends
+// with one instead of starting with one.
+.event-line {
+	margin: 0;
+	font-size: 0.88rem;
+	line-height: 1.4;
+	color: var(--c-text-light);
+
+	> span:not(:last-child)::after { content: "\00a0\00b7"; color: var(--c-border-strong); }
+}
+
+// Add to calendar: on the picture's corner, the size of a thumb.
+.event-calendar {
+	position: absolute;
+	top: 0.4rem;
+	right: 0.4rem;
+	z-index: 2;
+	display: grid;
+	place-items: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	padding: 0;
+	color: #14110d;
+	background: #fffdf9;
+	border: 0;
+	border-radius: 50%;
+	box-shadow: 0 2px 8px -2px #00000073;
 	cursor: pointer;
-	transition: border-color 160ms ease, background 160ms ease;
+	transition: transform 160ms ease, background 160ms ease;
 
 	svg {
-		width: 1.15rem;
-		height: 1.15rem;
+		width: 1.3rem;
+		height: 1.3rem;
 		fill: none;
 		stroke: currentColor;
 		stroke-width: 1.8;
@@ -328,232 +239,104 @@ html.js:not(.events-ready) {
 		stroke-linejoin: round;
 	}
 
-	&:hover { border-color: var(--event-accent); background: color-mix(in srgb, var(--event-accent) 10%, var(--c-bg-page)); }
+	&:hover { transform: scale(1.08); }
 	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
 
-	// Sent to a calendar from this device: a tick, in forest, and the word.
+	// Sent to a calendar from this device.
 	.event-calendar-done { display: none; }
 	&.is-added {
-		color: var(--c-forest);
-		border-color: color-mix(in srgb, var(--c-forest) 45%, var(--c-border));
-		background: color-mix(in srgb, var(--c-forest) 8%, var(--c-bg-page));
+		color: #fffdf9;
+		background: #185c3c;
 
 		.event-calendar-add { display: none; }
 		.event-calendar-done { display: block; }
 	}
 }
 
-// Room beside the title and the first line for the button. Not :has(), which
-// older Android browsers lack; without scripting the button stays hidden and
-// this leaves a little spare, which is the cheaper failure.
-.js .event:not(.event-annual) {
-	.event-title, .event-meta { padding-inline-end: 3.1rem; }
+// The rest: in the sheet with scripting, here without.
+.js .event-more { display: none; }
+
+.event-more {
+	position: relative;
+	z-index: 2;
+	margin-top: var(--s);
+	font-size: var(--f-s);
 }
 
-// --- public holidays: a row, not a card ---------------------------------------------------
+.event-description { margin: 0; color: var(--c-text-light); }
+
+.event-facts {
+	margin: var(--s) 0 0;
+	div { display: flex; gap: 0.4rem; }
+	dt { font-weight: 700; }
+	dd { margin: 0; }
+}
+
+.event-links { margin: var(--s) 0 0; font-weight: 700; }
+
+// --- public holidays: one picture for all of them, the date written on it ----------------
 
 .event-holiday {
-	gap: var(--s) var(--m);
+	--event-accent: var(--c-forest);
 
-	&::before { width: 3px; background: var(--c-border-strong); }
-
-	align-items: center;
-	padding-block: var(--s);
-	background: var(--c-bg-widget);
-	box-shadow: none;
-
-	&:hover { transform: none; box-shadow: none; }
-
-	.event-side { flex-basis: 3rem; }
-	.event-date { padding: 2px 0 3px; }
-	.event-weekday { font-size: 0.62rem; }
-	.event-day { font-size: 1.2rem; }
-	.event-month { font-size: 0.62rem; }
-	.event-title { margin: 0; font-size: 1rem; }
-	.event-meta { margin: 2px 0 0; }
-	.event-where { display: none; }
-	.event-description { margin-top: 2px; font-size: 0.85rem; }
-	.event-calendar { top: 50%; transform: translateY(-50%); width: 2.5rem; min-height: 2.5rem; font-size: 0.62rem; }
+	.event-pic { aspect-ratio: 4 / 5; }
+	.event-title { font-size: 0.98rem; }
+	.event-description { font-size: 0.82rem; line-height: 1.45; }
+	.event-relative { display: none; }
 }
 
-// The button is centred down a holiday's row, so all of its text keeps clear.
-.js .event-holiday .event-body { padding-inline-end: 3rem; }
-.js .event-holiday .event-title, .js .event-holiday .event-meta { padding-inline-end: 0; }
-
-// --- next up -------------------------------------------------------------------------------
-
-.event-next {
-	margin: var(--l) 0 var(--m);
-
-	.event-list { display: block; }
-}
-
-// An h2, so the event title under it is not an h3 straight after the h1.
-.event-next-label {
-	margin: 0 0 var(--s);
-	font-family: var(--font-body);
-	line-height: 1.4;
-	font-size: var(--f-xs);
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: 0.08em;
-	color: var(--c-laterite);
-}
-
-.event.is-next {
-	gap: var(--l);
-	padding: var(--l) var(--l) var(--l) calc(var(--l) + 5px);
-	background:
-		radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--event-accent) 14%, transparent), transparent 55%),
-		var(--c-bg-page);
-	border-color: color-mix(in srgb, var(--event-accent) 40%, var(--c-border));
-
-	&::before { width: 6px; }
-
-	.event-side { flex-basis: 5rem; }
-	.event-date { padding: var(--s) 0; }
-	.event-weekday { font-size: 0.8rem; }
-	.event-day { font-size: 2.4rem; }
-	.event-month { font-size: 0.85rem; }
-	.event-title { font-size: 1.5rem; }
-	.event-where { font-size: 1rem; }
-	.event-description { font-size: 1rem; color: var(--c-text); }
-	.event-calendar { top: var(--m); right: var(--m); }
-}
-
-// --- the way in for organisers ---------------------------------------------------------------
-
-.event-submit-banner {
-	display: flex;
-	align-items: center;
-	gap: var(--m);
-	margin: var(--l) 0;
-	padding: var(--m) var(--l);
-	background: color-mix(in srgb, var(--c-laterite) 8%, var(--c-bg-page));
-	border: 1px solid color-mix(in srgb, var(--c-laterite) 30%, var(--c-bg-page));
-	border-radius: 12px;
-
-	p {
-		display: flex;
-		flex-direction: column;
-		flex: 1;
-		gap: 0.15rem;
-		margin: 0;
-		min-width: 0;
-	}
-
-	strong { font-family: var(--font-heading); font-size: 1.1rem; color: var(--c-text-heading); }
-	span { font-size: var(--f-s); color: var(--c-text-light); }
-}
-
-.event-submit-banner-icon {
+.holiday-date {
+	position: absolute;
+	inset: auto 0 0;
+	z-index: 1;
 	display: grid;
-	place-items: center;
-	flex: 0 0 auto;
-	width: 2.75rem;
-	height: 2.75rem;
-	color: var(--c-laterite);
-	background: var(--c-bg-page);
-	border-radius: 50%;
-
-	svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-}
-
-a.event-submit-button,
-a.event-submit-button:visited {
-	flex: 0 0 auto;
-	display: inline-flex;
+	grid-template-columns: auto 1fr;
+	column-gap: 0.45rem;
 	align-items: center;
-	min-height: 2.75rem;
-	padding: 0 var(--l);
-	font-weight: 700;
-	color: var(--c-bg-on-accent);
-	text-decoration: none;
-	background: var(--c-laterite);
-	border-radius: 2rem;
-	transition: transform 160ms ease, box-shadow 160ms ease;
-
-	&:hover { transform: translateY(-1px); box-shadow: 0 6px 16px -8px rgba(0, 0, 0, 0.5); }
-	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+	padding: 0 0.7rem 0.55rem;
+	line-height: 1.15;
+	color: #fffdf9;
 }
 
-// =============================================================================
-// A phone
-//
-// Measured at 393x851: 7.5 screens; the chips and a "Show" label wrapped over
-// 120px before the first event; the first card was 268px with its date block
-// stretched into a beige column down the whole of it; and the yearly fixtures
-// were three screens of infinity signs.
-// =============================================================================
+.holiday-day { grid-row: span 2; font-size: 2rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.holiday-month { font-size: 0.85rem; font-weight: 700; align-self: end; }
+.holiday-weekday { font-size: 0.75rem; align-self: start; }
 
-@media (max-width: 40rem) {
-	// One row of chips that scrolls sideways, edge to edge.
-	.event-filters {
-		margin: var(--m) calc(var(--m) * -1) var(--s);
-		padding: 0 var(--m) var(--s);
+// A row to swipe: holidays, and what comes round every year.
+.ev-row {
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: 9.5rem;
+	gap: var(--m);
+	margin: var(--m) calc(var(--m) * -1) 0;
+	padding: 2px var(--m) var(--s);
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x proximity;
+	scroll-padding: 0 var(--m);
+	scrollbar-width: none;
+	list-style: none;
+
+	&::-webkit-scrollbar { display: none; }
+	> .event { scroll-snap-align: start; }
+}
+
+@media (min-width: 60rem) {
+	.ev-row {
+		grid-auto-flow: row;
+		grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+		grid-auto-columns: auto;
+		gap: var(--l) var(--m);
+		margin-inline: 0;
+		padding-inline: 0;
+		overflow: visible;
 	}
+}
 
-	.event-filter-chips {
-		flex-wrap: nowrap;
-		overflow-x: auto;
-		scrollbar-width: none;
-		&::-webkit-scrollbar { display: none; }
-	}
-
-	.event-chip { flex: 0 0 auto; white-space: nowrap; }
-
-	// The month stays in view while its events scroll under it, so a card
-	// halfway down a long list is never without its month.
-	.event-month-heading {
-		position: sticky;
-		top: var(--h-header);
-		z-index: 2;
-		margin: var(--l) calc(var(--m) * -1) var(--s);
-		padding: var(--s) var(--m) var(--xs);
-		background: var(--c-bg-page);
-	}
-
-	.event-list { gap: var(--s); }
-
-	.event {
-		gap: var(--s) var(--m);
-		padding: var(--m) var(--m) var(--m) calc(var(--m) + 2px);
-		box-shadow: none;
-
-		&:hover { transform: none; box-shadow: none; }
-	}
-
-	.event-side { flex-basis: 3.25rem; }
-	.event-date { flex-basis: 3.25rem; }
-	.event-day { font-size: 1.4rem; }
-	.event-title { font-size: 1.05rem; }
-
-	// A yearly fixture has no date to show. The block said so with an infinity
-	// sign; its tag and its "when" note already say it in words.
-	.event-annual .event-date { display: none; }
-	.event-annual .event-side { display: none; }
-
-	.event-holiday .event-side { flex-basis: 2.75rem; }
-
-	.event.is-next {
-		gap: var(--m);
-		padding: var(--m) var(--m) var(--m) calc(var(--m) + 4px);
-
-		.event-side { flex-basis: 4rem; }
-		.event-day { font-size: 1.9rem; }
-		.event-title { font-size: 1.25rem; }
-		.event-description { font-size: var(--f-s); }
-	}
-
-	.event-submit-banner {
-		flex-wrap: wrap;
-		padding: var(--m);
-
-		.event-submit-banner-icon { display: none; }
-		p { flex-basis: 100%; }
-	}
-
-	a.event-submit-button { width: 100%; justify-content: center; }
+@media (prefers-reduced-motion: reduce) {
+	.event-pic img, .event-calendar { transition: none; }
+	.event:hover .event-pic img { transform: none; }
+	.event-relative.is-now::before { animation: none; }
 }
 
 // =============================================================================
@@ -705,8 +488,8 @@ ul.event-submit-preview {
 	padding: 0;
 	list-style: none;
 
-	.event { margin: 0; }
-	.event:hover { transform: none; }
+	.event { max-width: 15rem; }
+	.event-description { margin-top: var(--s); font-size: var(--f-s); }
 }
 
 // What is still missing, ticked off as it is filled in.
@@ -845,54 +628,10 @@ ul.event-submit-preview {
 // Without color-mix() three categories lose their accent and the tick's disc
 // paints black. See _variables.scss.
 @supports not (color: color-mix(in srgb, red, red)) {
-	.event[data-category="sport"] { --event-accent: var(--c-forest); }
-	.event[data-category="food"] { --event-accent: var(--c-gold); }
-	.event[data-category="family"] { --event-accent: var(--c-laterite); }
+	[data-category="sport"] { --event-accent: var(--c-forest); }
+	[data-category="food"] { --event-accent: var(--c-gold); }
+	[data-category="family"] { --event-accent: var(--c-laterite); }
 	.event-submit-tick circle { fill: var(--c-forest); fill-opacity: 0.16; }
-}
-
-// --- an organiser's poster ---------------------------------------------------------
-//
-// Beside the words, small, at the card's right edge; it opens full size. A
-// poster is usually portrait, so the box is 3:4 and the picture covers it.
-
-.event-poster {
-	flex: none;
-	align-self: flex-start;
-	display: block;
-	width: 6.5rem;
-	aspect-ratio: 3 / 4;
-	overflow: hidden;
-	border-radius: 8px;
-	border: 1px solid var(--c-border);
-	background: var(--c-bg-widget-opaque);
-	box-shadow: 0 2px 8px -3px #00000040;
-
-	img {
-		display: block;
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-	}
-
-	&:hover, &:focus-visible { border-color: var(--event-accent, var(--c-border-strong)); }
-}
-
-// On a phone a column beside the words left them a third of the card, and
-// the Add button sat on it: the poster goes under the words, full width,
-// shown whole on a tinted ground rather than cropped.
-@media (max-width: 40rem) {
-	.event.has-poster { flex-wrap: wrap; }
-
-	.event-poster {
-		order: 3;
-		flex-basis: 100%;
-		width: 100%;
-		height: 15rem;
-		aspect-ratio: auto;
-
-		img { object-fit: contain; }
-	}
 }
 
 // --- the poster on the form ---------------------------------------------------------
@@ -971,62 +710,6 @@ ul.event-submit-preview {
 // what happened and the one step left. Appended to <body>, so nothing here
 // may rely on .events-page or .home-events around it.
 // =============================================================================
-
-.event-subscribe {
-	display: flex;
-	align-items: center;
-	gap: var(--m);
-	margin: var(--l) 0 0;
-	padding: var(--m) var(--l);
-	color: var(--c-text);
-	text-decoration: none;
-	background: color-mix(in srgb, var(--c-forest) 7%, var(--c-bg-page));
-	border: 1px solid color-mix(in srgb, var(--c-forest) 30%, var(--c-bg-page));
-	border-radius: 12px;
-	transition: border-color 160ms ease, transform 160ms ease;
-
-	&:hover { border-color: var(--c-forest); color: var(--c-text); }
-	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
-}
-
-.event-subscribe-icon {
-	display: grid;
-	place-items: center;
-	flex: 0 0 auto;
-	width: 2.75rem;
-	height: 2.75rem;
-	color: var(--c-forest);
-	background: var(--c-bg-page);
-	border-radius: 50%;
-
-	svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-}
-
-.event-subscribe-words {
-	display: flex;
-	flex-direction: column;
-	flex: 1;
-	gap: 0.15rem;
-	min-width: 0;
-
-	strong { font-family: var(--font-heading); font-size: 1.1rem; color: var(--c-text-heading); }
-	span { font-size: var(--f-s); color: var(--c-text-light); }
-}
-
-.event-subscribe-go {
-	flex: 0 0 auto;
-	padding: 0.55rem 1rem;
-	font-weight: 700;
-	color: var(--c-bg-on-accent);
-	background: var(--c-forest);
-	border-radius: 999px;
-}
-
-@media (max-width: 40rem) {
-	.event-subscribe { padding: var(--m); gap: var(--s) var(--m); }
-	.event-subscribe-icon { width: 2.25rem; height: 2.25rem; }
-	.event-subscribe-go { padding: 0.5rem 0.8rem; font-size: var(--f-s); }
-}
 
 html.cal-locked { overflow: hidden; }
 
@@ -1257,4 +940,50 @@ a.cal-button:visited {
 
 @media (prefers-reduced-motion: reduce) {
 	.cal-sheet, .event-subscribe { transition: none; }
+}
+
+// --- the ways into the calendar ------------------------------------------------------------
+//
+// _blocks/eventsNav.html, on /events and every page under it.
+
+.ev-nav {
+	margin-top: var(--l);
+
+	&:first-child { margin-top: 0; }
+	h2 { margin: 0 0 var(--m); }
+}
+
+.ev-nav-row {
+	display: grid;
+	gap: 0.35rem var(--m);
+	margin: 0 0 var(--m);
+
+	p { margin: 0; font-size: var(--f-s); font-weight: 700; color: var(--c-text-light); }
+	ul { display: flex; flex-wrap: wrap; gap: var(--s); margin: 0; padding: 0; list-style: none; }
+	li { margin: 0; }
+
+	a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 2.5rem;
+		padding: 0 0.9rem;
+		font-size: var(--f-s);
+		font-weight: 600;
+		color: var(--c-text);
+		text-decoration: none;
+		background: var(--c-bg-page);
+		border: 1px solid var(--c-border-strong);
+		border-radius: 2rem;
+
+		&:hover { border-color: var(--c-text-heading); }
+		&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+		&[aria-current] { color: var(--c-bg-on-accent); background: var(--c-laterite); border-color: var(--c-laterite); }
+	}
+}
+
+@media (min-width: 48rem) {
+	.ev-nav-row {
+		grid-template-columns: 6rem minmax(0, 1fr);
+		p { line-height: 2.5rem; }
+	}
 }

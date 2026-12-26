@@ -1,0 +1,17 @@
+{#
+	The next few events of a kind, in a guide about that kind of thing:
+	{% with events_kind = 'music' %}{% include "_blocks/eventsSoon.html" %}{% endwith %}
+	Without `events_kind`, the next of any. A list of links, so it needs no
+	script; each carries its date, so one that has just finished misleads nobody
+	before the next morning's build drops it.
+#}
+{% set soon = EVENTS.dated|rejectattr('computed')|list %}
+{% if events_kind|default('') %}{% set soon = soon|selectattr('category', 'equalto', events_kind)|list %}{% endif %}
+{% set kind_page = {'music': 'concerts', 'culture': 'arts-and-culture', 'food': 'food-and-drink', 'sport': 'sport'}.get(events_kind|default('')) %}
+{% if soon %}
+<ul>
+	{% for event in soon[:6] %}<li><a href="{{ SITE_URL }}{{ event.path }}">{{ event.title }}</a>, {{ event.starts.strftime('%a') }} {{ event.starts.day }} {{ event.starts.strftime('%B') }}{% if event.is_multi_day %} to {{ event.ends.day }} {{ event.ends.strftime('%B') }}{% endif %}{% if event.get('venue') %}, {{ event.venue }}{% endif %}</li>{% endfor %}
+</ul>
+{% endif %}
+<p>&mdash; <a href="{{ SITE_URL }}/events/this-weekend">What is on in Nairobi this weekend &#10142;</a><br>
+&mdash; <a href="{{ SITE_URL }}/events{{ '/' ~ kind_page if kind_page else '' }}">{{ {'concerts': 'Every concert and party coming up', 'arts-and-culture': 'Every festival, play and show coming up', 'food-and-drink': 'Every food event coming up', 'sport': 'Every race and match coming up'}.get(kind_page, 'Every event coming up') }} &#10142;</a></p>

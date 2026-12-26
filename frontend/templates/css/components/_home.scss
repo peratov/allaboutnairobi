@@ -390,93 +390,39 @@
 	.home-tools .tool-card-text { -webkit-line-clamp: 3; }
 }
 
-// --- Coming up (2026-11) -------------------------------------------------------------
+// --- Coming up (2026-12) -------------------------------------------------------------
 //
-// The next event large, the two after it as rows, holidays in a strip below.
-// events-filter.mjs removes finished events from the DOM, so :first-child is
-// always the next one still to come and :nth-child(n+4) the ones held back.
+// The same picture cards as /events: four across, or a row to swipe on a
+// phone, and public holidays apart in a strip below. events-filter.mjs removes
+// finished events from the DOM, so the first ones are always still to come and
+// :nth-child() past the fourth are the ones held back.
 
-.home-event-list {
-	display: grid;
-	gap: var(--s);
-	margin-top: var(--m);
+.home-event-list { margin-top: var(--m); }
 
-	> .event:nth-child(n+4) { display: none; }
-
-	// The rows: what, when, where - the description and links are a tap away.
-	> .event:not(:first-child) {
-		.event-description,
-		.event-links,
-		.event-poster { display: none; }
-		.event-title { font-size: 1.05rem; }
-		.event-where {
-			display: -webkit-box;
-			-webkit-box-orient: vertical;
-			-webkit-line-clamp: 1;
-			overflow: hidden;
-			font-size: var(--f-s);
-		}
-	}
-
-	// The lead, dressed like /events' "Next up".
-	> .event:first-child {
-		padding: var(--l) var(--l) var(--l) calc(var(--l) + 5px);
-		background:
-			radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--event-accent) 14%, transparent), transparent 55%),
-			var(--c-bg-page);
-		border-color: color-mix(in srgb, var(--event-accent) 40%, var(--c-border));
-
-		&::before { width: 6px; }
-
-		.event-body::before {
-			content: "Next up";
-			display: block;
-			margin-bottom: var(--xs);
-			font-size: var(--f-xs);
-			font-weight: 700;
-			letter-spacing: 0.08em;
-			text-transform: uppercase;
-			color: var(--event-accent);
-		}
-
-		.event-title { font-size: 1.35rem; }
-		.event-description {
-			display: -webkit-box;
-			-webkit-box-orient: vertical;
-			-webkit-line-clamp: 4;
-			overflow: hidden;
-		}
-	}
+@media (min-width: 40.01rem) and (max-width: 63.99rem) {
+	.home-event-list > .event:nth-child(n+4) { display: none; }
 }
 
-// A wide screen: the lead on the left, the two rows stacked beside it.
-@media (min-width: 60rem) {
-	.home-event-list {
-		grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-		grid-auto-rows: auto;
-		gap: var(--m);
-
-		> .event:first-child {
-			grid-row: span 2;
-
-			.event-side { flex-basis: 5rem; }
-			.event-day { font-size: 2.4rem; }
-			.event-weekday { font-size: 0.8rem; }
-			.event-month { font-size: 0.85rem; }
-			.event-title { font-size: 1.5rem; }
-		}
-
-		// Only one event left: it takes the whole width.
-		> .event:only-child { grid-column: 1 / -1; grid-row: auto; }
-	}
+@media (min-width: 64rem) {
+	.home-event-list > .event:nth-child(n+5) { display: none; }
 }
 
-// A phone: three rows of description would push Work it out a screen down.
 @media (max-width: 40rem) {
-	.home-event-list > .event:first-child {
-		padding: var(--m) var(--m) var(--m) calc(var(--m) + 5px);
-		.event-title { font-size: 1.2rem; }
-		.event-description { -webkit-line-clamp: 3; }
+	.home-event-list {
+		grid-template-columns: none;
+		grid-auto-flow: column;
+		grid-auto-columns: 42%;
+		gap: var(--m);
+		margin-inline: calc(var(--m) * -1);
+		padding: 2px var(--m);
+		overflow-x: auto;
+		overscroll-behavior-x: contain;
+		scroll-snap-type: x proximity;
+		scroll-padding: 0 var(--m);
+		scrollbar-width: none;
+
+		&::-webkit-scrollbar { display: none; }
+		> .event { scroll-snap-align: start; }
 	}
 }
 
@@ -503,15 +449,21 @@
 	}
 }
 
-// Two holidays, side by side where there is room; the description is the
-// card's own tag again, so it goes.
+// The next two, each a row: its picture small at the left.
 .home-holiday-list {
-	display: grid;
+	grid-template-columns: minmax(0, 1fr);
 	gap: var(--s);
 
 	> .event:nth-child(n+3) { display: none; }
-	.event-description,
-	.event-tag { display: none; }
+
+	.event-holiday { display: flex; align-items: center; gap: var(--m); padding-right: 3.5rem; }
+	.event-pic { flex: 0 0 6.75rem; aspect-ratio: 1.15; }
+	.event-pic img { object-position: 50% 100%; }
+	.holiday-date { padding: 0 0.4rem 0.3rem; column-gap: 0.3rem; }
+	.holiday-day { font-size: 1.4rem; }
+	.holiday-month { font-size: 0.68rem; }
+	.holiday-weekday { font-size: 0.62rem; }
+	.event-calendar { top: 50%; margin-top: -1.375rem; }
 }
 
 @media (min-width: 40.01rem) {
@@ -526,10 +478,6 @@
 	font-size: var(--f-s);
 
 	a { font-weight: 600; }
-}
-
-@supports not (color: color-mix(in srgb, red, red)) {
-	.home-event-list > .event:first-child { background: var(--c-bg-page); border-color: var(--c-border-strong); }
 }
 
 // --- Work it out (2026-11) ------------------------------------------------------------

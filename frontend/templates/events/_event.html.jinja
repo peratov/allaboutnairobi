@@ -1,0 +1,156 @@
+{#
+	One event, at its own address: what somebody lands on from a search for its
+	name, or from a link a friend sent. renderers/event_pages.py renders this once
+	for every event in the calendar, finished and yearly ones included.
+
+	The Event markup is here and nowhere else, because Google shows an event
+	only from a page about that one event. It says no more than the page: a
+	time or a price is in it only when the listing gives one.
+#}
+{% extends "_layout.html" %}
+{% set page_styles = ['events', 'event-pages'] %}
+{% set dated = event.get('starts') %}
+{% set finished = event.get('finished', false) %}
+{# A yearly event we know only a line about is not worth a search result. #}
+{% set thin = not dated and event.description.split()|length < 20 %}
+{% if finished or thin %}{% set page_robots = "noindex, follow" %}{% endif %}
+{% set updated_on = event.last_verified %}
+{% if event.pic.kind == 'picture' %}
+	{% set share_image = event.pic.share %}
+	{% set share_alt = "Picture for " ~ event.title %}
+{% endif %}
+
+{% from "_blocks/eventCard.html" import event_card, event_data with context %}
+
+{% set full_place = (event.get('venue') or event.get('area') or 'Nairobi') ~ ((', ' ~ event.area) if event.get('venue') and event.get('area') and event.area|lower not in event.venue|lower else '') %}
+{% set page_url = CANONICAL_ORIGIN ~ event.path %}
+
+{% block postHead %}
+	{{ super() }}
+	<script type="application/ld+json">
+	[
+		{% if dated %}{
+			"@context": "https://schema.org",
+			"@type": "Event",
+			"name": {{ event.title|tojson }},
+			"description": {{ event.description|trim|tojson }},
+			"startDate": "{{ event.clock.start }}",
+			{% if event.clock.end %}"endDate": "{{ event.clock.end }}",{% endif %}
+			{% if event.clock.door %}"doorTime": "{{ event.clock.door }}",{% endif %}
+			"eventStatus": "https://schema.org/EventScheduled",
+			"eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+			"location": {
+				"@type": "Place",
+				"name": {{ place.name|tojson }},
+				"address": {
+					"@type": "PostalAddress",
+					{% if place.street %}"streetAddress": {{ place.street|tojson }},{% endif %}
+					"addressLocality": {{ place.town|tojson }},
+					"addressRegion": {{ place.region|tojson }},
+					"addressCountry": "KE"
+				}
+			},
+			{% if event.pic.kind == 'picture' %}"image": [{{ (CANONICAL_ORIGIN ~ event.pic.share)|tojson }}, {{ (CANONICAL_ORIGIN ~ event.pic.fit)|tojson }}],{% endif %}
+			{% if event.get('organiser') %}"organizer": { "@type": "Organization", "name": {{ event.organiser|tojson }}{% if event.get('url') %}, "url": {{ event.url|tojson }}{% endif %} },{% endif %}
+			{% if event.lowest and event.get('url') %}"offers": { "@type": "Offer", "price": "{{ event.lowest[0] }}", "priceCurrency": "{{ event.lowest[1] }}", "url": {{ event.url|tojson }} },{% endif %}
+			"url": "{{ page_url }}"
+		},{% endif %}
+		{
+			"@context": "https://schema.org",
+			"@type": "BreadcrumbList",
+			"itemListElement": [
+				{ "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ CANONICAL_ORIGIN }}/" },
+				{ "@type": "ListItem", "position": 2, "name": "Events in Nairobi", "item": "{{ CANONICAL_ORIGIN }}/events" },
+				{ "@type": "ListItem", "position": 3, "name": {{ event.title|tojson }} }
+			]
+		}
+	]
+	</script>
+{% endblock %}
+
+{% block main %}
+	<main id="main" google-side-rail-overlap="false" class="wide-column" aria-label="Main page" data-event-links="page">
+		<article class="section evp" data-event-one {{ event_data(event) }}>
+			<p class="evp-crumbs"><a href="{{ SITE_URL }}/events">Events in Nairobi</a>{% if dated and not finished %} <span aria-hidden="true">/</span> <a href="{{ SITE_URL }}/events/{{ event.starts.strftime('%B')|lower }}">{{ event.starts.strftime('%B %Y') }}</a>{% endif %}</p>
+			<div class="evp-grid">
+				<div class="evp-art{% if event.pic.kind != 'picture' %} is-drawn{% endif %}"{% if event.pic.kind == 'picture' %} style="background-image:url({{ event.pic.tiny }})"{% endif %}>
+					{% if event.pic.kind == 'picture' %}
+						<img src="{{ event.pic.fit }}" width="{{ event.pic.fit_w }}" height="{{ event.pic.fit_h }}" alt="Picture for {{ event.title }}" decoding="async" fetchpriority="high">
+					{% else %}
+						<img src="{{ event.pic.card }}" width="400" height="500" alt="" decoding="async">
+					{% endif %}
+				</div>
+				<div class="evp-words">
+					<p class="evp-kind" data-category="{{ event.category }}"><b data-event-when>{% if finished %}Finished{% elif dated %}{{ event.starts.strftime('%A') }}{% else %}Every year{% endif %}</b> {{ event.category_label }}</p>
+					<h1>{{ event.title }}</h1>
+					{% if finished %}
+						<p class="evp-over">This event has finished. It was on {{ when }}. <a href="{{ SITE_URL }}/events">See what is coming up in Nairobi</a>.</p>
+					{% elif not dated %}
+						<p class="evp-over">The {{ event.next_year }} dates are not announced yet, as far as we have found. We put them here when they are, and do not guess.</p>
+					{% endif %}
+					<p class="event-description">{{ event.description }}</p>
+					{% if event.guide %}<p><a href="{{ SITE_URL }}/{{ event.guide }}">Our guide to it &#10142;</a></p>{% endif %}
+					<dl class="evp-facts">
+						{% if dated %}
+							<div><dt>Date</dt><dd><time datetime="{{ event.starts.isoformat() }}">{{ when }}</time></dd></div>
+							<div><dt>Time</dt><dd>{{ event.get('time') or 'Not given. Check with the organiser' }}</dd></div>
+						{% else %}
+							<div><dt>When</dt><dd>{{ event.when }}</dd></div>
+						{% endif %}
+						<div><dt>Where</dt><dd>{{ full_place }}</dd></div>
+						{% if event.get('price') %}<div><dt>Entry</dt><dd>{{ event.price }}</dd></div>{% endif %}
+						{% if event.get('organiser') %}<div><dt>Organiser</dt><dd>{{ event.organiser }}</dd></div>{% endif %}
+					</dl>
+					{% if not finished %}
+						<div class="evp-do">
+							{% if event.get('url') %}<a class="is-main" href="{{ event.url }}" rel="noopener" target="_blank">{{ 'Tickets and details' if dated else 'Official page' }} <span aria-hidden="true">&#8599;</span></a>{% endif %}
+							{% if dated %}<button type="button" data-event-add hidden>Add to calendar</button>{% endif %}
+							{% if dated %}<a href="https://www.google.com/maps/search/?api=1&amp;query={{ (full_place ~ (', ' ~ place.town if place.town|lower not in full_place|lower else '') ~ ', Kenya')|urlencode }}" rel="noopener" target="_blank">Directions</a>{% endif %}
+							<a href="https://wa.me/?text={{ (event.title ~ (', ' ~ when if dated else '') ~ ', ' ~ place.name ~ '\n' ~ page_url)|urlencode }}" rel="noopener" target="_blank">Send on WhatsApp</a>
+						</div>
+					{% endif %}
+					<p class="evp-small">Checked {{ event.last_verified.day }} {{ event.last_verified.strftime('%B %Y') }}.{% if not finished %} Dates in Nairobi move: look at the organiser's own page before you travel.{% endif %}
+						{%- if event.get('image') and (event.get('image_credit') or event.get('image_from')) %} Picture: {{ event.get('image_credit') or "the organiser's" }}{% if event.get('image_from') %}, from <a href="{{ event.image_from }}" rel="noopener">{{ image_host }}</a>{% endif %}.{% endif %}</p>
+				</div>
+			</div>
+
+			{% if dated and not finished %}
+				<h2>Before you go</h2>
+				<ul class="evp-tips">
+					{% if area %}<li><strong>The area.</strong> It is in {{ area.name }}.{% if area.guide %} <a href="{{ SITE_URL }}/{{ area.guide }}">{{ area.guide_label }}</a>.{% endif %}{% if area.hotels %} <a href="{{ SITE_URL }}/{{ area.hotels }}">Where to stay</a>.{% endif %}</li>{% endif %}
+					{% if event.clock.night %}<li><strong>Getting home.</strong> It runs past midnight. Settle the way back before you go in: <a href="{{ SITE_URL }}/guides/ride-hailing-and-delivery-apps-in-nairobi">how ride-hailing works here</a>.</li>{% endif %}
+					{% for off in EVENTS.holidays if off.starts >= event.starts and (off.starts - event.starts).days <= 1 and not event.is_multi_day %}
+						<li><strong>{{ 'It is a public holiday' if off.starts == event.starts else 'The next day is a public holiday' }}</strong>: {{ off.title }}. Banks and offices shut, and <a href="{{ SITE_URL }}/guides/public-holidays-in-kenya">so do some other things</a>.</li>
+					{% endfor %}
+					<li><strong>The weather.</strong> {{ event.starts.strftime('%B') }} in Nairobi is about {{ weather.high }}&deg;C by day and {{ weather.low }}&deg;C at night, with rain on around {{ weather.days }} days of the month.{% if place.town != 'Nairobi' %} {{ place.town }} can be different.{% endif %} The sun sets at about half past six all year and evenings cool quickly, so bring something warm. <a href="{{ SITE_URL }}/guides/weather-in-nairobi">The weather by month</a>.</li>
+					{% if event.get('url') %}<li><strong>Tickets.</strong> Buy through the organiser's own link. We sell no tickets and take no cut, and a stranger selling one in the comments is a common way to lose money.</li>{% endif %}
+				</ul>
+			{% endif %}
+		</article>
+
+		{% if around.same %}
+			<article class="section is-later">
+				<h2>Also in Nairobi {% if event.is_multi_day %}while it runs{% else %}around {{ event.starts.day }} {{ event.starts.strftime('%B') }}{% endif %}</h2>
+				<ul class="event-list">{% for other in around.same %}{{ event_card(other) }}{% endfor %}</ul>
+			</article>
+		{% endif %}
+		{% if around.like %}
+			<article class="section is-later">
+				<h2>{{ 'Coming up in Nairobi' if finished or not dated else 'More events in Nairobi' }}</h2>
+				<ul class="event-list">{% for other in around.like %}{{ event_card(other) }}{% endfor %}</ul>
+				<p><a class="event-all" href="{{ SITE_URL }}/events">Everything coming up in Nairobi &#10142;</a></p>
+			</article>
+		{% endif %}
+		<article class="section is-later">
+			{% include "_blocks/eventsNav.html" %}
+			<p class="tool-note">Running something? <a href="{{ SITE_URL }}/events/submit">List it here, free</a>. Something wrong on this page? <a href="{{ SITE_URL }}/contact" rel="nofollow">Tell us</a>.</p>
+		</article>
+	</main>
+{% endblock %}
+
+{% block postFooter %}
+	{% queueJs %}
+		import '/js/components/event-pages.mjs';
+	{% endqueueJs %}
+	{{ super() }}
+{% endblock %}

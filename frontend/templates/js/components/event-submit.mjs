@@ -15,7 +15,7 @@
 // already runs, with its hourly limits, its honeypot and its same-origin check.
 
 import { api, chips, element, field, say } from '/js/lostfound/common.mjs';
-import { openImage } from '/js/utils/open-image.mjs';
+import { shrinkPoster } from '/js/utils/shrink-poster.mjs';
 
 const root = document.querySelector('[data-event-submit]');
 const aside = document.querySelector('[data-event-submit-aside]');
@@ -42,43 +42,10 @@ function quickDays() {
 	return [['This Saturday', ahead(6)], ['This Sunday', ahead(0)], ['Next Saturday', ahead(6, 1)]];
 }
 
-// A poster is made small here, on the phone, before it is sent: no wider or
-// taller than 1200px, WebP where the browser can write it, else JPEG, and
-// under the server's limit. A phone photo of a flyer is often 4MB; this is
-// usually 150KB.
-const POSTER_PX = 1200;
-const POSTER_BYTES = 420000;
-async function shrinkPoster(file) {
-	if (!/^image\//.test(file.type)) throw new Error('That is not a picture. Choose a JPEG or PNG.');
-	let img;
-	try {
-		img = await openImage(file);
-	} catch {
-		throw new Error('That picture could not be opened. Try a JPEG or PNG.');
-	}
-	const scale = Math.min(1, POSTER_PX / Math.max(img.width, img.height));
-	const canvas = document.createElement('canvas');
-	canvas.width = Math.max(1, Math.round(img.width * scale));
-	canvas.height = Math.max(1, Math.round(img.height * scale));
-	const ctx = canvas.getContext('2d');
-	ctx.fillStyle = '#ffffff';
-	ctx.fillRect(0, 0, canvas.width, canvas.height);
-	ctx.drawImage(img.source, 0, 0, canvas.width, canvas.height);
-	img.source.close?.();
-	for (const type of ['image/webp', 'image/jpeg']) {
-		for (const q of [0.82, 0.7, 0.58, 0.46]) {
-			const data = canvas.toDataURL(type, q);
-			if (!data.startsWith(`data:${type}`)) break;
-			if ((data.length - data.indexOf(',') - 1) * 0.75 <= POSTER_BYTES) return data;
-		}
-	}
-	throw new Error('That picture is too detailed to send. Try a smaller one.');
-}
-
 const legend = (n, text) => element('legend', {}, [element('span', { class: 'event-submit-step', 'aria-hidden': 'true', text: String(n) }), text]);
 
 function build(meta) {
-	const title = field({ name: 'title', label: 'Name of the event', required: true, max: 100, placeholder: 'e.g. Chale Wote Street Art Festival' });
+	const title = field({ name: 'title', label: 'Name of the event', required: true, max: 100, placeholder: 'e.g. Kilimani Street Food Festival' });
 	const category = chips({ name: 'category', label: 'What kind of event?', options: meta.categories.map((c) => [c.id, c.label]), variant: 'tiles' });
 	const starts = field({ name: 'starts', label: 'First day', type: 'date', required: true });
 	const ends = field({ name: 'ends', label: 'Last day (optional)', type: 'date' });
@@ -173,10 +140,14 @@ function build(meta) {
 	const drawPreview = () => {
 		const first = asDay(starts.input.value);
 		const last = asDay(ends.input.value);
-		const where = [venue.input.value.trim() || area.input.value.trim(), price.input.value.trim(), organiser.input.value.trim() ? `By ${organiser.input.value.trim()}` : ''].filter(Boolean);
 		const cat = category.value() || 'culture';
-		preview.replaceChildren(element('li', { class: `event${poster ? ' has-poster' : ''}`, 'data-category': cat }, [
-			element('div', { class: 'event-side' }, [
+		const line = [time.input.value.trim(), last && first && last > first ? `until ${weekday(last)} ${last.getDate()} ${month(last)}` : '', venue.input.value.trim() || area.input.value.trim()].filter(Boolean);
+		const picture = element('img', { src: poster || `/staticimages/events/art/${cat}-1.svg`, alt: '' });
+		// The build shows a wide poster whole on a blur of itself, and lets a tall one fill.
+		picture.addEventListener('load', () => { if (picture.naturalWidth / picture.naturalHeight > 0.92) picture.style.objectFit = 'contain'; });
+		preview.replaceChildren(element('li', { class: 'event', 'data-category': cat }, [
+			element('div', { class: 'event-pic' }, [
+				picture,
 				element('span', { class: 'event-date' }, first ? [
 					element('span', { class: 'event-weekday', text: weekday(first) }),
 					element('span', { class: 'event-day', text: String(first.getDate()) }),
@@ -184,19 +155,11 @@ function build(meta) {
 				] : [element('span', { class: 'event-day', text: '?' })]),
 			]),
 			element('div', { class: 'event-body' }, [
+				element('p', { class: 'event-tag', text: label(category.value()) }),
 				element('h3', { class: 'event-title', text: title.input.value.trim() || 'Your event' }),
-				element('p', { class: 'event-meta' }, [
-					element('span', { class: `event-tag event-tag-${cat}`, text: label(category.value()) }),
-					last && first && last > first ? element('span', { class: 'event-when', text: `until ${weekday(last)} ${last.getDate()} ${month(last)}` }) : null,
-					time.input.value.trim() ? element('span', { class: 'event-when', text: time.input.value.trim() }) : null,
-				]),
-				// Spaces between, as the server-drawn card has: the separator dot is
-				// drawn after each item and needs a space before the next.
-				where.length ? element('p', { class: 'event-where' }, where.flatMap((w, i) => [i ? ' ' : null, element('span', { text: w })])) : null,
-				element('p', { class: 'event-description', text: description.input.value.trim() || 'What happens, and who it is for.' }),
-				url.input.value.trim() ? element('p', { class: 'event-links' }, [element('span', { text: 'Tickets and details ↗' })]) : null,
+				line.length ? element('p', { class: 'event-line' }, line.flatMap((w, i) => [i ? ' ' : null, element('span', { text: w })])) : null,
+				element('p', { class: 'event-description', text: description.input.value.trim() || 'What happens, and who it is for. Readers see this when they open the card.' }),
 			]),
-			poster ? element('span', { class: 'event-poster' }, [element('img', { src: poster, alt: '' })]) : null,
 		]));
 		const n = description.input.value.trim().length;
 		counter.textContent = n < DESCRIPTION_MIN ? `${DESCRIPTION_MIN - n} more characters needed` : `${900 - n} characters left`;

@@ -46,6 +46,12 @@ picnic-style afternoon festivals, international artists at the big venues,
 and Kenyan stars' own shows, especially around December. Most sell tickets
 online, often payable by M-Pesa. See the [events calendar](/events).
 
+## Concerts coming up
+
+From our events calendar, soonest first:
+
+{% with events_kind = 'music' %}{% include "_blocks/eventsSoon.html" %}{% endwith %}
+
 ## Tips
 
 - **Buy from official ticket sellers**; fake tickets are sold on social

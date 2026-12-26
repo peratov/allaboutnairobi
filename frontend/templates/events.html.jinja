@@ -1,152 +1,146 @@
 {% extends "_layout.html" %}
-{% set page_styles = ['events'] %}
+{% set page_styles = ['events', 'events-page'] %}
 {% set canonical_path = "/events" %}
-{% set metatitle = "Events in Nairobi" %}
-{% set metadescription = "What is on in Nairobi - festivals, music, public holidays and the annual fixtures. Past dates drop off by themselves." %}
+{% set metatitle = "Events in Nairobi, Kenya: what's on this week and next" %}
+{% set metadescription = "Upcoming events in Nairobi, Kenya, by date: " ~ EVENTS.dated|rejectattr('computed')|list|length ~ " concerts, races, shows and fairs with times, venues and tickets, each checked by a person." %}
 
-{% from "_blocks/eventCard.html" import event_card %}
+{% from "_blocks/eventCard.html" import event_card, event_picture, holiday_card with context %}
+
+{% set updated_on = EVENTS.updated %}
+{% set listed = EVENTS.dated|rejectattr('computed')|list %}
 
 {#
-	Event markup for the dated events, so Google can list them in its own
-	events results. Public holidays are left out (they are not events anyone
-	attends), and so are the yearly fixtures, which have no date by design.
-	No price is given: the calendar says "Paid entry", never a figure; nor a
-	performer, which the calendar does not record. An image is given when the
-	organiser's poster was approved, and the organiser's url is the event's
-	own link.
+	The page is a list, and its markup says so: a link to each event's own page,
+	which is where the Event markup is (templates/events/_event.html.jinja).
+	Google shows an event only from a page about that one event.
 #}
 {% block postHead %}
 	{{ super() }}
-	{% set marked = EVENTS.dated|rejectattr('computed')|list %}
-	{% if marked %}
 	<script type="application/ld+json">
-	[
-		{% for event in marked %}{
-			"@context": "https://schema.org",
-			"@type": "Event",
-			"name": {{ event.title|tojson }},
-			{% if event.get('description') %}"description": {{ event.description|trim|tojson }},{% endif %}
-			"startDate": "{{ event.starts.isoformat() }}",
-			"endDate": "{{ event.ends.isoformat() }}",
-			"eventStatus": "https://schema.org/EventScheduled",
-			"eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-			"location": {
-				"@type": "Place",
-				"name": {{ (event.get('venue') or event.get('area') or 'Nairobi')|tojson }},
-				"address": {
-					"@type": "PostalAddress",
-					"addressLocality": {{ (event.get('area') or 'Nairobi')|tojson }},
-					"addressRegion": "Nairobi",
-					"addressCountry": "KE"
-				}
-			},
-			{% if event.get('image') %}"image": [{{ (CANONICAL_ORIGIN ~ event.image)|tojson }}],{% endif %}
-			{#
-				The organiser's address on the web is the event's own link, where
-				there is one: that is their page for it, or their ticket seller.
-			#}
-			{% if event.get('organiser') %}"organizer": { "@type": "Organization", "name": {{ event.organiser|tojson }}{% if event.get('url') %}, "url": {{ event.url|tojson }}{% endif %} },{% endif %}
-			"url": {{ (event.get('url') or canonical_url)|tojson }}
-		}{% if not loop.last %},{% endif %}
-		{% endfor %}
-	]
+	{
+		"@context": "https://schema.org",
+		"@type": "CollectionPage",
+		"name": "Events in Nairobi, Kenya",
+		"description": {{ metadescription|tojson }},
+		"url": "{{ canonical_url }}",
+		"isPartOf": { "@id": "{{ CANONICAL_ORIGIN }}/#site" },
+		"mainEntity": {
+			"@type": "ItemList",
+			"numberOfItems": {{ listed|length }},
+			"itemListElement": [{% for event in listed %}{ "@type": "ListItem", "position": {{ loop.index }}, "url": "{{ CANONICAL_ORIGIN }}{{ event.path }}", "name": {{ event.title|tojson }} }{% if not loop.last %}, {% endif %}{% endfor %}]
+		}
+	}
 	</script>
-	{% endif %}
 {% endblock %}
 
 {% block main %}
 	<main id="main" class="wide-column" aria-label="Main page">
 		<article class="section events-page">
-			<div class="section-heading">
-				<span class="icon-stamp">{% include "_icons/culture.svg" %}</span>
-				<h1>Events in Nairobi</h1>
-			</div>
-
-			<p class="page-intro">
-				What is coming up, soonest first. A date that has passed disappears
-				from this page by itself &mdash; including if you are reading a copy
-				your browser cached weeks ago.
-			</p>
-
-			{#
-				Every event at once: a subscription to the feeds
-				renderers/calendar_feed.py writes, so the reader's calendar keeps
-				itself up to date. calendar-sheet.mjs turns this into a sheet
-				offering Google, Apple and Outlook; without scripting it is a link
-				to the feed itself. In the HTML from the start, so nothing moves.
-			#}
-			<a class="event-subscribe" id="calendar" href="{{ CANONICAL_ORIGIN }}/calendar/events.ics"
-				data-calendar-all
-				data-feed="{{ CANONICAL_ORIGIN }}/calendar/events.ics"
-				data-feed-holidays="{{ CANONICAL_ORIGIN }}/calendar/events-and-holidays.ics"
-				aria-haspopup="dialog">
-				<span class="event-subscribe-icon" aria-hidden="true">
-					<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 13.5h2M14 13.5h2M8 16.5h2M14 16.5h2"/></svg>
-				</span>
-				<span class="event-subscribe-words">
-					<strong>Every event in your calendar</strong>
-					<span>Subscribe once - new events appear by themselves</span>
-				</span>
-				<span class="event-subscribe-go">Add all</span>
-			</a>
-
-			{# Organisers can send their own; a person checks each before it is here. #}
-			<aside class="event-submit-banner" aria-label="List your event">
-				<span class="event-submit-banner-icon" aria-hidden="true">
-					<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>
-				</span>
-				<p>
-					<strong>Running something in Nairobi?</strong>
-					<span>List it here, free. A person checks every event, usually within a day or two.</span>
-				</p>
-				<a class="event-submit-button" href="{{ SITE_URL }}/events/submit">List your event</a>
-			</aside>
-
-			{#
-				The next real event, large. Drawn here as of the build, so it paints
-				with the page instead of pushing the list down when the script runs
-				(layout shift 0.23, 2026-11); events-filter.mjs then checks it
-				against the reader's clock and swaps in the right one if the build
-				is behind. Left out without scripting, when the list says the same.
-			#}
-			{% set build_next = namespace(event=none) %}
-			{% for month in EVENTS.months %}{% for event in month.events %}{% if build_next.event is none and not event.get('computed') %}{% set build_next.event = event %}{% endif %}{% endfor %}{% endfor %}
-			<section class="event-next{% if build_next.event %} is-built{% endif %}" data-event-next hidden aria-labelledby="event-next-label">
-				<h2 class="event-next-label" id="event-next-label">Next up</h2>
-				<ul class="event-list" data-event-next-list>{% if build_next.event %}{{ event_card(build_next.event, next=true) }}{% endif %}</ul>
-			</section>
-
-			{% if EVENTS.categories %}
-				<div class="event-filters" data-event-filters hidden>
-					<span class="event-filters-label visually-hidden" id="event-filter-label">Show</span>
-					<div class="event-filter-chips" role="group" aria-labelledby="event-filter-label">
-						<button type="button" class="event-chip is-on" data-filter="all" aria-pressed="true">
-							Everything
-						</button>
-						{% for category in EVENTS.categories %}
-							<button type="button" class="event-chip" data-filter="{{ category.slug }}" aria-pressed="false">
-								{{ category.label }}
-							</button>
-						{% endfor %}
-					</div>
+			<header class="ev-head">
+				<div>
+					<h1>Events in Nairobi, Kenya</h1>
+					<p class="ev-lede">Concerts, races, shows and trade fairs: <a href="{{ SITE_URL }}/events/today">today</a>, <a href="{{ SITE_URL }}/events/this-weekend">this weekend</a> and next month.</p>
 				</div>
+				<p class="ev-head-actions">
+					{#
+						Every event at once: a subscription to the feeds
+						renderers/calendar_feed.py writes. calendar-sheet.mjs turns this
+						into a sheet offering Google, Apple and Outlook; without
+						scripting it is a link to the feed itself.
+					#}
+					<a class="ev-pill" id="calendar" href="{{ CANONICAL_ORIGIN }}/calendar/events.ics"
+						data-calendar-all
+						data-feed="{{ CANONICAL_ORIGIN }}/calendar/events.ics"
+						data-feed-holidays="{{ CANONICAL_ORIGIN }}/calendar/events-and-holidays.ics"
+						aria-haspopup="dialog">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 13.5h2M14 13.5h2M8 16.5h2M14 16.5h2"/></svg>
+						All in my calendar
+					</a>
+					{# Organisers can send their own; a person checks each before it is here. #}
+					<a class="ev-pill is-main" href="{{ SITE_URL }}/events/submit">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+						List your event
+					</a>
+				</p>
+			</header>
+
+			{#
+				The soonest events with a picture of their own. A row that scrolls
+				and snaps, so it can be swiped with no script at all;
+				events-page.mjs moves it on by itself, drops what has finished by
+				the reader's clock, and writes the countdown. Eight are drawn and
+				five shown, so there are always more to move up.
+			#}
+			{% if EVENTS.stage %}
+				<section class="ev-stage" data-stage aria-label="Coming up soonest">
+					<ul class="ev-slides" data-stage-slides tabindex="0" aria-label="Coming up soonest, scrolls sideways">
+						{% for event in EVENTS.stage %}
+							<li class="ev-slide" data-for="{{ event.anchor }}" data-category="{{ event.category }}" data-starts="{{ event.starts.isoformat() }}" data-ends="{{ event.ends.isoformat() }}"{% if event.get('time') %} data-time="{{ event.time }}"{% endif %}>
+								<div class="ev-slide-ground" style="background-image:url({{ event.pic.tiny }})" aria-hidden="true"></div>
+								<div class="ev-slide-art{% if event.pic.fit_w > event.pic.fit_h * 1.1 %} is-wide{% endif %}">
+									<img src="{{ event.pic.fit }}" width="{{ event.pic.fit_w }}" height="{{ event.pic.fit_h }}" style="aspect-ratio:{{ event.pic.fit_w }}/{{ event.pic.fit_h }}" alt="" decoding="async"{% if loop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
+								</div>
+								<div class="ev-slide-words">
+									<p class="ev-slide-when"><span data-count>{{ event.starts.strftime('%A') }} {{ event.starts.day }} {{ event.starts.strftime('%B') }}</span></p>
+									<h2 class="ev-slide-title">{{ event.title }}</h2>
+									<p class="ev-slide-where">{{ event.category_label }}{% if event.get('venue') %} &middot; {{ event.venue }}{% endif %}</p>
+									<a class="ev-slide-go" href="{{ SITE_URL }}{{ event.path }}" data-open="{{ event.anchor }}">See details<span class="visually-hidden"> of {{ event.title }}</span></a>
+								</div>
+							</li>
+						{% endfor %}
+					</ul>
+					<div class="ev-stage-controls" data-stage-controls></div>
+				</section>
 			{% endif %}
 
-			<p class="event-empty" data-event-empty hidden>
-				Nothing in that category is coming up. Try another.
-			</p>
-			{# Shown when a category has no dated events but some yearly ones. #}
-			<p class="event-empty" data-event-annual-only hidden>
-				Nothing in that category has a date yet.
-				<a href="#every-year" data-event-annual-link></a>
-			</p>
+			{#
+				Finding something: when, a strip of days, what kind, a search, and a
+				month view. All drawn here so nothing moves when the script fills
+				the days and the counts; hidden without scripting, when the list
+				below is everything in date order.
+			#}
+			<div class="ev-find" data-find>
+				<div class="ev-find-top">
+					<div class="ev-chips" role="group" aria-label="When" data-when>
+						<button type="button" class="event-chip is-on" data-day="all" aria-pressed="true">Any day</button>
+						<button type="button" class="event-chip" data-day="today" aria-pressed="false">Today</button>
+						<button type="button" class="event-chip" data-day="tomorrow" aria-pressed="false">Tomorrow</button>
+						<button type="button" class="event-chip" data-day="weekend" aria-pressed="false">This weekend</button>
+					</div>
+					<div class="ev-views" role="group" aria-label="Show as">
+						<button type="button" data-view="list" class="is-on" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg><span>Pictures</span></button>
+						<button type="button" data-view="month" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Month</span></button>
+					</div>
+				</div>
+			</div>
+			<div class="ev-days-bar" data-days-bar>
+				<div class="ev-days" data-days role="group" aria-label="Pick a day"></div>
+			</div>
+			<div class="ev-month" data-month hidden></div>
+			<div class="ev-find ev-find-kinds">
+				<div class="ev-chips" role="group" aria-label="What kind" data-kinds>
+					<button type="button" class="event-chip is-on" data-filter="all" aria-pressed="true">Everything</button>
+					{% for category in EVENTS.categories if category.slug != 'civic' %}
+						<button type="button" class="event-chip" data-category="{{ category.slug }}" data-filter="{{ category.slug }}" aria-pressed="false">{{ category.label }}</button>
+					{% endfor %}
+					{% if EVENTS.holidays %}<a class="event-chip" href="#public-holidays">Public holidays &darr;</a>{% endif %}
+				</div>
+				<label class="ev-search">
+					<span class="visually-hidden">Search events</span>
+					<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+					<input type="search" data-search placeholder="Artist, venue or area" autocomplete="off" enterkeyhint="search">
+				</label>
+			</div>
+
+			<p class="ev-status" data-status role="status"></p>
 
 			{% if EVENTS.months %}
 				{% for month in EVENTS.months %}
+					{% set first_month = loop.first %}
 					<section class="event-month-group" data-event-month>
 						<h2 class="event-month-heading">{{ month.label }}</h2>
 						<ul class="event-list">
-							{% for event in month.events %}{{ event_card(event, featured=(event is sameas build_next.event)) }}{% endfor %}
+							{% for event in month.events %}{{ event_card(event) }}{% endfor %}
 						</ul>
 					</section>
 				{% endfor %}
@@ -158,16 +152,23 @@
 			{% endif %}
 		</article>
 
+		<article class="section">{% include "_blocks/eventsNav.html" %}</article>
+
+		{% if EVENTS.holidays %}
+			<article class="section events-holidays" data-holidays>
+				<h2 id="public-holidays">Public holidays</h2>
+				<p class="ev-lede">Banks, offices and most schools shut. A holiday that falls on a Sunday is kept on the Monday.</p>
+				<ul class="ev-row">
+					{% for event in EVENTS.holidays %}{{ holiday_card(event) }}{% endfor %}
+				</ul>
+			</article>
+		{% endif %}
+
 		{% if EVENTS.annual %}
-			<article class="section events-annual">
+			<article class="section events-annual" data-annual>
 				<h2 id="every-year">Every year in Nairobi</h2>
-				<p class="page-intro">
-					Fixtures that come round annually and whose dates for the next
-					edition have not been announced. There is no date on these on
-					purpose: a guessed date that sends you across town is worse than
-					no date at all.
-				</p>
-				<ul class="event-list">
+				<p class="ev-lede">Next dates not announced yet. We leave them blank rather than guess.</p>
+				<ul class="ev-row">
 					{% for event in EVENTS.annual %}{{ event_card(event) }}{% endfor %}
 				</ul>
 			</article>
@@ -185,6 +186,17 @@
 				events API with comprehensive Nairobi coverage, so anything claiming to
 				pull events automatically is either scraping somebody or showing you nothing.
 				Each listing here carries where it came from and when it was last checked.
+			</p>
+			<p>
+				{% if listed|selectattr('pic.kind', 'equalto', 'picture')|list %}
+				<strong>The pictures</strong> are the organisers' own, from the page each
+				event links to, and open with a link back to where they came from. Where
+				there is none, the picture is a drawing of ours. Yours, and you want it
+				changed or taken down? <a href="{{ SITE_URL }}/contact">Tell us</a> and it goes.
+				{% else %}
+				<strong>The pictures</strong> are drawings of ours, one for each kind of
+				event. They are not photographs of it.
+				{% endif %}
 			</p>
 			<p>
 				<strong>Running something, or know something that should be here?</strong>
@@ -215,6 +227,7 @@
 {% block postFooter %}
 	{% queueJs %}
 		import '/js/components/events-filter.mjs';
+		import '/js/components/events-page.mjs';
 	{% endqueueJs %}
 	{{ super() }}
 {% endblock %}

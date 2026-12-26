@@ -15,6 +15,7 @@
 // this file decides nothing about who may see what.
 
 import { element } from '/js/utils/format.mjs';
+import { shrinkPoster } from '/js/utils/shrink-poster.mjs';
 import { categoryLabel, categoryOptions, copy, districtName, districtOptions, placeKindLabel, vocab } from '/js/lostfound/common.mjs';
 import { barList, fmt, kpi, lineChart, splitBar, table } from '/js/admin/charts.mjs';
 
@@ -1099,7 +1100,7 @@ const dateRange = (e) => `${day(e.starts)}${e.ends ? ` – ${day(e.ends)}` : ''}
  * editor and by approving an event someone sent in, so the two cannot drift.
  * `allowAnnual` is off for a submission: an organiser's event has a date.
  */
-function eventForm(event, { categories, submitLabel, onSubmit, onCancel, allowAnnual = true }) {
+function eventForm(event, { categories, submitLabel, onSubmit, onCancel, allowAnnual = true, allowPoster = false }) {
 	const e = event || { category: 'culture', last_verified: new Date().toISOString().slice(0, 10) };
 	const field = (key, label, { type = 'text', max = 200, hint } = {}) => {
 		const node = type === 'textarea' ? element('textarea', { rows: '5', maxlength: String(max) }) : element('input', { type, ...(type === 'text' || type === 'url' ? { maxlength: String(max) } : {}) });
@@ -1128,6 +1129,37 @@ function eventForm(event, { categories, submitLabel, onSubmit, onCancel, allowAn
 		element('img', { class: 'admin-poster', src: e.image, alt: '', loading: 'lazy' }),
 		element('label', { class: 'admin-check' }, [keep, element('span', { text: 'Keep the poster' })]),
 	]) : null;
+	// Any event can be given a picture here, or a better one. It is made small
+	// in the browser and committed beside the calendar when the event is saved.
+	let poster = null;
+	const chosen = element('img', { class: 'admin-poster', alt: '', hidden: '' });
+	const picker = element('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp' });
+	const pickNote = element('small', { class: 'admin-hint', 'aria-live': 'polite', text: 'A flyer or photo the organiser published. Without one the card shows our own drawing.' });
+	const from = field('image_from', 'Page the picture came from', { type: 'url', max: 400, hint: 'Shown with the picture as its credit.' });
+	const credit = field('image_credit', 'Photographer to name', { max: 100, hint: 'Only if the picture asks for it.' });
+	picker.addEventListener('change', async () => {
+		const file = picker.files?.[0];
+		poster = null;
+		chosen.hidden = true;
+		if (!file) return;
+		pickNote.textContent = 'Getting it ready...';
+		try {
+			poster = await shrinkPoster(file);
+			chosen.src = poster;
+			chosen.hidden = false;
+			pickNote.textContent = 'Ready. It goes up when you save the event.';
+			// The old picture's credit is not this one's.
+			if (from.querySelector('input').value === (e.image_from || '')) from.querySelector('input').value = '';
+			if (credit.querySelector('input').value === (e.image_credit || '')) credit.querySelector('input').value = '';
+		} catch (error) {
+			picker.value = '';
+			pickNote.textContent = error.message;
+		}
+	});
+	const posterPick = allowPoster ? element('div', { class: 'admin-poster-row' }, [
+		chosen,
+		element('label', {}, [element('span', { text: e.image ? 'A different picture' : 'Picture' }), picker, pickNote]),
+	]) : null;
 	const status = element('div', { 'aria-live': 'polite' });
 	const submit = element('button', { type: 'submit', class: 'admin-button is-primary', text: submitLabel });
 	const form = element('form', { class: 'admin-form' }, [
@@ -1139,7 +1171,8 @@ function eventForm(event, { categories, submitLabel, onSubmit, onCancel, allowAn
 		field('organiser', 'Organiser', { max: 100 }),
 		field('price', 'Price', { max: 60, hint: 'Words are fine: "Free", "Paid entry", "From GH₵100".' }),
 		field('url', 'Link', { type: 'url', max: 300 }),
-		image, posterRow,
+		image, posterRow, posterPick,
+		allowPoster ? element('div', { class: 'admin-filter-pair' }, [from, credit]) : null,
 		field('description', 'Description', { type: 'textarea', max: 900 }),
 		element('div', { class: 'admin-filter-pair' }, [field('source', 'Source', { max: 200 }), field('last_verified', 'Checked on', { type: 'date' })]),
 		element('div', { class: 'admin-actions' }, [
@@ -1156,7 +1189,7 @@ function eventForm(event, { categories, submitLabel, onSubmit, onCancel, allowAn
 		submit.disabled = true;
 		status.replaceChildren(notice('Committing to GitHub…', 'info'));
 		try {
-			await onSubmit(values);
+			await onSubmit(values, poster);
 			status.replaceChildren();
 		} catch (error) {
 			if (error.code !== 'auth') status.replaceChildren(notice(error.message));
@@ -1211,7 +1244,8 @@ async function showEvents() {
 		const form = eventForm(event, {
 			categories: data.categories,
 			submitLabel: index === null ? 'Add and publish' : 'Save and publish',
-			onSubmit: (values) => publish({ action: index === null ? 'add' : 'edit', index, event: values }),
+			allowPoster: true,
+			onSubmit: (values, poster) => publish({ action: index === null ? 'add' : 'edit', index, event: values, poster }),
 			onCancel: () => drawList(),
 		});
 		holder.replaceChildren(section(index === null ? 'New event' : `Edit: ${event.title}`, form));
@@ -1619,7 +1653,7 @@ function pulseView(data) {
 				saveAsk,
 				element('a', { class: 'admin-button', href: '/?pulse=ask', target: '_blank', rel: 'noopener', text: 'See the card' }),
 			]),
-			element('p', { class: 'admin-hint', text: 'Who is asked is decided from what the host says about each connection: "Nairobi" is the region, the town or the position it gives. That is a guess, good enough for choosing whom to ask - a vote still needs the phone\'s own position, so nobody outside Accra can add one. "See the card" opens it on the home page whoever and wherever you are.' }),
+			element('p', { class: 'admin-hint', text: 'Who is asked is decided from what the host says about each connection: "Nairobi" is the region, the town or the position it gives. That is a guess, good enough for choosing whom to ask - a vote still needs the phone\'s own position, so nobody outside Nairobi can add one. "See the card" opens it on the home page whoever and wherever you are.' }),
 			askError,
 		]),
 	]);
@@ -1806,7 +1840,7 @@ async function showPulseQuestion(id) {
 		drawIdeas('');
 		return [
 			section('Start from the bank', [
-				element('p', { class: 'admin-hint', text: `${ideas.length} questions in the bank have never been asked. Start from one and change anything - or switch one straight on from the Pulse page. Questions that work are about everyday Accra, answerable by anyone, and likely to differ from one district to the next.` }),
+				element('p', { class: 'admin-hint', text: `${ideas.length} questions in the bank have never been asked. Start from one and change anything - or switch one straight on from the Pulse page. Questions that work are about everyday Nairobi, answerable by anyone, and likely to differ from one district to the next.` }),
 				selectBox('Topic', vocab.topics.map((t) => [t.id, t.label]), '', drawIdeas, 'Every topic'),
 				ideaList,
 			]),

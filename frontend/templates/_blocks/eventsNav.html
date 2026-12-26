@@ -1,0 +1,20 @@
+{#
+	The events pages, by day, kind and month (extensions/event_pages.py), on
+	/events and on every page under it. This is how a search engine finds them
+	all, and how a reader on one gets to the next.
+#}
+<nav class="ev-nav" aria-labelledby="ev-nav-title">
+	<h2 id="ev-nav-title">Find events in Nairobi</h2>
+	{% for group, label in [('when', 'By date'), ('kind', 'By kind'), ('month', 'By month')] %}
+		<div class="ev-nav-row">
+			<p>{{ label }}</p>
+			<ul>
+				{% if group == 'when' %}<li><a href="{{ SITE_URL }}/events"{% if canonical_path == '/events' %} aria-current="page"{% endif %}>Everything coming up</a></li>{% endif %}
+				{# A kind with next to nothing in it is not worth the tap. #}
+				{% for other in EVENTS.pages if other.group == group and (other.index or group != 'kind') %}
+					<li><a href="{{ SITE_URL }}{{ other.path }}"{% if canonical_path == other.path %} aria-current="page"{% endif %}>{{ other.label }}</a></li>
+				{% endfor %}
+			</ul>
+		</div>
+	{% endfor %}
+</nav>

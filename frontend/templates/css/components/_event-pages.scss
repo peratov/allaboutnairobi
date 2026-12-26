@@ -1,0 +1,108 @@
+// An event's own page (.evp) and the lists by day, month and kind (.evl), under
+// /events. The cards are _events.scss.
+
+.evp-crumbs { margin: 0 0 var(--s); font-size: var(--f-s); }
+
+.evl-lede { max-width: 46rem; margin: 0 0 var(--s); }
+.evl .event-month-group { margin-top: var(--xl); }
+.evl-none { margin: var(--l) 0 0; }
+.evl-plain li { margin-bottom: 0.4rem; }
+
+.evp-grid { display: grid; gap: var(--l); }
+
+// The 20px copy of the picture under it, as on the cards.
+.evp-art {
+	display: grid;
+	place-items: center;
+	overflow: hidden;
+	background: #14110d center / cover;
+	border-radius: 18px;
+
+	img {
+		display: block;
+		width: auto;
+		height: auto;
+		max-width: 100%;
+		max-height: 28rem;
+		object-fit: contain;
+	}
+
+	&.is-drawn { aspect-ratio: 16 / 9; }
+	&.is-drawn img { width: 100%; height: 100%; max-height: none; object-fit: cover; }
+}
+
+.evp-kind {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.4rem 0.6rem;
+	margin: 0 0 var(--s);
+	font-size: var(--f-s);
+	font-weight: 600;
+	color: var(--c-text-light);
+
+	b { padding: 0.15rem 0.7rem; color: var(--c-bg-on-accent); background: var(--c-laterite); border-radius: 2rem; }
+}
+
+.evp h1 { margin: 0 0 var(--m); overflow-wrap: anywhere; }
+.evp .event-description { margin: 0 0 var(--m); max-width: 40rem; }
+
+.evp-over {
+	margin: 0 0 var(--m);
+	padding: var(--s) var(--m);
+	background: var(--c-bg-widget-opaque);
+	border-left: 4px solid var(--c-laterite);
+	border-radius: 0 var(--b-radius) var(--b-radius) 0;
+}
+
+.evp-facts {
+	margin: 0 0 var(--m);
+	border-top: 1px solid var(--c-border);
+
+	div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: var(--s); padding: 0.55rem 0; border-bottom: 1px solid var(--c-border); }
+	dt { margin: 0; font-weight: 400; color: var(--c-text-light); }
+	dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+}
+
+.evp-do {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--s);
+	margin: 0 0 var(--m);
+
+	a, button {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+		min-height: 2.9rem;
+		padding: 0 1.1rem;
+		font: inherit;
+		font-size: var(--f-s);
+		font-weight: 700;
+		color: var(--c-text-heading);
+		text-decoration: none;
+		cursor: pointer;
+		background: var(--c-bg-page);
+		border: 1px solid var(--c-border-strong);
+		border-radius: 2rem;
+
+		&[hidden] { display: none; }
+		&:hover { border-color: var(--c-text-heading); }
+		&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+		&.is-main { color: var(--c-bg-on-accent); background: var(--c-laterite); border-color: var(--c-laterite); }
+	}
+}
+
+.evp-small { margin: 0; font-size: var(--f-s); color: var(--c-text-light); }
+.evp-tips li { margin-bottom: 0.5rem; }
+
+@media (min-width: 52rem) {
+	.evp-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; }
+	.evp-art { position: sticky; top: calc(var(--h-header) + var(--m)); }
+	.evp-art img { max-height: 38rem; }
+	.evp-art.is-drawn { aspect-ratio: 4 / 5; }
+}
+
+@media (max-width: 40rem) {
+	.evp-do .is-main { flex: 1 1 100%; justify-content: center; }
+}

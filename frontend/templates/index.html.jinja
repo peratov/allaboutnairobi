@@ -10,11 +10,11 @@
 {% set constituencies = MAP.constituencies|default([]) %}
 {% set collections = get_entries('collections') %}
 {% set tools = get_entries('tools') %}
-{% from "_blocks/eventCard.html" import event_card %}
+{% from "_blocks/eventCard.html" import event_card, holiday_card with context %}
 
 {# Dated events in date order, flattened from the months the events page uses. #}
 {% set upcoming = [] %}
-{% for month in EVENTS.months %}{% for event in month.events %}{% set _ = upcoming.append(event) %}{% endfor %}{% endfor %}
+{% for event in EVENTS.dated %}{% set _ = upcoming.append(event) %}{% endfor %}
 
 {# The calculators people reach for first. Titles and descriptions come from
    each tool's own front matter, so they cannot drift from its page. #}
@@ -156,12 +156,11 @@
 		</article>
 
 		{#
-			Coming up: the next real event large, the two after it as rows, and
-			public holidays apart in a strip underneath - a holiday says what is
-			shut, not what to go to. More are rendered than shown, because
-			events-filter.mjs removes any that have finished by the reader's
-			clock and the rest move up; the CSS counts children, so the first one
-			left is always the lead.
+			Coming up: the next events as picture cards, four across (a row to
+			swipe on a phone), and public holidays apart in a strip underneath - a
+			holiday says what is shut, not what to go to. More are rendered than
+			shown, because events-filter.mjs removes any that have finished by the
+			reader's clock and the rest move up.
 		#}
 		{% set home_events = [] %}{% set home_holidays = [] %}
 		{% for event in upcoming %}{% set _ = (home_holidays if event.get('computed') else home_events).append(event) %}{% endfor %}
@@ -173,14 +172,14 @@
 			</div>
 			{% if home_events %}
 				<ul class="event-list home-event-list">
-					{% for event in home_events[:6] %}{{ event_card(event) }}{% endfor %}
+					{% for event in home_events[:8] %}{{ event_card(event) }}{% endfor %}
 				</ul>
 			{% endif %}
 			{% if home_holidays %}
 				<div class="home-holidays">
 					<h3 class="home-holidays-title">Public holidays <span>Banks, offices and most schools shut</span></h3>
 					<ul class="event-list home-holiday-list">
-						{% for event in home_holidays[:4] %}{{ event_card(event) }}{% endfor %}
+						{% for event in home_holidays[:4] %}{{ holiday_card(event) }}{% endfor %}
 					</ul>
 				</div>
 			{% endif %}

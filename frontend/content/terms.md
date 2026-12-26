@@ -199,6 +199,11 @@ and the poster, if you sent one and it is approved with the event. A poster
 is made smaller on your device before it is sent, and only the person who
 checks the event sees it until then.
 
+**Pictures we add.** For an event listed without a poster, we may show the
+picture its organiser published for it, on their own site or the ticket page,
+with a link back to where it came from. It stays theirs. If it is yours and
+you want it changed or taken down, [ask us](/contact) and it goes.
+
 **What is private.** The name, email and phone you leave are for checking the
 event and for telling you whether it was listed. They are never shown on the
 site, and only the site's owner sees them.

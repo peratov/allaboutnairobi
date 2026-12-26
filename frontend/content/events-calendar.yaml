@@ -261,7 +261,7 @@ events:
   - title: "Nairobi Fashion Week"
     starts: 2027-02-03
     ends: 2027-02-06
-    venue: "Several venues; the runway finale is at the Sarit Expo Centre"
+    venue: "Sarit Expo Centre (runway finale) and other venues"
     area: "Westlands"
     category: culture
     organiser: "Nairobi Fashion Week"
@@ -532,7 +532,7 @@ events:
 
   - title: "Kip Keino Classic"
     starts: 2027-04-30
-    venue: "Nairobi - stadium to be confirmed"
+    venue: "A Nairobi stadium, to be confirmed"
     area: "Nairobi"
     category: sport
     price: "Tickets are usually cheap or free"
@@ -595,8 +595,8 @@ events:
   - title: AFCON 2027 - Africa Cup of Nations
     starts: 2027-06-19
     ends: 2027-07-17
-    venue: Raila Odinga International Stadium, Kasarani and Nyayo National Stadium
-    area: Nairobi, Kampala, Dar es Salaam and more
+    venue: "Three Nairobi stadiums"
+    area: Nairobi
     category: sport
     price: Tickets through CAF's official channels; prices to be announced
     url: https://www.cafonline.com

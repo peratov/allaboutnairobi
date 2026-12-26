@@ -64,7 +64,7 @@ Buy through the venue or a known ticketing site, with your name on the M-Pesa me
 
 ## Getting home
 
-Shows end at 9.30 or later. In town, wait **inside** for your ride. See [Nightlife in Nairobi](/guides/nightlife-in-nairobi) and [Safety](/guides/safety-in-nairobi). For what's on this week, look at our [events page](/events), and for concerts at [Live music](/guides/live-music-in-nairobi).
+Shows end at 9.30 or later. In town, wait **inside** for your ride. See [Nightlife in Nairobi](/guides/nightlife-in-nairobi) and [Safety](/guides/safety-in-nairobi). For what's on, look at our [theatre, comedy and art events](/events/arts-and-culture) or [this weekend](/events/this-weekend), and for concerts at [Live music](/guides/live-music-in-nairobi).
 
 ## An evening out, three budgets
 

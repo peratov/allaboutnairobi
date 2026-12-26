@@ -7,6 +7,8 @@ from pathlib import Path
 from ursus.config import config
 from ursus.linters import MatchResult, RegexLinter
 
+from extensions.event_pages import RESERVED
+
 # Prefixes that map onto real content directories
 CONTENT_PREFIXES = ("guides", "glossary", "tools", "docs", "collections")
 
@@ -26,6 +28,9 @@ TEMPLATE_PAGES = {
     "events",
     # Organisers send events here; a person approves them in the admin.
     "events/submit",
+    # The pages that are always there, by day, month and kind. An event's own
+    # page comes and goes with the calendar, so a guide links to these.
+    *(f"events/{slug}" for slug in RESERVED if slug != "submit"),
     # Live radio: a template page, with a CSP of its own in vercel.json.
     "radio",
     # The AFCON 2027 hub: a template page reading content/geo/afcon.yaml.

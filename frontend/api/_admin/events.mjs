@@ -23,8 +23,12 @@ export const CATEGORY_LABELS = { culture: 'Culture', music: 'Music', tech: 'Tech
 // `time` and `organiser` arrived with submissions from organisers: a start
 // time in words ("7pm", "Doors 6pm") and who runs it. Both optional.
 // `image` is an organiser's poster, committed beside the calendar when their
-// submission is approved: always a path under /staticimages/events/.
-const FIELDS = ['title', 'starts', 'ends', 'time', 'annual', 'when', 'venue', 'area', 'organiser', 'category', 'price', 'url', 'image', 'description', 'source', 'last_verified'];
+// submission is approved, one uploaded in the admin, or one from the event's
+// own page: always a path under /staticimages/events/. `image_from` is the page
+// it came from and `image_credit` a photographer to name; both are shown with
+// the picture. `slug` is the event's address, written only when an edit would
+// otherwise have moved its page (keepAddress).
+const FIELDS = ['title', 'starts', 'ends', 'time', 'annual', 'when', 'venue', 'area', 'organiser', 'category', 'price', 'url', 'image', 'image_from', 'image_credit', 'description', 'slug', 'source', 'last_verified'];
 export const POSTER_PATH = /^\/staticimages\/events\/[a-z0-9-]+\.(jpg|webp)$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -131,12 +135,15 @@ export function validEvent(input) {
 		price: clean(input.price, 60, 'The price note'),
 		url: clean(input.url, 300, 'The link'),
 		image: String(input.image || ''),
+		image_from: input.image ? clean(input.image_from, 400, 'The picture\'s link') : '',
+		image_credit: input.image ? clean(input.image_credit, 100, 'The picture credit') : '',
 		description: clean(input.description, 900, 'The description', true),
 		source: clean(input.source, 200, 'The source', true),
 		last_verified: String(input.last_verified || ''),
 	};
 	if (!e.category) throw new HttpError(400, 'Pick a category.', 'invalid');
 	if (e.url && !/^https:\/\/[^\s]+$/.test(e.url)) throw new HttpError(400, 'The link has to start with https://', 'invalid');
+	if (e.image_from && !/^https:\/\/[^\s]+$/.test(e.image_from)) throw new HttpError(400, 'The picture\'s link has to start with https://', 'invalid');
 	if (e.image && !POSTER_PATH.test(e.image)) throw new HttpError(400, 'The poster has to be one the site holds, under /staticimages/events/.', 'invalid');
 	if (!DATE.test(e.last_verified)) throw new HttpError(400, 'Say when the details were last checked.', 'invalid');
 	if (input.annual) {
@@ -158,11 +165,38 @@ export function validEvent(input) {
 	return e;
 }
 
+const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+
+/** /events/<this>, spelled as event_slug() in extensions/event_pages.py does; `mise check-events` compares them. */
+export function eventSlug(event) {
+	if (event.slug) return event.slug;
+	const starts = DATE.test(event.starts || '') ? event.starts : '';
+	let slug = String(event.title).toLowerCase().normalize('NFKD').replace(/\p{Mn}/gu, '').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+	if (starts) slug = slug.replace(new RegExp(`-${starts.slice(0, 4)}(?=-|$)`, 'g'), '');
+	if (slug.length > 50) slug = slug.slice(0, 51).replace(/-[^-]*$/, '');
+	return starts ? `${slug}-${MONTHS[Number(starts.slice(5, 7)) - 1]}-${starts.slice(0, 4)}` : slug;
+}
+
+/**
+ * The address an edited event keeps. People have been sent it and search
+ * engines hold it, so a tidied title or a slipped date leaves it alone. A date
+ * more than two months off is another edition, with a page of its own - unless
+ * the address names no month, as a yearly festival's does not.
+ */
+export function keepAddress(before, after) {
+	const was = eventSlug(before);
+	if (eventSlug({ ...after, slug: '' }) === was) return '';
+	const dated = new RegExp(`-(${MONTHS.join('|')})-\\d{4}(-\\d+)?$`).test(was);
+	const days = Math.abs(Date.parse(after.starts) - Date.parse(before.starts)) / 864e5;
+	return !dated || days <= 62 ? was : '';
+}
+
 /** The new file text, after one change - checked by reading it back. */
 export function applyChange(text, { action, index, event }) {
 	const { lines, blocks, eol } = parseEvents(text);
 	const target = Number.isInteger(index) ? blocks[index] : null;
 	if ((action === 'edit' || action === 'remove') && !target) throw new HttpError(409, 'That event has moved. Reload and try again.', 'stale');
+	if (action === 'edit') event.slug = keepAddress(target.event, event);
 	let next;
 	if (action === 'add') {
 		const body = renderEvent(event);

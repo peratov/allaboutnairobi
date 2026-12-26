@@ -50,6 +50,10 @@ races alongside. Popular races sell out, so register early. The
 [events page](/events) lists the big fixtures, including the Kip Keino Classic
 for track athletics.
 
+### Races and matches coming up
+
+{% with events_kind = 'sport' %}{% include "_blocks/eventsSoon.html" %}{% endwith %}
+
 ## Staying safe
 
 - **Run in daylight**, in company, on routes others use.

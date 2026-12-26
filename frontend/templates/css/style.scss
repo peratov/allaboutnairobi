@@ -43,6 +43,8 @@
 {% if 'hero-map' in styles %}@import "css/components/leaflet";@import "css/components/hero-map";{% endif %}
 {% if 'subscribe' in styles %}@import "css/components/subscribe";{% endif %}
 {% if 'events' in styles %}@import "css/components/events";{% endif %}
+{% if 'events-page' in styles %}@import "css/components/events-page";{% endif %}
+{% if 'event-pages' in styles %}@import "css/components/event-pages";{% endif %}
 @import "css/components/theme-toggle";
 @import "css/components/install";
 {% if 'guide-index' in styles %}@import "css/components/guide-index";{% endif %}

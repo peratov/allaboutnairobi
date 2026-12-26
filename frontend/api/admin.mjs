@@ -94,8 +94,8 @@ export default async function handler(req, res, env = process.env) {
 		if (method === 'POST') {
 			guardWrite(req);
 			// A newsletter issue, or a pasted list of addresses, is longer than
-			// anything else the admin sends.
-			body = await readBody(req, route === 'news' ? 150000 : 20000);
+			// anything else the admin sends, and an event can carry its poster.
+			body = await readBody(req, route === 'event' ? 700000 : route === 'news' ? 150000 : 20000);
 		}
 		const store = configuredStore(env);
 		if (!store && !NO_STORE_NEEDED.has(route)) throw new HttpError(503, 'The database is not set up yet.', 'not-configured');

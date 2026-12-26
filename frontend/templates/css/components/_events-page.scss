@@ -1,0 +1,586 @@
+// /events alone: the moving banner, finding a day, the month view, the picture
+// shelf by month. The cards themselves are _events.scss, shared with the home
+// page. js/components/events-page.mjs drives all of it.
+//
+// Everything the script fills has its height from the first frame, so nothing
+// below it moves: the strip of days, the status line, the banner's dots.
+
+.ev-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: var(--m) var(--l);
+
+	h1 { margin: 0; }
+}
+
+.ev-lede { margin: 0.35rem 0 0; color: var(--c-text-light); max-width: 44rem; }
+
+.ev-head-actions { display: flex; flex-wrap: wrap; gap: var(--s); margin: 0; }
+
+a.ev-pill,
+a.ev-pill:visited {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.45rem;
+	min-height: 2.75rem;
+	padding: 0 1rem;
+	font-size: var(--f-s);
+	font-weight: 700;
+	color: var(--c-text-heading);
+	text-decoration: none;
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border-strong);
+	border-radius: 2rem;
+	transition: transform 160ms ease, border-color 160ms ease;
+
+	svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+	&:hover { border-color: var(--c-text-heading); transform: translateY(-1px); }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+	&.is-main { color: var(--c-bg-on-accent); background: var(--c-laterite); border-color: var(--c-laterite); }
+}
+
+// --- the banner ------------------------------------------------------------------------------
+//
+// One event at a time over a blur of its own poster. The blur is the 20px copy
+// stretched, which costs nothing to draw; a dark wash over it keeps the words
+// readable whatever the poster's colours, in either colour scheme.
+
+.ev-stage {
+	position: relative;
+	margin: var(--l) 0 0;
+}
+
+.ev-slides {
+	display: flex;
+	margin: 0;
+	padding: 0;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	scrollbar-width: none;
+	list-style: none;
+	border-radius: 18px;
+
+	&::-webkit-scrollbar { display: none; }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 3px; }
+}
+
+.ev-slide {
+	position: relative;
+	display: grid;
+	grid-template-rows: 15rem 1fr;
+	flex: 0 0 100%;
+	min-width: 0;
+	height: 28rem;
+	margin: 0;
+	overflow: hidden;
+	color: #fffdf9;
+	background: #14110d;
+	scroll-snap-align: start;
+	scroll-snap-stop: always;
+}
+
+.ev-slide-ground {
+	position: absolute;
+	inset: -8%;
+	background-size: cover;
+	background-position: center;
+
+	&::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #0c0a0873, #0c0a08e0 62%); }
+}
+
+.ev-slide-art {
+	position: relative;
+	display: grid;
+	place-items: center;
+	min-height: 0;
+	padding: var(--m) var(--m) 0;
+
+	img {
+		display: block;
+		// One side is always given and the other follows its shape, so the
+		// picture has its size before it loads. With both auto it had none, and
+		// arriving was the page's one layout shift.
+		width: auto;
+		height: 100%;
+		max-width: 100%;
+		min-height: 0;
+		object-fit: contain;
+		border-radius: 10px;
+		box-shadow: 0 18px 40px -16px #000000cc;
+	}
+}
+
+.ev-slide-art.is-wide img { width: 100%; height: auto; max-height: 100%; }
+
+.ev-slide-words {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	min-width: 0;
+	padding: var(--m) var(--m) var(--l);
+
+	p, h2 { margin: 0; color: inherit; }
+}
+
+.ev-slide-when {
+	padding: 0.25rem 0.75rem;
+	font-size: 0.88rem;
+	font-weight: 700;
+	line-height: 1.4;
+	background: #9c4113;
+	border-radius: 2rem;
+	font-variant-numeric: tabular-nums;
+}
+
+.ev-slide-title {
+	margin-top: 0.5rem !important;
+	font-size: 1.45rem;
+	line-height: 1.18;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	overflow: hidden;
+}
+
+.ev-slide-where {
+	margin-top: 0.3rem !important;
+	font-size: 0.92rem;
+	line-height: 1.4;
+	color: #e5ded2 !important;
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	overflow: hidden;
+}
+
+a.ev-slide-go,
+a.ev-slide-go:visited {
+	display: inline-flex;
+	align-items: center;
+	min-height: 2.75rem;
+	margin-top: auto;
+	padding: 0 1.25rem;
+	font-weight: 700;
+	color: #14110d;
+	text-decoration: none;
+	background: #ffcf6b;
+	border-radius: 2rem;
+
+	&:hover { background: #ffdc92; }
+	&:focus-visible { outline: 3px solid #fffdf9; outline-offset: 2px; }
+}
+
+// The slide on show: its ground drifts and its words come up.
+.ev-stage.is-live .ev-slide.is-on {
+	.ev-slide-ground { animation: ev-drift 14s ease-in-out infinite alternate; }
+	.ev-slide-art img { animation: ev-in 700ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+	.ev-slide-words > * { animation: ev-up 520ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+	.ev-slide-words > :nth-child(2) { animation-delay: 70ms; }
+	.ev-slide-words > :nth-child(3) { animation-delay: 130ms; }
+	.ev-slide-words > :nth-child(4) { animation-delay: 190ms; }
+}
+
+@keyframes ev-drift { from { transform: scale(1) translateX(-1.5%); } to { transform: scale(1.12) translateX(2.5%); } }
+@keyframes ev-in { from { opacity: 0; transform: translateY(14px) scale(0.96); } }
+@keyframes ev-up { from { opacity: 0; transform: translateY(16px); } }
+
+.ev-stage-controls {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.1rem;
+	min-height: 2.75rem;
+
+	button {
+		display: grid;
+		place-items: center;
+		width: 2.25rem;
+		height: 2.75rem;
+		padding: 0;
+		color: var(--c-text-heading);
+		background: none;
+		border: 0;
+		cursor: pointer;
+
+		&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: -4px; border-radius: 8px; }
+	}
+
+	svg { width: 1.2rem; height: 1.2rem; fill: currentColor; }
+}
+
+.ev-dot span {
+	display: block;
+	width: 0.55rem;
+	height: 0.55rem;
+	overflow: hidden;
+	background: var(--c-border-strong);
+	border-radius: 1rem;
+	transition: width 260ms ease;
+}
+
+.ev-dot[aria-current="true"] span { width: 1.9rem; }
+.ev-dot[aria-current="true"] span::after {
+	content: "";
+	display: block;
+	width: 100%;
+	height: 100%;
+	background: var(--c-laterite);
+	transform-origin: left;
+}
+
+// While it moves by itself, the dot fills up to the next one.
+.ev-stage.is-moving .ev-dot[aria-current="true"] span::after { animation: ev-fill var(--ev-hold, 6500ms) linear backwards; }
+@keyframes ev-fill { from { transform: scaleX(0); } }
+
+@media (min-width: 48rem) {
+	.ev-slide { grid-template-rows: minmax(0, 1fr); grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); height: 25rem; }
+	.ev-slide-art { grid-column: 2; padding: var(--l); }
+	.ev-slide-words { grid-column: 1; grid-row: 1; justify-content: center; padding: var(--xl) var(--xl) var(--xl) var(--xxxl); }
+	.ev-slide-ground::after { background: linear-gradient(90deg, #0c0a08e6, #0c0a0859); }
+	.ev-slide-title { font-size: 2.3rem; -webkit-line-clamp: 3; }
+	.ev-slide-where { font-size: 1.05rem; }
+	a.ev-slide-go { margin-top: var(--l); }
+}
+
+// --- finding a day -------------------------------------------------------------------------
+
+html:not(.js) {
+	.ev-find, .ev-days-bar, .ev-stage-controls { display: none; }
+}
+
+.ev-find-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s); }
+.ev-find { margin-top: var(--m); }
+
+.ev-chips {
+	display: flex;
+	flex: 1;
+	gap: 0.4rem;
+	min-width: 0;
+	padding: 3px;
+	margin: -3px;
+	overflow-x: auto;
+	scrollbar-width: none;
+	&::-webkit-scrollbar { display: none; }
+}
+
+.event-chip,
+a.event-chip:visited {
+	display: inline-flex;
+	flex: 0 0 auto;
+	align-items: center;
+	gap: 0.4rem;
+	min-height: 2.75rem;
+	padding: 0 0.95rem;
+	font: inherit;
+	font-size: var(--f-s);
+	font-weight: 600;
+	white-space: nowrap;
+	color: var(--c-text);
+	text-decoration: none;
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border-strong);
+	border-radius: 2rem;
+	cursor: pointer;
+	transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
+
+	&:hover { border-color: var(--c-text-heading); }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 1px; }
+	&:disabled { color: var(--c-text-light); border-style: dashed; cursor: default; }
+	&.is-on { color: var(--c-bg-page); background: var(--c-text-heading); border-color: var(--c-text-heading); }
+}
+
+.event-chip-count { font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+
+.ev-views {
+	display: flex;
+	flex: none;
+	padding: 3px;
+	background: var(--c-bg-widget-opaque);
+	border-radius: 2rem;
+
+	button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.4rem;
+		min-width: 2.75rem;
+		min-height: 2.5rem;
+		padding: 0 0.8rem;
+		font: inherit;
+		font-size: var(--f-s);
+		font-weight: 600;
+		color: var(--c-text-light);
+		background: none;
+		border: 0;
+		border-radius: 2rem;
+		cursor: pointer;
+	}
+
+	button.is-on { color: var(--c-text-heading); background: var(--c-bg-page); box-shadow: 0 1px 4px #00000040; }
+	button:focus-visible { outline: 3px solid var(--c-highlight); }
+	svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+}
+
+// The strip stays under the header while the list is read, so changing the
+// day never means scrolling back up.
+.ev-days-bar {
+	position: sticky;
+	top: var(--h-header);
+	z-index: 5;
+	margin: var(--s) calc(var(--m) * -1) 0;
+	background: var(--c-bg-page);
+	border-bottom: 1px solid var(--c-border);
+
+	&[hidden] { display: none; }
+}
+
+.ev-days {
+	position: relative;
+	display: flex;
+	gap: 0.3rem;
+	min-height: 4.75rem;
+	padding: var(--s) var(--m);
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scrollbar-width: none;
+	&::-webkit-scrollbar { display: none; }
+}
+
+.ev-day {
+	position: relative;
+	display: flex;
+	flex: 0 0 2.95rem;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 3.75rem;
+	padding: 0;
+	font: inherit;
+	line-height: 1.15;
+	color: var(--c-text-heading);
+	background: none;
+	border: 1px solid transparent;
+	border-radius: 12px;
+	cursor: pointer;
+	font-variant-numeric: tabular-nums;
+	transition: background 160ms ease, transform 160ms ease;
+
+	small { font-size: 0.72rem; font-weight: 600; color: var(--c-text-light); }
+	b { font-size: 1.15rem; }
+
+	&:hover { background: var(--c-bg-widget-opaque); }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: -1px; }
+	&.is-weekend { background: var(--c-bg-widget-opaque); }
+	&.is-today { border-color: var(--c-laterite); }
+	&:disabled { cursor: default; b { font-weight: 500; color: var(--c-text-light); } }
+
+	&.is-on {
+		color: var(--c-bg-on-accent);
+		background: var(--c-laterite);
+		border-color: var(--c-laterite);
+		small { color: inherit; }
+		.ev-day-dots i { background: currentColor; }
+	}
+}
+
+.ev-day-dots {
+	display: flex;
+	gap: 3px;
+	height: 5px;
+	margin-top: 3px;
+	i { width: 5px; height: 5px; background: var(--c-laterite); border-radius: 50%; }
+}
+
+// The first of a month names it, down its own edge.
+.ev-day-month {
+	display: flex;
+	flex: 0 0 auto;
+	align-items: center;
+	padding: 0 0.15rem;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--c-laterite);
+	writing-mode: vertical-rl;
+	transform: rotate(180deg);
+}
+
+.ev-find-kinds { display: grid; gap: var(--s); }
+
+.ev-search {
+	position: relative;
+	display: block;
+
+	svg { position: absolute; left: 0.9rem; top: 50%; width: 1.15rem; height: 1.15rem; margin-top: -0.58rem; fill: none; stroke: var(--c-text-light); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
+	input {
+		width: 100%;
+		min-height: 2.75rem;
+		padding: 0 1rem 0 2.6rem;
+		font: inherit;
+		font-size: 1rem;
+		color: var(--c-text);
+		background: var(--c-bg-page);
+		border: 1px solid var(--c-border-strong);
+		border-radius: 2rem;
+		&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 1px; }
+	}
+}
+
+@media (min-width: 60rem) {
+	.ev-find-kinds { grid-template-columns: minmax(0, 1fr) 17rem; align-items: center; }
+}
+
+@media (max-width: 40rem) {
+	.ev-views button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+	.ev-views button { padding: 0; }
+	.ev-chips { mask-image: linear-gradient(90deg, #000 calc(100% - 1.5rem), transparent); padding-right: 1.5rem; }
+}
+
+.ev-status {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.2rem 0.75rem;
+	min-height: 2.75rem;
+	margin: var(--s) 0 0;
+	font-size: var(--f-s);
+	color: var(--c-text-light);
+
+	strong { color: var(--c-text-heading); }
+
+	button {
+		min-height: 2.75rem;
+		padding: 0;
+		font: inherit;
+		font-weight: 700;
+		color: var(--c-text-link);
+		text-decoration: underline;
+		background: none;
+		border: 0;
+		cursor: pointer;
+	}
+}
+
+.event-month-heading {
+	display: flex;
+	align-items: center;
+	gap: var(--m);
+	margin: var(--s) 0 var(--m);
+	font-size: 1.35rem;
+
+	&::after { content: ""; flex: 1; height: 1px; background: var(--c-border); }
+}
+
+.event-month-group + .event-month-group { margin-top: var(--xxl); }
+
+// Cards past the first screens are not laid out until they are near it: fifty
+// posters at once was the longest task on a slow phone. It clips what hangs
+// outside the card, so its focus ring goes inside.
+.event-month-group .event:nth-child(n+7),
+.event-month-group + .event-month-group .event {
+	content-visibility: auto;
+	contain-intrinsic-block-size: auto 21rem;
+
+	a.event-open:focus-visible::after { outline-offset: -3px; }
+}
+
+// --- the month view ----------------------------------------------------------------------------
+
+.ev-month { margin-top: var(--m); }
+
+.ev-month-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: var(--s);
+
+	h2 { margin: 0; font-size: 1.25rem; }
+	button {
+		width: 2.75rem;
+		height: 2.75rem;
+		font: inherit;
+		font-size: 1.2rem;
+		color: var(--c-text-heading);
+		background: var(--c-bg-page);
+		border: 1px solid var(--c-border-strong);
+		border-radius: 50%;
+		cursor: pointer;
+		&:disabled { color: var(--c-text-light); border-style: dashed; cursor: default; }
+		&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+	}
+}
+
+.ev-month-grid {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+	gap: 3px;
+}
+
+.ev-month-name { padding: 0.2rem 0; font-size: 0.75rem; font-weight: 700; text-align: center; color: var(--c-text-light); }
+
+.ev-cell {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2px;
+	min-width: 0;
+	min-height: 3.4rem;
+	padding: 0.35rem 0.15rem;
+	font: inherit;
+	text-align: center;
+	color: var(--c-text-heading);
+	background: var(--c-bg-widget-opaque);
+	border: 1px solid transparent;
+	border-radius: 10px;
+	cursor: pointer;
+	font-variant-numeric: tabular-nums;
+
+	b { font-size: 1rem; line-height: 1.2; }
+	&:hover { border-color: var(--c-border-strong); }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: -1px; }
+	&:disabled { background: none; cursor: default; b { font-weight: 500; color: var(--c-text-light); } }
+	&.is-today { border-color: var(--c-laterite); }
+	&.is-holiday b { color: var(--c-forest); }
+	&.is-on { color: var(--c-bg-on-accent); background: var(--c-laterite); b { color: inherit; } .ev-cell-count { color: inherit; } }
+}
+
+.ev-cell-count { font-size: 0.75rem; font-weight: 700; color: var(--c-laterite); }
+.ev-cell-names { display: none; }
+
+@media (min-width: 60rem) {
+	.ev-cell { align-items: stretch; min-height: 6.6rem; padding: 0.4rem 0.5rem; text-align: left; }
+	.ev-cell-count { display: none; }
+	.ev-cell-names {
+		display: grid;
+		gap: 2px;
+		font-size: 0.78rem;
+		line-height: 1.35;
+
+		span {
+			display: block;
+			padding-left: 0.4rem;
+			overflow: hidden;
+			text-overflow: ellipsis;
+			white-space: nowrap;
+			border-left: 3px solid var(--event-accent, var(--c-laterite));
+		}
+		em { font-style: normal; color: var(--c-text-light); }
+	}
+	.ev-cell.is-on .ev-cell-names em { color: inherit; }
+}
+
+.ev-month-key { margin: var(--s) 0 0; font-size: 0.85rem; color: var(--c-text-light); }
+
+@media (prefers-reduced-motion: reduce) {
+	.ev-stage.is-live .ev-slide.is-on {
+		.ev-slide-ground, .ev-slide-art img, .ev-slide-words > * { animation: none; }
+	}
+	.ev-dot span { transition: none; }
+}

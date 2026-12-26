@@ -3,7 +3,7 @@ title: "Things to do in Nairobi: sights, free ideas and day plans"
 short_title: Things to do
 description: "Things to do in Nairobi on any day of the year: wildlife, forests, museums and markets, with plans for half a day or a full one, free ideas and rainy days."
 date_created: 2026-09-22
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Nairobi is the only capital with a national park inside its boundary, and much
@@ -88,6 +88,12 @@ Football in the Kenyan Premier League, rugby on weekends, horse racing at
 [Nyayo](/map#place/nyayo-national-stadium) stadiums. See [Events](/events).
 For the year's marathons, rally and shows, see
 [Festivals and events in Nairobi](/guides/festivals-and-events-in-nairobi).
+
+## What is on now
+
+Concerts, races, shows and fairs from our events calendar, soonest first:
+
+{% include "_blocks/eventsSoon.html" %}
 
 ## Parks, books and street food
 

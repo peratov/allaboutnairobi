@@ -83,6 +83,15 @@ def sitemap_paths() -> tuple[set[str], str]:
     return paths, origin
 
 
+def quiet_event_pages() -> set[str]:
+    """Events that are over, and lists with too little on them: up, and noindex."""
+    return {
+        f"/events/{page.stem}"
+        for page in (OUTPUT / "events").glob("*.html")
+        if re.search(r'<meta name="robots" content="[^"]*noindex', page.read_text(encoding="utf-8").split("</head>", 1)[0])
+    }
+
+
 def internal_links(origin: str) -> set[str]:
     """Every path linked from the body of some page. The <head> does not count -
     a canonical or a rel=index is not a link a reader can follow."""
@@ -141,7 +150,7 @@ def main() -> int:
             print(f"  {path}")
         problems += len(orphans)
 
-    known = {p.removesuffix("/") or "/" for p in paths} | NOINDEX_PATHS
+    known = {p.removesuffix("/") or "/" for p in paths} | NOINDEX_PATHS | quiet_event_pages()
     unlisted = sorted(
         p for p in linked
         if p not in known

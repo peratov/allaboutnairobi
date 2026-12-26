@@ -106,6 +106,7 @@ function fromCard(card) {
 		url: card.dataset.url || '',
 		time: card.dataset.time || '',
 		organiser: card.dataset.organiser || '',
+		page: card.dataset.page || '/events',
 		description: card.querySelector('.event-description')?.textContent.trim().replace(/\s+/g, ' ') || '',
 	};
 }
@@ -116,7 +117,7 @@ function details(event, max = Infinity) {
 	if (event.time) parts.push(`Time: ${event.time}`);
 	if (event.organiser) parts.push(`Organiser: ${event.organiser}`);
 	if (event.url) parts.push(`More: ${event.url}`);
-	parts.push(`Check the organiser's own page before travelling: dates in Nairobi move. ${location.origin}/events`);
+	parts.push(`Check the organiser's own page before travelling: dates in Nairobi move. ${location.origin}${event.page}`);
 	return parts.join('\n\n');
 }
 

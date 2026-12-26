@@ -1,105 +1,118 @@
 {#
-	One event, as the events page and the home page's "Coming up" both draw it.
-	Shared so the two can never disagree about how a date or a price reads, and
-	so events-filter.mjs - expiry against the reader's clock, "in 3 weeks", the
-	calendar file - works on either page from the same attributes.
-#}
-{% macro event_card(event, next=false, featured=false) %}
-	{#
-		Every date the browser needs is on the element, in ISO form, so
-		events-filter.mjs can re-check expiry against the reader's own clock
-		rather than against whenever this page was last built - and can say
-		"in 3 days" and write a calendar file from the same attributes.
-	#}
-	{#
-		A public holiday tells you what is shut, not what to go to, and there
-		are fifteen a year: drawn as a compact row, so the events stand out.
-	#}
-	<li class="event{% if not event.get('starts') %} event-annual{% endif %}{% if event.get('computed') %} event-holiday{% endif %}{% if event.get('image') %} has-poster{% endif %}{% if next %} is-next{% endif %}"{% if featured %} data-featured-build{% endif %}
-		data-category="{{ event.category }}"
-		data-title="{{ event.title }}"
-		{% if event.get('venue') or event.get('area') %}data-place="{{ event.get('venue') or event.get('area') }}"{% endif %}
-		{% if event.get('url') %}data-url="{{ event.url }}"{% endif %}
-		{% if event.get('ends') %}data-ends="{{ event.ends.isoformat() }}"{% endif %}
-		{% if event.get('uid') %}data-uid="{{ event.uid }}"{% endif %}
-		{% if event.get('time') %}data-time="{{ event.time }}"{% endif %}
-		{% if event.get('organiser') %}data-organiser="{{ event.organiser }}"{% endif %}
-		{% if event.get('starts') %}data-starts="{{ event.starts.isoformat() }}"{% endif %}>
+	One event, as the events page and the home page's "Coming up" both draw it:
+	a picture, then what, when and where. Shared so the two can never disagree
+	about how a date or a price reads, and so events-filter.mjs - expiry against
+	the reader's clock, "In 3 weeks", the calendar - works on either page from
+	the same attributes.
 
-		{% if event.get('starts') %}
-			{#
-				The calendar button sits under the date, in the space the card's
-				text leaves there anyway. Full width under the description it added
-				50px to each of fifteen cards. Revealed by events-filter.mjs; a tap
-				opens the sheet in js/components/calendar-sheet.mjs, and once an
-				event has been sent to a calendar on this device it reads "Added".
-			#}
-			<div class="event-side">
+	The picture is chosen and cut to fit at build time (extensions/
+	event_pictures.py): the organiser's own, or the site's artwork. The rest of
+	what the calendar knows is in .event-more. With scripting that is hidden and
+	a tap on the card opens it in a sheet (event-sheet.mjs); without, it is
+	simply there, under the card, which is also what a crawler reads.
+
+	The name links to the event's own page. On /events and the home page the
+	script opens the sheet instead; a new tab, or no script, gets the page.
+#}
+
+{# The picture itself. The 20px copy under it is what shows until it loads. #}
+{% macro event_picture(event, sizes, eager=false) %}
+	{%- if event.pic.kind == 'picture' -%}
+		<img src="{{ event.pic.card }}" srcset="{{ event.pic.small }} 300w, {{ event.pic.card }} 480w" sizes="{{ sizes }}" width="480" height="600" alt="" decoding="async"{% if not eager %} loading="lazy"{% endif %}>
+	{%- else -%}
+		<img src="{{ event.pic.card }}" width="400" height="500" alt="" decoding="async"{% if not eager %} loading="lazy"{% endif %}>
+	{%- endif -%}
+{% endmacro %}
+
+{# Every date the browser needs is on the element, in ISO form. #}
+{% macro event_data(event) %}
+	data-category="{{ event.category }}"
+	data-title="{{ event.title }}"
+	{% if event.get('venue') or event.get('area') %}data-place="{{ event.get('venue') or event.get('area') }}"{% endif %}
+	{% if event.get('area') %}data-area="{{ event.area }}"{% endif %}
+	{% if event.get('url') %}data-url="{{ event.url }}"{% endif %}
+	{% if event.get('ends') %}data-ends="{{ event.ends.isoformat() }}"{% endif %}
+	{% if event.get('path') %}data-page="{{ event.path }}"{% endif %}
+	{% if event.get('uid') %}data-uid="{{ event.uid }}"{% endif %}
+	{% if event.get('time') %}data-time="{{ event.time }}"{% endif %}
+	{% if event.get('organiser') %}data-organiser="{{ event.organiser }}"{% endif %}
+	{% if event.get('starts') %}data-starts="{{ event.starts.isoformat() }}"{% endif %}
+{% endmacro %}
+
+{% macro event_card(event, eager=false) %}
+	<li class="event{% if not event.get('starts') %} event-annual{% endif %} is-{{ event.pic.kind }}" id="{{ event.anchor }}"
+		{{ event_data(event) }}
+		{% if event.pic.kind == 'picture' %}data-poster="{{ event.pic.fit }}" data-poster-w="{{ event.pic.fit_w }}" data-poster-h="{{ event.pic.fit_h }}"{% endif %}
+		{% if event.get('image') %}data-poster-from="{{ event.get('image_from') or '' }}" data-poster-credit="{{ event.get('image_credit') or '' }}"{% endif %}>
+
+		<div class="event-pic"{% if event.pic.kind == 'picture' %} style="background-image:url({{ event.pic.tiny }})"{% endif %}>
+			{{ event_picture(event, "(max-width: 40rem) calc(50vw - 22px), (max-width: 64rem) 30vw, 250px", eager) }}
+			{% if event.get('starts') %}
 				{# The weekday is how people plan: "the Sunday" is the question. #}
 				<time class="event-date" datetime="{{ event.starts.isoformat() }}">
 					<span class="event-weekday">{{ event.starts.strftime('%a') }}</span>
 					<span class="event-day">{{ event.starts.day }}</span>
 					<span class="event-month">{{ event.starts.strftime('%b') }}</span>
 				</time>
-				<button type="button" class="event-calendar" data-event-calendar title="Add to calendar" hidden>
-					<svg class="event-calendar-add" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>
-					<svg class="event-calendar-done" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 15l2.5 2.5 4.5-5"/></svg>
-					<span data-event-calendar-word>Add</span>
-				</button>
-			</div>
-		{% else %}
-			<div class="event-date event-date-annual" aria-hidden="true">
-				<span class="event-day">&#8734;</span>
-				<span class="event-month">yearly</span>
-			</div>
-		{% endif %}
-
-		<div class="event-body">
-			<h3 class="event-title">
-				{% if event.get('url') %}
-					<a href="{{ event.url }}" rel="noopener">{{ event.title }}</a>
-				{% else %}
-					{{ event.title }}
-				{% endif %}
-			</h3>
-
-			{#
-				The separator is drawn after an item rather than before the next,
-				so when the line wraps the dot ends a line instead of starting
-				one. It used to start them: "· Paid entry" on a line of its own.
-			#}
-			<p class="event-meta">
-				<span class="event-tag event-tag-{{ event.category }}">{{ event.category_label }}</span>
-				{%- if event.get('is_multi_day') %} <span class="event-when">until {{ event.ends.strftime('%a') }} {{ event.ends.day }} {{ event.ends.strftime('%b') }}</span>{% endif -%}
-				{%- if event.get('when') %} <span class="event-when">{{ event.when }}</span>{% endif -%}
-				{%- if event.get('time') %} <span class="event-when">{{ event.time }}</span>{% endif -%}
-			</p>
-			{% if event.get('venue') or event.get('area') or event.get('price') or event.get('organiser') %}
-				<p class="event-where">
-					{%- if event.get('venue') %}<span>{{ event.venue }}</span>{% elif event.get('area') %}<span>{{ event.area }}</span>{% endif -%}
-					{%- if event.get('price') %} <span>{{ event.price }}</span>{% endif -%}
-					{%- if event.get('organiser') %} <span>By {{ event.organiser }}</span>{% endif -%}
-				</p>
 			{% endif %}
-
-			{% if event.get('description') %}
-				<p class="event-description">{{ event.description }}</p>
-			{% endif %}
-
-			{% if event.get('url') %}
-				<p class="event-links"><a href="{{ event.url }}" rel="noopener">Tickets and details <span aria-hidden="true">&#8599;</span></a></p>
-			{% endif %}
-
 		</div>
 
-		{#
-			The organiser's poster, when they sent one and it was approved. It
-			opens full size; the card shows it small, beside the words.
-		#}
-		{% if event.get('image') %}
-			<a class="event-poster" href="{{ event.image }}" target="_blank" rel="noopener" aria-label="Poster for {{ event.title }}">
-				<img src="{{ event.image }}" alt="" loading="lazy" decoding="async" width="120" height="160">
-			</a>
+		<div class="event-body">
+			<p class="event-tag">{{ event.category_label }}</p>
+			<h3 class="event-title"><a class="event-open" href="{{ SITE_URL }}{{ event.path }}">{{ event.title }}</a></h3>
+			<p class="event-line">
+				{%- if event.get('when') %}<span>{{ event.when }}</span>{% endif -%}
+				{%- if event.get('time') %}<span>{{ event.time }}</span>{% endif -%}
+				{%- if event.get('is_multi_day') %} <span>until {{ event.ends.strftime('%a') }} {{ event.ends.day }} {{ event.ends.strftime('%b') }}</span>{% endif -%}
+				{%- if event.get('starts') and (event.get('venue') or event.get('area')) %} <span>{{ event.get('venue') or event.get('area') }}</span>{% endif -%}
+			</p>
+		</div>
+
+		{% if event.get('starts') %}
+			{# Revealed by events-filter.mjs; a tap opens calendar-sheet.mjs. #}
+			<button type="button" class="event-calendar" data-event-calendar title="Add to calendar" hidden>
+				<svg class="event-calendar-add" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>
+				<svg class="event-calendar-done" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 15l2.5 2.5 4.5-5"/></svg>
+				<span class="visually-hidden" data-event-calendar-word>Add</span>
+			</button>
 		{% endif %}
+
+		<div class="event-more">
+			{% if event.get('description') %}<p class="event-description">{{ event.description }}</p>{% endif %}
+			<dl class="event-facts">
+				{% if event.get('venue') or event.get('area') %}<div><dt>Where</dt><dd data-fact="place">{{ event.get('venue') or event.area }}{% if event.get('venue') and event.get('area') and event.area|lower not in event.venue|lower %}, {{ event.area }}{% endif %}</dd></div>{% endif %}
+				{% if event.get('price') %}<div><dt>Entry</dt><dd>{{ event.price }}</dd></div>{% endif %}
+				{% if event.get('organiser') %}<div><dt>Organiser</dt><dd>{{ event.organiser }}</dd></div>{% endif %}
+				{% if event.get('last_verified') %}<div><dt>Checked</dt><dd>{{ event.last_verified.day }} {{ event.last_verified.strftime('%B %Y') }}</dd></div>{% endif %}
+			</dl>
+			{% if event.get('url') %}<p class="event-links"><a href="{{ event.url }}" rel="noopener">Tickets and details <span aria-hidden="true">&#8599;</span></a></p>{% endif %}
+		</div>
+	</li>
+{% endmacro %}
+
+{#
+	A public holiday says what is shut, not what to go to, and there are fifteen
+	a year: a smaller card, all of them sharing one picture with the date
+	written over it.
+#}
+{% macro holiday_card(event) %}
+	<li class="event event-holiday" {{ event_data(event) }}>
+		<div class="event-pic">
+			<img src="{{ event.pic.card }}" width="400" height="500" alt="" decoding="async" loading="lazy">
+			<time class="holiday-date" datetime="{{ event.starts.isoformat() }}">
+				<span class="holiday-day">{{ event.starts.day }}</span>
+				<span class="holiday-month">{{ event.starts.strftime('%B') }}</span>
+				<span class="holiday-weekday">{{ event.starts.strftime('%A') }}</span>
+			</time>
+		</div>
+		<div class="event-body">
+			<h3 class="event-title">{{ event.title }}</h3>
+			{% if event.get('card_note') %}<p class="event-description">{{ event.card_note }}</p>{% endif %}
+		</div>
+		<button type="button" class="event-calendar" data-event-calendar title="Add to calendar" hidden>
+			<svg class="event-calendar-add" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>
+			<svg class="event-calendar-done" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 15l2.5 2.5 4.5-5"/></svg>
+			<span class="visually-hidden" data-event-calendar-word>Add</span>
+		</button>
 	</li>
 {% endmacro %}

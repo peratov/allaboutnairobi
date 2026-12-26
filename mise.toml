@@ -92,6 +92,16 @@ description = "How often the Pulse card and the rating prompt are shown and answ
 dir = "frontend"
 run = "node scripts/check_prompts.mjs"
 
+[tasks.check-events]
+description = "Event pages: addresses, times and prices read from the calendar, the lists by day and month, and the admin spelling addresses the same way (needs Node)"
+dir = "frontend"
+run = "../.venv/Scripts/python.exe scripts/check_events.py"
+
+[tasks.event-pictures]
+description = "Fetch the pictures organisers publish for their events, for /events (--write to keep them)"
+dir = "frontend"
+run = "../.venv/Scripts/python.exe scripts/build_event_pictures.py"
+
 [tasks.check-goals]
 description = "The admin's goals: what counts as winnable, how each goal is measured and judged, and the route against stand-ins for Search Console and GA4 (needs Node)"
 dir = "frontend"

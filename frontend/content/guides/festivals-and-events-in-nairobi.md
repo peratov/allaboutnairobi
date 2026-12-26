@@ -40,6 +40,10 @@ events**. Many run once or several times a year, with dates announced a few
 weeks or months ahead. See [Live music in Nairobi](/guides/live-music-in-nairobi)
 and [Museums and galleries](/guides/museums-and-galleries-in-nairobi).
 
+## Coming up next
+
+{% include "_blocks/eventsSoon.html" %}
+
 ## Finding what's on
 
 - The site's [events page](/events).

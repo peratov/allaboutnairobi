@@ -21,6 +21,7 @@ shows a date that has passed.
 import logging
 import re
 import unicodedata
+import zlib
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -28,7 +29,10 @@ import yaml
 from ursus.config import config
 from ursus.context_processors import Context, ContextProcessor
 
+from extensions.event_pages import RESERVED, add_addresses, clock, list_pages, lowest_price, next_year
+from extensions.event_pictures import picture
 from extensions.functions import get_public_holidays
+from extensions.release import build_date, is_released
 
 logger = logging.getLogger(__name__)
 
@@ -82,6 +86,33 @@ def event_uid(title: str, starts: date) -> str:
     return f"{slug}-{starts.isoformat()}@allaboutnairobi.com"
 
 
+# Drawn by scripts/build_event_art.py: three for each kind of event, and one
+# every public holiday shares.
+ART = "/staticimages/events/art"
+ART_EACH = 3
+# The three for culture show a thing each: a microphone, a picture, a dress. The
+# event's name decides, and what it does not decide is a show.
+CULTURE_ART = ((r"fashion|style|runway|design(er)? ?wear", 2), (r"\b(art|arts|design|exhibition|gallery|museum|photo\w*|film)\b", 1))
+HOLIDAY_ART = f"{ART}/public-holiday.svg"
+
+# How many events the banner at the top of /events is given. It shows five;
+# the rest move up as the reader's clock passes the first ones.
+STAGE = 8
+STAGE_SHOWN = 5
+
+
+def anchor(event: dict) -> str:
+    """The event's id on the page, and so its link: /events#nairobi-fashion-week-2027-02-03."""
+    if event.get("uid"):
+        return event["uid"].split("@")[0]
+    return "yearly-" + re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", str(event.get("title", "")).lower())).strip("-")
+
+
+def guide_is_out(uri: str) -> bool:
+    """Whether a page may be linked to: a guide with a later publish_on may not."""
+    return not uri.startswith("guides/") or is_released(uri)
+
+
 def _as_date(value) -> date | None:
     """YAML gives us a date for `2026-08-17`; anything else is not a date."""
     return value if isinstance(value, date) else None
@@ -89,18 +120,41 @@ def _as_date(value) -> date | None:
 
 class EventsProcessor(ContextProcessor):
     def process(self, context: Context, changed_files: set[Path] | None = None) -> None:
-        today = date.today()
+        today = build_date()
         horizon = today + timedelta(days=HORIZON_DAYS)
 
         curated, meta = self._read_curated()
-        dated, annual = self._split(curated, today)
+        dated, annual, past = self._split(curated, today)
+        add_addresses([*dated, *annual, *past], RESERVED)
+        for event in annual:
+            event["next_year"] = next_year(event, today)
+        for event in [*dated, *past]:
+            event["clock"] = clock(event)
+            event["lowest"] = lowest_price(event)
+            # One night that ends after midnight is one night, not two days.
+            event["is_multi_day"] = event["ends"] != event["starts"] and not event["clock"]["night"]
         dated.extend(self._public_holidays(today, horizon))
         dated.sort(key=lambda e: (e["starts"], e["title"]))
+        self._add_pictures([e for e in dated if not e["computed"]] + annual)
+        self._add_pictures(past)
+        for event in dated:
+            if event["computed"]:
+                event["pic"] = {"kind": "holiday", "card": HOLIDAY_ART}
 
+        holidays = [e for e in dated if e["computed"]]
+        listed = [e for e in dated if not e["computed"]]
         context["EVENTS"] = {
             "dated": dated,
+            # Finished, newest first: each keeps its page, off the calendar.
+            "past": past,
+            # The pages by day, month and kind (extensions/event_pages.py).
+            "pages": list_pages(listed, past, annual, holidays, today, guide_is_out),
+            # When the listings last changed, for the pages' `lastmod`.
+            "updated": max((e["last_verified"] for e in [*listed, *annual] if _as_date(e.get("last_verified"))), default=None),
+            "stage": self._stage(dated, today),
+            "holidays": holidays,
             "annual": annual,
-            "months": self._by_month(dated),
+            "months": self._by_month(listed),
             "categories": self._categories_present(dated + annual),
             "meta": meta,
             "generated_for": today,
@@ -128,10 +182,11 @@ class EventsProcessor(ContextProcessor):
             return [], {}
         return list(loaded.get("events") or []), dict(loaded.get("meta") or {})
 
-    def _split(self, curated: list[dict], today: date) -> tuple[list[dict], list[dict]]:
-        """Dated events that have not finished, and undated annual fixtures."""
+    def _split(self, curated: list[dict], today: date) -> tuple[list[dict], list[dict], list[dict]]:
+        """Dated events that have not finished, undated annual fixtures, and what is over."""
         dated: list[dict] = []
         annual: list[dict] = []
+        past: list[dict] = []
 
         for raw in curated:
             event = dict(raw)
@@ -159,16 +214,16 @@ class EventsProcessor(ContextProcessor):
                 continue
 
             ends = _as_date(event.get("ends")) or starts
-            if ends < today:
-                continue  # over, and gone from the page by itself
-
             event["starts"], event["ends"] = starts, ends
-            event["is_multi_day"] = ends != starts
             event["computed"] = False
+            event["finished"] = ends < today
             event["uid"] = event_uid(event.get("title", ""), starts)
-            dated.append(event)
+            # Over: off the calendar by itself, though its page stays up for
+            # the links people sent each other.
+            (past if event["finished"] else dated).append(event)
 
-        return dated, annual
+        past.sort(key=lambda e: (e["starts"], e["title"]), reverse=True)
+        return dated, annual, past
 
     def _public_holidays(self, today: date, horizon: date) -> list[dict]:
         """The civic calendar, generated rather than typed."""
@@ -189,11 +244,62 @@ class EventsProcessor(ContextProcessor):
                 # No note rather than a filler one: "A statutory public holiday"
                 # repeated the card's own tag and cost every card a line.
                 "description": HOLIDAY_NOTES.get(name.replace(" (estimated)", "")),
+                "card_note": HOLIDAY_NOTES.get(name.replace(" (estimated)", "")),
                 "computed": True,
                 "uid": event_uid(name.replace(" (estimated)", ""), holiday_date),
             })
 
         return events
+
+    # -- pictures -----------------------------------------------------------
+
+    @staticmethod
+    def _add_pictures(events: list[dict]) -> None:
+        """
+        The organiser's picture where there is one, the site's own artwork
+        where there is not. Which of a kind's three is decided by the name, so
+        an event keeps its artwork from build to build, moved on by one when
+        the card before it has the same.
+        """
+        last = None
+        for event in events:
+            event["anchor"] = anchor(event)
+            if event.get("image"):
+                event["pic"] = picture(config.templates_path / str(event["image"]).lstrip("/"))
+                last = None
+                continue
+            if event["category"] == "civic":
+                event["pic"] = {"kind": "holiday", "card": HOLIDAY_ART}
+                continue
+            title = str(event.get("title"))
+            pick = zlib.crc32(title.encode()) % ART_EACH
+            if event["category"] == "culture":
+                pick = next((n for words, n in CULTURE_ART if re.search(words, title.lower())), 0)
+            elif (event["category"], pick) == last:
+                pick = (pick + 1) % ART_EACH
+            last = (event["category"], pick)
+            card = f"{ART}/{event['category']}-{pick + 1}.svg"
+            # The banner reads the last four, for an event with no poster.
+            event["pic"] = {"kind": "art", "card": card, "fit": card, "tiny": card, "fit_w": 400, "fit_h": 500}
+
+    @staticmethod
+    def _stage(dated: list[dict], today: date) -> list[dict]:
+        """
+        The banner: the soonest events with a picture of their own. One that has
+        been running for days waits behind those starting today, and the same
+        show on two dates is there once. Until enough of them have a picture,
+        the banner takes the soonest of all, with our artwork.
+        """
+        pictured = {e["title"] for e in dated if e["pic"]["kind"] == "picture"}
+        enough = len(pictured) >= STAGE_SHOWN
+        seen: set[str] = set()
+        chosen = []
+        for event in sorted(dated, key=lambda e: (max(e["starts"], today), e["starts"] < today, e["starts"])):
+            if event["computed"] or event["title"] in seen or (enough and event["pic"]["kind"] != "picture"):
+                continue
+            seen.add(event["title"])
+            chosen.append(event)
+        return chosen[:STAGE]
 
     # -- shaping ------------------------------------------------------------
 

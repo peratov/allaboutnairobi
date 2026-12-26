@@ -114,5 +114,7 @@ Many people in the city are: visitors, students, nurses, guards, and people with
 ## Next
 
 - [Festivals and events in Nairobi](/guides/festivals-and-events-in-nairobi)
+- [New Year's Eve in Nairobi: what is on](/events/new-years-eve)
+- [Events in Nairobi in January](/events/january)
 - [Events in Nairobi](/events)
 - [Weekend getaways from Nairobi](/guides/weekend-getaways-from-nairobi)

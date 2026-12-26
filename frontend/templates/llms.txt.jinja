@@ -71,7 +71,13 @@ Cite the page, not the site: each guide carries its own last-updated date.
 - [Map of Nairobi and Kenya]({{ CANONICAL_ORIGIN }}/map): Kenya's regions and Nairobi's districts, with 2019 census counts, modelled population densities and an ordinal rent ranking per district.
 - [Nairobi and Kenya in numbers]({{ CANONICAL_ORIGIN }}/data): {{ INDICATORS.series|length }} long-run series charted, each labelled Nairobi, Kenya-wide or derived - Nairobi's census counts and county output, Kenya's World Bank indicators.
 - [Flights from Nairobi]({{ CANONICAL_ORIGIN }}/flights): Every nonstop route from Jomo Kenyatta International Airport, with the airlines flying it.
-- [What is on in Nairobi]({{ CANONICAL_ORIGIN }}/events): Public holidays, computed, and curated annual fixtures with a verification date.
+- [What is on in Nairobi]({{ CANONICAL_ORIGIN }}/events): Upcoming events by date, each checked by a person and dated, with public holidays and yearly fixtures. Each event has its own page.
+{%- for page in EVENTS.pages if page.index %}
+- [{{ page.h1 }}]({{ CANONICAL_ORIGIN }}{{ page.path }}): {{ page.description }}
+{%- endfor %}
+{%- for event in EVENTS.dated if not event.computed %}
+- [{{ event.title }}]({{ CANONICAL_ORIGIN }}{{ event.path }}): {{ event.starts.isoformat() }}{% if event.is_multi_day %} to {{ event.ends.isoformat() }}{% endif %}{% if event.get('time') %}, {{ event.time }}{% endif %}, {{ event.venue }}.{% if event.get('price') %} {{ event.price }}.{% endif %}
+{%- endfor %}
 - [What's in season in Nairobi]({{ CANONICAL_ORIGIN }}/seasons): {{ AGRICULTURE['items']|length }} foods - fruit, vegetables, staples, meat, milk and fish - month by month, each window marked as sourced, typical or unconfirmed, with where the city's food is grown.
 - [AFCON 2027 in Nairobi]({{ CANONICAL_ORIGIN }}/afcon): The Nairobi stadiums, key dates and a matchday planner for the Africa Cup of Nations, June to July 2027.
 - [Nairobi radio, live]({{ CANONICAL_ORIGIN }}/radio): Live streams of Nairobi's radio stations.
