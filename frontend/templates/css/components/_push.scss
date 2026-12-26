@@ -138,3 +138,50 @@ html:not(.js) .push-checking {
 	color: var(--c-danger-border);
 	font-weight: 400;
 }
+
+// One line on a guide or the events page: see _blocks/pushLine.html.
+.push-line {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--s) var(--m);
+	margin: var(--l) 0;
+	padding: var(--m);
+	background: var(--c-bg-widget);
+	border: 1px solid var(--c-border);
+	border-left: 3px solid var(--c-forest);
+	border-radius: var(--b-radius);
+
+	&[hidden], [hidden] { display: none; }
+
+	svg {
+		flex: none;
+		width: 1.6rem;
+		height: 1.6rem;
+		fill: none;
+		stroke: var(--c-forest);
+		stroke-width: 1.7;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+
+	p { flex: 1 1 15rem; margin: 0; font-size: var(--f-s); line-height: 1.45; color: var(--c-text-light); }
+	strong { display: block; font-size: var(--f-body); color: var(--c-text-heading); }
+
+	button {
+		min-height: 2.75rem;
+		padding: 0 var(--l);
+		font: inherit;
+		font-size: var(--f-s);
+		font-weight: 600;
+		color: var(--c-bg-on-accent);
+		background: var(--c-forest);
+		border: 0;
+		border-radius: 999px;
+		cursor: pointer;
+
+		&:disabled { opacity: 0.6; cursor: wait; }
+	}
+
+	a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: var(--f-s); }
+}

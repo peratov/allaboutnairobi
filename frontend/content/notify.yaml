@@ -16,7 +16,10 @@
 #   anytime   an older guide, suggested only when nothing has gone out for a
 #             week. `months` keeps it to the time of year it suits.
 #   figures   which constants are worth telling readers about when they change.
-#             The old and new figures are filled in by themselves.
+#             The old and new figures are filled in by themselves. A guide
+#             that quotes one ends with "Get a note when {thing} changes"
+#             (extensions/watched_figures.py), so watch a figure and its
+#             guides offer it.
 #
 # Every entry needs `why`, which the owner reads and readers never see; `needs`
 # is something the owner should check first. A title is at most 60 characters
@@ -388,38 +391,67 @@ anytime:
 figures:
   - id: minimum-wage
     label: The minimum wage
+    thing: the minimum wage
     url: /guides/minimum-wage-in-kenya
     tail: See the rate for each job in Nairobi.
     watch:
-      - {constant: NAIROBI_MIN_WAGE_GENERAL_LABOURER, label: A general labourer's monthly minimum in Nairobi, before: "KES "}
-      - {constant: MIN_WAGE_NIGHT_WATCHMAN, label: A night watchman's monthly minimum in Nairobi, before: "KES "}
+      - {constant: NAIROBI_MIN_WAGE_GENERAL_LABOURER, label: "A general labourer's monthly minimum in Nairobi", before: "KES "}
+      - {constant: MIN_WAGE_NIGHT_WATCHMAN, label: "A night watchman's monthly minimum in Nairobi", before: "KES "}
   - id: paye
     label: Income tax bands
     plural: true
+    thing: income tax bands
     url: /guides/paye-and-taxes
-    tail: See the new bands, and check your payslip.
+    tail: "See the new bands, and check your payslip."
     watch:
       - {constant: PAYE_BAND_1_LIMIT, label: The top of the lowest tax band, before: "KES "}
       - {constant: PAYE_BAND_2_LIMIT, label: The top of the second tax band, before: "KES "}
       - {constant: PAYE_RATE_1, label: The lowest rate of tax, format: percent, after: "%"}
       - {constant: PAYE_TOP_RATE, label: The top rate of tax, format: percent, after: "%"}
-  - id: deductions
-    label: Payslip deductions
+      - {constant: PERSONAL_RELIEF_MONTHLY, label: Personal relief a month, before: "KES "}
+  - id: sha
+    label: SHA contributions
     plural: true
-    url: /guides/paye-and-taxes
-    tail: Work out your new take-home pay.
+    thing: SHA contributions
+    url: /guides/registering-for-sha
+    tail: "What you pay, and how to register."
     watch:
-      - {constant: SHIF_RATE, label: SHIF, format: percent, after: "%"}
+      - {constant: SHIF_RATE, label: The SHA contribution, format: percent, after: "%"}
+      - {constant: SHIF_MINIMUM, label: The least you pay SHA a month, before: "KES "}
+  - id: housing-levy
+    label: The Housing Levy
+    thing: the Housing Levy
+    url: /guides/housing-levy-and-boma-yangu
+    tail: "What it pays for, and how to use it."
+    watch:
       - {constant: HOUSING_LEVY_RATE, label: The Housing Levy, format: percent, after: "%"}
+  - id: nssf
+    label: NSSF contributions
+    plural: true
+    thing: NSSF contributions
+    url: /guides/checking-your-nssf-statement
+    tail: How to check what has been paid for you.
+    watch:
+      - {constant: NSSF_RATE, label: The NSSF rate, format: percent, after: "%"}
       - {constant: NSSF_MAX_EMPLOYEE, label: The most NSSF takes from your pay a month, before: "KES "}
+      - {constant: NSSF_UPPER_EARNINGS_LIMIT, label: The most pay NSSF counts a month, before: "KES "}
   - id: vat
     label: VAT
+    thing: VAT
     url: /tools/vat-calculator
     tail: Work out what it adds to a price.
     watch:
       - {constant: VAT_RATE, label: VAT, format: percent, after: "%"}
+  - id: vat-registration
+    label: The VAT registration limit
+    thing: the VAT registration limit
+    url: /guides/registering-for-vat
+    tail: "Who must register, and how."
+    watch:
+      - {constant: VAT_REGISTRATION_THRESHOLD, label: The turnover at which VAT registration starts, before: "KES "}
   - id: small-business-tax
     label: Turnover tax
+    thing: turnover tax
     url: /guides/turnover-tax-vs-income-tax
     tail: See which tax suits your business.
     watch:
@@ -427,56 +459,307 @@ figures:
       - {constant: TURNOVER_TAX_UPPER, label: The most a business can turn over and use it, before: "KES "}
   - id: tax-deadline
     label: The deadline for tax returns
+    thing: the tax return deadline
     url: /guides/filing-your-kra-return-with-a-p9
-    tail: What you need, and each step.
+    tail: "What you need, and each step."
     watch:
       - {constant: TAX_RETURN_DEADLINE, label: The deadline for tax returns, format: text}
+  - id: late-filing
+    label: The penalty for a late tax return
+    thing: the penalty for filing late
+    url: /guides/filing-your-kra-return-with-a-p9
+    tail: How to file in time.
+    watch:
+      - {constant: LATE_FILING_PENALTY, label: The least you pay for a late tax return, before: "KES "}
+  - id: withholding-tax
+    label: Withholding tax on fees
+    thing: withholding tax
+    url: /guides/withholding-tax-in-kenya
+    tail: "What clients take off, and how to claim it back."
+    watch:
+      - {constant: WHT_PROFESSIONAL_RESIDENT, label: Withholding tax on professional fees, format: percent, after: "%"}
+  - id: savings-tax
+    label: Tax on interest
+    thing: the tax on interest
+    url: /guides/how-money-market-fund-interest-works
+    tail: What it leaves you with.
+    watch:
+      - {constant: INTEREST_WHT_RATE, label: Tax on interest you earn, format: percent, after: "%"}
+  - id: dividend-tax
+    label: Tax on dividends
+    thing: the tax on dividends
+    url: /guides/investing-on-the-nse
+    tail: What it means for shares and SACCOs.
+    watch:
+      - {constant: DIVIDEND_WHT_RATE, label: Tax on dividends, format: percent, after: "%"}
+  - id: pension-relief
+    label: Pension tax relief
+    thing: pension tax relief
+    url: /guides/pensions-in-kenya
+    tail: How much you can put in before tax.
+    watch:
+      - {constant: PENSION_DEDUCTION_MONTHLY, label: The most pension saving that is tax-free a month, before: "KES "}
+  - id: rental-income-tax
+    label: Rental income tax
+    thing: rental income tax
+    url: /guides/being-a-landlord-in-kenya
+    tail: "Who pays it, and when to file."
+    watch:
+      - {constant: MRI_RATE, label: Rental income tax, format: percent, after: "%"}
+      - {constant: MRI_LOWER_LIMIT, label: The yearly rent at which it starts, before: "KES "}
+  - id: capital-gains-tax
+    label: Capital gains tax
+    thing: capital gains tax
+    url: /guides/capital-gains-tax-on-property-in-kenya
+    tail: How it is worked out when you sell.
+    watch:
+      - {constant: CAPITAL_GAINS_TAX_RATE, label: Capital gains tax, format: percent, after: "%"}
+  - id: stamp-duty
+    label: Stamp duty
+    thing: stamp duty
+    url: /tools/stamp-duty-calculator
+    tail: Work out what a plot or house would cost you.
+    watch:
+      - {constant: STAMP_DUTY_URBAN, label: Stamp duty in towns, format: percent, after: "%"}
+      - {constant: STAMP_DUTY_RURAL, label: Stamp duty on rural land, format: percent, after: "%"}
+  - id: land-rates
+    label: Nairobi land rates
+    plural: true
+    thing: Nairobi land rates
+    url: /guides/land-rates-in-nairobi
+    tail: "How the bill is worked out, and how to pay."
+    watch:
+      - {constant: NAIROBI_LAND_RATE, label: The yearly land rate, format: text, after: "%"}
+  - id: land-search
+    label: The land search fee
+    thing: the land search fee
+    url: /guides/land-search-on-ardhisasa
+    tail: How to check a title before you pay.
+    watch:
+      - {constant: LAND_SEARCH_FEE, label: An official land search, before: "KES "}
+  - id: import-levies
+    label: Import levies
+    plural: true
+    thing: import levies
+    url: /guides/importing-goods-into-kenya
+    tail: What you pay on goods from abroad.
+    watch:
+      - {constant: CAR_IDF_RATE, label: The import declaration fee, format: percent, after: "%"}
+      - {constant: CAR_RDL_RATE, label: The railway development levy, format: percent, after: "%"}
+  - id: crypto-tax
+    label: The tax on crypto fees
+    thing: the tax on crypto fees
+    url: /guides/crypto-in-kenya
+    tail: "What you pay, and on what."
+    watch:
+      - {constant: DIGITAL_ASSET_EXCISE_RATE, label: Excise duty on crypto fees, format: percent, after: "%"}
   - id: water
     label: Water prices
     plural: true
+    thing: water prices
     url: /guides/water-bills-and-connections-in-nairobi
     tail: How to read your bill.
     watch:
       - {constant: WATER_TARIFF_1_6, label: "Water at home, the first units", before: "KES "}
       - {constant: WATER_TARIFF_7_20, label: "Water at home, 7 to 20 units", before: "KES "}
   - id: parking
-    label: Street parking
+    label: Street parking fees
+    plural: true
+    thing: street parking fees
     url: /guides/parking-in-nairobi
-    tail: How to pay, and which days are free.
+    tail: "How to pay, and which days are free."
     watch:
-      - {constant: PARKING_DAY_SALOON, label: A day's street parking for a car, before: "KES "}
-      - {constant: PARKING_MONTH_SALOON, label: A month's street parking for a car, before: "KES "}
+      - {constant: PARKING_DAY_SALOON, label: "A day's street parking for a car", before: "KES "}
+      - {constant: PARKING_MONTH_SALOON, label: "A month's street parking for a car", before: "KES "}
+  - id: traffic-fines
+    label: Instant traffic fines
+    plural: true
+    thing: instant traffic fines
+    url: /guides/traffic-offences-and-fines-in-kenya
+    tail: What to do if you are stopped.
+    watch:
+      - {constant: INSTANT_FINE_MIN, label: The smallest instant fine, before: "KES "}
+      - {constant: INSTANT_FINE_MAX, label: The largest instant fine, before: "KES "}
+  - id: ntsa-fees
+    label: NTSA fees
+    plural: true
+    thing: NTSA fees
+    url: /guides/transferring-a-car-logbook
+    tail: "What a car transfer costs, step by step."
+    watch:
+      - {constant: LOGBOOK_ESTICKER_FEE, label: The e-sticker fee on a transfer, before: "KES "}
+      - {constant: NTSA_COPY_OF_RECORDS_FEE, label: "A search of a car's records", before: "KES "}
   - id: passport
     label: The passport fee
+    thing: the passport fee
     url: /guides/applying-for-a-kenyan-passport
-    tail: The documents, and how long it takes.
+    tail: "The documents, and how long it takes."
     watch:
       - {constant: PASSPORT_FEE, label: A Kenyan passport, before: "KES "}
+  - id: good-conduct
+    label: The good conduct certificate fee
+    thing: the good conduct certificate fee
+    url: /guides/certificate-of-good-conduct
+    tail: "How to apply, and how long it takes."
+    watch:
+      - {constant: GOOD_CONDUCT_FEE, label: A certificate of good conduct, before: "KES "}
+  - id: eta
+    label: The Kenya eTA fee
+    thing: the eTA fee
+    url: /guides/kenya-eta-step-by-step
+    tail: "Who needs one, and what to send."
+    watch:
+      - {constant: ETA_FEE_USD, label: A standard Kenya eTA, format: usd, before: "US$ "}
+  - id: work-permit
+    label: The Class D work permit fee
+    thing: the work permit fee
+    url: /guides/class-d-work-permit
+    tail: "What it costs in all, and how to apply."
+    watch:
+      - {constant: CLASS_D_PERMIT_FEE, label: "A Class D work permit, a year", before: "KES "}
+      - {constant: CLASS_D_PROCESSING_FEE, label: The Class D processing fee, before: "KES "}
+  - id: dependant-pass
+    label: Dependant pass fees
+    plural: true
+    thing: dependant pass fees
+    url: /guides/dependant-passes
+    tail: "Who can apply, and what to send."
+    watch:
+      - {constant: DEPENDANT_PASS_FEE, label: A dependant pass, before: "KES "}
+      - {constant: DEPENDANT_PASS_FEE_CITIZEN, label: A dependant pass for the family of a Kenyan, before: "KES "}
   - id: business-registration
     label: Business registration fees
     plural: true
+    thing: business registration fees
     url: /guides/registering-a-business-in-kenya
-    tail: Which kind to register, and how.
+    tail: "Which kind to register, and how."
     watch:
       - {constant: BUSINESS_NAME_FEE, label: Registering a business name, before: "KES "}
       - {constant: COMPANY_REGISTRATION_FEE, label: Registering a limited company, before: "KES "}
+  - id: company-returns
+    label: The annual return fee
+    thing: the annual return fee
+    url: /guides/company-annual-returns
+    tail: "What to file each year, and when."
+    watch:
+      - {constant: ANNUAL_RETURN_FEE, label: "A company's annual return", before: "KES "}
+  - id: company-search
+    label: The CR12 fee
+    thing: the CR12 fee
+    url: /guides/getting-a-cr12-in-kenya
+    tail: "How to get one, and how long it takes."
+    watch:
+      - {constant: CR12_SEARCH_FEE, label: A CR12, before: "KES "}
+  - id: leave
+    label: Leave rules
+    plural: true
+    thing: leave rules
+    url: /guides/leave-entitlements-in-kenya
+    tail: What your employer must give you.
+    watch:
+      - {constant: ANNUAL_LEAVE_DAYS, label: Paid leave a year, format: number, after: " working days"}
+      - {constant: MATERNITY_LEAVE_MONTHS, label: Maternity leave, format: number, after: " months"}
+      - {constant: PATERNITY_LEAVE_WEEKS, label: Paternity leave, format: number, after: " weeks"}
+  - id: notice
+    label: Notice and severance rules
+    plural: true
+    thing: notice and severance rules
+    url: /guides/dismissal-and-redundancy-in-kenya
+    tail: What you are owed when a job ends.
+    watch:
+      - {constant: NOTICE_DAYS_MONTHLY_PAID, label: Notice for someone paid monthly, format: number, after: " days"}
+      - {constant: SEVERANCE_DAYS_PER_YEAR, label: Severance for each year worked, format: number, after: " days' pay"}
+  - id: small-claims
+    label: The small claims limit
+    thing: the small claims limit
+    url: /guides/small-claims-court-in-kenya
+    tail: How to bring a claim yourself.
+    watch:
+      - {constant: SMALL_CLAIMS_LIMIT, label: The largest small claim, before: "KES "}
+  - id: student-loans
+    label: Student loan rules
+    plural: true
+    thing: student loan rules
+    url: /guides/helb-loans-repayment-and-clearance
+    tail: "What you repay, and how."
+    watch:
+      - {constant: STUDENT_LOAN_INTEREST_CAP, label: The most interest on a student loan a year, format: percent, after: "%"}
+      - {constant: STUDENT_LOAN_DEDUCTION_CAP, label: The most of your pay taken to repay it, format: percent, after: "%"}
+  - id: boarding-fees
+    label: The boarding fee limit
+    thing: the boarding fee limit
+    url: /guides/boarding-schools-in-kenya
+    tail: What a public school may charge.
+    watch:
+      - {constant: SENIOR_BOARDING_FEE_CAP, label: "A year at a public boarding senior school, at most", before: "KES "}
   - id: mpesa-limits
     label: M-Pesa limits
     plural: true
+    thing: M-Pesa limits
     url: /guides/mpesa-and-mobile-money
-    tail: How sending, paying and the limits work.
+    tail: "How sending, paying and the limits work."
     watch:
       - {constant: MPESA_MAX_TRANSACTION, label: The most you can send at once, before: "KES "}
       - {constant: MPESA_MAX_DAILY, label: The most you can send in a day, before: "KES "}
   - id: hustler-fund
     label: The Hustler Fund rate
+    thing: the Hustler Fund rate
     url: /guides/hustler-fund
-    tail: How the loans work, and the risks.
+    tail: "How the loans work, and the risks."
     watch:
       - {constant: HUSTLER_FUND_INTEREST_RATE, label: Hustler Fund interest a year, format: percent, after: "%"}
-  - id: eta
-    label: The Kenya eTA fee
-    url: /guides/kenya-eta-step-by-step
-    tail: Who needs one, and what to send.
+  - id: national-park
+    label: Nairobi National Park fees
+    plural: true
+    thing: Nairobi National Park fees
+    url: /guides/nairobi-national-park
+    tail: What a visit costs in all.
     watch:
-      - {constant: ETA_FEE_USD, label: A standard Kenya eTA, format: usd, before: "US$ "}
+      - {constant: NNP_FEE_CITIZEN, label: "A day in the park, for East African citizens", before: "KES "}
+      - {constant: NNP_FEE_NONRESIDENT_USD, label: "A day in the park, for visitors from abroad", format: usd, before: "US$ "}
+  - id: maasai-mara
+    label: Maasai Mara fees
+    plural: true
+    thing: Maasai Mara fees
+    url: /guides/maasai-mara-from-nairobi
+    tail: What a trip from Nairobi costs.
+    watch:
+      - {constant: MARA_FEE_LOW_USD, label: "A day in the Mara, January to June", format: usd, before: "US$ "}
+      - {constant: MARA_FEE_PEAK_USD, label: "A day in the Mara, July to December", format: usd, before: "US$ "}
+  - id: museum
+    label: Nairobi National Museum fees
+    plural: true
+    thing: museum fees
+    url: /guides/nairobi-national-museum
+    tail: "What is there, and how to get there."
+    watch:
+      - {constant: MUSEUM_FEE_CITIZEN, label: "The museum, for East African citizens", before: "KES "}
+      - {constant: MUSEUM_FEE_RESIDENT_USD, label: "The museum, for residents", format: usd, before: "US$ "}
+  - id: blixen-museum
+    label: Karen Blixen Museum fees
+    plural: true
+    thing: museum fees
+    url: /guides/karen-blixen-museum
+    tail: "What is there, and how to get there."
+    watch:
+      - {constant: BLIXEN_FEE_CITIZEN, label: "The museum, for East African citizens", before: "KES "}
+      - {constant: BLIXEN_FEE_FOREIGN_USD, label: "The museum, for visitors from abroad", format: usd, before: "US$ "}
+  - id: sgr-fares
+    label: SGR fares
+    plural: true
+    thing: SGR fares
+    url: /guides/nairobi-to-mombasa
+    tail: "How to book, and the bus and air fares too."
+    watch:
+      - {constant: SGR_FARE_ECONOMY, label: "Nairobi to Mombasa, economy", before: "KES "}
+      - {constant: SGR_FARE_FIRST, label: "Nairobi to Mombasa, first class", before: "KES "}
+  - id: commuter-fares
+    label: Commuter train fares
+    plural: true
+    thing: commuter train fares
+    url: /guides/commuter-trains-in-nairobi
+    tail: "The lines, times and how to pay."
+    watch:
+      - {constant: TRAIN_FARE_EMBAKASI, label: The train to Embakasi, before: "KES "}
+      - {constant: TRAIN_FARE_SYOKIMAU, label: The train to Syokimau, before: "KES "}
+      - {constant: TRAIN_FARE_KIKUYU, label: The train to Kikuyu, before: "KES "}

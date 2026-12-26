@@ -995,7 +995,7 @@ async function showDonations() {
 // time, like the newsletter's - closed halfway, it waits; opened again, it
 // carries on. See api/_push/admin.mjs.
 const PUSH_STATUS = { draft: ['Draft', ''], sending: ['Sending', 'warn'], sent: ['Sent', 'good'], stopped: ['Stopped', 'bad'] };
-const PUSH_FROM = { app: 'The installed app\'s offer', page: 'The notifications page', admin: 'Your test devices' };
+const PUSH_FROM = { app: 'The installed app\'s offer', page: 'The notifications page', guide: 'A line on a guide', events: 'The events page', admin: 'Your test devices' };
 
 async function showPush() {
 	const holder = element('div');

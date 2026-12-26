@@ -1,0 +1,16 @@
+{#
+	One line offering a note about the thing the reader is looking at: on a
+	guide that quotes a figure the site watches, and on the events page.
+	Takes `line_topic` (a topic of api/_push/vocab.mjs), `line_from` (where a
+	yes is counted), `line_title` and `line_text`.
+
+	Hidden until js/components/push-line.mjs has looked at what this browser
+	can do: one that cannot have notifications, has refused them, or already
+	has this topic is shown nothing. A yes turns on this one topic only.
+#}
+<aside class="push-line no-print" data-push-line data-topic="{{ line_topic }}" data-from="{{ line_from }}" data-nosnippet aria-label="Notifications" hidden>
+	<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>
+	<p role="status"><strong data-line-title>{{ line_title }}</strong> <span data-line-text>{{ line_text }}</span></p>
+	<button type="button" data-line-yes>Tell me</button>
+	<a href="{{ SITE_URL }}/notifications" data-line-more hidden>See how</a>
+</aside>

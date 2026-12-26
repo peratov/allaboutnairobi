@@ -31,7 +31,7 @@ import { unb64u, vapidOf } from './webpush.mjs';
 
 export { vocab };
 export const TOPICS = vocab.topics.map((t) => t.id);
-export const SOURCES = ['app', 'page', 'admin'];
+export const SOURCES = ['app', 'page', 'guide', 'events', 'admin'];
 export const EVENTS = ['offer', 'notnow', 'denied', 'tap'];
 
 const fail = (message, code = 'invalid') => { throw new HttpError(400, message, code); };

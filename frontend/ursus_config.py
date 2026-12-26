@@ -24,6 +24,7 @@ from extensions.context_processors.compare import build_compare
 from extensions.release import is_released
 from extensions.ad_breaks import ad_breaks
 from extensions.figure_sources import figure_sources
+from extensions.watched_figures import watched_note
 from extensions.context_processors.hero_map import build_hero_map
 from extensions.functions import (
     build_wikilinks_url,
@@ -838,6 +839,7 @@ config.jinja_filters = {
     "compact": to_compact,
     "slug": slugify_plain,
     "figure_sources": figure_sources,
+    "watched_note": watched_note,
 }
 
 # CSS is inlined through {% scss %} in _layout.html, so the standalone Sass

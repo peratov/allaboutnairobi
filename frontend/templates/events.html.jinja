@@ -1,5 +1,5 @@
 {% extends "_layout.html" %}
-{% set page_styles = ['events', 'events-page'] %}
+{% set page_styles = ['events', 'events-page'] + (['push'] if PUSH_LIVE else []) %}
 {% set canonical_path = "/events" %}
 {% set metatitle = "Events in Nairobi, Kenya: what's on this week and next" %}
 {% set metadescription = "Upcoming events in Nairobi, Kenya, by date: " ~ EVENTS.dated|rejectattr('computed')|list|length ~ " concerts, races, shows and fairs with times, venues and tickets, each checked by a person." %}
@@ -143,6 +143,11 @@
 							{% for event in month.events %}{{ event_card(event) }}{% endfor %}
 						</ul>
 					</section>
+					{% if first_month and PUSH_LIVE %}
+						{% with line_topic='events', line_from='events', line_title="Hear what's on in Nairobi.", line_text='A short notification now and then, with the best of the week. You can turn it off any time.' %}
+							{% include "_blocks/pushLine.html" %}
+						{% endwith %}
+					{% endif %}
 				{% endfor %}
 			{% else %}
 				<p class="tool-note">

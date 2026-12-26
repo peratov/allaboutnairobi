@@ -492,6 +492,7 @@
 				['[data-feedback-board]', '/js/feedback/board.mjs'],
 				['[data-feedback-form]', '/js/feedback/form.mjs'],
 				['[data-push-settings]', '/js/components/push-settings.mjs'],
+				['[data-push-line]', '/js/components/push-line.mjs'],
 			]) {
 				if (document.querySelector(selector)) import(module).then((loaded) => loaded.default());
 			}

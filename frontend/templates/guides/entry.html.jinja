@@ -16,6 +16,9 @@
 {% if 'insuranceChecker' in entry.body %}{% set page_styles = page_styles + ['bankfinder', 'insurance'] %}{% endif %}
 {% if '_blocks/areaFacts.html' in entry.body %}{% set page_styles = page_styles + ['area'] %}{% endif %}
 {% if NEWSLETTER_LIVE %}{% set page_styles = page_styles + ['subscribe'] %}{% endif %}
+{#- "Get a note when the passport fee changes", on a guide that quotes a figure the site watches. -#}
+{% set note = entry.body|watched_note(entry.rating_slug) if PUSH_LIVE and entry.rating_slug.startswith('guides/') else '' %}
+{% if note %}{% set page_styles = page_styles + ['push'] %}{% endif %}
 {% set metatitle = entry.title %}
 {% set metadescription = entry.description %}
 
@@ -54,6 +57,11 @@
 			</div>
 
 			{% include "_blocks/verifiedNotice.html" %}
+			{% if note %}
+				{% with line_topic='rules', line_from='guide', line_title='Get a note when ' ~ note ~ '.', line_text='A short notification when a tax, fee or rule in our guides changes. Rarely, and you can turn it off any time.' %}
+					{% include "_blocks/pushLine.html" %}
+				{% endwith %}
+			{% endif %}
 			{% include "_blocks/guideRating.html" %}
 			{% include "_blocks/supportGuide.html" %}
 

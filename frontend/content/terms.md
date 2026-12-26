@@ -149,8 +149,9 @@ If you would rather read it without being on a list at all, that is what
 
 You can ask this site to send notifications to your phone or computer - a new
 guide, something on this week, a new Pulse question, a fee or rule that
-changed, something new on the site - from [the notifications page](/notifications), or from the
-installed app. Nothing is sent unless you turn them on, and your browser
+changed, something new on the site - from [the notifications page](/notifications), from the
+installed app, or from a line at the end of some guides and on the events page.
+That line turns on only the one thing it names. Nothing is sent unless you turn them on, and your browser
 asks you first.
 
 - **What is kept.** What your browser gives us to reach it: an address at its

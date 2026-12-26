@@ -321,6 +321,14 @@ async function suite(name, env) {
 		await subscribe(post, broken, { platform: 'desktop' });
 		const q = await subscribe(post, quiet, { topics: ['events'] });
 		check('a browser can choose its topics', q.body.topics.join() === 'events');
+		const line = browser();
+		const l1 = await subscribe(post, line, { topics: ['rules'], from: 'guide' });
+		check('the line on a guide turns on its one topic', l1.body.topics.join() === 'rules');
+		const l2 = await post('topics', { endpoint: line.subscription.endpoint, auth: line.subscription.keys.auth, topics: ['rules', 'events'] });
+		check('and the line on the events page adds its own', l2.body.topics?.join() === 'rules,events' || l2.body.topics?.join() === 'events,rules', JSON.stringify(l2.body));
+		const counted = await store.get('push_days', localDay());
+		check('each is counted by where it came from', counted?.from?.guide === 1, JSON.stringify(counted?.from));
+		await post('unsubscribe', { endpoint: line.subscription.endpoint, auth: line.subscription.keys.auth });
 		check('choosing no topic at all is refused', (await subscribe(post, browser(), { topics: [] })).status === 400);
 		check('an unknown topic is dropped, not stored', (await subscribe(post, browser(), { topics: ['events', 'casino'] })).body.topics.join() === 'events');
 		check('a subscription at a host that is not a push service is refused', (await post('subscribe', { subscription: { ...reader.subscription, endpoint: 'https://example.com/x' } })).status === 400);

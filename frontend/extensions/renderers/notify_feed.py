@@ -29,6 +29,7 @@ from ursus.renderers import Renderer
 from extensions.context_processors.collections import entries_in_collection
 from extensions.functions import to_count, to_number, to_percent, to_shillings, to_usd
 from extensions.release import build_date, is_released
+from extensions.watched_figures import waits as _waits
 
 logger = logging.getLogger(__name__)
 
@@ -66,12 +67,6 @@ def _page_exists(url: str) -> bool:
         or (config.templates_path / stem / "index.html.jinja").exists()
         or _is_collection(stem)
     )
-
-
-def _waits(url: str) -> bool:
-    """A guide that exists but has a later publish_on: what points to it waits."""
-    stem = str(url).split("#")[0].split("?")[0].lstrip("/")
-    return (config.content_path / f"{stem}.md").exists() and not is_released(stem)
 
 
 def _is_collection(stem: str) -> bool:
@@ -193,8 +188,12 @@ class Messages:
         out = []
         for group in self.data.get("figures") or []:
             where = group.get("id") or "a figure group with no id"
+            if _waits(group.get("url", "")):
+                continue
             if not _page_exists(str(group.get("url", ""))):
                 self.bad(where, f"there is no page at {group.get('url')}")
+            if not str(group.get("thing") or "").strip():
+                self.bad(where, "needs `thing`, for \"Get a note when ... changes\"")
             for figure in group["watch"]:
                 name = figure["constant"]
                 if name not in self.context:
