@@ -66,6 +66,7 @@ export default function initializePulse() {
 		whereText: page.querySelector('[data-pulse-where-text]'),
 		stats: page.querySelector('[data-pulse-stats]'),
 		mapcard: $('.pulse-mapcard'),
+		ask: $('.pulse-ask'),
 		mapTitle: $('#pulse-map-title'),
 		qnames: [...root.querySelectorAll('[data-pulse-qname]')],
 		list: $('[data-pulse-list]'),
@@ -150,9 +151,9 @@ export default function initializePulse() {
 		return next.id === state.current?.id ? null : choose(next.id);
 	}
 
-	/** The map and its question at the top of the screen, under the header. */
+	/** The question at the top of the screen, under the header. */
 	function showMap() {
-		els.mapcard?.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
+		(els.ask || els.mapcard)?.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
 	}
 
 	// "Question 2 of 8", either side of it the one before and after, and the
@@ -254,7 +255,7 @@ export default function initializePulse() {
 	async function pick(id) {
 		await Promise.all([closeList({ restore: false }), choose(id)]);
 		showMap();
-		els.qbar.querySelector('[data-focus="answer"], #pulse-map-title')?.focus({ preventScroll: true });
+		els.qbar.querySelector('#pulse-map-title')?.focus({ preventScroll: true });
 	}
 
 	// --- the bar at the thumb, while the counts are read ---
@@ -273,12 +274,14 @@ export default function initializePulse() {
 		const dock = els.dock;
 		if (!dock) return;
 		const q = state.current;
-		const show = Boolean(q) && single.matches && !inView.has('bar') && ['map', 'city', 'table'].some((k) => inView.has(k)) && !dialogOpen();
+		// Not over the table: it is read row by row down the screen, the bar
+		// covered the rows being read, and the table's own heading names the
+		// question.
+		const show = Boolean(q) && single.matches && !inView.has('bar') && !inView.has('table') && ['map', 'city'].some((k) => inView.has(k)) && !dialogOpen();
 		dock.hidden = false;
 		dock.classList.toggle('is-shown', show);
 		dock.inert = !show;
 		dock.setAttribute('aria-hidden', String(!show));
-		document.querySelector('.support-float')?.classList.toggle('is-yielding', show);
 		if (!q) return;
 		const at = position();
 		els.dockLabel.textContent = at >= 0 && state.live.length > 1 ? `On the map · ${at + 1} of ${state.live.length}` : isLive(q) ? 'On the map' : 'On the map · closed';
@@ -314,7 +317,7 @@ export default function initializePulse() {
 		single.addEventListener?.('change', drawDock);
 		els.dockNow.addEventListener('click', () => {
 			showMap();
-			els.qbar.querySelector('[data-focus="answer"], #pulse-map-title')?.focus({ preventScroll: true });
+			els.qbar.querySelector('#pulse-map-title')?.focus({ preventScroll: true });
 		});
 		for (const button of els.dockSteps) {
 			button.addEventListener('click', async () => {
@@ -340,15 +343,17 @@ export default function initializePulse() {
 	// twenty-second refresh neither re-reads it to a screen reader nor drops a
 	// keyboard user's place.
 
-	function answerNow() {
+	function answerNow(option = null) {
 		const q = state.current;
 		if (!q || !isLive(q)) return;
 		openPulseCard({
 			question: q,
+			option,
 			pool: state.live,
 			min: data.min,
 			why: 'page',
 			paused: state.paused,
+			districts: state.districts,
 			// "Next question" in the card moves the map along with it.
 			onShow: (shown) => { if (shown.id !== state.current?.id) choose(shown.id, { quiet: false }); },
 		});
@@ -379,14 +384,41 @@ export default function initializePulse() {
 				]),
 				element('h2', { class: 'pulse-qbar-text', id: 'pulse-map-title', tabindex: '-1', text: q.text }),
 				q.context ? element('p', { class: 'pulse-qbar-context', text: q.context }) : null,
+				// The question is a poll, answered where it is read: every answer
+				// is a row that is also the button, and once Nairobi has enough
+				// votes the same rows carry the city's shares. Tapping one opens
+				// the card past the question - to the count, or to where the
+				// reader is the first time.
+				element('p', { class: 'pulse-poll-prompt', text: !live ? 'Closed. This is how Nairobi answered.'
+					: state.paused ? 'Voting is paused. This is how Nairobi has answered so far.'
+						: chosen ? `You said ${chosen.label}. Tap another answer to change it.` : 'Tap your answer.' }),
+				element('div', { class: `pulse-poll${city.shown ? ' has-results' : ''}`, role: 'group', 'aria-label': 'Answers' }, q.options.map((o, i) => {
+					const s = city.shares[i];
+					const yours = mine === o.id;
+					const attributes = { class: `pulse-poll-row tone-${toneOf(q, i)}${yours ? ' is-yours' : ''}` };
+					const inner = [
+						element('span', { class: 'pulse-poll-fill', 'aria-hidden': 'true', style: `width: ${city.shown ? Math.round(s.share * 100) : 0}%` }),
+						element('span', { class: 'pulse-poll-label' }, [
+							element('span', { class: 'pulse-poll-mark', 'aria-hidden': 'true', text: yours ? '✓' : '' }),
+							element('span', { text: o.label }),
+						]),
+						city.shown ? element('span', { class: 'pulse-poll-value' }, [element('strong', { text: pct(s.share) }), element('span', { text: count(s.count) })]) : null,
+					];
+					return live && !state.paused
+						? element('button', {
+							type: 'button',
+							...attributes,
+							'data-focus': `opt-${o.id}`,
+							'aria-pressed': String(yours),
+							'aria-label': `${o.label}${city.shown ? `, ${pct(s.share)} of Nairobi` : ''}${yours ? ', your answer' : ''}`,
+							onclick: () => answerNow(o),
+						}, inner)
+						: element('div', attributes, inner);
+				})),
+				!city.shown ? element('p', { class: 'pulse-poll-wait', text: city.total
+					? `${plural(city.total, 'vote', 'votes')} so far. Nairobi's answer shows at ${data.min}.`
+					: `No votes yet. Nairobi's answer shows at ${data.min}.` }) : null,
 				element('div', { class: 'pulse-qbar-row' }, [
-					live && !state.paused ? element('button', {
-						type: 'button',
-						class: `pulse-button${chosen ? '' : ' is-primary'}`,
-						'data-focus': 'answer',
-						text: chosen ? `You said: ${chosen.label} · Change` : 'Add your answer',
-						onclick: answerNow,
-					}) : null,
 					element('span', { class: 'pulse-qbar-meta', text: live
 						? `${plural(city.total, 'vote', 'votes')}${q.closes_at ? ` · closes ${shortDate(q.closes_at)}` : ''}`
 						: `Closed ${shortDate(q.closed_at || q.closes_at)} · ${plural(city.total, 'vote', 'votes')}` }),
@@ -530,7 +562,7 @@ export default function initializePulse() {
 	const svg = els.paths[0]?.ownerSVGElement;
 	const zoomBox = $('[data-pulse-zoom]');
 	const fullBox = svg?.getAttribute('viewBox');
-	// Constituencies to leave out of a "city centre" view. Greater Accra needed
+	// Constituencies to leave out of a "city centre" view. Nairobi needed
 	// one - its rural districts made the region too wide to tap on a phone - but
 	// Nairobi's 17 constituencies fit a phone screen whole, so the set is empty
 	// and the zoom buttons stay hidden. Add ids here to bring them back.
@@ -576,12 +608,7 @@ export default function initializePulse() {
 		const city = cityView(q, state.results);
 		els.city.hidden = false;
 		const body = [];
-		if (!city.shown) {
-			body.push(element('p', { class: 'pulse-city-wait' }, [
-				element('strong', { text: plural(city.total, 'vote', 'votes') }),
-				element('span', { text: ` so far. Nairobi's answer shows at ${data.min}.` }),
-			]));
-		} else {
+		if (city.shown) {
 			if (q.kind === 'scale' && city.mood !== null) {
 				const position = Math.round((city.mood + 1) * 50);
 				body.push(element('div', { class: 'pulse-gauge' }, [
@@ -590,15 +617,13 @@ export default function initializePulse() {
 					element('p', { class: 'pulse-gauge-ends' }, [element('span', { text: q.options[q.options.length - 1].label }), element('span', { text: q.options[0].label })]),
 				]));
 			}
-			body.push(element('ul', { class: 'pulse-bars is-large' }, city.shares.map((s, i) => element('li', { class: `pulse-bar tone-${toneOf(q, i)}${state.votes[q.id] === s.id ? ' is-yours' : ''}` }, [
-				element('span', { class: 'pulse-bar-label', text: s.label }),
-				element('span', { class: 'pulse-bar-track' }, [element('span', { class: 'pulse-bar-fill', style: `width: ${Math.round(s.share * 100)}%` })]),
-				element('span', { class: 'pulse-bar-value' }, [element('strong', { text: pct(s.share) }), element('span', { text: ` ${count(s.count)}` })]),
-			]))));
-			body.push(element('p', { class: 'pulse-note', text: `${plural(city.total, 'vote', 'votes')} from ${plural(city.districtsHeard, 'district', 'districts')}; ${count(city.districtsShown)} with enough to show on the map.` }));
+			// The shares themselves are on the question, where they are answered.
+			body.push(element('p', { class: 'pulse-note', text: `${plural(city.total, 'vote', 'votes')} from ${plural(city.districtsHeard, 'constituency', 'constituencies')}; ${count(city.districtsShown)} with enough to show on the map.${state.results?.self ? ` ${count(state.results.self)} chose their district from the list rather than sharing their location.` : ''}` }));
 		}
 		els.cityBody.replaceChildren(...body);
 		const notes = insights(q, views(), city, names);
+		// Nothing to say beyond the poll itself: no section.
+		if (!city.shown && !notes.length) { els.city.hidden = true; return; }
 		els.insights.hidden = !notes.length;
 		els.insights.replaceChildren(...notes.map((n) => element('li', {}, [
 			element('button', { type: 'button', class: `pulse-insight is-${n.kind}`, onclick: () => { select(n.district); els.map?.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'center' }); } }, [
@@ -618,7 +643,12 @@ export default function initializePulse() {
 		els.table.replaceChildren(...rows.map((v) => element('tr', { 'data-district': v.id, class: v.id === state.selected ? 'is-selected' : '' }, [
 			element('th', { scope: 'row' }, [element('button', { type: 'button', class: 'pulse-link', text: short(v.id), onclick: () => { select(v.id); els.map?.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'center' }); } })]),
 			element('td', { class: 'numeric', text: count(v.total) }),
-			element('td', { text: !v.total ? '' : !v.shown ? `${count(v.needs)} more to show` : v.leading.tie ? 'Tied' : `${v.leading.label} ${pct(v.leading.share)}` }),
+			element('td', { class: 'pulse-table-answer' }, !v.total ? [] : !v.shown
+				? [element('span', { class: 'pulse-table-wait', text: `${count(v.needs)} more to show` })]
+				: [
+					element('span', { class: 'pulse-split', 'aria-hidden': 'true' }, v.shares.filter((s) => s.share > 0).map((s) => element('span', { class: `tone-${toneOf(q, q.options.findIndex((o) => o.id === s.id))}`, style: `width: ${(s.share * 100).toFixed(1)}%`, title: `${s.label} ${pct(s.share)}` }))),
+					element('span', { text: v.leading.tie ? 'Tied' : `${v.leading.label} ${pct(v.leading.share)}` }),
+				]),
 			element('td', { class: 'numeric', text: v.perHundredThousand && v.total ? count(Math.round(v.perHundredThousand)) : '' }),
 		])));
 	}
@@ -709,6 +739,8 @@ export default function initializePulse() {
 			state.live = answer.live || [];
 			state.closed = answer.closed || [];
 			state.paused = answer.paused || null;
+			state.districts = answer.districts || null;
+			const arriving = !state.loaded;
 			state.loaded = true;
 			const wanted = /^#q=([a-z0-9]+)$/.exec(location.hash)?.[1];
 			const keep = state.current && allQuestions().find((q) => q.id === state.current.id);
@@ -720,6 +752,9 @@ export default function initializePulse() {
 				// Asking is the card's job; arriving here is for looking.
 				const first = [...state.live].sort((a, b) => (b.total || 0) - (a.total || 0))[0] || state.closed[0];
 				await choose(wanted || first?.id, { quiet: !wanted });
+				// Arriving on a shared link to an open question this browser has not
+				// answered: the link was sent to be answered, so the card opens.
+				if (arriving && wanted && state.current?.id === wanted && isLive(state.current) && !state.votes[wanted] && !state.paused) answerNow();
 			}
 		} catch (error) {
 			els.qbar.replaceChildren(element('div', { class: 'pulse-qbar-inner' }, [
@@ -727,6 +762,8 @@ export default function initializePulse() {
 				element('p', { text: error.code === 'not-configured' ? 'The first questions are on their way.' : error.message }),
 				error.code === 'not-configured' ? null : element('button', { type: 'button', class: 'pulse-button', text: 'Try again', onclick: loadQuestions }),
 			]));
+		} finally {
+			page.classList?.add('is-drawn'); // lets go of the heights held for the first answer
 		}
 	}
 
@@ -759,7 +796,7 @@ export default function initializePulse() {
 
 	async function share(q) {
 		const url = `${location.origin}${location.pathname}#q=${q.id}`;
-		const text = `${q.text} - vote from anywhere in Nairobi, and see how every constituency answers.`;
+		const text = `${q.text} Answer for your part of Nairobi and see how every constituency answers:`;
 		try {
 			if (navigator.share) {
 				await navigator.share({ title: 'Nairobi Pulse', text, url });

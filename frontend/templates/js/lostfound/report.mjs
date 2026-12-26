@@ -31,7 +31,7 @@ function build() {
 	const { limits } = vocab();
 
 	const kind = chips({ name: 'kind', label: 'Did you lose it or find it?', options: [['lost', 'I lost something'], ['found', 'I found something']], value: startKind, variant: 'kinds' });
-	const category = chips({ name: 'category', label: 'What kind of thing?', options: categoryOptions(), variant: 'tiles' });
+	const category = chips({ name: 'category', label: 'What kind of thing?', options: categoryOptions(), variant: 'tiles', icons: true });
 	const title = field({ name: 'title', label: 'What is it?', required: true, max: limits.titleMax, placeholder: 'e.g. Black Samsung A54 in a blue case' });
 	const details = field({ name: 'details', label: 'Describe it', multiline: true, max: limits.detailsMax });
 	const when = field({ name: 'happened_on', label: 'When?', type: 'date', value: todayIso() });
@@ -72,7 +72,7 @@ function build() {
 		const docs = category.value() === 'documents';
 		tip.hidden = !docs;
 		tip.textContent = found
-			? 'Found an ID card? Hand it to the nearest police station or NIA office as well, and list it by the name on it only - never the number.'
+			? 'Found an ID card? Hand it to the nearest police station or Huduma Centre as well, and list it by the name on it only - never the number.'
 			: 'Lost an ID? Report it to the police too: replacing a national ID, Maisha Card, passport or licence starts with a police abstract.';
 		submit.textContent = found ? 'List what I found' : 'List what I lost';
 		when.node.querySelector('label').textContent = found ? 'When did you find it?' : 'When did you lose it?';
@@ -236,9 +236,6 @@ function build() {
 	refresh();
 	root.replaceChildren(form);
 	go(0);
-	// The coffee button would sit on the pinned Next button; it steps aside,
-	// the way it does for the rating prompt.
-	document.querySelector('.support-float')?.classList.add('is-yielding');
 }
 
 function done({ ref, manage, matches }, kind) {

@@ -12,20 +12,44 @@
 // transform and opacity, and off entirely under prefers-reduced-motion.
 // =============================================================================
 
+// Found's tint, beside laterite's --c-highlight-soft. Forest at a strength
+// that reads on the cream card and on the dark one.
+:root { --lf-found-soft: rgba(24, 92, 60, 0.11); }
+
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) { --lf-found-soft: rgba(92, 190, 140, 0.16); }
+}
+
+:root[data-theme="dark"] { --lf-found-soft: rgba(92, 190, 140, 0.16); }
+
 // --- the two ways in --------------------------------------------------------------
+
+// The heading and intro on one side, the two ways in on the other, from 60rem.
+.lf-hero {
+	display: grid;
+	gap: var(--m) var(--xl);
+	margin-bottom: var(--l);
+
+	.page-intro { margin-bottom: var(--m); }
+}
+
+@media (min-width: 60rem) {
+	.lf-hero { grid-template-columns: minmax(0, 1.25fr) minmax(19rem, 1fr); align-items: center; }
+	.lf-hero .lf-actions { grid-template-columns: 1fr; margin: 0; }
+}
 
 .lf-actions {
 	display: grid;
 	grid-template-columns: repeat(2, minmax(0, 1fr));
-	gap: var(--m);
-	margin: var(--l) 0;
+	gap: var(--s);
 }
 
 .lf-action {
 	display: flex;
-	flex-direction: column;
-	gap: 0.2rem;
-	padding: var(--m) var(--l);
+	align-items: center;
+	gap: var(--m);
+	min-height: 5rem;
+	padding: var(--m);
 	text-decoration: none;
 	border-radius: var(--b-radius);
 	box-shadow: 0 2px 0 rgba(0, 0, 0, 0.12);
@@ -35,16 +59,66 @@
 	// turned the text the visited purple on the fill once the form had been opened.
 	&, &:link, &:visited, &:hover { color: var(--c-bg-on-accent); }
 
-	strong { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; line-height: 1.2; color: inherit; }
-	span { font-size: 0.95rem; font-weight: 500; line-height: 1.45; color: inherit; }
+	strong { display: block; font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; line-height: 1.2; color: inherit; }
+	.lf-action-text > span { display: block; margin-top: 0.15rem; font-size: 0.95rem; font-weight: 500; line-height: 1.4; color: inherit; opacity: 0.92; }
 
 	&:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18); filter: brightness(1.05); }
+	&:hover .lf-action-go { transform: translateX(3px); }
 	&:active { transform: translateY(0); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.12); }
 	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 3px; }
 }
 
+.lf-action-mark {
+	display: grid;
+	flex: none;
+	place-items: center;
+	width: 3rem;
+	height: 3rem;
+	background: rgba(255, 255, 255, 0.16);
+	border-radius: 50%;
+
+	svg { width: 1.55rem; height: 1.55rem; }
+}
+
+.lf-action-text { flex: 1 1 auto; min-width: 0; }
+.lf-action-go { flex: none; font-size: 1.2rem; transition: transform 160ms ease; }
+
 .lf-action-lost { background: var(--c-laterite); }
 .lf-action-found { background: var(--c-forest); }
+
+// The counts under the intro: a quiet row, each a number and its words.
+.lf-stats {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--xs) var(--s);
+	min-height: 2.6rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+
+	> li > * {
+		display: inline-flex;
+		align-items: baseline;
+		gap: 0.35rem;
+		min-height: 2.6rem;
+		padding: 0.45rem 0.85rem;
+		font: inherit;
+		font-size: 0.95rem;
+		color: var(--c-text-light);
+		background: var(--c-bg-widget);
+		border: 1px solid var(--c-border);
+		border-radius: 2rem;
+	}
+
+	button { cursor: pointer; transition: border-color 160ms ease; }
+	button:hover { border-color: var(--c-border-strong); }
+	button:focus-visible { outline: 2px solid var(--c-highlight); outline-offset: 2px; }
+	strong { font-size: 1.1rem; font-variant-numeric: tabular-nums; color: var(--c-text-heading); }
+	.is-lost strong { color: var(--c-laterite); }
+	.is-found strong, .is-home strong { color: var(--c-forest); }
+	.lf-stat-short { display: none; }
+	&.is-ready > li { animation: lf-rise 260ms ease both; }
+}
 
 // --- filters ---------------------------------------------------------------------------
 
@@ -54,7 +128,6 @@
 	margin-bottom: var(--m);
 }
 
-.lf-filter-pair,
 .lf-pair {
 	display: grid;
 	grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -141,7 +214,7 @@
 
 	input { position: absolute; opacity: 0; pointer-events: none; }
 
-	span {
+	> span {
 		display: inline-flex;
 		align-items: center;
 		min-height: 2.75rem;
@@ -153,7 +226,7 @@
 		transition: background 160ms ease, color 160ms ease, border-color 160ms ease, transform 120ms ease;
 	}
 
-	&:active span { transform: scale(0.97); }
+	&:active > span { transform: scale(0.97); }
 
 	input:checked + span { color: var(--c-bg-page); background: var(--c-text-heading); border-color: var(--c-text-heading); font-weight: 600; }
 	input:focus-visible + span { outline: 2px solid var(--c-highlight); outline-offset: 2px; }
@@ -226,42 +299,107 @@
 
 .lf-list {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
 	gap: var(--s);
 	margin: 0;
 	padding: 0;
 	list-style: none;
 }
 
+.lf-icon {
+	display: inline-grid;
+	flex: none;
+	place-items: center;
+	width: 1.1em;
+	height: 1.1em;
+
+	svg { width: 100%; height: 100%; }
+}
+
+// A card: the thing's picture in its kind's colour, then what, where and when.
 .lf-card {
-	display: flex;
-	flex-direction: column;
-	gap: 0.3rem;
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	gap: var(--m);
 	height: 100%;
-	padding: var(--m) var(--m) calc(var(--m) * 1.1);
+	padding: var(--m);
 	color: inherit;
 	text-decoration: none;
 	background: var(--c-bg-page);
 	border: 1px solid var(--c-border);
-	border-inline-start: 4px solid var(--c-border-strong);
 	border-radius: var(--b-radius);
 	transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
 
 	&:hover { border-color: var(--c-border-strong); transform: translateY(-2px); box-shadow: 0 8px 22px rgba(20, 14, 8, 0.1); }
 	&:active { transform: translateY(0); }
 	&:focus-visible { outline: 2px solid var(--c-highlight); outline-offset: 2px; }
-	&.is-done { opacity: 0.7; }
+	&.is-done { opacity: 0.72; }
+	&.is-done .lf-card-art { filter: grayscale(1); }
 }
 
-.lf-card-lost { border-inline-start-color: var(--c-laterite); }
-.lf-card-found { border-inline-start-color: var(--c-forest); }
+.lf-card-art {
+	display: grid;
+	place-items: center;
+	width: 3.25rem;
+	height: 3.25rem;
+	border-radius: 0.9rem;
 
-.lf-card-top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s); font-size: 0.875rem; color: var(--c-text-light); }
-.lf-card-title { margin-top: 0.1rem; font-family: var(--font-heading); font-size: 1.18rem; line-height: 1.3; color: var(--c-text-heading); }
-.lf-card-where,
-.lf-card-when { font-size: 0.95rem; line-height: 1.45; color: var(--c-text-light); }
-.lf-card-held { font-size: 0.9rem; font-weight: 600; color: var(--c-forest); }
-.lf-card-status { font-weight: 600; }
+	.lf-icon { width: 1.75rem; height: 1.75rem; }
+	.lf-card-lost & { color: var(--c-laterite); background: var(--c-highlight-soft); }
+	.lf-card-found & { color: var(--c-forest); background: var(--lf-found-soft); }
+}
+
+.lf-card-body { display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+.lf-card-top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--xs) var(--s); font-size: 0.875rem; color: var(--c-text-light); }
+.lf-card-title { font-family: var(--font-heading); font-size: 1.15rem; line-height: 1.3; color: var(--c-text-heading); overflow-wrap: anywhere; }
+
+.lf-card-line,
+.lf-card-when {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.35rem;
+	font-size: 0.95rem;
+	line-height: 1.4;
+	color: var(--c-text-light);
+
+	.lf-icon { margin-top: 0.12rem; }
+}
+
+.lf-card-line > span:last-child {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+.lf-card-foot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--xs) var(--s);
+	margin-top: auto;
+	padding-top: 0.2rem;
+}
+
+.lf-card-line.is-held { font-weight: 600; color: var(--c-forest); }
+
+.lf-card-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+	padding: 0.15rem 0.6rem;
+	font-size: 0.875rem;
+	font-weight: 600;
+	border-radius: 2rem;
+}
+
+.lf-card-status { color: var(--c-text); background: var(--c-bg-widget); }
+
+// In the sheet, matches sit two to a row at most, and a little tighter.
+.lf-list.is-compact { grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.lf-list.is-compact .lf-card { padding: var(--s) var(--m); }
+.lf-list.is-compact .lf-card-art { width: 2.6rem; height: 2.6rem; .lf-icon { width: 1.4rem; height: 1.4rem; } }
 
 .lf-kind {
 	padding: 0.18rem 0.6rem;
@@ -276,8 +414,7 @@
 .lf-kind-lost { background: var(--c-laterite); }
 .lf-kind-found { background: var(--c-forest); }
 
-.lf-empty,
-.lf-loading { color: var(--c-text-light); }
+.lf-empty { color: var(--c-text-light); }
 
 .lf-notice {
 	padding: var(--m);
@@ -297,7 +434,7 @@
 
 .lf-places {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+	grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
 	gap: var(--s);
 	margin: var(--m) 0;
 	padding: 0;
@@ -305,29 +442,114 @@
 }
 
 .lf-place {
-	display: flex;
-	flex-direction: column;
-	gap: 0.15rem;
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr) auto;
+	align-items: center;
+	gap: var(--m);
+	height: 100%;
 	padding: var(--m);
 	color: inherit;
 	text-decoration: none;
+	background: var(--c-bg-page);
 	border: 1px solid var(--c-border);
 	border-radius: var(--b-radius);
-	background: var(--c-bg-page);
-
 	transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
 
-	strong { font-size: 1.05rem; color: var(--c-text-heading); }
-	span { font-size: 0.95rem; color: var(--c-text-light); }
 	&:hover { border-color: var(--c-forest); transform: translateY(-2px); box-shadow: 0 8px 22px rgba(20, 14, 8, 0.1); }
+	&:focus-visible { outline: 2px solid var(--c-highlight); outline-offset: 2px; }
 }
 
-.lf-place-count { font-weight: 600; color: var(--c-forest) !important; }
+.lf-place-mark {
+	display: grid;
+	place-items: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	color: var(--c-forest);
+	background: var(--lf-found-soft);
+	border-radius: 50%;
 
+	.lf-icon { width: 1.4rem; height: 1.4rem; }
+}
+
+.lf-place-text {
+	display: grid;
+	gap: 0.1rem;
+	min-width: 0;
+
+	strong { font-size: 1.05rem; line-height: 1.3; color: var(--c-text-heading); }
+	span { font-size: 0.95rem; color: var(--c-text-light); }
+}
+
+.lf-place-count {
+	display: grid;
+	justify-items: center;
+	min-width: 3rem;
+	line-height: 1.1;
+
+	strong { font-size: 1.4rem; font-variant-numeric: tabular-nums; color: var(--c-forest); }
+	span { font-size: 0.85rem; color: var(--c-text-light); }
+	&.is-none strong { color: var(--c-text-light); }
+}
+
+.js .lf-browse:not(.is-drawn) { min-height: 54rem; @media (min-width: 48rem) { min-height: 35.5rem; } @media (min-width: 64rem) { min-height: 32.5rem; } }
+
+.lf-join-card {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--s) var(--m);
+	margin-top: var(--m);
+	padding: var(--m);
+	color: inherit;
+	text-decoration: none;
+	background: var(--c-bg-widget);
+	border: 1px dashed var(--c-border-strong);
+	border-radius: var(--b-radius);
+
+	&, &:link, &:visited { color: var(--c-text); }
+	> span:nth-child(2) { display: grid; flex: 1 1 18rem; gap: 0.15rem; }
+	strong { color: var(--c-text-heading); }
+	> span:nth-child(2) > span:not(.lf-join-eyebrow) { font-size: 0.95rem; color: var(--c-text-light); }
+	&:hover { border-color: var(--c-forest); }
+	&:hover .lf-join-go { text-decoration: underline; }
+	&:focus-visible { outline: 2px solid var(--c-highlight); outline-offset: 2px; }
+}
+
+.lf-join-mark { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; color: var(--c-text-heading); svg { width: 1.6rem; height: 1.6rem; } }
+.lf-join-go { font-weight: 600; color: var(--c-text-link); }
+
+// The safety rules: each a card with its mark, two or three to a row.
 .lf-rules {
-	padding-inline-start: 1.1rem;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+	gap: var(--s);
+	margin: var(--m) 0;
+	padding: 0;
+	list-style: none;
 
-	li { margin-bottom: var(--s); }
+	li {
+		padding: var(--m);
+		font-size: 0.98rem;
+		line-height: 1.55;
+		background: var(--c-bg-page);
+		border: 1px solid var(--c-border);
+		border-radius: var(--b-radius);
+	}
+
+	strong { display: block; margin-bottom: 0.2rem; color: var(--c-text-heading); }
+}
+
+.lf-rule-mark {
+	display: grid;
+	place-items: center;
+	width: 2.5rem;
+	height: 2.5rem;
+	margin-bottom: var(--s);
+	color: var(--c-forest);
+	background: var(--lf-found-soft);
+	border-radius: 50%;
+
+	svg { width: 1.3rem; height: 1.3rem; }
 }
 
 .lf-crumb { margin: 0 0 var(--s); font-size: var(--f-s); }
@@ -388,17 +610,6 @@ html.lf-sheet-open { overflow: hidden; }
 	cursor: pointer;
 
 	&:hover { background: var(--c-bg-widget); }
-}
-
-.lf-facts {
-	display: grid;
-	grid-template-columns: auto 1fr;
-	gap: var(--xs) var(--m);
-	margin: var(--m) 0;
-	font-size: 1rem;
-
-	dt { font-weight: 600; color: var(--c-text-light); }
-	dd { margin: 0; }
 }
 
 .lf-details { white-space: pre-line; font-size: 1.02rem; line-height: 1.6; }
@@ -480,9 +691,6 @@ html.lf-sheet-open { overflow: hidden; }
 // --- a phone -------------------------------------------------------------------------------------
 
 @media (max-width: 40rem) {
-	.lf-actions { gap: var(--s); }
-	.lf-action { padding: var(--m); strong { font-size: 1.15rem; } span { font-size: 0.9rem; } }
-
 	.lf-list,
 	.lf-places { grid-template-columns: 1fr; }
 
@@ -514,7 +722,6 @@ html.lf-sheet-open { overflow: hidden; }
 }
 
 @media (max-width: 22rem) {
-	.lf-filter-pair,
 	.lf-pair { grid-template-columns: 1fr; }
 }
 
@@ -544,7 +751,9 @@ html.lf-sheet-open { overflow: hidden; }
 
 .lf-progress-steps {
 	display: grid;
-	grid-template-columns: repeat(4, minmax(0, 1fr));
+	// As many columns as steps: the report form has four, joining three.
+	grid-auto-flow: column;
+	grid-auto-columns: minmax(0, 1fr);
 	margin: var(--s) 0 0;
 	padding: 0;
 	list-style: none;
@@ -552,6 +761,22 @@ html.lf-sheet-open { overflow: hidden; }
 	li { display: flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; color: var(--c-text-light); }
 	li.is-current { color: var(--c-text-heading); font-weight: 650; }
 	li.is-done { color: var(--c-forest); }
+
+	// On the narrowest phones the names ran into each other: only the step
+	// being filled in is named, the others kept for screen readers.
+	@media (max-width: 26rem) {
+		display: flex;
+		justify-content: space-between;
+
+		li:not(.is-current) .lf-progress-label {
+			position: absolute;
+			width: 1px;
+			height: 1px;
+			overflow: hidden;
+			clip: rect(0 0 0 0);
+			white-space: nowrap;
+		}
+	}
 }
 
 .lf-progress-dot {
@@ -593,12 +818,12 @@ html.lf-sheet-open { overflow: hidden; }
 
 .lf-step-nav {
 	position: sticky;
-	bottom: 0;
+	bottom: var(--app-bar);
 	z-index: 2;
 	display: flex;
 	gap: var(--s);
 	margin-top: var(--l);
-	padding: var(--s) 0 calc(var(--s) + env(safe-area-inset-bottom));
+	padding: var(--s) 0 calc(var(--s) + var(--foot-pad));
 	background: linear-gradient(to bottom, transparent, var(--c-bg-page) 30%);
 
 	.lf-back { flex: 0 0 auto; }
@@ -620,7 +845,7 @@ html.lf-sheet-open { overflow: hidden; }
 
 // Lost or found: two big tiles in their own colours.
 .lf-chips.is-kinds .lf-chip-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s); }
-.lf-chips.is-kinds .lf-chip span {
+.lf-chips.is-kinds .lf-chip > span {
 	justify-content: center;
 	width: 100%;
 	min-height: 3.4rem;
@@ -633,7 +858,7 @@ html.lf-sheet-open { overflow: hidden; }
 
 // What kind of thing: an even grid of tiles, quick to scan and to hit.
 .lf-chips.is-tiles .lf-chip-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: var(--s); }
-.lf-chips.is-tiles .lf-chip span {
+.lf-chips.is-tiles .lf-chip > span {
 	justify-content: center;
 	width: 100%;
 	min-height: 3.1rem;
@@ -759,3 +984,991 @@ html.lf-sheet-open { overflow: hidden; }
 	.lf-card, .lf-place, .lf-action, .lf-sheet, .lf-sheet::backdrop, .lf-progress-fill { transition: none !important; }
 	.lf-card:hover, .lf-place:hover, .lf-action:hover { transform: none; }
 }
+
+// =============================================================================
+// The hub's filters and the listing sheet, redesigned in 2026-10
+// =============================================================================
+
+// Show, search and where on one bar; the kinds of thing as a row of chips.
+.lf-filter-bar {
+	display: grid;
+	grid-template-columns: minmax(15rem, auto) minmax(0, 1fr) minmax(11rem, 15rem);
+	gap: var(--s);
+}
+
+.lf-search,
+.lf-where {
+	position: relative;
+	display: flex;
+	align-items: center;
+	margin: 0;
+
+	> .lf-icon { position: absolute; left: 0.85rem; width: 1.15rem; height: 1.15rem; color: var(--c-text-light); pointer-events: none; }
+
+	input,
+	select {
+		width: 100%;
+		min-height: 2.75rem;
+		padding-inline-start: 2.5rem;
+		font-size: 1rem;
+	}
+}
+
+.lf-cats {
+	display: flex;
+	gap: var(--xs);
+	margin-top: var(--s);
+	padding-bottom: 0.2rem;
+	overflow-x: auto;
+	scrollbar-width: thin;
+	scroll-snap-type: x proximity;
+	// On a phone the row bleeds to the screen's edges with padding to match;
+	// without this the snap pulled the first chip flush to the edge.
+	scroll-padding-inline: var(--m);
+}
+
+.lf-cat {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	gap: 0.4rem;
+	min-height: 2.6rem;
+	padding: 0 0.95rem 0 0.75rem;
+	font: inherit;
+	font-size: 0.95rem;
+	color: var(--c-text);
+	white-space: nowrap;
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border);
+	border-radius: 2rem;
+	cursor: pointer;
+	scroll-snap-align: start;
+	transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+
+	.lf-icon { width: 1.2rem; height: 1.2rem; color: var(--c-text-light); }
+	&:hover { border-color: var(--c-border-strong); }
+	&:focus-visible { outline: 2px solid var(--c-highlight); outline-offset: 2px; }
+	&[aria-pressed="true"] { color: var(--c-bg-page); background: var(--c-text-heading); border-color: var(--c-text-heading); font-weight: 600; }
+	&[aria-pressed="true"] .lf-icon { color: inherit; }
+}
+
+.lf-count {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--s);
+	margin: var(--m) 0 var(--s);
+	font-size: 0.95rem;
+	font-weight: 600;
+	color: var(--c-text-light);
+}
+
+.lf-empty-state { text-align: center; }
+.lf-empty-mark { width: 3rem; height: 3rem; margin: 0 auto var(--s); color: var(--c-text-light); }
+
+// One listing.
+.lf-sheet-head { align-items: center; }
+
+.lf-sheet-art {
+	display: grid;
+	flex: none;
+	place-items: center;
+	width: 3.75rem;
+	height: 3.75rem;
+	border-radius: 1rem;
+
+	.lf-icon { width: 2rem; height: 2rem; }
+	.lf-sheet-lost & { color: var(--c-laterite); background: var(--c-highlight-soft); }
+	.lf-sheet-found & { color: var(--c-forest); background: var(--lf-found-soft); }
+}
+
+.lf-sheet-name { flex: 1 1 auto; min-width: 0; }
+.lf-sheet-name h2 { overflow-wrap: anywhere; }
+
+.lf-sheet-facts {
+	display: grid;
+	gap: var(--s);
+	margin: var(--m) 0;
+	padding: var(--m);
+	list-style: none;
+	background: var(--c-bg-widget);
+	border-radius: var(--b-radius);
+
+	li { display: flex; align-items: flex-start; gap: var(--s); font-size: 1rem; line-height: 1.45; }
+	li > .lf-icon { width: 1.3rem; height: 1.3rem; margin-top: 0.1rem; color: var(--c-text-light); }
+	small { display: block; font-size: 0.85rem; font-weight: 600; color: var(--c-text-light); }
+}
+
+.lf-details {
+	margin: var(--m) 0;
+	padding-inline-start: var(--m);
+	border-inline-start: 3px solid var(--c-border-strong);
+}
+
+.lf-safety {
+	display: flex;
+	gap: var(--s);
+	align-items: flex-start;
+	margin: var(--m) 0;
+	padding: var(--s) var(--m);
+	font-size: 0.95rem;
+	line-height: 1.5;
+	background: var(--lf-found-soft);
+	border-radius: var(--b-radius);
+
+	> .lf-icon { width: 1.35rem; height: 1.35rem; margin-top: 0.1rem; color: var(--c-forest); }
+	p { margin: 0; }
+}
+
+.lf-share .lf-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; .lf-icon { width: 1.2rem; height: 1.2rem; } }
+.lf-sheet-ref { margin: var(--l) 0 0; font-size: 0.9rem; color: var(--c-text-light); font-variant-numeric: tabular-nums; letter-spacing: 0.03em; }
+.lf-sheet-ref + .lf-flag { margin-top: var(--xs); }
+
+// The category tiles in the forms carry their picture above the words.
+// With a picture, a tile reads left to right like a list row.
+.lf-chips.is-tiles .lf-chip > span { gap: 0.55rem; }
+.lf-chips.is-tiles .lf-chip > span > .lf-icon + .lf-chip-text { flex: 1 1 auto; text-align: start; }
+.lf-chips.is-tiles .lf-chip > span > .lf-icon { margin-inline-start: 0.2rem; }
+.lf-chips.is-tiles .lf-chip .lf-icon { width: 1.35rem; height: 1.35rem; color: var(--c-text-light); }
+.lf-chips.is-tiles .lf-chip input:checked + span .lf-icon { color: inherit; }
+
+@media (max-width: 60rem) {
+	.lf-filter-bar { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+	.lf-filter-bar .lf-segmented { grid-column: 1 / -1; }
+}
+
+@media (max-width: 40rem) {
+	.lf-hero { margin-bottom: var(--m); }
+	.lf-actions { grid-template-columns: 1fr; }
+	.lf-action { min-height: 4.25rem; padding: var(--s) var(--m); strong { font-size: 1.12rem; } .lf-action-text > span { font-size: 0.9rem; } }
+	.lf-action-mark { width: 2.6rem; height: 2.6rem; }
+	.lf-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: var(--xs); }
+	.lf-stats > li > * { display: grid; justify-items: center; gap: 0; width: 100%; padding: 0.4rem 0.3rem; font-size: 0.85rem; border-radius: var(--b-radius); }
+	.lf-stat-long { display: none; }
+	.lf-stats .lf-stat-short { display: inline; }
+
+	.lf-filter-bar { grid-template-columns: 1fr; }
+	// Chips run to the screen's edge, where a band's padding is exactly --m.
+	.lf-cats { margin-inline: calc(var(--m) * -1); padding-inline: var(--m); }
+
+	.lf-card { gap: var(--s) var(--m); padding: var(--s) var(--m); }
+	.lf-card-art { width: 2.75rem; height: 2.75rem; border-radius: 0.75rem; .lf-icon { width: 1.5rem; height: 1.5rem; } }
+
+	.lf-sheet-art { width: 3rem; height: 3rem; .lf-icon { width: 1.6rem; height: 1.6rem; } }
+	.lf-rules { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.lf-stats.is-ready > li { animation: none; }
+}
+
+// --- the private page for one listing ---------------------------------------------------------
+
+.lf-manage-head {
+	margin-bottom: var(--l);
+	padding: var(--m) var(--l) var(--l);
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border);
+	border-radius: var(--b-radius);
+
+	.lf-sheet-head h2 { margin: var(--xs) 0 0; font-size: 1.4rem; }
+}
+
+.lf-manage-sub { margin: 0.2rem 0 0; font-size: 0.95rem; color: var(--c-text-light); }
+.lf-manage-actions { margin-bottom: 0; }
+
+// Where the listing stands, as a line with a coloured dot.
+.lf-state {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--s);
+	margin-top: var(--m);
+	padding: var(--s) var(--m);
+	background: var(--c-bg-widget);
+	border-radius: var(--b-radius);
+
+	> span:last-child { display: grid; gap: 0.1rem; font-size: 0.95rem; color: var(--c-text-light); }
+	strong { font-size: 1.05rem; color: var(--c-text-heading); }
+	&.is-open, &.is-home { background: var(--lf-found-soft); }
+	&.is-hidden { background: var(--c-highlight-soft); }
+}
+
+.lf-state-dot {
+	flex: none;
+	width: 0.7rem;
+	height: 0.7rem;
+	margin-top: 0.4rem;
+	background: var(--c-border-strong);
+	border-radius: 50%;
+
+	.is-open & { background: var(--c-forest); box-shadow: 0 0 0 4px var(--lf-found-soft); }
+	.is-home & { background: var(--c-forest); }
+	.is-hidden & { background: var(--c-laterite); }
+}
+
+.lf-manage-share {
+	display: grid;
+	gap: var(--s);
+	margin: var(--l) 0;
+	padding: var(--m);
+	border: 1px dashed var(--c-border-strong);
+	border-radius: var(--b-radius);
+
+	strong { color: var(--c-text-heading); }
+	p { margin: 0.2rem 0 0; font-size: 0.95rem; color: var(--c-text-light); }
+	.lf-share { margin: 0; }
+}
+
+.lf-claims h2 { display: flex; align-items: center; gap: var(--s); }
+
+.lf-claims-count {
+	padding: 0.1rem 0.6rem;
+	font-family: var(--font-body, inherit);
+	font-size: 0.85rem;
+	font-weight: 700;
+	color: var(--c-bg-on-accent);
+	background: var(--c-laterite);
+	border-radius: 2rem;
+}
+
+.lf-claim { background: var(--c-bg-page); }
+
+.lf-claim-head {
+	display: flex;
+	align-items: center;
+	gap: var(--s);
+	margin-bottom: var(--s);
+}
+
+.lf-claim-avatar {
+	display: grid;
+	flex: none;
+	place-items: center;
+	width: 2.4rem;
+	height: 2.4rem;
+	font-weight: 700;
+	color: var(--c-text-heading);
+	background: var(--c-bg-widget);
+	border: 1px solid var(--c-border);
+	border-radius: 50%;
+}
+
+.lf-claim-who { display: grid; flex: 1 1 auto; min-width: 0; line-height: 1.3; span { font-size: 0.9rem; color: var(--c-text-light); } }
+
+.lf-claim-status {
+	flex: none;
+	padding: 0.15rem 0.6rem;
+	font-size: 0.85rem;
+	font-weight: 600;
+	background: var(--c-bg-widget);
+	border-radius: 2rem;
+
+	&.is-new { color: var(--c-bg-on-accent); background: var(--c-laterite); }
+	&.is-good { color: var(--c-forest); background: var(--lf-found-soft); }
+	&.is-muted { color: var(--c-text-light); }
+}
+
+.lf-claim-message {
+	margin: 0 0 var(--s) !important;
+	padding: var(--s) var(--m);
+	font-size: 1rem;
+	line-height: 1.55;
+	background: var(--c-bg-widget);
+	border-radius: var(--b-radius);
+}
+
+.lf-reach,
+.lf-claim-decide {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--xs) var(--s);
+
+	.lf-secondary { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; overflow-wrap: anywhere; .lf-icon { width: 1.15rem; height: 1.15rem; } }
+}
+
+.lf-claim-decide { margin-top: var(--s); padding-top: var(--s); border-top: 1px solid var(--c-border); }
+.lf-claim-accepted { border-color: var(--c-forest); }
+
+.lf-claims-empty {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--s);
+	padding: var(--m);
+	color: var(--c-text-light);
+	background: var(--c-bg-widget);
+	border-radius: var(--b-radius);
+
+	> .lf-icon { width: 1.4rem; height: 1.4rem; margin-top: 0.1rem; }
+	p { margin: 0; }
+}
+
+// --- a place's page ----------------------------------------------------------------------------
+
+.lf-place-kind { margin: calc(var(--s) * -1) 0 var(--m); font-size: 1rem; color: var(--c-text-light); }
+
+.lf-place-top {
+	display: grid;
+	gap: 0 var(--l);
+	align-items: start;
+
+	.lf-sheet-facts { margin-top: 0; }
+	.lf-safety { margin-top: 0; }
+	.lf-sheet-facts li > span > span { overflow-wrap: anywhere; }
+}
+
+@media (min-width: 50rem) {
+	.lf-place-top { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+}
+
+@media (max-width: 40rem) {
+	.lf-manage-head { margin-inline: calc(var(--m) * -1); padding: var(--m); border-width: 1px 0; border-radius: 0; }
+	.lf-reach .lf-secondary { flex: 1 1 auto; justify-content: center; }
+}
+
+// =============================================================================
+// Places: the page that sells it, joining, the portal, the sign (2026-11)
+//
+// /lost-and-found/join is the page a business is sent to, so it argues its
+// case before it asks for anything: what a place gets, how it works, and
+// what is public and what is not, in two columns that say so in words and in
+// colour. The form keeps a preview of the public page beside it.
+// =============================================================================
+
+.lf-join-page .section { scroll-margin-top: calc(var(--h-header) + var(--m)); }
+
+.lf-pitch {
+	display: grid;
+	gap: var(--l) var(--xl);
+	align-items: center;
+
+	h1 { margin: var(--s) 0; font-size: clamp(1.9rem, 5.5vw, 2.7rem); line-height: 1.12; }
+	.page-intro { margin-bottom: var(--m); }
+	.lf-crumb { margin-bottom: var(--s); }
+}
+
+@media (min-width: 56rem) {
+	.lf-pitch { grid-template-columns: minmax(0, 1.2fr) minmax(18rem, 1fr); }
+}
+
+.lf-pitch-eyebrow,
+.lf-join-eyebrow {
+	display: inline-block;
+	margin: 0;
+	padding: 0.2rem 0.65rem;
+	font-size: 0.85rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--c-forest);
+	background: var(--lf-found-soft);
+	border-radius: 999px;
+}
+
+.lf-join-card .lf-join-eyebrow { justify-self: start; margin-bottom: 0.2rem; font-size: 0.78rem; color: var(--c-text-heading); }
+
+.lf-pitch-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--s);
+
+	a { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0 var(--l); font-size: 1.05rem; text-decoration: none; }
+}
+
+.lf-pitch-small { margin: var(--s) 0 0; font-size: 0.95rem; color: var(--c-text-light); }
+
+// The drawing of a place's page, with the sign tucked under its corner.
+.lf-mock {
+	position: relative;
+	margin: 0;
+	padding: 0 0 var(--l);
+}
+
+.lf-mock-page {
+	padding: var(--m);
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border);
+	border-radius: 14px;
+	box-shadow: 0 18px 40px rgba(20, 14, 8, 0.14);
+	transform: rotate(-1.2deg);
+
+	ul { margin: 0; padding: 0; list-style: none; }
+	p { margin: 0; }
+}
+
+.lf-mock-head {
+	display: flex;
+	align-items: center;
+	gap: var(--s);
+
+	strong { display: block; font-family: var(--font-heading); font-size: 1.1rem; line-height: 1.25; color: var(--c-text-heading); }
+	span { font-size: 0.9rem; color: var(--c-text-light); }
+}
+
+.lf-mock-mark,
+.lf-preview-mark {
+	display: grid;
+	flex: none;
+	place-items: center;
+	width: 2.6rem;
+	height: 2.6rem;
+	color: var(--c-forest);
+	background: var(--lf-found-soft);
+	border-radius: 12px;
+
+	.lf-icon { width: 1.4rem; height: 1.4rem; }
+}
+
+.lf-mock-badge,
+.lf-verified {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+	margin: var(--s) 0 0;
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: var(--c-forest);
+
+	.lf-icon { width: 1.05rem; height: 1.05rem; }
+}
+
+.lf-mock-page .lf-mock-facts {
+	display: grid;
+	gap: 0.3rem;
+	margin: var(--s) 0;
+	font-size: 0.9rem;
+
+	li { display: flex; align-items: center; gap: 0.45rem; }
+	.lf-icon { width: 1.05rem; height: 1.05rem; color: var(--c-text-light); }
+}
+
+.lf-mock-count { font-size: 0.85rem; font-weight: 700; color: var(--c-text-light); }
+
+.lf-mock-page .lf-mock-items {
+	display: grid;
+	gap: 0.4rem;
+	margin-top: 0.4rem;
+
+	li { display: flex; align-items: center; gap: 0.6rem; padding: 0.45rem; background: var(--c-bg-widget); border-radius: 10px; }
+	b { display: block; font-size: 0.92rem; color: var(--c-text-heading); }
+	small { font-size: 0.8rem; color: var(--c-text-light); }
+}
+
+.lf-mock-art {
+	display: grid;
+	flex: none;
+	place-items: center;
+	width: 2.1rem;
+	height: 2.1rem;
+	color: var(--c-forest);
+	background: var(--lf-found-soft);
+	border-radius: 8px;
+
+	.lf-icon { width: 1.15rem; height: 1.15rem; }
+}
+
+.lf-mock-sign {
+	position: absolute;
+	right: -0.4rem;
+	bottom: 0;
+	display: flex;
+	align-items: center;
+	gap: 0.55rem;
+	padding: 0.55rem 0.8rem 0.55rem 0.55rem;
+	color: #14110d;
+	background: #fff;
+	border-top: 5px solid #d39a2a;
+	border-radius: 8px;
+	box-shadow: 0 10px 26px rgba(20, 14, 8, 0.2);
+	transform: rotate(2.5deg);
+
+	b { display: block; font-size: 0.9rem; color: #14110d; }
+	small { font-size: 0.78rem; color: #4f4941; }
+}
+
+// A QR code in miniature: three finder squares on a speckle. A picture of
+// one, not one.
+.lf-mock-qr {
+	flex: none;
+	width: 2.7rem;
+	height: 2.7rem;
+	background:
+		linear-gradient(#000, #000) 0 0 / 0.85rem 0.85rem no-repeat,
+		linear-gradient(#000, #000) 100% 0 / 0.85rem 0.85rem no-repeat,
+		linear-gradient(#000, #000) 0 100% / 0.85rem 0.85rem no-repeat,
+		repeating-conic-gradient(#000 0 25%, #fff 0 50%) 0 0 / 0.5rem 0.5rem;
+	border: 3px solid #fff;
+	outline: 1px solid #ddd;
+}
+
+// Who it is for.
+.lf-kinds {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+	gap: var(--s);
+	margin: var(--m) 0 0;
+	padding: 0;
+	list-style: none;
+
+	li {
+		display: flex;
+		align-items: center;
+		gap: 0.6rem;
+		min-height: 3.25rem;
+		margin: 0;
+		padding: var(--s) var(--m);
+		font-weight: 600;
+		line-height: 1.3;
+		background: var(--c-bg-widget);
+		border-radius: var(--b-radius);
+	}
+
+	.lf-icon { flex: none; width: 1.5rem; height: 1.5rem; color: var(--c-forest); }
+}
+
+// How it works: three numbered steps.
+.lf-how {
+	display: grid;
+	gap: var(--m);
+	margin: var(--m) 0;
+	padding: 0;
+	list-style: none;
+	counter-reset: lf-how;
+
+	li {
+		position: relative;
+		display: grid;
+		align-content: start;
+		gap: 0.2rem;
+		margin: 0;
+		padding: var(--m) var(--m) var(--m) 3.6rem;
+		background: var(--c-bg-widget);
+		border-radius: var(--b-radius);
+		counter-increment: lf-how;
+
+		&::before {
+			content: counter(lf-how);
+			position: absolute;
+			top: var(--m);
+			left: var(--m);
+			display: grid;
+			place-items: center;
+			width: 2rem;
+			height: 2rem;
+			font-weight: 700;
+			color: var(--c-bg-on-accent);
+			background: var(--c-laterite);
+			border-radius: 50%;
+		}
+	}
+
+	strong { font-size: 1.08rem; color: var(--c-text-heading); }
+	span { color: var(--c-text-light); }
+}
+
+@media (min-width: 56rem) {
+	.lf-how { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.lf-how-check {
+	display: flex;
+	gap: var(--s);
+	align-items: flex-start;
+	margin: 0;
+	padding: var(--m);
+	border-inline-start: 4px solid var(--c-forest);
+	background: var(--lf-found-soft);
+	border-radius: var(--b-radius);
+
+	> .lf-icon { flex: none; width: 1.5rem; height: 1.5rem; margin-top: 0.1rem; color: var(--c-forest); }
+}
+
+// Public and private, side by side.
+.lf-split {
+	display: grid;
+	gap: var(--m);
+	margin-top: var(--m);
+}
+
+@media (min-width: 46rem) {
+	.lf-split { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.lf-split-col {
+	padding: var(--m) var(--l);
+	border-top: 4px solid;
+	border-radius: var(--b-radius);
+
+	h3 { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 var(--s); font-size: 1.1rem; }
+	h3 .lf-icon { width: 1.4rem; height: 1.4rem; }
+	ul { margin: 0; padding-inline-start: 1.1rem; }
+	li { margin-bottom: 0.4rem; }
+
+	&.is-public { background: var(--lf-found-soft); border-color: var(--c-forest); h3 { color: var(--c-forest); } }
+	&.is-private { background: var(--c-highlight-soft); border-color: var(--c-laterite); h3 { color: var(--c-laterite); } }
+}
+
+// What a place gets.
+.lf-gets {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+	gap: var(--m) var(--l);
+	margin: var(--m) 0 0;
+	padding: 0;
+	list-style: none;
+
+	li {
+		display: grid;
+		grid-template-columns: auto minmax(0, 1fr);
+		gap: 0.15rem var(--s);
+		align-content: start;
+		margin: 0;
+	}
+
+	.lf-icon { grid-row: span 2; width: 1.6rem; height: 1.6rem; margin-top: 0.1rem; color: var(--c-laterite); }
+	strong { color: var(--c-text-heading); }
+	span { font-size: 0.95rem; color: var(--c-text-light); }
+}
+
+// The form's section stands apart from the selling around it.
+.lf-start { border-top: 5px solid #d39a2a; border-image: repeating-linear-gradient(90deg, #d39a2a 0 38px, #185c3c 38px 54px, #c4561d 54px 80px, #1c140e 80px 90px) 1; }
+.lf-start-head p { margin-top: 0; color: var(--c-text-light); }
+
+.lf-faq details {
+	border-bottom: 1px solid var(--c-border);
+
+	summary { min-height: 2.75rem; padding: var(--s) 0; font-weight: 600; cursor: pointer; }
+	p { margin: 0 0 var(--m); color: var(--c-text-light); }
+}
+
+// --- joining: the form and its preview ---
+
+.lf-join-layout {
+	display: grid;
+	gap: var(--l) var(--xl);
+	align-items: start;
+}
+
+@media (min-width: 56rem) {
+	.lf-join-layout { grid-template-columns: minmax(0, 1.25fr) minmax(17rem, 1fr); }
+	.lf-preview { position: sticky; top: calc(var(--h-header) + var(--m)); }
+}
+
+.lf-step-title { display: flex; flex-wrap: wrap; align-items: center; gap: var(--xs) var(--s); }
+
+.lf-tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+	padding: 0.15rem 0.55rem;
+	font-family: var(--font-body, inherit);
+	font-size: 0.8rem;
+	font-weight: 700;
+	line-height: 1.5;
+	border-radius: 999px;
+
+	.lf-icon { width: 0.95rem; height: 0.95rem; }
+	&.is-public { color: var(--c-forest); background: var(--lf-found-soft); }
+	&.is-private { color: var(--c-laterite); background: var(--c-highlight-soft); }
+}
+
+.lf-join-terms { margin-top: var(--m); }
+
+.lf-preview {
+	padding: var(--m);
+	background: var(--c-bg-widget);
+	border-radius: 14px;
+	transition: opacity 200ms ease;
+
+	&.is-blank .lf-preview-page { border-style: dashed; }
+}
+
+.lf-preview-label { display: flex; flex-wrap: wrap; align-items: center; gap: var(--xs); margin: 0 0 var(--s); font-size: 0.9rem; color: var(--c-text-light); }
+
+.lf-preview-page {
+	padding: var(--m);
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border);
+	border-radius: 10px;
+
+	.lf-sheet-facts { margin: var(--s) 0; }
+}
+
+.lf-preview-head {
+	display: flex;
+	align-items: center;
+	gap: var(--s);
+
+	strong { display: block; font-family: var(--font-heading); font-size: 1.15rem; line-height: 1.25; color: var(--c-text-heading); overflow-wrap: anywhere; }
+	span { font-size: 0.9rem; color: var(--c-text-light); }
+}
+
+.lf-preview-count { margin: 0; font-weight: 700; }
+.lf-preview-empty { margin: 0.2rem 0 0; font-size: 0.9rem; color: var(--c-text-light); }
+
+// After joining: what happens next, as a short timeline.
+.lf-join-done h3 { margin-top: var(--l); }
+
+.lf-next-steps {
+	margin: var(--s) 0 0;
+	padding: 0;
+	list-style: none;
+
+	li {
+		position: relative;
+		display: grid;
+		grid-template-columns: auto minmax(0, 1fr);
+		gap: var(--s);
+		margin: 0;
+		padding-bottom: var(--m);
+
+		> span:last-child { display: grid; gap: 0.1rem; }
+		> span:last-child > span { color: var(--c-text-light); }
+	}
+
+	li:not(:last-child)::before {
+		content: "";
+		position: absolute;
+		top: 1.9rem;
+		bottom: 0.2rem;
+		left: calc(0.85rem - 1px);
+		border-left: 2px dashed var(--c-border);
+	}
+}
+
+.lf-next-dot {
+	display: grid;
+	place-items: center;
+	width: 1.7rem;
+	height: 1.7rem;
+	background: var(--c-bg-page);
+	border: 2px solid var(--c-border-strong);
+	border-radius: 50%;
+
+	.lf-icon { width: 1rem; height: 1rem; }
+}
+
+.lf-next-steps .is-done .lf-next-dot { color: var(--c-bg-on-accent); background: var(--c-forest); border-color: var(--c-forest); }
+
+// --- the invitation, on the hub and under every place's page ---
+
+.lf-join-card.lf-join-invite {
+	background: var(--lf-found-soft);
+	border: 2px solid var(--c-forest);
+
+	.lf-join-mark { color: var(--c-forest); }
+	> span:nth-child(2) > strong { font-size: 1.1rem; }
+}
+
+.has-no-places .lf-join-invite { margin-top: 0; }
+// With no place listed yet, a heading over nothing read as broken: the
+// invitation to list one is the whole section.
+.has-no-places .lf-section-head { display: none; }
+
+// --- the place's own page ---
+
+.lf-place-hero {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--s) var(--m);
+	margin: calc(var(--s) * -1) 0 var(--m);
+
+	.lf-place-kind { margin: 0; }
+	.lf-verified { margin: 0.15rem 0 0; }
+	> div { flex: 1 1 12rem; }
+}
+
+.lf-place-mark.is-large { width: 3.4rem; height: 3.4rem; border-radius: 14px; .lf-icon { width: 1.8rem; height: 1.8rem; } }
+.lf-place-share { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; .lf-icon { width: 1.15rem; height: 1.15rem; } }
+
+// --- the portal ---
+
+.lf-portal-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--s) var(--m);
+	margin: calc(var(--s) * -1) 0 var(--m);
+
+	> div { flex: 1 1 10rem; }
+	.lf-hint { margin: 0 0 0.2rem; }
+}
+
+.lf-status {
+	display: inline-block;
+	padding: 0.15rem 0.6rem;
+	font-size: 0.85rem;
+	border-radius: 999px;
+
+	&.is-live { color: var(--c-bg-on-accent); background: var(--c-forest); }
+	&.is-pending { color: var(--c-text); background: var(--c-highlight-soft); }
+}
+
+.lf-portal-stats {
+	display: flex;
+	gap: var(--s);
+	margin: 0;
+
+	> div { display: flex; flex-direction: column-reverse; min-width: 5.2rem; padding: 0.45rem 0.7rem; background: var(--c-bg-widget); border-radius: var(--b-radius); }
+	dt { font-size: 0.82rem; color: var(--c-text-light); }
+	dd { margin: 0; font-size: 1.35rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--c-text-heading); }
+}
+
+.lf-pending {
+	display: flex;
+	gap: var(--s);
+	align-items: flex-start;
+	margin: 0 0 var(--l);
+	padding: var(--m);
+	background: var(--c-highlight-soft);
+	border-inline-start: 4px solid var(--c-laterite);
+	border-radius: var(--b-radius);
+
+	> .lf-icon { flex: none; width: 1.5rem; height: 1.5rem; color: var(--c-laterite); }
+	p { margin: 0.2rem 0 0; }
+}
+
+.lf-portal-log { padding: var(--m); background: var(--c-bg-widget); border-radius: var(--b-radius); h2 { margin-top: 0; } }
+
+.lf-portal-item {
+	flex-wrap: nowrap;
+
+	> div:not(.lf-share) { display: grid; flex: 1 1 auto; gap: 0.1rem; min-width: 0; }
+}
+
+.lf-portal-art {
+	display: grid;
+	flex: none;
+	place-items: center;
+	width: 2.4rem;
+	height: 2.4rem;
+	color: var(--c-forest);
+	background: var(--lf-found-soft);
+	border-radius: 10px;
+
+	.lf-icon { width: 1.25rem; height: 1.25rem; }
+}
+
+.lf-portal-waiting { justify-self: start; padding: 0.05rem 0.5rem; font-size: 0.82rem; font-weight: 600; background: var(--c-highlight-soft); border-radius: 999px; }
+
+@media (max-width: 40rem) {
+	.lf-portal-item { flex-wrap: wrap; }
+	.lf-portal-item > .lf-share { flex: 1 1 100%; }
+	.lf-portal-stats { flex: 1 1 100%; > div { flex: 1 1 0; min-width: 0; } }
+}
+
+.lf-portal-key { display: flex; gap: 0.4rem; align-items: flex-start; margin-top: var(--l); .lf-icon { flex: none; width: 1.1rem; height: 1.1rem; margin-top: 0.15rem; } }
+
+.lf-promote {
+	display: grid;
+	gap: var(--l);
+	align-items: center;
+	margin-top: var(--xl);
+	padding: var(--l);
+	background: var(--lf-found-soft);
+	border-radius: 14px;
+
+	h2 { margin-top: 0; }
+	.lf-key { background: var(--c-bg-page); }
+	.lf-print { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 3rem; padding: 0 var(--l); .lf-icon { width: 1.3rem; height: 1.3rem; } }
+	.lf-hint { display: block; margin-top: var(--xs); }
+}
+
+@media (min-width: 50rem) {
+	.lf-promote { grid-template-columns: minmax(0, 1.4fr) minmax(12rem, 1fr); }
+}
+
+@media (max-width: 40rem) {
+	.lf-promote { margin-inline: calc(var(--m) * -1); padding: var(--m); border-radius: 0; }
+}
+
+.lf-sign-preview {
+	container-type: inline-size;
+	justify-self: center;
+	width: 100%;
+	max-width: 17rem;
+	box-shadow: 0 14px 34px rgba(20, 14, 8, 0.18);
+}
+
+// --- the sign: sized in em, so the preview and the A4 print are one design ---
+//
+// 35em is the width of the sheet. The preview takes the em from its own
+// width; print sets it so the sheet fits A4 inside the printer's margins.
+// Fixed colours: it is paper, in either theme.
+
+.lf-sign {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	box-sizing: border-box;
+	width: 35em;
+	max-width: 100%;
+	aspect-ratio: 210 / 297;
+	padding: 0 3em 2.2em;
+	overflow: hidden;
+	font-size: 8px;
+	font-size: calc(100cqw / 35);
+	color: #14110d;
+	text-align: center;
+	background: #fff;
+
+	p { margin: 0; }
+	strong, b, dt, dd { color: #14110d; }
+}
+
+.lf-sign-stripe {
+	align-self: stretch;
+	flex: none;
+	height: 1.4em;
+	margin: 0 -3em 2.4em;
+	background: repeating-linear-gradient(90deg, #d39a2a 0 3.8em, #185c3c 3.8em 5.4em, #c4561d 5.4em 8em, #1c140e 8em 9em);
+}
+
+.lf-sign .lf-sign-eyebrow { font-size: 1.15em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #185c3c; }
+.lf-sign .lf-sign-title { margin-top: 0.4em; font-family: var(--font-heading); font-size: 3.4em; font-weight: 700; line-height: 1.05; }
+.lf-sign .lf-sign-lede { max-width: 24em; margin-top: 0.7em; font-size: 1.35em; line-height: 1.35; color: #2a2521; }
+
+.lf-sign-qr {
+	flex: none;
+	width: 16em;
+	margin: 1.5em 0 0.8em;
+
+	svg { display: block; width: 100%; height: auto; }
+}
+
+.lf-sign .lf-sign-url { font-size: 1.05em; font-weight: 600; overflow-wrap: anywhere; color: #2a2521; }
+
+.lf-sign-facts {
+	display: grid;
+	grid-template-columns: auto auto;
+	gap: 0.3em 0.8em;
+	margin: 1.3em 0 0;
+	font-size: 1.2em;
+	text-align: start;
+
+	dt { font-weight: 700; }
+	dd { margin: 0; }
+}
+
+.lf-sign .lf-sign-foot { margin-top: auto; padding-top: 1em; font-size: 0.95em; color: #4f4941; strong { color: #9c4113; } }
+
+.lf-print-root { display: none; }
+
+@media print {
+	html.lf-print-sign { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+	html.lf-print-sign body > :not(.lf-print-root) { display: none !important; }
+	html.lf-print-sign body { margin: 0; background: #fff; }
+
+	// 186mm by 263mm fits A4 inside any printer's default margins.
+	html.lf-print-sign .lf-print-root { display: block; }
+	html.lf-print-sign .lf-print-root .lf-sign { width: 186mm; height: 263mm; max-width: none; margin: 0 auto; aspect-ratio: auto; font-size: 5.3mm; break-inside: avoid; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.lf-mock-page, .lf-mock-sign { transform: none; }
+	.lf-preview { transition: none; }
+}
+
+.lf-say + .lf-portal-head { margin-top: var(--m); }

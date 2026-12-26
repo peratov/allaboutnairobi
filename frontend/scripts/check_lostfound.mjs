@@ -19,6 +19,9 @@ import { generateKeyPairSync } from 'node:crypto';
 import os from 'node:os';
 import path from 'node:path';
 import handler from '../api/lost-found.mjs';
+import { forgetSummary, routes as lfRoutes } from '../api/_lostfound/handlers.mjs';
+import { mayPurge } from '../api/_lostfound/purge.mjs';
+import { configuredStore } from '../api/_lostfound/store.mjs';
 import adminHandler from '../api/admin.mjs';
 import { sessionCookie } from '../api/_admin/auth.mjs';
 import { OWNER_EMAIL } from '../api/_admin/owner.mjs';
@@ -161,6 +164,10 @@ async function suite(env) {
 	const leak = JSON.stringify(list.body);
 	check('list has both items', list.body.items.length === 2);
 	check('list carries no phone, email, name or token hash', !/024|233|finder@|Ama|token_hash|ip_hash/.test(leak));
+	forgetSummary(); // the module is shared by both stores' runs
+	const sum = await get('summary');
+	check('the hub summary counts open listings by kind', sum.status === 200 && sum.body.lost === 1 && sum.body.found === 1 && sum.body.returned === 0, JSON.stringify(sum.body));
+	check('the hub summary carries three counts and nothing else', Object.keys(sum.body).sort().join() === 'found,lost,returned');
 	const one = await get('item', { ref: lost.body.ref });
 	check('item page carries no contact details', !/233|Ama|token/.test(JSON.stringify(one.body)));
 
@@ -201,23 +208,45 @@ async function suite(env) {
 	check('a closed listing refuses claims', (await post('claim', { ref: found.body.ref, message: 'Actually it is mine really, honestly.', contact_phone: '0712345679' })).status === 404);
 	check('one key cannot manage another listing', (await post('manage', { action: 'close' }, lostKey)).body.item.ref === lost.body.ref);
 
-	// Places: apply, approve, portal, public page.
-	const join = await post('join', { name: 'Sarit Centre', kind: 'mall', district: 'westlands', address: 'Westlands Road, Westlands', hours: 'Daily 9am to 9pm', collect_note: 'Customer service desk, ground floor', contact_public: 'Customer service desk', contact_email: 'desk@saritcentre.example', contact_phone: '0720000000' });
-	check('a place applies', join.status === 200);
-	check('a pending place is not public', (await get('places')).body.places.length === 0);
+	// Places: join, log while waiting, approve, public page.
+	const placeBody = { name: 'Sarit Centre', kind: 'mall', district: 'westlands', address: 'Karuna Road, Westlands', hours: 'Daily 9am to 9pm', collect_note: 'Customer service desk, ground floor', contact_public: 'Customer service desk', contact_email: 'desk@saritcentre.example' };
+	check('a place must leave a phone, so it can be checked', (await post('join', placeBody)).body.code === 'phone');
+	const join = await post('join', { ...placeBody, contact_phone: '0202000000' });
+	check('a place joins and gets its portal at once', join.status === 200 && /\/lost-and-found\/portal#t=/.test(join.body.portal || '') && join.body.slug === 'sarit-centre', JSON.stringify(join.body));
+	check('a pending place is not public', (await get('places')).body.places.length === 0 && (await get('place', { slug: 'sarit-centre' })).status === 404);
+	const portalKey = join.body.portal.split('#t=')[1];
+	const loggedEarly = await post('portal', { action: 'add', category: 'phone', title: 'Black Tecno phone', place_text: 'Food court', happened_on: today }, portalKey);
+	const waitingRef = loggedEarly.body.items?.[0]?.ref;
+	check('a pending place can log, and its portal says it is pending', loggedEarly.status === 200 && loggedEarly.body.place.status === 'pending' && loggedEarly.body.items[0].status === 'waiting');
+	check('what a pending place logs is not public', !(await get('items')).body.items.some((i) => i.ref === waitingRef) && (await get('item', { ref: waitingRef })).status === 404);
+	check('a pending place can put its name and address right', (await post('portal', { action: 'details', name: 'Sarit Centre', address: 'Karuna Road, Westlands, Nairobi', hours: 'Daily 9am to 9pm', collect_note: 'Customer service desk, ground floor', contact_public: 'Customer service desk' }, portalKey)).body.place.address === 'Karuna Road, Westlands, Nairobi');
 	check('the admin needs a session', (await aget('overview', {}, null)).status === 401);
 	check('a session for anyone but the owner is refused', (await aget('overview', {}, asCookie(sessionCookie(env, 'someone.else@gmail.com')))).status === 401);
 	check('a tampered session is refused', (await aget('overview', {}, owner.slice(0, -3) + 'abc')).status === 401);
 	check('the old password admin is gone', (await get('admin')).status === 404);
 	const overview = await aget('overview');
 	check('the admin sees the pending place', overview.body.counts.pending === 1 && overview.body.pending[0].slug === 'sarit-centre' && overview.body.pending[0].contact_email === 'desk@saritcentre.example');
+	check('the admin sees what the pending place has logged', (await aget('place', { slug: 'sarit-centre' })).body.waiting === 1);
 	const approve = await apost('place', { action: 'approve', slug: 'sarit-centre' });
-	check('approval returns a portal link', /\/lost-and-found\/portal#t=/.test(approve.body.link || ''));
-	const portalKey = approve.body.link.split('#t=')[1];
+	check('approval keeps the place\'s own link, and issues none', approve.status === 200 && !approve.body.link && (await get('portal', {}, portalKey)).body.place?.status === 'active');
+	check('approval publishes what it logged while it waited', (await get('item', { ref: waitingRef })).status === 200);
+	await post('portal', { action: 'close', ref: waitingRef }, portalKey);
+	check('an approved place cannot rename itself', (await post('portal', { action: 'details', name: 'Somewhere Else', hours: '', collect_note: '', contact_public: 'Customer service desk' }, portalKey)).body.place.name === 'Sarit Centre');
+	await post('portal', { action: 'details', hours: 'Daily 9am to 9pm', collect_note: 'Customer service desk, ground floor', contact_public: 'Customer service desk' }, portalKey);
 	const added = await post('portal', { action: 'add', category: 'bag', title: 'Brown leather handbag', details: 'Left at the food court', place_text: 'Food court, level 1', happened_on: today }, portalKey);
-	check('a place logs a found item', added.status === 200 && added.body.items.length === 1);
+	check('a place logs a found item', added.status === 200 && added.body.items.filter((i) => i.status === 'open').length === 1);
 	const placePage = await get('place', { slug: 'sarit-centre' });
 	check('the public place page lists it, with no private contact', placePage.body.items.length === 1 && !/desk@|0302/.test(JSON.stringify(placePage.body)));
+
+	// A place turned down: its portal stops, and what it logged never goes up.
+	const fake = await post('join', { ...placeBody, name: 'Not Really A Mall', contact_phone: '0202000001' });
+	const fakeKey = fake.body.portal.split('#t=')[1];
+	const fakeItem = (await post('portal', { action: 'add', category: 'other', title: 'Umbrella from nowhere', place_text: 'Door', happened_on: today }, fakeKey)).body.items[0].ref;
+	await apost('place', { action: 'reject', slug: fake.body.slug });
+	const forced = await apost('item', { action: 'extend', ref: fakeItem });
+	check('the admin cannot put up an item whose place was not approved', forced.status === 400 && /has not been approved/.test(forced.body.error || ''), JSON.stringify(forced.body).slice(0, 120));
+	const fakePortal = await get('portal', {}, fakeKey); const fakeOpen = await get('item', { ref: fakeItem });
+	check('a turned-down place loses its portal and publishes nothing', fakePortal.status === 404 && fakeOpen.status === 404, `${fakePortal.status} ${fakeOpen.status} ${JSON.stringify(fakePortal.body).slice(0, 120)}`);
 	check('the place appears in places with a count', (await get('places')).body.places[0].holding === 1);
 	const bagRef = added.body.items[0].ref;
 	await post('claim', { ref: bagRef, message: 'My brown handbag, it has a red scarf inside it and a receipt.', contact_email: 'owner@example.com' });
@@ -251,6 +280,9 @@ async function suite(env) {
 	const reported = await aget('reports');
 	check('the admin sees the report and its reason', reported.body.items.some((i) => i.ref === lost.body.ref && i.status === 'hidden' && i.reasons.includes('spam')));
 	check('hidden listings can be filtered for', (await aget('items', { status: 'hidden' })).body.items.every((i) => i.status === 'hidden'));
+	const tabs = await aget('items');
+	check('the admin list counts each status for its tabs', tabs.body.counts?.hidden === 1 && tabs.body.counts.all === Object.entries(tabs.body.counts).filter(([k]) => !['all', 'flagged'].includes(k)).reduce((n, [, v]) => n + v, 0), JSON.stringify(tabs.body.counts));
+	check('the admin list says how many replies each listing has', (await aget('items', { q: found.body.ref })).body.items[0]?.replies === 1);
 	const restore = await apost('item', { action: 'restore', ref: lost.body.ref });
 	check('the admin can restore it', restore.status === 200 && restore.body.item.status === 'open' && (await get('item', { ref: lost.body.ref })).status === 200);
 
@@ -371,6 +403,18 @@ async function suite(env) {
 	check('the sixth report in an hour is refused', last.status === 429);
 
 	close();
+
+	// With no admin there is nobody to check a place, so none is asked for.
+	const bare = configuredStore(env);
+	const noAdmin = { ...env, GOOGLE_CLIENT_ID: '' };
+	const refusedJoin = await lfRoutes.join({ store: bare, env: noAdmin, body: placeBody, ip: 'x', base: '', notify: async () => {} }).catch((e) => e);
+	check('with no admin set up, a place is not asked for its details', (await lfRoutes.meta({ store: bare, env: noAdmin })).joining === false && (await lfRoutes.meta({ store: bare, env })).joining === true && refusedJoin.code === 'closed');
+
+	// The daily clean-up: signed when there is a secret, once a day when not.
+	const may = (extra) => mayPurge({ store: bare, env: { ...env, ...extra.env }, authorization: extra.auth || '', name: 'check' }).then(() => true, (e) => e.status);
+	check('the clean-up needs its secret when one is set', (await may({})) === 401 && (await may({ auth: 'Bearer check-cron' })) === true);
+	const race = await Promise.all([may({ env: { CRON_SECRET: '' } }), may({ env: { CRON_SECRET: '' } })]);
+	check('with none set it runs once a day and no more', race.filter((r) => r === true).length === 1 && (await may({ env: { CRON_SECRET: '' } })) === 401, JSON.stringify(race));
 }
 
 console.log('--- against a JSON file');
@@ -445,6 +489,8 @@ console.log('\n--- analytics and the events calendar');
 	check('a switched-off API is told apart from missing access, with the link', off.ready === false && off.reason === 'api' && off.link === 'https://console.developers.google.com/apis/api/analyticsdata.googleapis.com/overview?project=123');
 	google_.property = '123';
 
+	// Counted from the file, which grows as events are added to it.
+	const calCount = (readFileSync(new URL('../content/events-calendar.yaml', import.meta.url), 'utf8').match(/^  - title:/gm) || []).length;
 	const cal = (await aget('events')).body;
 	const baseEvents = cal.events?.length ?? -1;
 	check('the calendar reads from GitHub', baseEvents > 0 && cal.sha === 'sha0');

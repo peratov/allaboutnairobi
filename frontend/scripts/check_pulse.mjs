@@ -1,4 +1,4 @@
-// End-to-end checks of Accra Pulse: the geography, then every route through the
+// End-to-end checks of Nairobi Pulse: the geography, then every route through the
 // real serverless functions, twice - against a throwaway JSON file, and against
 // the stand-in Firestore (fake_firestore.mjs) that refuses any query the
 // declared indexes could not serve.
@@ -6,7 +6,7 @@
 //   node scripts/check_pulse.mjs        (or: mise check-pulse)
 //
 // What it holds Pulse to: the district outlines match the map; a position
-// outside Greater Accra, an imprecise one or a connection from outside Ghana
+// outside Nairobi, an imprecise one or a connection from outside Kenya
 // gets no pass; a pass works only for the browser it was given to and only
 // until it runs out; one vote a device a question, changeable, never doubled;
 // the tally always equals the votes behind it; a district's answers stay
@@ -32,6 +32,7 @@ import { DISTRICTS } from '../api/_pulse/districts.mjs';
 import { locate, unproject } from '../api/_pulse/geo.mjs';
 import { forgetIndex, forgetQuestions, issuePass, rebuildIndex, tallyChange } from '../api/_pulse/handlers.mjs';
 import { fromBank, validQuestion } from '../api/_pulse/admin.mjs';
+import { forgetStarters, starterRows } from '../api/_pulse/starters.mjs';
 import vocab from '../api/_pulse/vocab.mjs';
 import bank from '../api/_pulse/bank.mjs';
 import { startFakeFirestore } from './fake_firestore.mjs';
@@ -42,7 +43,7 @@ const day = (offset) => new Date(Date.now() + offset * 86400000).toISOString().s
 
 // --- the geography ----------------------------------------------------------------------------
 
-// Nairobi's map: its 17 constituencies stand in for Accra's districts, each
+// Nairobi's map: its 17 constituencies stand in for the districts, each
 // with its label point (inside the shape) as the centre.
 const nairobi = JSON.parse(readFileSync(new URL('../templates/geo/nairobi-map.json', import.meta.url), 'utf8'));
 const map = { districts: nairobi.constituencies.map((c) => ({ id: c.id, name: c.name, cx: c.label[0], cy: c.label[1] })), landmarks: nairobi.landmarks };
@@ -109,6 +110,20 @@ async function suite(name, env, stats = null) {
 	const { get, post, raw, purge, aget, apost, close } = await serve(env);
 	const leaks = [];
 	const watch = (r) => { leaks.push(JSON.stringify(r.body)); return r; };
+
+	// The first questions open by themselves, once, and never come back.
+	forgetStarters();
+	const [firstA, firstB] = await Promise.all([get('questions'), get('questions')]);
+	const starters = (await get('questions')).body.live;
+	check('a database that has never held a question opens its starters', firstA.status === 200 && firstB.status === 200 && starters.length === vocab.starters.length && starters.every((q) => /^P-[A-Z2-9]{6}$/.test(q.ref) && q.options.length > 1), JSON.stringify(starters.map((q) => q.text)));
+	check('two readers arriving at once open them once', (await store.select('pulse_questions', {})).length === vocab.starters.length);
+	check('the first starter leads', starters[0].featured === true && starters[0].text === starterRows()[0].text);
+	const early = await post('pass', { device: device(90), ...at('westlands') });
+	const earlyVote = await post('vote', { device: device(90), pass: early.body.pass, question: starters[1].id, option: starters[1].options[0].id });
+	check('a starter takes a vote', earlyVote.status === 200 && earlyVote.body.results.total === 1, JSON.stringify(earlyVote.body).slice(0, 160));
+	for (const q of starters) await apost('pulse', { action: 'delete', id: q.id, confirm: q.ref });
+	forgetStarters(); forgetIndex(); forgetQuestions();
+	check('deleted in the admin, they do not open again', (await get('questions')).body.live.length === 0);
 
 	check('no questions to begin with', (await get('questions')).body.live.length === 0);
 	check('the admin needs a session', (await aget('pulse', {}, '')).status === 401);
@@ -190,6 +205,25 @@ async function suite(name, env, stats = null) {
 	}
 	check(`a vote cannot be changed more than ${vocab.limits.maxChanges} times`, refused?.body.code === 'changes');
 
+	// No position: the reader names their district, and the tally says how many did.
+	const choices = (await get('questions')).body.districts || [];
+	check('the questions carry the 17 constituencies for the list', choices.length === 17 && choices.every((d) => d.id && d.name));
+	check('a made-up district gets no pass', (await post('pass', { device: device(40), district: 'atlantis' })).body.code === 'district');
+	const self = watch(await post('pass', { device: device(40), district: 'westlands' }));
+	check('a named district gets a pass marked self', self.status === 200 && self.body.how === 'self' && self.body.district.id === 'westlands', JSON.stringify(self.body).slice(0, 200));
+	const made = await apost('pulse', { action: 'create', status: 'live', question: { ...yesno, text: 'Is your street lit at night?' } });
+	const sq = made.body.question.id;
+	const before = 0;
+	const sv = watch(await post('vote', { device: device(40), pass: self.body.pass, question: sq, option: 'a' }));
+	check('its vote counts in that district, and as self-reported', sv.status === 200 && sv.body.results.total === before + 1 && sv.body.results.self === 1 && sv.body.results.districts['westlands']?.total === 1, JSON.stringify(sv.body.results).slice(0, 300));
+	check('the stored vote says how its district was found', (await store.select('pulse_votes', { filters: [['question_id', 'eq', sq]] })).filter((v) => v.how === 'self').length === 1);
+	const gps40 = await post('pass', { device: device(40), ...accra });
+	const regps = await post('vote', { device: device(40), pass: gps40.body.pass, question: sq, option: 'a' });
+	check('the same answer after a location check moves it out of self-reported', regps.body.changed === true && regps.body.results.self === 0 && regps.body.results.total === before + 1, JSON.stringify(regps.body.results).slice(0, 300));
+	check('a location pass says so', gps40.body.how === 'gps');
+	check('and the question goes again', (await apost('pulse', { action: 'delete', id: sq, confirm: `P-${sq.toUpperCase()}` })).status === 200);
+	forgetIndex();
+
 	// Privacy: nothing public carries a device, a key, a hash or a position.
 	const everything = leaks.join(' ') + JSON.stringify((await get('questions')).body);
 	check('no public answer carries a device id, a vote key, an IP hash or a position', !/check-device|ip_hash|_version|"lat"|"lon"|[0-9a-f]{40}/.test(everything));
@@ -215,8 +249,11 @@ async function suite(name, env, stats = null) {
 	{
 		const vercel = await serve({ ...env, VERCEL: '1' });
 		const abroad = await vercel.post('pass', { device: device(6), ...accra }, { 'x-vercel-ip-country': 'NG' });
-		check('on Vercel, a connection from outside Ghana gets no pass', abroad.status === 403 && abroad.body.code === 'country');
+		check('on Vercel, a connection from outside Kenya gets no pass', abroad.status === 403 && abroad.body.code === 'country');
 		check('and one from Kenya does', (await vercel.post('pass', { device: device(6), ...accra }, { 'x-vercel-ip-country': 'KE' })).status === 200);
+		check('naming a constituency from outside Kenya gets no pass', (await vercel.post('pass', { device: device(41), district: 'westlands' }, { 'x-vercel-ip-country': 'NG' })).body.code === 'country');
+		check('nor does naming one from a connection Vercel cannot place', (await vercel.post('pass', { device: device(41), district: 'westlands' })).body.code === 'country');
+		check('naming one from Kenya does', (await vercel.post('pass', { device: device(41), district: 'westlands' }, { 'x-vercel-ip-country': 'KE' })).body.how === 'self');
 		await vercel.close();
 	}
 
@@ -383,6 +420,11 @@ async function suite(name, env, stats = null) {
 
 	await close();
 }
+
+// Voting needs no setting of its own: the database's key signs the passes.
+const passOf = (env) => { try { return issuePass(env, device(1), 'westlands'); } catch (error) { return error.code; } };
+check('passes are signed with the database\'s key when nothing else is set', /\./.test(passOf({ FIRESTORE_CREDENTIALS: 'a-key' })) && passOf({}) === 'not-configured');
+check('setting up the admin later does not change them', passOf({ FIRESTORE_CREDENTIALS: 'a-key' }).split('.')[0].length > 0 && JSON.parse(Buffer.from(passOf({ FIRESTORE_CREDENTIALS: 'a-key', ADMIN_SESSION_SECRET: 'b' }).split('.')[0], 'base64url')).k === JSON.parse(Buffer.from(passOf({ FIRESTORE_CREDENTIALS: 'a-key' }).split('.')[0], 'base64url')).k);
 
 const file = path.join(os.tmpdir(), `pulse-check-${process.pid}-${Date.now()}.json`);
 await suite('a JSON file', { ...common, LOSTFOUND_FILE: file });

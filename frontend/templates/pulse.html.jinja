@@ -23,12 +23,15 @@
 {% block main %}
 	<main id="main" class="wide-column pulse-page" aria-label="Main page">
 		<section class="pulse-hero is-slim" aria-labelledby="pulse-title">
+			<div class="pulse-hero-text">
 			<p class="pulse-eyebrow"><span class="pulse-beat" aria-hidden="true"></span> Nairobi Pulse</p>
 			<h1 id="pulse-title">How Nairobi feels, constituency by&nbsp;constituency</h1>
 			<p class="pulse-lede">
-				Questions about the city, answered only by people in it. Tap a
-				constituency to see how it answered.
+				Questions about the city, answered only by people in it. Tap your
+				answer, then see how every constituency answered.
 			</p>
+			</div>
+			<div class="pulse-hero-side">
 			<ul class="pulse-stats" data-pulse-stats aria-live="polite">
 				<li><strong data-stat="open">&nbsp;</strong> <span>open questions</span></li>
 				<li><strong data-stat="votes">&nbsp;</strong> <span>votes</span></li>
@@ -40,6 +43,7 @@
 				<span class="pulse-where-dot" aria-hidden="true"></span>
 				<span data-pulse-where-text>Not checked in</span>
 			</button>
+			</div>
 		</section>
 
 		{# The whole of it masked from session recording: the vote, the district a
@@ -49,14 +53,22 @@
 			<p class="pulse-paused" data-pulse-paused role="status" hidden></p>
 
 			<div class="pulse-board">
-				<section class="pulse-mapcard" aria-labelledby="pulse-map-title">
-					{# The question the map shows, on top of it: where it is among the
-					   open ones, its words, and "Add your answer". Filled by the
-					   script; without it, this heading is all there is. #}
+				{# The question, as a poll: where it is among the open ones, its
+				   words, and its answers - each one the button that casts it and,
+				   once Nairobi has enough votes, the bar of its share. Filled by the
+				   script; without it, this heading is all there is. #}
+				<section class="pulse-ask" aria-labelledby="pulse-map-title">
 					<div class="pulse-qbar" data-pulse-qbar aria-live="polite">
 						<div class="pulse-qbar-inner">
 							<h2 class="pulse-qbar-text" id="pulse-map-title">How Nairobi answers</h2>
 						</div>
+					</div>
+				</section>
+
+				<section class="pulse-mapcard" aria-labelledby="pulse-mapcard-title">
+					<div class="pulse-mapcard-head">
+						<h2 id="pulse-mapcard-title">Constituency by constituency</h2>
+						<p class="pulse-section-q" data-pulse-qname hidden></p>
 					</div>
 					<div class="pulse-modes-row">
 						<span class="pulse-modes-label" id="pulse-modes-label">Colour by</span>
@@ -88,7 +100,7 @@
 								   districts, where most people - and most votes - are. #}
 								<div class="pulse-zoom" role="group" aria-label="How much of the map to show" data-pulse-zoom hidden>
 									<button type="button" data-zoom="city" aria-pressed="false">City centre</button>
-									<button type="button" data-zoom="all" aria-pressed="true">All of Nairobi</button>
+									<button type="button" data-zoom="all" aria-pressed="true">All<span class="pulse-zoom-rest"> of Nairobi</span></button>
 								</div>
 							</div>
 							<div class="pulse-district-card" data-pulse-district hidden></div>
@@ -98,7 +110,7 @@
 				</section>
 
 				<section class="pulse-city" aria-labelledby="pulse-city-title" data-pulse-city hidden>
-					<h2 id="pulse-city-title">What Nairobi says</h2>
+					<h2 id="pulse-city-title">What stands out</h2>
 					<p class="pulse-section-q" data-pulse-qname hidden></p>
 					<div data-pulse-city-body></div>
 					<ul class="pulse-insights" data-pulse-insights></ul>
@@ -109,7 +121,7 @@
 				<h2 id="pulse-table-title">Every constituency</h2>
 				<p class="pulse-section-q" data-pulse-qname hidden></p>
 				<p class="pulse-note">
-					A district's answers appear once it has {{ PULSE.minDistrictVotes }} votes. Turnout is per
+					A constituency's answers appear once it has {{ PULSE.minDistrictVotes }} votes. Turnout is per
 					100,000 residents, from the census-based population estimates on the map, so a small constituency is not drowned out by a big one.
 				</p>
 				<div class="table-wrapper">
@@ -170,26 +182,29 @@
 			</noscript>
 		</nairobi-pulse>
 
+
 		<section class="section pulse-how" id="how-it-works" aria-labelledby="pulse-how-title">
 			<h2 id="pulse-how-title">How Nairobi Pulse works</h2>
 			<div class="pulse-how-grid">
 				<div>
 					<h3>Only from inside Nairobi</h3>
 					<p>
-						Before your first vote, your phone is asked where it is. That position is
-						checked against the outlines of Nairobi's 17 constituencies,
+						Before your first vote you say which constituency you are in. Share your
+						location and the position is checked against the outlines of Nairobi's 17 constituencies,
 						once, and used for nothing else: it is not stored, not logged and not
-						sent anywhere but here. What comes back is your constituency, for
-						{{ PULSE.passDays }} days. A connection from outside Kenya is refused,
+						sent anywhere but here. Or choose your constituency from the list. Either
+						way it lasts {{ PULSE.passDays }} days, and we count how many votes came
+						from a chosen constituency rather than a location. A connection from outside Kenya is refused,
 						VPNs included.
 					</p>
 				</div>
 				<div>
-					<h3>Counted where you are, not where you live</h3>
+					<h3>Counted in one constituency</h3>
 					<p>
-						Your vote counts in the constituency your phone was in when you checked in. Vote
-						from the office and it counts where the office is. Check in again from
-						somewhere else and change your vote, and it moves with you.
+						Share your location and your vote counts where your phone was: vote from
+						the office and it counts where the office is. Choose from the list and it
+						counts in the constituency you chose, where you live or work. Check in
+						again from somewhere else and change your vote, and it moves with you.
 					</p>
 				</div>
 				<div>

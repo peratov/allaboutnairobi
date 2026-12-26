@@ -16,7 +16,7 @@
 //             - the reader left with it still open
 //   answers   how many questions were answered in it, one after another
 //   asked     whether the location check was shown
-//   located   how the check went: ok, outside, refused (the browser said no),
+//   located   how the check went: ok, self (named their constituency instead), outside, refused (the browser said no),
 //             failed (no fix, no connection)
 //   map       whether "See how Nairobi answered" was followed
 //
@@ -44,7 +44,7 @@ import { sum } from '../_shared/counters.mjs';
 export const vocab = {
 	whys: ['reading', 'leaving', 'back', 'page', 'test'],
 	pulseOutcomes: ['answered', 'notnow', 'close', 'never', 'ignored'],
-	located: ['ok', 'outside', 'refused', 'failed'],
+	located: ['ok', 'self', 'outside', 'refused', 'failed'],
 	ratingOutcomes: ['scored', 'dismissed', 'ignored'],
 	platforms: ['android', 'ios', 'desktop', 'other'],
 	calendarActions: ['open', 'google', 'file', 'outlook', 'all-open', 'all-google', 'all-apple', 'all-outlook', 'all-copy', 'all-download'],

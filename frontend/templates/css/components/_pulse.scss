@@ -1,7 +1,7 @@
 // =============================================================================
 // Nairobi Pulse, at /pulse.
 //
-// A question, a vote, and a map of how each of the 29 districts answers. Built
+// A question, a vote, and a map of how each of the 17 constituencies answers. Built
 // phone first: the question and its answers come first and fill the screen,
 // the map follows edge to edge, and on a wide screen the question sits beside
 // the map and stays in view while the map is read.
@@ -342,6 +342,8 @@ ol.pulse-list {
 
 // The bar at the thumb exists on a phone's layout only (see below).
 .pulse-dock { display: none; }
+
+.pulse-page .nowrap { white-space: nowrap; }
 
 // --- the layout -----------------------------------------------------------------------------------
 
@@ -822,13 +824,6 @@ ul.pulse-bars {
 	> h2 { margin-top: 0; }
 }
 
-.pulse-city-wait {
-	margin: 0;
-	font-size: 1.1rem;
-
-	strong { font-size: 1.4rem; color: var(--c-text-heading); }
-}
-
 .pulse-gauge {
 	margin: 0 0 var(--l);
 }
@@ -927,7 +922,7 @@ ul.pulse-insights {
 	td.numeric { text-align: right; font-variant-numeric: tabular-nums; }
 	tbody tr.is-selected { background: var(--c-highlight-soft); }
 	tbody th { font-weight: 400; }
-	.pulse-link { min-height: 1.9rem; text-align: left; }
+	.pulse-link { min-height: 2.75rem; text-align: left; }
 }
 
 // --- the archive ------------------------------------------------------------------------------------
@@ -1066,7 +1061,7 @@ a.pulse-archive-card, a.pulse-archive-card:visited {
 		position: fixed;
 		left: var(--s);
 		right: var(--s);
-		bottom: calc(var(--s) + env(safe-area-inset-bottom, 0px));
+		bottom: calc(var(--s) + var(--foot));
 		z-index: 40;
 		display: grid;
 		grid-template-columns: 3rem minmax(0, 1fr) 3rem;
@@ -1198,11 +1193,23 @@ a.pulse-archive-card, a.pulse-archive-card:visited {
 }
 
 // The map's own control: the city centre or the whole region.
-// Bottom left is the sea in both framings, so the control covers no district.
+// Bottom right is the sea in both framings, so the control covers no district -
+// on a phone only while its second label is the one word.
+@media (max-width: 39.99rem) {
+	.pulse-zoom-rest {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+}
+
 .pulse-zoom {
 	position: absolute;
 	bottom: var(--s);
-	left: var(--s);
+	right: var(--s);
 	display: flex;
 	padding: 3px;
 	background: var(--c-bg-page);
@@ -1225,4 +1232,301 @@ a.pulse-archive-card, a.pulse-archive-card:visited {
 		&[aria-pressed="true"] { color: var(--c-bg-on-accent); background: var(--c-text-heading); }
 		&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
 	}
+}
+
+// --- Redesigned, 2026-11: the question is a poll --------------------------------------------------
+//
+// The page used to be the map with the question on top of it and one button,
+// "Add your answer", which opened a card to ask the question a second time.
+// Now the question is a poll answered where it is read: each answer is a row
+// that is the button, and once Nairobi has enough votes the same row is the bar
+// of its share - so the first thing on a phone is something to tap, and what
+// tapping it did is seen in the place it was tapped. The map of the districts
+// sits beside it on a wide screen and under it on a phone.
+
+// The hero: the title on one side, the three numbers as tiles on the other.
+.pulse-hero.is-slim {
+	display: grid;
+	gap: var(--m) var(--xl);
+	align-items: end;
+	padding: var(--l) 0 var(--m);
+}
+
+.pulse-hero-side { display: grid; gap: var(--s); justify-items: start; }
+
+.pulse-stats {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--s);
+	width: 100%;
+	margin: 0;
+
+	li {
+		display: grid;
+		gap: 0.1rem;
+		padding: 0.6rem 0.8rem;
+		line-height: 1.25;
+		background: var(--c-bg-widget);
+		border: 1px solid var(--c-border);
+		border-radius: 12px;
+	}
+
+	strong {
+		font-family: var(--font-heading);
+		font-size: 1.5rem;
+		line-height: 1.1;
+	}
+
+	span { font-size: var(--f-xs); }
+}
+
+@media (min-width: 60rem) {
+	.pulse-hero.is-slim { grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); }
+	.pulse-hero-side { justify-items: end; }
+}
+
+// The board: the poll, then the map; what stands out under the poll.
+.pulse-board { gap: var(--m); }
+
+@media (min-width: 60rem) {
+	.pulse-board {
+		grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+		grid-template-areas: "ask map" "city map";
+		grid-template-rows: auto 1fr;
+		gap: var(--l);
+	}
+
+	.pulse-ask { grid-area: ask; }
+	.pulse-mapcard { grid-area: map; position: sticky; top: calc(var(--h-header) + var(--m)); }
+	.pulse-board .pulse-city { grid-area: city; position: static; margin-top: 0; align-self: start; }
+}
+
+// The poll's card: paper, lifted, with the kente stripe along its top - this
+// is the thing on the page to act on.
+.pulse-ask {
+	position: relative;
+	min-width: 0;
+	padding: calc(var(--l) + 5px) var(--l) var(--l);
+	overflow: hidden;
+	background: var(--c-bg-page);
+	border: 1px solid var(--c-border);
+	border-radius: 20px;
+	box-shadow: var(--shadow-card), 0 28px 50px -38px rgba(60, 25, 5, 0.6);
+	scroll-margin-top: calc(var(--h-header) + var(--s));
+
+	&::before {
+		content: "";
+		position: absolute;
+		inset: 0 0 auto;
+		height: 5px;
+		background: repeating-linear-gradient(90deg, #d39a2a 0 38px, #185c3c 38px 54px, #c4561d 54px 80px, #1c140e 80px 90px);
+	}
+
+	.pulse-qbar { padding: 0; }
+	.pulse-qbar-text { font-size: clamp(1.45rem, 4.4vw, 1.9rem); line-height: 1.18; }
+	.pulse-qnav { margin-bottom: var(--m); }
+}
+
+.pulse-poll-prompt {
+	margin: var(--m) 0 var(--s);
+	font-size: var(--f-s);
+	font-weight: 700;
+	color: var(--c-text-heading);
+}
+
+.pulse-poll {
+	display: grid;
+	gap: 0.55rem;
+}
+
+.pulse-poll-row {
+	--pulse-c: var(--c-highlight);
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--m);
+	width: 100%;
+	min-height: 3.5rem;
+	padding: 0.5rem 1rem;
+	overflow: hidden;
+	font: inherit;
+	font-size: 1.05rem;
+	font-weight: 700;
+	text-align: start;
+	color: var(--c-text-heading);
+	background: var(--c-bg-widget);
+	border: 1.5px solid var(--c-border-strong);
+	border-radius: 14px;
+	transition: border-color 0.15s, transform 0.1s, box-shadow 0.15s;
+
+	// Each answer's own colour as a stroke down its leading edge, the same
+	// colour its districts take on the map.
+	&::before {
+		content: "";
+		position: absolute;
+		inset: 0 auto 0 0;
+		width: 5px;
+		background: var(--pulse-c);
+	}
+
+	&.is-yours {
+		border-color: var(--pulse-c);
+		box-shadow: inset 0 0 0 1px var(--pulse-c);
+	}
+}
+
+button.pulse-poll-row {
+	cursor: pointer;
+
+	&:hover { border-color: var(--pulse-c); transform: translateY(-1px); box-shadow: 0 8px 18px -12px rgba(0, 0, 0, 0.5); }
+	&:active { transform: scale(0.99); }
+	&:focus-visible { outline: 3px solid var(--c-highlight); outline-offset: 2px; }
+}
+
+// The share, as a wash across the row from its leading edge.
+.pulse-poll-fill {
+	position: absolute;
+	inset: 0 auto 0 0;
+	background: var(--pulse-c);
+	opacity: 0.22;
+	transition: width 600ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.pulse-poll-label,
+.pulse-poll-value { position: relative; }
+
+.pulse-poll-label {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	min-width: 0;
+	padding-inline-start: 0.35rem;
+}
+
+// A ring to tap; a tick once it is yours.
+.pulse-poll-mark {
+	flex: none;
+	display: grid;
+	place-items: center;
+	width: 1.4rem;
+	height: 1.4rem;
+	font-size: 0.85rem;
+	line-height: 1;
+	color: var(--c-bg-page);
+	border: 2px solid var(--c-border-strong);
+	border-radius: 50%;
+
+	.is-yours & { background: var(--pulse-c); border-color: var(--pulse-c); }
+	div.pulse-poll-row:not(.is-yours) & { display: none; }
+}
+
+.pulse-poll-value {
+	flex: none;
+	display: grid;
+	justify-items: end;
+	line-height: 1.15;
+	font-variant-numeric: tabular-nums;
+
+	strong { font-size: 1.15rem; }
+	span { font-size: var(--f-xs); font-weight: 500; color: var(--c-text-light); }
+}
+
+.pulse-poll-wait {
+	margin: var(--s) 0 0;
+	font-size: var(--f-s);
+	color: var(--c-text-light);
+}
+
+.pulse-ask .pulse-qbar-row {
+	justify-content: space-between;
+	margin-top: var(--m);
+	padding-top: var(--s);
+	border-top: 1px solid var(--c-border);
+}
+
+// The map's card.
+.pulse-mapcard {
+	padding: var(--m) var(--l) var(--l);
+	background: var(--c-bg-widget);
+	border: 1px solid var(--c-border);
+	border-radius: 20px;
+}
+
+.pulse-mapcard-head {
+	h2 { margin: 0 0 var(--xs); font-size: 1.2rem; }
+	.pulse-section-q { margin: 0 0 var(--s); }
+}
+
+// What stands out, under the poll.
+.pulse-board .pulse-city {
+	border-radius: 20px;
+
+	> h2 { font-size: 1.2rem; }
+}
+
+// Every district: its answers as one bar, then the words.
+.pulse-table-answer {
+	min-width: 9rem;
+}
+
+.pulse-split {
+	display: flex;
+	width: 100%;
+	max-width: 14rem;
+	height: 0.5rem;
+	margin-bottom: 0.25rem;
+	overflow: hidden;
+	background: var(--c-bg-widget);
+	border-radius: 1rem;
+
+	span { background: var(--pulse-c, var(--c-border-strong)); }
+	span + span { margin-inline-start: 2px; }
+}
+
+.pulse-table-wait { font-size: var(--f-s); color: var(--c-text-light); }
+
+@media (max-width: 40rem) {
+	.pulse-hero.is-slim { padding: var(--s) 0 var(--s); gap: var(--s); }
+	.pulse-hero.is-slim .pulse-stats { gap: var(--xs); margin-bottom: 0; }
+	.pulse-stats li { padding: 0.45rem 0.6rem; }
+	.pulse-stats strong { font-size: 1.25rem; }
+
+	.pulse-ask {
+		padding: calc(var(--m) + 5px) var(--m) var(--m);
+		border-radius: 16px;
+	}
+
+	// The words of the question and its note are the poll now: they stay.
+	.pulse-ask .pulse-qbar-context { display: block; font-size: var(--f-s); }
+	.pulse-ask .pulse-qbar-text { font-size: 1.4rem; }
+
+	.pulse-mapcard {
+		margin-inline: calc(var(--m) * -1);
+		padding: var(--m);
+		border-width: 1px 0;
+		border-radius: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.pulse-poll-fill, .pulse-poll-row { transition: none; }
+}
+
+// A phone: the split bar gives way so the turnout column stays on screen.
+@media (max-width: 40rem) {
+	.pulse-table-answer { min-width: 6.5rem; }
+}
+
+// --- the first paint ------------------------------------------------------------
+//
+// The question, the ways to colour the map and its key arrive with the first
+// answer from /api/pulse, and pushed the map half a screen down a phone
+// (CLS 0.56, Lighthouse 2026-12). Each keeps the room it takes, measured at
+// 375 to 1280 wide, until the script has drawn it.
+.js .pulse-page:not(.is-drawn) {
+	.pulse-ask { min-height: 32.25rem; @media (min-width: 48rem) { min-height: 34.7rem; } @media (min-width: 64rem) { min-height: 37rem; } }
+	.pulse-modes { min-height: 2.75rem; }
+	.pulse-legend { min-height: 5rem; @media (min-width: 48rem) { min-height: 3.25rem; } }
+	.pulse-where[hidden] { display: inline-flex !important; visibility: hidden; }
 }

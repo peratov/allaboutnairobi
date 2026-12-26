@@ -23,6 +23,7 @@
 import { createHash, randomBytes } from 'node:crypto';
 import vocab from './vocab.mjs';
 import { HttpError } from './http.mjs';
+import { mayPurge } from './purge.mjs';
 import { OWNER_EMAIL } from '../_admin/owner.mjs';
 import { CATEGORIES as EVENT_CATEGORIES, CATEGORY_LABELS as EVENT_LABELS } from '../_admin/events.mjs';
 
@@ -75,8 +76,10 @@ function phone(value) {
 	if (!digits) return '';
 	if (/^0[17]\d{8}$/.test(digits)) return `+254${digits.slice(1)}`;
 	if (/^254[17]\d{8}$/.test(digits)) return `+${digits}`;
+	// Landlines, which is what a front desk has: 020 and seven digits in Nairobi.
+	if (/^0(20\d{7}|[4-6]\d{8})$/.test(digits)) return `+254${digits.slice(1)}`;
 	if (/^\+\d{9,15}$/.test(digits)) return digits;
-	fail('That phone number does not look right. A Kenyan number is ten digits, like 0712 345 678.', 'phone');
+	fail('That phone number does not look right. A Kenyan number is ten digits, like 0712 345 678 or 020 123 4567.', 'phone');
 }
 
 function email(value) {
@@ -157,7 +160,9 @@ export function ipHash(req, env = process.env) {
 	const forwarded = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
 	const ip = forwarded || req.socket?.remoteAddress || 'unknown';
 	// A daily salt: enough to count actions per hour, useless for tracking anyone.
-	return hash(`${ip}|${env.LOSTFOUND_SALT || 'lostfound'}|${new Date().toISOString().slice(0, 10)}`).slice(0, 32);
+	// The database's own key stands in when no salt is set, so it is never a
+	// value that anyone reading this file could use to work back to an address.
+	return hash(`${ip}|${env.LOSTFOUND_SALT || env.FIRESTORE_CREDENTIALS || 'lostfound'}|${new Date().toISOString().slice(0, 10)}`).slice(0, 32);
 }
 
 // --- settings the admin can change -----------------------------------------------------
@@ -254,12 +259,20 @@ async function matchesFor(store, item) {
 	return publicItems(store, scored);
 }
 
+let summaryCache = { at: 0, value: null };
+export const forgetSummary = () => { summaryCache = { at: 0, value: null }; };
+
 // --- the routes ----------------------------------------------------------------------------
 
+// A place is public only once a person has checked it in the admin. With no
+// admin set up nobody could, so joining waits rather than taking requests that
+// would never be answered.
+const canCheckPlaces = (env) => Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && String(env.ADMIN_SESSION_SECRET || '').length >= 32) || env.ADMIN_DEV_LOGIN === '1';
+
 export const routes = {
-	async meta({ store }) {
+	async meta({ store, env }) {
 		const lf = (await settingsOf(store)).lostfound;
-		return { ok: true, vocab, paused: lf?.paused ? (lf.message || 'Lost and found is paused for a short while.') : null };
+		return { ok: true, vocab, paused: lf?.paused ? (lf.message || 'Lost and found is paused for a short while.') : null, joining: canCheckPlaces(env) };
 	},
 
 	// The site-wide notice, for every page. Public, and cached at the edge for a
@@ -286,9 +299,24 @@ export const routes = {
 		return { items: await publicItems(store, rows.slice(0, size)), more: rows.length > size };
 	},
 
+	// The hub's headline: what is open, and what has gone home.
+	// Kept five minutes by a warm function - the two open counts read every
+	// open listing, since the expiry check runs here, not in Firestore.
+	async summary({ store }) {
+		if (summaryCache.value && Date.now() - summaryCache.at < 300000) return summaryCache.value;
+		const [lost, found, returned] = await Promise.all([
+			store.count('lf_items', [...live(), ['kind', 'eq', 'lost']]),
+			store.count('lf_items', [...live(), ['kind', 'eq', 'found']]),
+			store.count('lf_items', [['status', 'eq', 'returned']]),
+		]);
+		summaryCache = { at: Date.now(), value: { lost, found, returned } };
+		return summaryCache.value;
+	},
+
 	async item({ store, query }) {
 		const [row] = await store.select('lf_items', { filters: [['ref', 'eq', String(query.ref || '').toUpperCase()]] });
-		if (!row || row.status === 'hidden') throw new HttpError(404, 'That listing is not here any more.', 'gone');
+		// 'waiting': logged by a place that has not been checked yet - never public.
+		if (!row || row.status === 'hidden' || row.status === 'waiting') throw new HttpError(404, 'That listing is not here any more.', 'gone');
 		const [item] = await publicItems(store, [row]);
 		const open = row.status === 'open' && row.expires_at > now().toISOString();
 		return { item, matches: open ? await matchesFor(store, row) : [] };
@@ -412,6 +440,7 @@ export const routes = {
 	async join({ store, body, ip, notify, env, base }) {
 		await refuseIfPaused(store);
 		if (body.website) fail('Something went wrong.');
+		if (!canCheckPlaces(env)) throw new HttpError(503, 'We are adding the first places by hand. Write to us from the contact page.', 'closed');
 		const name = text(body.name, { max: 80, required: true, label: 'The name of the place' });
 		if (!PLACE_KINDS.has(body.kind)) fail('Pick what kind of place it is.');
 		const row = {
@@ -424,23 +453,40 @@ export const routes = {
 			contact_public: text(body.contact_public, { max: 60, label: 'The public contact' }),
 			...contact(body),
 		};
-		if (!row.contact_email) fail('Leave an email - it is how your portal link reaches you.', 'contact');
+		if (!row.contact_email) fail('Leave an email - your portal link is sent there too, in case you lose it.', 'contact');
+		if (!row.contact_phone) fail('Leave a phone number - it is how we check the place is yours before its page goes up.', 'phone');
 		await limit(store, ip, 'join', limits.joinsPerHour);
 		let slug = slugify(name) || 'place';
 		if ((await store.count('lf_places', [['slug', 'eq', slug]])) > 0) slug = `${slug}-${randomBytes(2).toString('hex')}`;
-		await store.insert('lf_places', { ...row, slug, status: 'pending' });
+		// The portal works from this moment, so a place can start logging what
+		// it holds while it waits. Nothing it logs is public - not the page, not
+		// the items - until a person has checked the place and approved it.
+		const portal = token();
+		await store.insert('lf_places', { ...row, slug, status: 'pending', portal_token_hash: hash(portal) });
+		const link = `${base}/lost-and-found/portal#t=${portal}`;
+		const page = `${base}/lost-and-found/place?p=${slug}`;
+		await notify({
+			to: row.contact_email,
+			subject: `Your lost and found portal for ${name}`,
+			text: `This is the private portal link for ${name} on All About Nairobi's lost and found. Anyone with it can log and close items for ${name}, so keep it to the staff who handle lost property:\n\n${link}\n\nYou can log what you are holding now. We will call ${row.contact_phone} to check the place is yours; once we have, your public page goes up with everything you have logged:\n\n${page}\n\nNothing is shown to the public before then.`,
+		});
 		await notify({
 			to: env.LOSTFOUND_ADMIN_EMAIL || OWNER_EMAIL,
-			subject: `Lost and found: ${name} wants a portal`,
-			text: `${name} (${row.kind}) applied for a lost and found portal.\n\nReview it: ${base}/admin#places`,
+			subject: `Lost and found: ${name} wants a page`,
+			text: `${name} (${row.kind}) has joined lost and found and is waiting to be checked.\n\nReview it: ${base}/admin#place=${slug}`,
 		});
-		return { ok: true };
+		return { ok: true, slug, portal: link, page, emailed: Boolean(env.RESEND_API_KEY && env.LOSTFOUND_FROM) };
 	},
 
 	async portal({ store, method, body, secret, base }) {
 		if (!secret) throw new HttpError(401, 'This link is missing its key.', 'auth');
 		const [place] = await store.select('lf_places', { filters: [['portal_token_hash', 'eq', hash(secret)]] });
-		if (!place || place.status !== 'active') throw new HttpError(404, 'This portal link does not open any place, or the place is suspended.', 'auth');
+		if (!place) throw new HttpError(404, 'This portal link does not open any place. It may have been replaced by a newer one.', 'auth');
+		if (place.status === 'suspended') throw new HttpError(404, 'This place is suspended. Write to us through the contact page to have it reopened.', 'auth');
+		if (place.status === 'rejected') throw new HttpError(404, 'This place was not approved. Write to us through the contact page if you think that is a mistake.', 'auth');
+		// Until it is checked, what a place logs waits rather than going up.
+		const pending = place.status === 'pending';
+		const openStatus = pending ? 'waiting' : 'open';
 
 		if (method === 'POST') {
 			const own = async (ref) => {
@@ -461,12 +507,14 @@ export const routes = {
 					place_id: place.id,
 					happened_on: date(body.happened_on),
 					ref: reference('found'),
+					status: openStatus,
 					expires_at: daysFromNow(limits.placeItemDays),
 				});
 			} else if (['returned', 'close', 'reopen'].includes(body.action)) {
 				const item = await own(body.ref);
-				const status = { returned: 'returned', close: 'closed', reopen: 'open' }[body.action];
-				await store.update('lf_items', [['id', 'eq', item.id]], { status, ...(status === 'open' ? { expires_at: daysFromNow(limits.placeItemDays) } : { ended_at: new Date().toISOString() }) });
+				if (item.status === 'hidden') fail('That item was taken down after reports and is with us to check.');
+				const status = { returned: 'returned', close: 'closed', reopen: openStatus }[body.action];
+				await store.update('lf_items', [['id', 'eq', item.id]], { status, ...(status === openStatus ? { expires_at: daysFromNow(limits.placeItemDays) } : { ended_at: new Date().toISOString() }) });
 			} else if (body.action === 'accept' || body.action === 'decline') {
 				const [claim] = await store.select('lf_claims', { filters: [['id', 'eq', String(body.claim || '')]] });
 				if (!claim) fail('That reply is not here.');
@@ -475,6 +523,12 @@ export const routes = {
 				await store.update('lf_claims', [['id', 'eq', claim.id]], { status: body.action === 'accept' ? 'accepted' : 'declined' });
 			} else if (body.action === 'details') {
 				await store.update('lf_places', [['id', 'eq', place.id]], {
+					// The name and address are what gets checked, so the place
+					// can put them right until then, and only the admin after.
+					...(pending ? {
+						name: text(body.name ?? place.name, { max: 80, required: true, label: 'The name of the place' }),
+						address: text(body.address ?? place.address, { max: 140, required: true, label: 'The address' }),
+					} : {}),
 					hours: text(body.hours, { max: 100, label: 'Opening hours' }),
 					collect_note: text(body.collect_note, { max: 200, label: 'Where to collect' }),
 					contact_public: text(body.contact_public, { max: 60, label: 'The public contact' }),
@@ -488,7 +542,7 @@ export const routes = {
 		const claims = ids.length ? await store.select('lf_claims', { filters: [['item_id', 'in', ids]], order: ['created_at', 'desc'], limit: 200 }) : [];
 		const refById = new Map(items.map((i) => [i.id, i.ref]));
 		return {
-			place: { ...pick(place, PUBLIC_PLACE), page: `${base}/lost-and-found/place?p=${place.slug}` },
+			place: { ...pick(place, PUBLIC_PLACE), status: place.status, page: `${base}/lost-and-found/place?p=${place.slug}` },
 			items: items.map((i) => ({ ...pick(i, PUBLIC_ITEM), expires_at: i.expires_at })),
 			claims: claims.map((c) => ({ ...pick(c, ['id', 'message', 'contact_name', 'contact_phone', 'contact_email', 'status', 'created_at']), ref: refById.get(c.item_id) })),
 		};
@@ -588,13 +642,16 @@ export const routes = {
 	// closed or sorted - its name, phone and email are blanked; after ninety
 	// days, so are the replies'. The listing text stays, since it was public.
 	async purge({ store, env, authorization }) {
-		if (!env.CRON_SECRET || authorization !== `Bearer ${env.CRON_SECRET}`) throw new HttpError(401, 'Not for you.', 'auth');
+		await mayPurge({ store, env, authorization, name: 'lost-found' });
 		const cutoff = new Date(Date.now() - 30 * 86400000).toISOString();
 		const blank = { contact_name: null, contact_phone: null, contact_email: null };
 		const expired = await store.update('lf_items', [['expires_at', 'lt', cutoff]], blank);
 		const ended = await store.update('lf_items', [['status', 'in', ['returned', 'closed', 'hidden']], ['created_at', 'lt', cutoff]], blank);
 		const replies = await store.update('lf_claims', [['created_at', 'lt', new Date(Date.now() - 90 * 86400000).toISOString()]], blank);
 		const events = await store.update('lf_events', [['created_at', 'lt', cutoff]], { ip_hash: null });
+		// A place that was turned down: who asked, thirty days after the answer.
+		const refused = (await store.select('lf_places', { filters: [['status', 'eq', 'rejected']] })).filter((p) => p.decided_at && p.decided_at < cutoff && (p.contact_name || p.contact_phone || p.contact_email));
+		for (const p of refused) await store.update('lf_places', [['id', 'eq', p.id]], blank);
 		// An event's organiser, thirty days after it was approved or turned down.
 		const submissions = await store.update('ev_submissions', [['status', 'in', ['approved', 'rejected']], ['decided_at', 'lt', cutoff]], { ...blank, ip_hash: null });
 		// A turned-down event's poster goes with its organiser's details. An
@@ -618,6 +675,7 @@ export const routes = {
 export async function issuePortal({ store, place, base, notify }) {
 	const portal = token();
 	await store.update('lf_places', [['id', 'eq', place.id]], { status: 'active', portal_token_hash: hash(portal) });
+	await publishWaiting(store, place);
 	const link = `${base}/lost-and-found/portal#t=${portal}`;
 	if (place.contact_email) {
 		await notify({
@@ -627,6 +685,31 @@ export async function issuePortal({ store, place, base, notify }) {
 		});
 	}
 	return link;
+}
+
+/**
+ * Approve a place that already holds its portal - every place that joined
+ * since the portal began working at once. Its key keeps working, its page
+ * goes up, and whatever it logged while it waited goes up with it. A place
+ * from before then has no key, and is issued one.
+ */
+export async function approvePlace({ store, place, base, notify }) {
+	if (!place.portal_token_hash) return issuePortal({ store, place, base, notify });
+	await store.update('lf_places', [['id', 'eq', place.id]], { status: 'active' });
+	await publishWaiting(store, place);
+	if (place.contact_email) {
+		await notify({
+			to: place.contact_email,
+			subject: `${place.name} is live on lost and found`,
+			text: `We have checked ${place.name}, and its lost and found page is live:\n\n${base}/lost-and-found/place?p=${place.slug}\n\nEverything you logged while you waited is on it now, and in every search on the site. Keep using the same private portal link to log and close items.\n\nPut the page where people will see it: on your website, and on the sign your portal prints for your desk.`,
+		});
+	}
+	return null;
+}
+
+/** What a place logged before it was checked goes up, with its full time to run. */
+async function publishWaiting(store, place) {
+	await store.update('lf_items', [['place_id', 'eq', place.id], ['status', 'eq', 'waiting']], { status: 'open', expires_at: daysFromNow(limits.placeItemDays) });
 }
 
 export const rules = { pick, text, publicText, date, live, placesById, CATEGORIES, PLACE_KINDS, limits, daysFromNow, isoDay };

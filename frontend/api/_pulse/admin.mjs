@@ -368,9 +368,10 @@ export const pulseRoutes = {
 				// commit was lost somewhere; this says by how much.
 				if (q.votes_deleted) fail('Its votes have been deleted - the tally is all there is now.');
 				const rows = await store.select('pulse_votes', { filters: [['question_id', 'eq', q.id]] });
-				const fresh = { question_id: q.id, total: 0, options: {}, districts: {}, updated_at: now };
+				const fresh = { question_id: q.id, total: 0, self: 0, options: {}, districts: {}, updated_at: now };
 				for (const v of rows) {
 					fresh.total++;
+					if (v.how === 'self') fresh.self++;
 					fresh.options[v.option] = (fresh.options[v.option] || 0) + 1;
 					const d = (fresh.districts[v.district] ||= { total: 0 });
 					d.total++;

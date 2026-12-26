@@ -26,7 +26,6 @@ import { fileURLToPath } from 'node:url';
 import handler from '../api/lost-found.mjs';
 import adminHandler from '../api/admin.mjs';
 import pulseHandler from '../api/pulse.mjs';
-import playHandler from '../api/play.mjs';
 import promptsHandler from '../api/prompts.mjs';
 import newsHandler from '../api/news.mjs';
 
@@ -101,7 +100,7 @@ async function file(urlPath) {
 // /api/newsletter-issues.json is a file, not the newsletter's function.
 const FUNCTIONS = {
 	'/api/lost-found': handler, '/api/admin': adminHandler, '/api/pulse': pulseHandler,
-	'/api/play': playHandler, '/api/prompts': promptsHandler, '/api/news': newsHandler,
+	'/api/prompts': promptsHandler, '/api/news': newsHandler,
 };
 
 createServer(async (req, res) => {

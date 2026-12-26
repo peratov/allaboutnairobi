@@ -40,6 +40,7 @@
 
 import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { HttpError } from '../_lostfound/http.mjs';
+import { mayPurge } from '../_lostfound/purge.mjs';
 import { settingsOf } from '../_lostfound/handlers.mjs';
 import { confirmationEmail, sendOne, sendingReady, unsubscribeHeaders, welcomeEmail } from './mail.mjs';
 
@@ -364,7 +365,7 @@ export const routes = {
 	// its owner never agreed to give: thirty days after the last confirmation
 	// was sent, it is deleted, not kept.
 	async purge({ store, env, authorization }) {
-		if (!env.CRON_SECRET || authorization !== `Bearer ${env.CRON_SECRET}`) throw new HttpError(401, 'Not for you.', 'auth');
+		await mayPurge({ store, env, authorization, name: 'news' });
 		const cutoff = new Date(Date.now() - limits.unconfirmedDays * 86400000).toISOString();
 		const old = await store.select('nl_subscribers', { filters: [['list_key', 'gt', 'pending|'], ['list_key', 'lt', `pending|${cutoff}`]], order: ['list_key', 'asc'], limit: 400 });
 		const gone = old.filter((r) => (r.confirm_sent_at || r.updated_at || r.created_at) < cutoff);

@@ -18,14 +18,15 @@
 // Environment (set in the Vercel project, never in this repository): the
 // database settings listed in lost-found.mjs, CRON_SECRET for the daily job,
 // and optionally PULSE_SECRET to sign passes and key votes - without it the
-// admin's ADMIN_SESSION_SECRET is used, for a different purpose and labelled as
-// such. Changing whichever one is in use asks every voter to check their
+// database's own key is used, for a different purpose and labelled as such, so
+// voting needs no setting of its own. Changing whichever one is in use asks every voter to check their
 // location again, and lets every device vote once more on every question.
 
 import { configuredStore } from './_lostfound/store.mjs';
 import { ipHash } from './_lostfound/handlers.mjs';
 import { HttpError, guardWrite, readBody, send } from './_lostfound/http.mjs';
 import { routes } from './_pulse/handlers.mjs';
+import { openStarters } from './_pulse/starters.mjs';
 
 const WRITES = new Set(['pass', 'vote']);
 const READS = new Set(['questions', 'results', 'where', 'purge']);
@@ -57,6 +58,9 @@ export default async function handler(req, res, env = process.env) {
 			guardWrite(req);
 			body = await readBody(req);
 		}
+
+		// A database that has never held a question opens its first few, once.
+		if (route === 'questions') await openStarters(store);
 
 		const result = await routes[route]({
 			store, query, body, env,

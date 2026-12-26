@@ -8,31 +8,45 @@
 {% block main %}
 	<main id="main" class="wide-column" aria-label="Main page">
 		<article class="section lf-hub">
-			<div class="section-heading">
-				<span class="icon-stamp">{% include "_icons/help.svg" %}</span>
-				<h1>Lost and found in Nairobi</h1>
-			</div>
-			<p class="page-intro">
-				Lost something in Nairobi, or found something that is not yours? List it
-				here, free. Phones, wallets, IDs, keys and bags - from matatus to
-				malls. Your number is never shown to anyone.
-			</p>
+			<div class="lf-hero">
+				<div class="lf-hero-text">
+					<div class="section-heading">
+						<span class="icon-stamp">{% include "_icons/help.svg" %}</span>
+						<h1>Lost and found in Nairobi</h1>
+					</div>
+					<p class="page-intro">
+						Lost something in Nairobi, or found something that is not yours? List it
+						here, free. Phones, wallets, ID cards, keys and bags - from matatus to
+						malls. Your number is never shown to anyone.
+					</p>
+					{# The counts: hub.mjs, from ?r=summary. The row holds its height while empty. #}
+					<ul class="lf-stats" data-lf-stats aria-label="Lost and found right now"></ul>
+				</div>
 
-			<div class="lf-actions">
-				<a class="lf-action lf-action-lost" href="{{ SITE_URL }}/lost-and-found/report?kind=lost">
-					<strong>I lost something</strong>
-					<span>List it, and see if someone has found it</span>
-				</a>
-				<a class="lf-action lf-action-found" href="{{ SITE_URL }}/lost-and-found/report?kind=found">
-					<strong>I found something</strong>
-					<span>Help it get back to its owner</span>
-				</a>
+				<div class="lf-actions">
+					<a class="lf-action lf-action-lost" href="{{ SITE_URL }}/lost-and-found/report?kind=lost">
+						<span class="lf-action-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span>
+						<span class="lf-action-text">
+							<strong>I lost something</strong>
+							<span>List it, and see if someone has found it</span>
+						</span>
+						<span class="lf-action-go" aria-hidden="true">&#10142;</span>
+					</a>
+					<a class="lf-action lf-action-found" href="{{ SITE_URL }}/lost-and-found/report?kind=found">
+						<span class="lf-action-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V7a2 2 0 0 1 4 0v3M11 10V5.5a2 2 0 0 1 4 0V10M15 10V7.5a2 2 0 0 1 4 0V14a7 7 0 0 1-7 7h-1a7 7 0 0 1-5.6-2.8L3 14.5a1.8 1.8 0 0 1 2.8-2.3L7 13.5"/></svg></span>
+						<span class="lf-action-text">
+							<strong>I found something</strong>
+							<span>Help it get back to its owner</span>
+						</span>
+						<span class="lf-action-go" aria-hidden="true">&#10142;</span>
+					</a>
+				</div>
 			</div>
 
 			{#
-				Search, filters and the listings: lost-found-hub.mjs. The listings
-				live in the database behind /api/lost-found, so without scripting
-				there is nothing to show - said plainly rather than left blank.
+				Search, filters and the listings: hub.mjs. The listings live in the
+				database behind /api/lost-found, so without scripting there is
+				nothing to show - said plainly rather than left blank.
 			#}
 			<div class="lf-browse" data-lf-hub>
 				<noscript>
@@ -41,27 +55,36 @@
 			</div>
 		</article>
 
-		<article class="section" aria-labelledby="lf-places-heading">
-			<h2 id="lf-places-heading">Malls, stations and offices</h2>
-			<p>
-				Places that hold what people leave behind, and list it here. Each has a
-				page with what it is holding and where to collect it.
-			</p>
+		<article class="section lf-places-section" aria-labelledby="lf-places-heading">
+			<div class="lf-section-head">
+				<div>
+					<h2 id="lf-places-heading">Places that hold lost property</h2>
+					<p>
+						Malls, stations, markets and offices can list what is handed in to
+						them. Each has a page with what it is holding and where to collect it.
+					</p>
+				</div>
+			</div>
 			<div data-lf-places></div>
-			<p class="lf-join-line">
-				Run a mall, a station, a market or a business? Get a free portal to list
-				what is handed in to you. <a href="{{ SITE_URL }}/lost-and-found/join">Ask for a portal &#10142;</a>
-			</p>
+			<a class="lf-join-card lf-join-invite" href="{{ SITE_URL }}/lost-and-found/join">
+				<span class="lf-join-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5.5l8-2.5v18M12 9h8v12M3 21h18M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/></svg></span>
+				<span>
+					<span class="lf-join-eyebrow">For businesses &middot; free</span>
+					<strong>Run a mall, a station, a market or a business? List your place.</strong>
+					<span>A page of your own showing what you are holding, your items in every search here, and a sign with a QR code for your desk. Start in two minutes.</span>
+				</span>
+				<span class="lf-join-go">List your place free &#10142;</span>
+			</a>
 		</article>
 
-		<article class="section lf-page" aria-labelledby="lf-how">
+		<article class="section is-later lf-page" aria-labelledby="lf-how">
 			<h2 id="lf-how">How it keeps you safe</h2>
 			<ul class="lf-rules">
-				<li><strong>Your number and email are never shown.</strong> When someone replies to your listing, their message comes to your private link, with how to reach them. You decide who to call.</li>
-				<li><strong>Finders keep one detail back.</strong> Describe what you found, but not everything. Ask anyone who says it is theirs to tell you the rest.</li>
-				<li><strong>No card or account numbers.</strong> Listings that carry a long number are refused, because an ID or bank card number is enough to impersonate its owner. A found ID card should also go to the nearest police station or Huduma Centre.</li>
-				<li><strong>Never pay before you see it.</strong> Nobody needs a "transport fee" or "reward" up front to return a phone. Meet in daylight, somewhere busy - a mall, a bank, a police station.</li>
-				<li><strong>Listings close by themselves</strong> after {{ LOSTFOUND.limits.itemDays }} days, and three reports take one down until it is checked.</li>
+				<li><span class="lf-rule-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><strong>Your number and email are never shown.</strong> When someone replies to your listing, their message comes to your private link, with how to reach them. You decide who to call.</li>
+				<li><span class="lf-rule-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 6.1A9 9 0 0 1 12 6c5 0 9 6 9 6a16 16 0 0 1-2.4 3M6.6 6.6C4.2 8.1 3 12 3 12s4 6 9 6a9 9 0 0 0 4.4-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></span><strong>Finders keep one detail back.</strong> Describe what you found, but not everything. Ask anyone who says it is theirs to tell you the rest.</li>
+				<li><span class="lf-rule-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h14M5 15h14M10 4 8 20M16 4l-2 16"/></svg></span><strong>No card or account numbers.</strong> Listings that carry a long number are refused, because an ID card or bank card number is enough to impersonate its owner. A found ID card should also go to the nearest police station or Huduma Centre.</li>
+				<li><span class="lf-rule-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M4 4l16 16"/></svg></span><strong>Never pay before you see it.</strong> Nobody needs a "transport fee" or "reward" up front to return a phone. Meet in daylight, somewhere busy - a mall, a bank, a police station.</li>
+				<li><span class="lf-rule-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><strong>Listings close by themselves</strong> after {{ LOSTFOUND.limits.itemDays }} days, and three reports take one down until it is checked.</li>
 			</ul>
 			<p class="tool-note">
 				What is stored, who can see it and how long it is kept is in the

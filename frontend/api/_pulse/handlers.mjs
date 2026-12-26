@@ -11,6 +11,12 @@
 //    network outside Kenya is refused however it describes its position. A
 //    determined person can fool both; the page says so.
 //
+//    A reader who will not or cannot share a position - many refuse, and the
+//    browsers inside WhatsApp and Facebook often cannot - names their district
+//    instead. That pass is marked `self`, needs a connection Vercel places in
+//    Kenya, and its votes count like any other; the tally keeps how many were
+//    self-reported, and the page says so.
+//
 // 2. One vote a device, per question. The browser makes a random id and keeps
 //    it. A vote is stored under a keyed hash of the question and that id, so
 //    the same device voting again changes its vote rather than adding one, and
@@ -46,6 +52,7 @@ import vocab from './vocab.mjs';
 import bank from './bank.mjs';
 import { districtIds, districtName, locate } from './geo.mjs';
 import { HttpError } from '../_lostfound/http.mjs';
+import { mayPurge } from '../_lostfound/purge.mjs';
 import { settingsOf } from '../_lostfound/handlers.mjs';
 
 export { vocab, bank };
@@ -54,6 +61,7 @@ const { limits } = vocab;
 const TOPICS = new Set(vocab.topics.map((t) => t.id));
 const DISTRICT_IDS = new Set(districtIds());
 export const OPTION_IDS = 'abcdef'.split('');
+const DISTRICTS = [...DISTRICT_IDS].map((id) => ({ id, name: districtName(id) })).sort((a, b) => a.name.localeCompare(b.name));
 
 const fail = (message, code = 'invalid') => { throw new HttpError(400, message, code); };
 const isoDay = (offset = 0) => new Date(Date.now() + offset * 86400000).toISOString().slice(0, 10);
@@ -61,11 +69,16 @@ const isoDay = (offset = 0) => new Date(Date.now() + offset * 86400000).toISOStr
 // --- keys -----------------------------------------------------------------------------
 //
 // One secret signs passes and keys votes. PULSE_SECRET if it is set; otherwise
-// the admin's session secret, which every deployment already has. Each use is
-// labelled, so a pass can never stand in for a session or a vote key.
+// the database's own key, which every deployment that can hold a vote already
+// has; and the admin's session secret in local development. Each use is
+// labelled and goes through HMAC, so a pass can never stand in for a session
+// or a vote key, and nothing about the key can be read back from one.
+//
+// Changing it lets every browser vote again on what is open, so before the
+// database's key is ever replaced, set PULSE_SECRET.
 
 function secretOf(env) {
-	const secret = env.PULSE_SECRET || env.ADMIN_SESSION_SECRET;
+	const secret = env.PULSE_SECRET || env.FIRESTORE_CREDENTIALS || env.ADMIN_SESSION_SECRET;
 	if (!secret) throw new HttpError(503, 'Nairobi Pulse is not set up yet.', 'not-configured');
 	return secret;
 }
@@ -83,8 +96,10 @@ export const voteId = (env, question, device) => mac(env, 'vote', question, devi
 
 // --- passes -----------------------------------------------------------------------------
 
-export function issuePass(env, device, district, days = vocab.passDays) {
-	const payload = Buffer.from(JSON.stringify({ d: district, k: deviceKey(env, device), e: Date.now() + days * 86400000 })).toString('base64url');
+export function issuePass(env, device, district, days = vocab.passDays, how = 'gps') {
+	const data = { d: district, k: deviceKey(env, device), e: Date.now() + days * 86400000 };
+	if (how === 'self') data.m = 'self';
+	const payload = Buffer.from(JSON.stringify(data)).toString('base64url');
 	return `${payload}.${mac(env, 'pass', payload).toString('base64url')}`;
 }
 
@@ -100,7 +115,7 @@ export function readPass(env, pass, device) {
 	if (!(data.e > Date.now())) refuse('Your location check has run out. Check where you are again.');
 	if (data.k !== deviceKey(env, device)) refuse('That location check belongs to another browser. Check where you are again.');
 	if (!DISTRICT_IDS.has(data.d)) refuse('Check where you are again.');
-	return { district: data.d, expires: new Date(data.e).toISOString() };
+	return { district: data.d, expires: new Date(data.e).toISOString(), how: data.m === 'self' ? 'self' : 'gps' };
 }
 
 // --- settings, limits -------------------------------------------------------------------------
@@ -222,6 +237,8 @@ export function publicResults(q, tally) {
 	return {
 		question: q.id,
 		total: Math.max(0, t.total || 0),
+		// How many of the total named their district rather than sharing a position.
+		self: Math.max(0, t.self || 0),
 		options: q.options.map((o) => ({ id: o.id, count: Math.max(0, t.options?.[o.id] || 0) })),
 		districts,
 		min,
@@ -295,11 +312,13 @@ export function tallyChange(before, after) {
 	const add = {};
 	const bump = (key, n) => { add[key] = (add[key] || 0) + n; };
 	if (before) {
+		if (before.how === 'self') bump('self', -1);
 		bump('total', -1);
 		bump(`options.${before.option}`, -1);
 		bump(`districts.${before.district}.${before.option}`, -1);
 		bump(`districts.${before.district}.total`, -1);
 	}
+	if (after.how === 'self') bump('self', 1);
 	bump('total', 1);
 	bump(`options.${after.option}`, 1);
 	bump(`districts.${after.district}.${after.option}`, 1);
@@ -308,11 +327,11 @@ export function tallyChange(before, after) {
 	return add;
 }
 
-async function castVote(store, env, { question, option, district, device }) {
+async function castVote(store, env, { question, option, district, device, how = 'gps' }) {
 	const id = voteId(env, question.id, device);
 	for (let attempt = 0; attempt < 4; attempt++) {
 		const before = await store.get('pulse_votes', id);
-		if (before && before.option === option && before.district === district) return { unchanged: true };
+		if (before && before.option === option && before.district === district && (before.how || 'gps') === how) return { unchanged: true };
 		if (before && (before.changes || 0) >= limits.maxChanges) {
 			throw new HttpError(429, 'You have changed this vote as many times as a vote can be changed.', 'changes');
 		}
@@ -326,13 +345,14 @@ async function castVote(store, env, { question, option, district, device }) {
 						question_id: question.id,
 						option,
 						district,
+						how,
 						created_at: before?.created_at || now,
 						updated_at: now,
 						changes: before ? (before.changes || 0) + 1 : 0,
 					},
 					expect: before ? before._version : 'missing',
 				},
-				{ table: 'pulse_tallies', id: question.id, add: tallyChange(before, { option, district }), merge: { question_id: question.id, updated_at: now } },
+				{ table: 'pulse_tallies', id: question.id, add: tallyChange(before, { option, district, how }), merge: { question_id: question.id, updated_at: now } },
 				// A changed vote leaves the count of votes where it was.
 				...(before ? [] : [{ table: 'pulse_meta', id: 'totals', add: { [`counts.${question.id}`]: 1 }, merge: { updated_at: now } }]),
 			]);
@@ -372,6 +392,8 @@ export const routes = {
 				return { ...q, status: 'closed', total: final.total, final };
 			}),
 			min: vocab.minDistrictVotes,
+			// For a reader who names their district rather than sharing a position.
+			districts: DISTRICTS,
 		};
 	},
 
@@ -407,6 +429,20 @@ export const routes = {
 		if (env.VERCEL && country && country !== 'KE') {
 			throw new HttpError(403, 'Your connection looks like it is coming from outside Kenya. If you use a VPN, turn it off and try again.', 'country');
 		}
+		const s = await pulseSettings(store);
+		const perHour = Number(s.limits?.passesPerHour) > 0 ? Number(s.limits.passesPerHour) : limits.passesPerHour;
+		const expires = new Date(Date.now() + vocab.passDays * 86400000).toISOString();
+		// No position: the reader names their district. Only from a connection
+		// Vercel places in Kenya - off Vercel there is nothing to check.
+		if (body.district !== undefined && body.lat === undefined) {
+			const id = String(body.district);
+			if (!DISTRICT_IDS.has(id)) fail('Choose your constituency from the list.', 'district');
+			if (env.VERCEL && country !== 'KE') {
+				throw new HttpError(403, 'Your connection looks like it is coming from outside Kenya. If you use a VPN, turn it off and try again.', 'country');
+			}
+			await hourly(store, ip, 'pulse-pass', perHour);
+			return { pass: issuePass(env, device, id, vocab.passDays, 'self'), district: { id, name: districtName(id) }, expires, how: 'self' };
+		}
 		const lat = Number(body.lat);
 		const lon = Number(body.lon);
 		if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) fail('Your browser did not send a position.', 'position');
@@ -414,8 +450,6 @@ export const routes = {
 		if (Number.isFinite(accuracy) && accuracy > vocab.maxAccuracyMetres) {
 			throw new HttpError(422, 'Your device could only guess roughly where it is. Turn on location, or try on your phone, and check again.', 'accuracy');
 		}
-		const s = await pulseSettings(store);
-		const perHour = Number(s.limits?.passesPerHour) > 0 ? Number(s.limits.passesPerHour) : limits.passesPerHour;
 		await hourly(store, ip, 'pulse-pass', perHour);
 		// Three decimal places is about a hundred metres: plenty to find a
 		// district, and all the position this function ever looks at.
@@ -424,22 +458,18 @@ export const routes = {
 			throw new HttpError(403, 'You seem to be outside Nairobi. Only people in Nairobi can vote - but the results are open to everyone.', 'outside');
 		}
 		const pass = issuePass(env, device, place.id);
-		return {
-			pass,
-			district: { id: place.id, name: place.name },
-			expires: new Date(Date.now() + vocab.passDays * 86400000).toISOString(),
-		};
+		return { pass, district: { id: place.id, name: place.name }, expires, how: 'gps' };
 	},
 
 	async vote({ store, body, env }) {
 		await refuseIfPaused(store);
 		if (body.website) fail('Something went wrong.');
 		const device = deviceOf(body.device);
-		const { district } = readPass(env, body.pass, device);
+		const { district, how } = readPass(env, body.pass, device);
 		const question = await findQuestion(store, body.question);
 		if (statusOf(question) !== 'live') throw new HttpError(409, 'Voting on this question has closed. The results are final.', 'closed');
 		const option = question.options.find((o) => o.id === body.option)?.id || fail('Pick one of the answers.', 'option');
-		const outcome = await castVote(store, env, { question, option, district, device });
+		const outcome = await castVote(store, env, { question, option, district, device, how });
 		const tally = await store.get('pulse_tallies', question.id);
 		return {
 			ok: true,
@@ -454,7 +484,7 @@ export const routes = {
 	// a question closes its individual votes are deleted. The tally stays: it
 	// holds counts, not people.
 	async purge({ store, env, authorization }) {
-		if (!env.CRON_SECRET || authorization !== `Bearer ${env.CRON_SECRET}`) throw new HttpError(401, 'Not for you.', 'auth');
+		await mayPurge({ store, env, authorization, name: 'pulse' });
 		const rows = await allQuestions(store, { fresh: true });
 		let settled = 0;
 		for (const q of rows) {
@@ -488,7 +518,7 @@ export async function closeQuestion(store, q, at = new Date().toISOString()) {
 
 // --- for the admin -------------------------------------------------------------------------------
 
-const ALPHABET = '23456789abcdefghjkmnpqrstuvwxyz';
+export const ALPHABET = '23456789abcdefghjkmnpqrstuvwxyz';
 export const newQuestionId = () => Array.from(randomBytes(6), (b) => ALPHABET[b % ALPHABET.length]).join('');
 
 export const rules = { fail, isoDay, TOPICS, DISTRICT_IDS, limits };

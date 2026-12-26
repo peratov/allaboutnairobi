@@ -139,6 +139,7 @@ export default function initPulsePrompt() {
 			question,
 			pool: data.live,
 			min: data.min,
+			districts: data.districts,
 			why,
 			paused: data.paused,
 			onClose: ({ dismissed }) => {

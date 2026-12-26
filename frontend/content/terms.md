@@ -173,6 +173,16 @@ removed sooner, close it from your private link or
 **Your private link is the key.** There are no accounts. Whoever holds the
 link can read the replies to your listing and close it, so do not share it.
 
+**Places.** A mall, a station or a business that [lists itself](/lost-and-found/join)
+gets a public page with its name, kind, area, address, hours, where to
+collect and any desk contact it chooses to show, and the items it logs. The
+name, phone and email of the person who joins are private: we use them to
+check the place is theirs and to send its portal link, and never show them.
+Nothing a place logs is public until a person has checked the place. If a
+place is turned down, what it logged is never published, and the name, phone
+and email left with it are erased thirty days later. A place can ask for its
+page to be taken down at any time.
+
 **Abuse.** To limit spam, the site keeps a scrambled code derived from your
 connection - not your IP address, and changed every day - to count how many
 listings and replies come from one place in an hour. Listings reported three
@@ -265,10 +275,13 @@ about a hundred metres before it leaves the phone - is checked against the
 outlines of Nairobi's 17 constituencies, and what comes back is the name of
 your constituency. The position itself is not stored, not logged and not passed on.
 Your browser keeps the answer, signed so it cannot be edited, for
-{{ PULSE.passDays }} days; then it asks again.
+{{ PULSE.passDays }} days; then it asks again. If you would rather not share
+your location, you can choose your constituency from a list instead: then only
+the constituency you chose is kept, the same way, and your votes are counted as
+self-reported. Either way, only connections from Kenya can vote.
 
-**Your vote.** Stored with the question, the answer, the constituency, and when
-you voted. Your browser keeps a random code so that a second vote from the
+**Your vote.** Stored with the question, the answer, the constituency, whether
+you shared a location or chose the constituency yourself, and when you voted. Your browser keeps a random code so that a second vote from the
 same phone is a change rather than a new vote; what is stored is a scrambled
 form of that code, which cannot be turned back into it and is not linked to
 you, your phone number or anything else. There are no accounts and no names.

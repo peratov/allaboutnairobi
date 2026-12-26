@@ -666,8 +666,8 @@ ctx["AGRICULTURE_HOME_JSON"] = json.dumps(
 # api/_lostfound/vocab.mjs, read by both the pages (here) and the serverless
 # function that enforces it, so a category the form offers is always one the
 # server accepts. Its "districts" are Nairobi's 17 constituencies, from MAP.
-# Until LOSTFOUND_LIVE=1 the pages exist but are noindex and linked from
-# nowhere, and the API answers "not set up yet" until the database is connected.
+# Open since 2026-12-26. LOSTFOUND_LIVE=0 at build time closes it again: the
+# pages stay but are noindex and marked "Opening soon" where they are linked.
 def _vocab(relative: str) -> dict:
     text = (Path(__file__).parent / "api" / relative).read_text(encoding="utf-8")
     # The code's own line, not the words in the comment above it.
@@ -675,7 +675,7 @@ def _vocab(relative: str) -> dict:
 
 
 _constituencies = ctx["MAP"].get("constituencies", [])
-ctx["LOSTFOUND_LIVE"] = env_str("LOSTFOUND_LIVE") == "1"
+ctx["LOSTFOUND_LIVE"] = env_str("LOSTFOUND_LIVE", "1") == "1"
 ctx["LOSTFOUND"] = {
     **_vocab("_lostfound/vocab.mjs"),
     "districts": sorted(({"id": c["id"], "name": c["name"]} for c in _constituencies), key=lambda d: d["name"]),
@@ -683,9 +683,9 @@ ctx["LOSTFOUND"] = {
 
 # Nairobi Pulse. Topics, presets and the threshold below which a
 # constituency's answers stay unpublished come from api/_pulse/vocab.mjs, so the
-# page explains exactly the rule the function enforces. Until PULSE_LIVE=1,
-# /pulse works but is noindex and linked from nowhere.
-ctx["PULSE_LIVE"] = env_str("PULSE_LIVE") == "1"
+# page explains exactly the rule the function enforces. Open since
+# 2026-12-26; PULSE_LIVE=0 at build time closes it again.
+ctx["PULSE_LIVE"] = env_str("PULSE_LIVE", "1") == "1"
 ctx["PULSE"] = _vocab("_pulse/vocab.mjs")
 ctx["PULSE_DISTRICTS"] = {
     c["id"]: {"name": c["name"], "short": c["name"], "population": c.get("population") or 0}

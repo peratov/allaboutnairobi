@@ -47,7 +47,7 @@ const ANALYTICS = ['goals', 'traffic', 'search', 'ratings', 'prompts', 'calendar
 // The phone's tab bar has five places; everything else is under More.
 const TABBAR = { overview: 'overview', goals: 'analytics', traffic: 'analytics', search: 'analytics', ratings: 'analytics', trends: 'analytics', prompts: 'analytics', calendar: 'analytics', listings: 'listings', events: 'events' };
 
-const ITEM_STATUS = { open: 'Open', expired: 'Expired', returned: 'Back with owner', closed: 'Closed', hidden: 'Taken down' };
+const ITEM_STATUS = { open: 'Open', expired: 'Expired', returned: 'Back with owner', closed: 'Closed', hidden: 'Taken down', waiting: 'Waiting for its place' };
 const PLACE_STATUS = { pending: 'Waiting', active: 'Active', suspended: 'Suspended', rejected: 'Turned down' };
 const SIGNIN_ERRORS = {
 	denied: 'Only the site owner can sign in here. You were signed in to Google with a different account.',
@@ -103,7 +103,7 @@ const day = (iso) => (iso ? new Date(`${String(iso).slice(0, 10)}T12:00:00Z`).to
 const daysUntil = (iso) => Math.round((new Date(`${iso}T00:00:00Z`) - new Date(new Date().toISOString().slice(0, 10))) / 86400000);
 
 const chip = (text, tone = '') => element('span', { class: `admin-chip${tone ? ` is-${tone}` : ''}`, text });
-const statusChip = (status) => chip(ITEM_STATUS[status] || status, { open: 'good', expired: 'muted', returned: 'good', closed: 'muted', hidden: 'bad' }[status] || '');
+const statusChip = (status) => chip(ITEM_STATUS[status] || status, { open: 'good', expired: 'muted', returned: 'good', closed: 'muted', hidden: 'bad', waiting: 'warn' }[status] || '');
 const placeChip = (status) => chip(PLACE_STATUS[status] || status, { pending: 'warn', active: 'good', suspended: 'bad', rejected: 'muted' }[status] || '');
 const kindChip = (kind) => element('span', { class: `lf-kind lf-kind-${kind}`, text: kind === 'lost' ? 'Lost' : 'Found' });
 
@@ -740,10 +740,11 @@ async function showPrompts() {
 				]),
 			]),
 			section('The location check', [
-				element('p', { class: 'admin-hint', text: 'Asked once, before a reader\'s first vote. Of those asked: shared and inside Nairobi, outside it, refused by the browser, or no fix.' }),
+				element('p', { class: 'admin-hint', text: 'Asked once, before a reader\'s first vote. Of those asked: shared and inside Nairobi, outside it, refused by the browser, or no fix. Anyone may name their constituency instead.' }),
 				barList([
 					{ label: 'Asked', value: locate.asked || 0 },
 					{ label: 'Shared, in Nairobi', value: locate.ok || 0, sub: share(locate.ok || 0, locate.asked) },
+					{ label: 'Chose their constituency', value: locate.self || 0, sub: share(locate.self || 0, locate.asked) },
 					{ label: 'Outside Nairobi', value: locate.outside || 0, sub: share(locate.outside || 0, locate.asked) },
 					{ label: 'Refused by the browser', value: locate.refused || 0, sub: share(locate.refused || 0, locate.asked) },
 					{ label: 'No fix, or no connection', value: locate.failed || 0, sub: share(locate.failed || 0, locate.asked) },
@@ -1002,8 +1003,8 @@ function placeEditor(place, onSaved) {
 		form.append(element('label', {}, [element('span', { text: label }), inputs[key]]));
 	}
 	inputs.kind = selectBox('Kind of place', vocab().placeKinds.map((k) => [k.id, k.label]), place.kind, () => {}, 'Kind of place');
-	inputs.district = selectBox('District', districtOptions(), place.district, () => {}, 'No district');
-	form.append(element('label', {}, [element('span', { text: 'Kind of place' }), inputs.kind]), element('label', {}, [element('span', { text: 'District' }), inputs.district]));
+	inputs.district = selectBox('Constituency', districtOptions(), place.district, () => {}, 'No constituency');
+	form.append(element('label', {}, [element('span', { text: 'Kind of place' }), inputs.kind]), element('label', {}, [element('span', { text: 'Constituency' }), inputs.district]));
 	const status = element('div', { 'aria-live': 'polite' });
 	form.append(element('div', { class: 'admin-actions' }, [
 		element('button', { type: 'submit', class: 'admin-button is-primary', text: 'Save' }),
@@ -1040,7 +1041,7 @@ async function showPlace(slug) {
 				element('h2', { class: 'admin-title', text: p.name }),
 				element('dl', { class: 'admin-facts' }, [
 					fact('Address', p.address),
-					fact('District', districtName(p.district)),
+					fact('Constituency', districtName(p.district)),
 					fact('Hours', p.hours),
 					fact('Collect from', p.collect_note),
 					fact('Public contact', p.contact_public),
@@ -1050,14 +1051,25 @@ async function showPlace(slug) {
 					fact('Asked', when(p.created_at)),
 					fact('Holding now', `${d.holding} item${d.holding === 1 ? '' : 's'}`),
 					fact('Portal', p.has_portal ? 'issued' : 'never issued'),
+					d.waiting ? fact('Logged, not public yet', `${d.waiting} item${d.waiting === 1 ? '' : 's'}`) : null,
 				]),
 				p.status === 'active' ? element('p', {}, [element('a', { href: `/lost-and-found/place?p=${p.slug}`, text: 'See its page on the site ➞' })]) : null,
-				p.status === 'pending' ? element('p', { class: 'admin-hint', text: 'Check it is real before approving: call the number, or check the email is the business\'s own. "Held at" on a listing has to mean the place put it there.' }) : null,
 			]),
+			// Before approving: what makes "held at" on a listing mean something.
+			p.status === 'pending' ? section('Before you approve', [
+				element('p', { class: 'admin-hint', text: p.has_portal
+					? `They already have their portal and can log items; nothing of theirs is public yet. Approving puts up their page${d.waiting ? ` and the ${d.waiting} item${d.waiting === 1 ? '' : 's'} they have logged` : ''}, and emails them that it is live if email is set up.`
+					: 'They asked before portals were issued at once: approving issues their link.' }),
+				element('ol', {}, [
+					`Call the number they left${p.contact_phone ? `, ${p.contact_phone}` : ''}, and check the place is theirs.`,
+					p.contact_email ? (/@(gmail|yahoo|hotmail|outlook|live|icloud)\./i.test(p.contact_email) ? 'The email is a free webmail address: ask who they are at the place.' : `Check that ${p.contact_email.split('@')[1]} is the business's own.`) : 'They left no email.',
+					`Check the address is real: ${p.address}.`,
+				].map((text) => element('li', { text }))),
+			]) : null,
 			section('Actions', [
 				actions([
-					p.status === 'pending' && { label: 'Approve and issue portal', tone: 'primary', run: (note) => api('place', { body: { action: 'approve', slug: p.slug, note } }) },
-					p.status === 'pending' && { label: 'Turn down', tone: 'bad', confirm: `Turn down ${p.name}?`, run: (note) => api('place', { body: { action: 'reject', slug: p.slug, note } }) },
+					p.status === 'pending' && { label: p.has_portal ? 'Approve and publish' : 'Approve and issue portal', tone: 'primary', run: (note) => api('place', { body: { action: 'approve', slug: p.slug, note } }) },
+					p.status === 'pending' && { label: 'Turn down', tone: 'bad', confirm: `Turn down ${p.name}? Its portal stops working, and nothing it logged is ever published.`, run: (note) => api('place', { body: { action: 'reject', slug: p.slug, note } }) },
 					p.status === 'rejected' && { label: 'Reopen request', run: (note) => api('place', { body: { action: 'reopen', slug: p.slug, note } }) },
 					p.status === 'active' && { label: 'New portal link', confirm: 'Issue a new portal link? The old one stops working at once.', run: (note) => api('place', { body: { action: 'relink', slug: p.slug, note } }) },
 					p.status === 'active' && { label: 'Suspend', tone: 'bad', confirm: `Suspend ${p.name}? Its page and portal stop working until you reactivate it.`, run: (note) => api('place', { body: { action: 'suspend', slug: p.slug, note } }) },
@@ -1577,7 +1589,7 @@ function pulseView(data) {
 		element('div', { class: 'pulse-cap' }, [
 			element('label', {}, [element('span', { text: 'Open at once, at most' }), cap]),
 			saveCap,
-			element('p', { class: 'admin-hint', text: `${live.length} open now; ${s.defaults.maxLive} is the default. A district's answers reach the map at ${vocab.min} votes, so the more that are open, the slower any one of them fills it.` }),
+			element('p', { class: 'admin-hint', text: `${live.length} open now; ${s.defaults.maxLive} is the default. A constituency's answers reach the map at ${vocab.min} votes, so the more that are open, the slower any one of them fills it.` }),
 		]),
 		masterError,
 		element('div', { class: 'admin-actions' }, [

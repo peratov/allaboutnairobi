@@ -67,6 +67,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/list-your-place",
+			"destination": "/lost-and-found/join",
+			"permanent": false
+		},
+		{
 			"source": "/lost-and-found/admin",
 			"destination": "/admin",
 			"permanent": true

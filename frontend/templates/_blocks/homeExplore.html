@@ -8,10 +8,8 @@
 	the things to look at and play with - the map, the flights, the data, the
 	radio, what is in season - as a row of tiles.
 
-	Pulse and lost and found are shown before their backends are live, marked
-	"Opening soon"; their pages say the same and do not ask for anything until
-	they are. Once PULSE_LIVE / LOSTFOUND_LIVE are set the marks become live
-	ones.
+	Pulse and lost and found opened on 2026-12-26. Built with PULSE_LIVE=0 or
+	LOSTFOUND_LIVE=0 they are marked "Opening soon" again.
 
 	Every visual is drawn here, from data already in the build context - the
 	flight routes from FLIGHTS, the outlines from HERO_MAP, the food photos
@@ -165,7 +163,7 @@
 					<span class="explore-text">
 						<span class="explore-kicker">Lost and found{% if not LOSTFOUND_LIVE %} <span class="explore-soon">Opening soon</span>{% endif %}</span>
 						<strong>Lost something? Found something?</strong>
-						<span>List it free. Your number is never shown, and malls and stations list what is handed in.</span>
+						<span>List it free. Your number is never shown, and malls and stations can list what is handed in.</span>
 						<span class="explore-cta">{% if LOSTFOUND_LIVE %}Search or list{% else %}See how it will work{% endif %} &#10142;</span>
 					</span>
 				</a>

@@ -83,38 +83,68 @@ export async function api(route, { params = {}, body } = {}) {
  * district, signed, for a week. Throws a PulseError whose `code` says what
  * went wrong - outside, country, accuracy, rate, offline, or the browser's own
  * refusals: blocked, timeout, unavailable, unsupported.
+ *
+ * The quick fix comes first - the network's own reading, usually a few
+ * hundred metres in a city and back in a second or two - and the GPS only
+ * when that is too rough, or fails. Asking for the GPS straight away kept
+ * readers indoors waiting twenty seconds for a fix the district never needed.
  */
-export function checkLocation() {
-	return new Promise((resolve, reject) => {
-		if (!('geolocation' in navigator) || !window.isSecureContext) {
-			reject(new PulseError('This browser cannot share where it is. Open the page in your phone\'s usual browser, with location on.', 0, 'unsupported'));
-			return;
+const position = (options) => new Promise((resolve, reject) => navigator.geolocation.getCurrentPosition(resolve, reject, options));
+const ROUGH_METRES = 4000;
+
+export async function checkLocation() {
+	if (!('geolocation' in navigator) || !window.isSecureContext) {
+		throw new PulseError('This browser cannot share where it is. Choose your constituency instead.', 0, 'unsupported');
+	}
+	let found = null;
+	let failure = null;
+	try {
+		found = await position({ enableHighAccuracy: false, timeout: 8000, maximumAge: 1800000 });
+	} catch (error) {
+		failure = error;
+	}
+	// Refused is refused: asking again only shows the same refusal.
+	if (failure?.code !== 1 && (!found || !(found.coords.accuracy <= ROUGH_METRES))) {
+		try {
+			const precise = await position({ enableHighAccuracy: true, timeout: 15000, maximumAge: 600000 });
+			if (!found || precise.coords.accuracy < found.coords.accuracy) found = precise;
+		} catch (error) {
+			failure = found ? null : error;
 		}
-		navigator.geolocation.getCurrentPosition(async (position) => {
-			const { latitude, longitude, accuracy } = position.coords;
-			try {
-				const answer = await api('pass', { body: {
-					device: deviceId(),
-					// Three decimal places, about a hundred metres: enough to find a
-					// district, and all the precision that ever leaves the phone.
-					lat: Math.round(latitude * 1000) / 1000,
-					lon: Math.round(longitude * 1000) / 1000,
-					accuracy: Math.round(accuracy || 0),
-				} });
-				keep(KEYS.pass, answer);
-				window.dispatchEvent(new CustomEvent('pulse:pass', { detail: answer }));
-				resolve(answer);
-			} catch (error) {
-				reject(error);
-			}
-		}, (error) => {
-			reject(error.code === 1
-				? new PulseError('Location is blocked for this site. Allow it in your browser\'s site settings, then try again. Nothing else on the site asks for it.', 0, 'blocked')
-				: error.code === 3
-					? new PulseError('Your phone could not find itself in time. Turn on location, step near a window or outdoors, and try again.', 0, 'timeout')
-					: new PulseError('Your phone could not find itself. Turn on location (GPS) and try again.', 0, 'unavailable'));
-		}, { enableHighAccuracy: true, timeout: 20000, maximumAge: 600000 });
+	}
+	if (!found) {
+		throw failure?.code === 1
+			? new PulseError('Location is blocked for this site, so choose your constituency instead.', 0, 'blocked')
+			: failure?.code === 3
+				? new PulseError('Your phone could not find itself in time. Choose your constituency instead, or try again near a window.', 0, 'timeout')
+				: new PulseError('Your phone could not find itself. Choose your constituency instead, or turn on location and try again.', 0, 'unavailable');
+	}
+	const { latitude, longitude, accuracy } = found.coords;
+	return passFor({
+		// Three decimal places, about a hundred metres: enough to find a
+		// district, and all the precision that ever leaves the phone.
+		lat: Math.round(latitude * 1000) / 1000,
+		lon: Math.round(longitude * 1000) / 1000,
+		accuracy: Math.round(accuracy || 0),
 	});
+}
+
+/** No position: the reader names their district, and the pass says so. */
+export const chooseDistrict = (district) => passFor({ district });
+
+async function passFor(fields) {
+	const answer = await api('pass', { body: { device: deviceId(), ...fields } });
+	keep(KEYS.pass, answer);
+	window.dispatchEvent(new CustomEvent('pulse:pass', { detail: answer }));
+	return answer;
+}
+
+/** Nairobi's districts, by name, for the list. */
+let districtList = null;
+export async function districts(given) {
+	if (given?.length) districtList = given;
+	if (!districtList) districtList = (await api('questions')).districts || [];
+	return districtList;
 }
 
 // --- the vote ----------------------------------------------------------------------------------

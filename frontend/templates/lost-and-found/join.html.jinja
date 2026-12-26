@@ -1,20 +1,173 @@
 {% extends "_layout.html" %}
+{% from "_blocks/lfIcon.html" import lf_icon %}
 {% set page_styles = ['lostfound'] %}
 {# Indexable only once the service is live - see LOSTFOUND_LIVE in ursus_config.py. #}
 {% if LOSTFOUND_LIVE %}{% set canonical_path = "/lost-and-found/join" %}{% else %}{% set page_robots = "noindex, follow" %}{% endif %}
-{% set metatitle = "A lost and found portal for your mall, station or business" %}
-{% set metadescription = "Malls, stations, markets and businesses in Nairobi can list what is handed in to them, free, and point people to collect it." %}
+{% set metatitle = "List your place on Nairobi's lost and found, free" %}
+{% set metadescription = "Malls, stations, markets, hospitals, schools and businesses in Nairobi: get a free page for the things people leave behind, and a QR sign for your desk." %}
+
+{#
+	The page a business is sent to. Everything that sells it - who it is for,
+	how it works, what is public and what is not, the questions - is drawn
+	here at build time, so it reads the same without scripting and is what a
+	crawler sees. join.mjs builds the form at #start.
+#}
+{% set kinds = LOSTFOUND.placeKinds|rejectattr('id', 'equalto', 'other')|list %}
 
 {% block main %}
-	<main id="main" class="single-column" aria-label="Main page">
-		<article class="section lf-page">
-			<p class="lf-crumb"><a href="{{ SITE_URL }}/lost-and-found">&larr; Lost and found</a></p>
-			<h1>A lost and found portal for your place</h1>
-			<p class="page-intro">For malls, stations, markets, hospitals, schools, churches and businesses in Nairobi. List what people leave behind in seconds, get a public page showing what you are holding, and let owners describe their item before they come to collect. Free.</p>
-			<div data-lf-join>
-				<noscript><p class="lf-notice">This page needs JavaScript.</p></noscript>
+	<main id="main" class="wide-column lf-join-page" aria-label="Main page">
+		<article class="section lf-pitch">
+			<div class="lf-pitch-text">
+				<p class="lf-crumb"><a href="{{ SITE_URL }}/lost-and-found">&larr; Lost and found</a></p>
+				<p class="lf-pitch-eyebrow">For businesses &middot; free</p>
+				<h1>Put your place on Nairobi&rsquo;s lost and found</h1>
+				<p class="page-intro">
+					Phones, wallets, ID cards and keys are left behind at your counters
+					every week. Log them here, and the people who lost them find them from
+					their phone - and describe them - before they come to your desk.
+				</p>
+				<div class="lf-pitch-actions">
+					<a class="lf-primary" href="#start">Get your free page</a>
+					<a class="lf-secondary" href="#how">How it works</a>
+				</div>
+				<p class="lf-pitch-small">About two minutes. No account, no app, nothing to pay.</p>
 			</div>
+
+			{# A drawing of a place's page, so a business sees what it gets. Decorative. #}
+			<figure class="lf-mock" aria-hidden="true">
+				<div class="lf-mock-page">
+					<div class="lf-mock-head">
+						<span class="lf-mock-mark">{{ lf_icon('place-mall') }}</span>
+						<div>
+							<strong>Lost and found at your place</strong>
+							<span>Shopping mall &middot; Westlands</span>
+						</div>
+					</div>
+					<p class="lf-mock-badge">{{ lf_icon('shield') }} Checked by All About Nairobi</p>
+					<ul class="lf-mock-facts">
+						<li>{{ lf_icon('clock') }}<span>Daily, 9am to 9pm</span></li>
+						<li>{{ lf_icon('building') }}<span>Customer service desk, ground floor</span></li>
+					</ul>
+					<p class="lf-mock-count">Holding 3 items</p>
+					<ul class="lf-mock-items">
+						<li><span class="lf-mock-art">{{ lf_icon('phone') }}</span><span><b>Black Tecno phone</b><small>Food court &middot; today</small></span></li>
+						<li><span class="lf-mock-art">{{ lf_icon('wallet') }}</span><span><b>Brown leather wallet</b><small>Car park B &middot; yesterday</small></span></li>
+						<li><span class="lf-mock-art">{{ lf_icon('keys') }}</span><span><b>Car keys on a red fob</b><small>Entrance 2 &middot; 3 days ago</small></span></li>
+					</ul>
+				</div>
+				<div class="lf-mock-sign">
+					<span class="lf-mock-qr"></span>
+					<span><b>Lost something here?</b><small>Scan to look first</small></span>
+				</div>
+			</figure>
 		</article>
+
+		<section class="section lf-for" aria-labelledby="lf-for-heading">
+			<h2 id="lf-for-heading">For anywhere people leave things behind</h2>
+			<ul class="lf-kinds">
+				{% for kind in kinds %}
+					<li>{{ lf_icon('place-' ~ kind.id) }}<span>{{ kind.label }}</span></li>
+				{% endfor %}
+			</ul>
+		</section>
+
+		<section class="section" id="how" aria-labelledby="lf-how-heading">
+			<h2 id="lf-how-heading">How it works</h2>
+			<ol class="lf-how">
+				<li>
+					<strong>Tell us about your place</strong>
+					<span>Its name and address, when people can collect, and where. Two minutes.</span>
+				</li>
+				<li>
+					<strong>Log what is handed in</strong>
+					<span>Your private portal works straight away. What it is, where it turned up, the day - four boxes and a button, from the phone at your desk.</span>
+				</li>
+				<li>
+					<strong>Owners find it, and prove it</strong>
+					<span>They search from their phone, see it is with you, and send a description of what makes it theirs. Your staff check it before anyone turns up.</span>
+				</li>
+			</ol>
+			<p class="lf-how-check">
+				{{ lf_icon('shield') }}
+				<span><strong>A person checks every place.</strong> Before your page goes up we call the number you give, so "held at" on this site always means the place put it there. You can log items while you wait; they go up the moment you are approved.</span>
+			</p>
+		</section>
+
+		<section class="section" aria-labelledby="lf-public-heading">
+			<h2 id="lf-public-heading">What is public, and what is not</h2>
+			<div class="lf-split">
+				<div class="lf-split-col is-public">
+					<h3>{{ lf_icon('globe') }} On your page, for anyone</h3>
+					<ul>
+						<li>Your place's name, kind, area and address</li>
+						<li>When people can collect, where, and a desk contact if you give one</li>
+						<li>Each item you log: what it is, roughly where it was found, and the day</li>
+					</ul>
+				</div>
+				<div class="lf-split-col is-private">
+					<h3>{{ lf_icon('lock') }} Private, never shown</h3>
+					<ul>
+						<li>Your name, phone and email - we use them to check the place is yours, and to send your link</li>
+						<li>Your portal link - it is the only key, so share it only with the staff who handle lost property</li>
+						<li>Replies from owners, with their phone numbers - only your portal sees them</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" aria-labelledby="lf-get-heading">
+			<h2 id="lf-get-heading">What you get</h2>
+			<ul class="lf-gets">
+				<li>{{ lf_icon('building') }}<strong>A page of your own</strong><span>Everything you are holding, your hours and where to collect, on one link to put on your website or WhatsApp status.</span></li>
+				<li>{{ lf_icon('search') }}<strong>In every search here</strong><span>Your items appear when anyone in Nairobi searches lost and found, marked "held at" your place.</span></li>
+				<li>{{ lf_icon('printer') }}<strong>A sign for your desk</strong><span>Your portal prints an A4 sign with a QR code: "Lost something here? Look first."</span></li>
+				<li>{{ lf_icon('message') }}<strong>Fewer wasted trips</strong><span>People describe the item before they come, so your staff are not opening the box for every caller.</span></li>
+				<li>{{ lf_icon('link') }}<strong>No accounts</strong><span>One private link for your team. If someone leaves, ask for a new one and the old one stops working.</span></li>
+				<li>{{ lf_icon('check') }}<strong>Free</strong><span>Your page and everything you log cost nothing.</span></li>
+			</ul>
+		</section>
+
+		<section class="section lf-start" id="start" aria-labelledby="lf-start-heading">
+			<div class="lf-start-head">
+				<h2 id="lf-start-heading">Get your free page</h2>
+				<p>Three short steps. You get your portal link at the end, and can start logging at once.</p>
+			</div>
+			<div data-lf-join>
+				<noscript><p class="lf-notice">This form needs JavaScript. You can also write to us from the <a href="{{ SITE_URL }}/contact">contact page</a> with your place's name, address and a phone number.</p></noscript>
+			</div>
+		</section>
+
+		<section class="section lf-faq" aria-labelledby="lf-faq-heading">
+			<h2 id="lf-faq-heading">Questions</h2>
+			<details>
+				<summary>Does it cost anything?</summary>
+				<p>No. Your page, your portal and everything you log are free.</p>
+			</details>
+			<details>
+				<summary>How do you check we are who we say we are?</summary>
+				<p>We call the number you give, and look at the email and the address. Until then your page is not public, but your portal works: what you log goes up the moment the place is approved.</p>
+			</details>
+			<details>
+				<summary>What if someone claims an item that is not theirs?</summary>
+				<p>Nothing is handed over by this site - your staff decide. Each item asks the claimant to describe it, and you keep one detail back: what is inside a bag, a mark on a phone. Ask for ID when they come.</p>
+			</details>
+			<details>
+				<summary>Can several staff use it?</summary>
+				<p>Yes. Anyone with your portal link can log and close items, so give it to the people who handle lost property. If someone leaves, ask us for a new link and the old one stops working.</p>
+			</details>
+			<details>
+				<summary>What about ID cards and bank cards?</summary>
+				<p>Log them by the name on them, never the number - the form refuses long numbers, because a card number is enough to impersonate its owner. An ID card nobody collects should go to the police or a Huduma Centre.</p>
+			</details>
+			<details>
+				<summary>How long does an item stay up?</summary>
+				<p>{{ LOSTFOUND.limits.placeItemDays }} days, or until you mark it collected. You can put it back up from your portal.</p>
+			</details>
+			<details>
+				<summary>Can we take our page down?</summary>
+				<p>Yes. Write to us from the <a href="{{ SITE_URL }}/contact">contact page</a> and it comes down. What is kept, and for how long, is in the <a href="{{ SITE_URL }}/terms#lost-and-found">terms</a>.</p>
+			</details>
+		</section>
 	</main>
 {% endblock %}
 

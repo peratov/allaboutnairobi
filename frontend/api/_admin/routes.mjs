@@ -13,7 +13,7 @@
 
 import { createHash } from 'node:crypto';
 import { HttpError } from '../_lostfound/http.mjs';
-import { cleanPoster, forgetSettings, issuePortal, rules, settingsOf } from '../_lostfound/handlers.mjs';
+import { approvePlace, cleanPoster, forgetSettings, issuePortal, rules, settingsOf } from '../_lostfound/handlers.mjs';
 import { OWNER_EMAIL } from './owner.mjs';
 import { guarded, live as liveVisitors, lostFoundStats, rangeOf, ratings, search, traffic } from './analytics.mjs';
 import { CATEGORIES as EVENT_CATEGORIES, applyChange, commitCalendar, commitFile, readCalendar, validEvent } from './events.mjs';
@@ -51,7 +51,7 @@ const PAGE = 30;
 const ITEM_FIELDS = ['ref', 'kind', 'category', 'title', 'details', 'district', 'place_text', 'happened_on', 'status', 'flags', 'created_at', 'expires_at', 'ended_at'];
 const PLACE_FIELDS = ['slug', 'name', 'kind', 'district', 'address', 'hours', 'collect_note', 'contact_public', 'contact_name', 'contact_phone', 'contact_email', 'status', 'created_at'];
 const PLACE_STATUSES = new Set(['pending', 'active', 'suspended', 'rejected']);
-const ITEM_STATUSES = new Set(['open', 'expired', 'returned', 'closed', 'hidden']);
+const ITEM_STATUSES = new Set(['open', 'waiting', 'expired', 'returned', 'closed', 'hidden']);
 const nowIso = () => new Date().toISOString();
 const daysAgo = (days) => new Date(Date.now() - days * 86400000).toISOString();
 
@@ -79,6 +79,34 @@ async function one(store, table, column, value, what) {
 
 const log = (store, action, target, note = '') =>
 	store.insert('lf_admin_log', { action, target, note: String(note).slice(0, 300), by: OWNER_EMAIL });
+
+/** How many replies each listing has had: one query for the page, not one a row. */
+async function replyCounts(store, rows) {
+	const ids = rows.map((r) => r.id);
+	if (!ids.length) return new Map();
+	const claims = await store.select('lf_claims', { filters: [['item_id', 'in', ids]] });
+	const counts = new Map();
+	for (const c of claims) counts.set(c.item_id, (counts.get(c.item_id) || 0) + 1);
+	return counts;
+}
+
+// The status tabs' counts. Kept a minute: the open and expired counts read
+// every open listing, since the expiry check runs in the function.
+let statusCache = { at: 0, value: null };
+async function statusCounts(store) {
+	if (statusCache.value && Date.now() - statusCache.at < 60000) return statusCache.value;
+	const now = nowIso();
+	const [open, expired, returned, closed, hidden, flagged] = await Promise.all([
+		store.count('lf_items', live()),
+		store.count('lf_items', [['status', 'eq', 'open'], ['expires_at', 'lte', now]]),
+		store.count('lf_items', [['status', 'eq', 'returned']]),
+		store.count('lf_items', [['status', 'eq', 'closed']]),
+		store.count('lf_items', [['status', 'eq', 'hidden']]),
+		store.count('lf_items', [['flags', 'gt', 0]]),
+	]);
+	statusCache = { at: Date.now(), value: { open, expired, returned, closed, hidden, flagged, all: open + expired + returned + closed + hidden } };
+	return statusCache.value;
+}
 
 export const routes = {
 	async me({ who }) {
@@ -116,7 +144,8 @@ export const routes = {
 		const ref = String(query.q || '').trim().toUpperCase();
 		if (/^[LF]-[A-Z0-9]{5}$/.test(ref)) {
 			const rows = await store.select('lf_items', { filters: [['ref', 'eq', ref]] });
-			return { items: await itemViews(store, rows), more: false, page: 0 };
+			const replies = await replyCounts(store, rows);
+			return { items: (await itemViews(store, rows)).map((v, i) => ({ ...v, replies: replies.get(rows[i].id) || 0 })), more: false, page: 0 };
 		}
 		const filters = [];
 		const status = ITEM_STATUSES.has(query.status) ? query.status : '';
@@ -132,7 +161,9 @@ export const routes = {
 		if (words.length) filters.push(['', 'words', { columns: ['title', 'details', 'place_text'], words }]);
 		const page = Math.max(0, Math.min(100, parseInt(query.page, 10) || 0));
 		const rows = await store.select('lf_items', { filters, order: ['created_at', 'desc'], limit: PAGE + 1, offset: page * PAGE });
-		return { items: await itemViews(store, rows.slice(0, PAGE)), more: rows.length > PAGE, page };
+		const shown = rows.slice(0, PAGE);
+		const [views, replies, counts] = await Promise.all([itemViews(store, shown), replyCounts(store, shown), page === 0 ? statusCounts(store) : null]);
+		return { items: views.map((v, i) => ({ ...v, replies: replies.get(shown[i].id) || 0 })), more: rows.length > PAGE, page, ...(counts ? { counts } : {}) };
 	},
 
 	async item({ store, query }) {
@@ -152,6 +183,7 @@ export const routes = {
 
 	async itemAction({ store, body }) {
 		const row = await one(store, 'lf_items', 'ref', String(body.ref || '').toUpperCase(), 'listing');
+		statusCache = { at: 0, value: null }; // the tabs' counts are about to move
 		const blank = { contact_name: null, contact_phone: null, contact_email: null };
 		const actions = {
 			hide: { status: 'hidden' },
@@ -190,6 +222,8 @@ export const routes = {
 		}
 		const patch = actions[body.action];
 		if (!patch) fail('Unknown action.');
+		// Logged by a place nobody has checked: approving the place is what puts it up.
+		if (row.status === 'waiting' && patch.status === 'open') fail('Its place has not been approved. Approve the place, and this goes up with it.');
 		await store.update('lf_items', [['id', 'eq', row.id]], patch);
 		if (body.action === 'erase') await store.update('lf_claims', [['item_id', 'eq', row.id]], blank);
 		await log(store, `item.${body.action}`, row.ref, body.note);
@@ -203,16 +237,19 @@ export const routes = {
 		const rows = await store.select('lf_places', status
 			? { filters: [['status', 'eq', status]], order: status === 'pending' ? ['created_at', 'desc'] : ['name', 'asc'] }
 			: { order: ['name', 'asc'] });
-		return { places: rows.map((p) => pick(p, PLACE_FIELDS)) };
+		// What each active place is holding: places are few, one count each.
+		const holding = await Promise.all(rows.map((p) => (p.status === 'active' ? store.count('lf_items', [...live(), ['place_id', 'eq', p.id]]) : 0)));
+		return { places: rows.map((p, i) => ({ ...pick(p, PLACE_FIELDS), holding: holding[i] })) };
 	},
 
 	async place({ store, query }) {
 		const row = await one(store, 'lf_places', 'slug', query.slug, 'place');
-		const [holding, items] = await Promise.all([
+		const [holding, items, waiting] = await Promise.all([
 			store.count('lf_items', [...live(), ['place_id', 'eq', row.id]]),
 			store.select('lf_items', { filters: [['place_id', 'eq', row.id]], order: ['created_at', 'desc'], limit: 20 }),
+			store.count('lf_items', [['place_id', 'eq', row.id], ['status', 'eq', 'waiting']]),
 		]);
-		return { place: { ...pick(row, PLACE_FIELDS), has_portal: Boolean(row.portal_token_hash) }, holding, items: await itemViews(store, items) };
+		return { place: { ...pick(row, PLACE_FIELDS), has_portal: Boolean(row.portal_token_hash) }, holding, waiting, items: await itemViews(store, items) };
 	},
 
 	async placeAction({ store, body, base, notify }) {
@@ -220,6 +257,11 @@ export const routes = {
 		let link = null;
 		switch (body.action) {
 			case 'approve':
+				if (row.status === 'rejected') fail('Reopen the request before approving it.');
+				// A place holds its portal from the moment it joins: approving keeps
+				// that key and publishes what it logged while it waited.
+				link = await approvePlace({ store, place: row, base, notify });
+				break;
 			case 'relink':
 				if (row.status === 'rejected') fail('Reopen the request before approving it.');
 				link = await issuePortal({ store, place: row, base, notify });
@@ -233,11 +275,12 @@ export const routes = {
 				break;
 			case 'reject':
 				if (row.status !== 'pending') fail('Only a request can be turned down.');
-				await store.update('lf_places', [['id', 'eq', row.id]], { status: 'rejected' });
+				await store.update('lf_places', [['id', 'eq', row.id]], { status: 'rejected', decided_at: nowIso() });
+				// What it logged stays 'waiting', which is never public.
 				break;
 			case 'reopen':
 				if (row.status !== 'rejected') fail('Only a turned-down request can be reopened.');
-				await store.update('lf_places', [['id', 'eq', row.id]], { status: 'pending' });
+				await store.update('lf_places', [['id', 'eq', row.id]], { status: 'pending', decided_at: null });
 				break;
 			case 'edit': {
 				const f = body.fields || {};

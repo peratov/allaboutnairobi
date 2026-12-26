@@ -23,6 +23,9 @@
 //                     closes; the totals stay.
 //   limits.maxLive    how many questions may be open at once, unless the admin
 //                     sets another number (Settings, up to 100).
+//   starters          the bank entries that open by themselves, once, on a
+//                     database that has never held a question (starters.mjs).
+//                     The first leads the page.
 //   prompt            asking readers on every page (pulse-prompt.mjs), unless
 //                     the admin sets otherwise: whether to ask at all; who
 //                     (connections in Nairobi, anyone in Kenya, or
@@ -72,12 +75,20 @@ export default {
 	"maxAccuracyMetres": 5000,
 	"edgeMetres": 500,
 	"keepVotesDays": 30,
+	"starters": [
+		"how-has-your-power-supply-been-this-past-week",
+		"how-would-you-rate-the-roads-in-your-area",
+		"how-safe-do-you-feel-walking-in-your-area-after",
+		"is-rubbish-collected-regularly-on-your-street",
+		"what-should-the-county-fix-first",
+		"would-you-recommend-your-neighbourhood-to-a-frie"
+	],
 	"prompt": {
 		"on": true,
 		"audience": "nairobi",
 		"delay": 40,
-		"again": 150,
-		"perVisit": 5,
+		"again": 240,
+		"perVisit": 2,
 		"leave": true,
 		"audiences": [
 			{ "id": "nairobi", "label": "Connections in Nairobi" },

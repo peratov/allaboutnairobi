@@ -34,11 +34,14 @@ import { HttpError, baseUrl, emailer, guardWrite, readBody, send } from './_lost
 // `event` and `event-meta` are event submissions, which share this function's
 // database, limits and defences rather than standing up a second one.
 const WRITES = new Set(['report', 'claim', 'flag', 'join', 'manage', 'portal', 'event']);
-const READS = new Set(['meta', 'notice', 'items', 'item', 'places', 'place', 'manage', 'portal', 'purge', 'event-meta']);
+const READS = new Set(['meta', 'notice', 'summary', 'items', 'item', 'places', 'place', 'manage', 'portal', 'purge', 'event-meta']);
 
-// The banner is the same for everybody, so the edge may keep it for a minute
-// and serve a stale one for five while it fetches the next.
-const SHARED = { notice: 'public, max-age=0, s-maxage=60, stale-while-revalidate=300' };
+// The banner and the hub's counts are the same for everybody, so the edge may
+// keep them and serve a stale one while it fetches the next.
+const SHARED = {
+	notice: 'public, max-age=0, s-maxage=60, stale-while-revalidate=300',
+	summary: 'public, max-age=0, s-maxage=300, stale-while-revalidate=1800',
+};
 
 export default async function handler(req, res, env = process.env) {
 	try {
