@@ -3,7 +3,7 @@ title: What to do after a car accident in Kenya
 short_title: After a car accident
 description: What to do after a road accident in Kenya - safety at the scene, photos and details, reporting to the police, the police abstract, and your insurance claim.
 date_created: 2026-11-15
-date_updated: 2026-12-22
+date_updated: 2026-12-26
 ---
 
 A crash is frightening, and what you do in the first hour shapes everything
@@ -75,6 +75,48 @@ and [Free legal aid in Kenya](/guides/free-legal-aid-in-kenya).
 The same steps apply. Note the plate and the sacco name painted on a matatu,
 and the boda's plate, and report it. See
 [Boda bodas in Nairobi](/guides/boda-bodas-in-nairobi).
+
+## A page for your glovebox
+
+Copy this onto a sheet, and keep a pen with it. Nobody thinks clearly after a bang.
+
+> **Date, time, exact place:**
+> **Other car:** plate, make, colour
+> **Driver:** name, phone, licence number
+> **Insurer and policy number, from the sticker:**
+> **Witnesses:** two names, two numbers
+> **What happened, in three sentences:**
+> **Police station and OB number:**
+
+## Report, claim or pay yourself?
+
+| What happened | Usually best |
+| --- | --- |
+| Scratch, nobody hurt, repair under your excess | Report it, and pay yourself |
+| Damage well above the excess | Claim |
+| The other driver was clearly at fault | Claim from their insurer, or let yours do it |
+| Anyone hurt, even slightly | Police, hospital, insurer, today |
+| You hit a parked car and nobody's there | Leave a note with your number, and report it |
+
+## What the excess does: an example
+
+The repair costs KES 90,000. Your policy says you pay the first 25,000. The insurer pays 65,000. But if you lose a no-claims discount of 12,000 a year for the next few years, a claim of 40,000 would hardly have been worth it. Ask your insurer for both figures **before** you send in the form.
+
+## "Let's settle it here"
+
+It may be fair for a small dent. If you do agree: photograph both cars and both IDs, write down the amount and that it settles **this damage only**, sign it, and pay or receive it by M-Pesa so there's a record. Still report the accident. Never settle on the roadside if somebody was hurt. Pain often starts the next morning.
+
+## The days after
+
+- **Day 1:** see a doctor if your neck, back or head hurts at all. Keep the report.
+- **Day 2:** claim form in, with copies of everything. Get a stamp or an email as proof.
+- **Week 1:** ask for the name of the person handling your claim.
+- **Every week:** one short email, with the claim number in the subject line.
+- **Before you collect the car:** drive it with the garage's foreman. Check that lights, doors and wheels are straight, and sign only then.
+
+## If you're the passenger
+
+You can claim too, against the insurer of the vehicle at fault. In a matatu, note the plate, the SACCO and the route, keep the ticket or payment message, and ask to be named in the police report.
 
 ## Next
 

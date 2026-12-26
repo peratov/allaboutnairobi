@@ -67,6 +67,49 @@ Your unit will tell you how much to drink, and which foods to limit. Often that 
 
 Source: [SHA tariffs gazetted in 2024](https://new.kenyalaw.org/akn/ke/act/ln/2024/146/eng@2024-09-20), Kenya Law, and [Business Daily on dialysis costs](https://www.businessdailyafrica.com/bd/corporate/health/pain-as-dialysis-consumables-prices-up-by-30-percent-5418290).
 
+## Reading your eGFR
+
+| eGFR | Roughly means | What usually follows |
+| --- | --- | --- |
+| Above 90 | Normal, if the urine is normal too | Test again in a year if you're at risk |
+| 60 to 89 | Slightly lower. Often age. | Check urine and blood pressure |
+| 30 to 59 | Moderate loss | Change medicines, see a doctor regularly |
+| 15 to 29 | Severe | Kidney specialist, plan ahead |
+| Under 15 | Failure | Dialysis or transplant, or care for comfort |
+
+One result isn't enough. Ask for the test to be repeated, and keep all the papers: the **direction** over two years says more than any one number.
+
+## What a month might cost: an example
+
+Say a unit charges you KES 1,500 on top of what SHA pays for each session, and you have three a week, the third paid in full at 10,000:
+
+| | KES a month |
+| --- | --- |
+| Top-up, 8 sessions at 1,500 | 12,000 |
+| Third session each week, 4 at 10,000 | 40,000 |
+| Injections and tablets | 9,000 |
+| Transport, 12 return trips at 500 | 6,000 |
+| **Together** | **67,000** |
+
+These are invented amounts to show which lines to ask about. With two sessions a week, it would be 25,000. Talk openly with the doctor about what you can keep up for **years**, and not just this month.
+
+## A day on the machine
+
+You're weighed, and your blood pressure is taken. Two needles go into the fistula. Then you sit for three to four hours: sleep, read, talk, work on a phone. It shouldn't hurt. Cramps, dizziness or feeling cold mean "call the nurse". Afterwards many people are tired, so plan nothing big. Bring a jumper, something to eat if your unit allows it, and
+someone to go home with, at least in the first weeks.
+
+## Go to hospital the same day if
+
+- you're short of breath lying down
+- your heartbeat is irregular, or you feel very weak
+- the fistula has stopped buzzing, or is hot, red or bleeding
+- you've a fever or shivering, above all with a neck line
+- you've missed a session and are swelling up
+
+## For the family
+
+Learn what the fistula arm is not for: blood pressure cuffs, needles, heavy bags. Cook the same food for everyone, and put salt on the table instead of in the pot. Share the lifts between three or four people from the start. And ask, "How was it?" rather than "Are you better?"
+
 ## Next
 
 - [Diabetes and blood pressure](/guides/diabetes-and-high-blood-pressure-in-nairobi)

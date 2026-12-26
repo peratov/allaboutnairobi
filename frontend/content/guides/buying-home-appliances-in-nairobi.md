@@ -66,6 +66,49 @@ Nairobi's power dips and surges. A **fridge guard** and a TV guard cost little a
 
 If it fails early, you have rights, whatever the sign on the wall says. See [Consumer rights](/guides/consumer-rights-in-kenya).
 
+## What a fridge really costs: an example
+
+Two fridges of the same size, over ten years, at an assumed KES 28 for a unit of electricity:
+
+| | Cheap | Efficient |
+| --- | --- | --- |
+| Price | 35,000 | 50,000 |
+| Units a year | 420 | 230 |
+| Power a year | 11,760 | 6,440 |
+| Power in ten years | 117,600 | 64,400 |
+| **Together** | **152,600** | **114,400** |
+
+The dearer one is cheaper by about 38,000, and has earned its extra price back in under three years. Look for the yearly **kWh** on the label, and multiply by the price on your last token receipt.
+
+## Which one first?
+
+1. **Cooker or burner.** You eat every day.
+2. **Fridge.** It pays for itself in food that isn't thrown away.
+3. **Iron, kettle, lamp.** Small and cheap.
+4. **Washing machine.** Only when you know that you're staying, and there's a tap.
+5. Microwave, blender, heater: wait three months. Then buy what you've missed.
+
+In a furnished or short let, buy nothing with a plug that you couldn't carry in one hand.
+
+## Testing something second-hand
+
+| | Do this |
+| --- | --- |
+| Fridge | An hour running. Does it cool, and does the compressor stop now and then? Paper held in the door shouldn't slide out. |
+| Washing machine | A short cycle **with water**. Does it spin, drain, stay in its place? |
+| Cooker | Light every flame, blue and even. Smell for gas. |
+| Any | Plug and cable unmarked by heat, model number readable, parts still sold? |
+
+Don't lay a fridge down for the journey if you can help it. If it did lie down, let it stand upright for some hours before you switch it on.
+
+## On the day it's delivered
+
+Be there yourself. Open the box with the driver watching. Look for dents, count the shelves, compare the serial number with the receipt. Switch it on. If something's wrong, write it on the delivery note **before** you sign. Take off the transport bolts from a washing machine, or it will walk across the kitchen. Keep the box for two weeks.
+
+## Making it last
+
+Dust the back of the fridge twice a year, and leave a hand's width behind it. Leave the washing machine door open. Clean its filter each month. Descale the kettle with vinegar. Use half the detergent. And turn the heater off at the wall.
+
 ## Next
 
 - [Plugs and voltage](/guides/plugs-voltage-and-appliances-in-kenya)

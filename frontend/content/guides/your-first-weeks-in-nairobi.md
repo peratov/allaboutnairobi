@@ -3,7 +3,7 @@ title: Your first weeks in Nairobi
 short_title: First weeks
 description: Where to stay while you look for a flat - hotels, serviced apartments and short lets - and a day-by-day plan for your first fortnight in Nairobi.
 date_created: 2026-09-23
-date_updated: 2026-12-24
+date_updated: 2026-12-26
 ---
 
 Do not sign a lease from abroad. Stay somewhere temporary for the first few
@@ -84,6 +84,45 @@ can view flats at different times of day.
 Your employer's HR, your embassy's registration page, and neighbours. Say hello to
 the guard and the caretaker by name on the first day. They know which plumber
 comes, when the water does, and who is asking about you.
+
+## What a first month costs: an example
+
+One person, in a simple serviced flat for four weeks:
+
+| | KES |
+| --- | --- |
+| Serviced flat | 90,000 |
+| Food, half cooked and half out | 35,000 |
+| Rides | 20,000 |
+| SIM, data, small household things | 6,000 |
+| Papers, copies, photos | 5,000 |
+| **Living** | **156,000** |
+| First rent, deposit and movers, for a flat at 60,000 | 140,000 |
+| **Have ready** | **296,000** |
+
+Your own figures may be half or double. What catches people out is the second part: the deposit, first rent and furniture all fall due in the same week, often before the first salary.
+
+## A day for viewing flats
+
+- **7.00** Leave from the area you're thinking about and go to your office, in the real traffic.
+- **10.00** Three viewings close together. In each: taps, lights, signal, the view into the neighbour's kitchen.
+- **1.00** Lunch where you'd eat if you lived there. Ask the person serving where they'd rent.
+- **5.30** Back to the best one, by the way home from work.
+- **8.30** Stand outside for ten minutes. Noise, lights, people about?
+
+Write one line about each flat the same evening. After six, they all look alike.
+
+## Papers in the right order
+
+One thing opens the next: **permit or eTA** first, then a SIM in your own name, then eCitizen, then the KRA PIN, then the bank account, and then the lease. If you're stuck at one, ask HR for a letter that confirms your job and address. It helps at nearly every counter.
+
+## If you've brought children
+
+Look at the **school first** and the flat second. Half an hour in a school bus at six in the morning is long for a five-year-old. Ask for a trial day. Find a paediatrician before you need one. Expect two or three weeks of tiredness from the altitude, the light and the noise, and don't plan anything big for them.
+
+## When it feels too much
+
+Around the third week many newcomers wonder why they came. The papers aren't finished, the flat isn't found, and everything takes three trips. Do one thing you did at home: a run, a service, a choir, a five-a-side. Say yes to the first two invitations. And get one errand done each day, not five.
 
 ## Next
 

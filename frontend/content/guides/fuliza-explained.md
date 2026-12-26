@@ -87,6 +87,49 @@ Unpaid Fuliza can be reported to the credit bureaus like any other loan.
 Sources: [Safaricom on Fuliza's fee structure](https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-ncba-and-kcb-restructure-fuliza-with-free-daily-fees);
 [The Kenya Times on the bands](https://thekenyatimes.com/business/m-pesa-fuliza-charges-across-all-loan-bands/).
 
+## A month on Fuliza: an example
+
+Say the fee for what you owe comes to KES 20 a day, and there's an access fee of 1%:
+
+| | KES |
+| --- | --- |
+| Overdrawn on the 14th | 1,500 |
+| Access fee, 1% | 15 |
+| 11 days at 20 | 220 |
+| **Cost by the 25th** | **235** |
+
+That's nearly 16% for eleven days. If it happens every month, it's about **2,800 a year** to borrow 1,500 again and again. The figures are only to show the sum. Put in the fee from your own app.
+
+## Is it worth it this time?
+
+| Situation | Fuliza? |
+| --- | --- |
+| Fare home tonight, and you're paid tomorrow | Reasonable |
+| Medicine for a child | Yes, and then clear it first |
+| Electricity tokens on the 26th | Yes, if pay comes on the 28th |
+| Drinks on Saturday | No |
+| A bet | Never |
+| To repay another app | No. That's two fees for one debt. |
+
+## Clearing it in three months
+
+1. **Month one:** when your pay comes in, Fuliza takes its share. Take KES 500 of what's left and put it somewhere else the same hour.
+2. **Month two:** use that 500 on the 20th in place of an overdraft. Put another 1,000 aside on payday.
+3. **Month three:** you've got 1,000 or more of your own as a buffer. Opt out.
+
+What you've built is your own overdraft, at no charge.
+
+## If you run a small business
+
+Keep customers' money away from it. Use a till, or a second line that's never been opted in. A day's takings that vanish into last week's overdraft leave you with nothing to buy stock with tomorrow. And if a customer pays into the wrong line, tell them so before they send, not afterwards.
+
+## Questions people ask
+
+- **Does it show on my credit record?** Unpaid amounts can. Paying on time does no harm.
+- **Can I pay part of it?** Yes. Whatever comes in reduces it, and the daily fee may fall to a lower band.
+- **I never used it, but there's a fee.** Look at your M-Pesa messages for a payment that went over your balance, and ask Safaricom for the transaction.
+- **Someone had my phone.** Your PIN was used, so report it at once, change the PIN and ask for the statement.
+
 ## Next
 
 - [Mobile loans](/guides/mobile-loans-true-cost)

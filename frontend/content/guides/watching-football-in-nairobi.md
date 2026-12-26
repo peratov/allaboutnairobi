@@ -3,7 +3,7 @@ title: Watching football in Nairobi
 short_title: Watching football
 description: Watching football in Nairobi - Kenyan Premier League clubs and stadiums, the Mashemeji derby, tickets, Harambee Stars, and pubs showing European games.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 Football is Kenya's most popular sport. Nairobi has the country's biggest
@@ -89,6 +89,44 @@ The women's league and school tournaments draw smaller crowds, are cheap or free
 ## Choosing a bar for a big match
 
 Ask three questions by phone: is there a table charge, is the sound on, and what happens if two matches clash? For a late Champions League night, arrange the ride home before kick-off, as prices jump at full time.
+
+## Which match for whom?
+
+| You are | Go to |
+| --- | --- |
+| New in town, want atmosphere | The derby, with someone who knows it |
+| A family | A Sunday afternoon league match |
+| Interested in talent | Youth tournaments, women's league |
+| A fan of the national team | A qualifier at Nyayo or Kasarani |
+| Short of time and money | An estate final on a dusty pitch, free |
+
+The last one's no joke. Local finals with a bull or a crate of soda as the prize bring out the whole estate.
+
+## What an afternoon costs: an example
+
+| KES | League match | Bar, big European game |
+| --- | --- | --- |
+| Ticket or table | 300 | 0 |
+| There and back | 400 | 800 |
+| Food and drink | 500 | 1,800 |
+| Scarf or flag | 300 | 0 |
+| **For one** | **1,500** | **2,600** |
+
+## Two hours before kick-off
+
+Eat outside the ground. Put your ticket, ID and a little cash in a front pocket, and leave the rest at home. Agree on a meeting place that isn't "at the gate", since there are several. Look for the exit nearest your seat. Charge your phone, because networks slow down when 30,000 people post at once. Take a light rain jacket rather than an umbrella.
+
+## Understanding what's going on around you
+
+Drums start long before the players come out. A leader sings a line, and the stand answers. Newspapers fly up at a goal. When the referee decides against the home side, you'll learn new words in three languages. If people around you stand up, stand up. If they begin to push, move sideways towards the edge, not against the stream.
+
+## Following a club
+
+Pick one and stay with it for a season. Follow its own page for kick-off times, which often change **on the day before**. Buy the shirt from the club, not at the lights, as it's one of the few ways a Kenyan club earns money. Join a supporters' branch: they organise buses to Kisumu or Mombasa, and there's hardly a cheaper or louder way to see the country.
+
+## If there's trouble
+
+Leave early if the mood turns. Go with the flow and not towards the police line. Tear gas: walk upwind, don't rub your eyes, rinse them with clean water. Take off a club shirt before you get into a matatu after a lost derby. Agree beforehand where you'll meet if the phones don't work.
 
 ## Next
 

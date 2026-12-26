@@ -3,7 +3,7 @@ title: "Kenyan passport: cost, requirements and how long it takes"
 short_title: Getting a passport
 description: What a Kenyan passport costs, the documents, applying or renewing on eCitizen, the Nyayo House appointment, how long it takes, and children's passports.
 date_created: 2026-09-28
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 Kenyan passports are applied for online through [[eCitizen]] and then
@@ -86,6 +86,49 @@ commission where they will submit biometrics and collect. See
 [Kenyans abroad](/guides/kenyans-abroad-managing-things-from-afar).
 
 Sources: [Mwakilishi, 4 February 2026, on the 50-page booklet's withdrawal](https://mwakilishi.com/news/2026-02-04/50-page-passport-discontinued-applicants-must-pay-ksh-12500-for-66-page-version); [the Kenya High Commission in London on passports](https://kenyahighcom.org.uk/passports).
+
+## Plan back from the day you fly
+
+| Before travel | Do this |
+| --- | --- |
+| 4 months | Check the expiry date and the empty pages. Compare your name on every document. |
+| 3 months | Apply, pay, book the biometrics |
+| 2 months | Collect. Start the visa, if you need one. |
+| 1 month | Buy the ticket that can't be refunded |
+
+Many countries want a passport that is still valid six months after you arrive. If yours runs out within a year, renew it before a big trip and not after.
+
+## What it costs in all: an example
+
+| | KES |
+| --- | --- |
+| Passport | {{ PASSPORT_FEE|shillings }} |
+| Photo, scans and printing | 500 |
+| Two trips to town | 800 |
+| **Together** | **{{ (PASSPORT_FEE + 1300)|shillings }}** |
+
+eCitizen adds its own small fee, shown on the invoice. Anything beyond that, such as a cyber café's charge for filling in the form, is optional.
+
+## The day of your appointment
+
+1. The night before, put the originals in one folder, in the order of the form, with a copy of each behind it.
+2. Wear a dark top with a collar, since the wall behind you is light. Take off your glasses for the photo if you're asked to.
+3. Check the screen before the officer saves: spelling, date and place of birth.
+4. Keep the receipt, and photograph it.
+5. On collection, read the data page before you leave the counter. A mistake is far easier to report that day.
+
+## What holds applications up
+
+- **Names in a different order** on the ID and the birth certificate. Correct the wrong one first.
+- **A recommender who can't be reached.** Tell them to expect a call, and give a number they answer.
+- **Scans that can't be read.** All four corners, no shadow, one document in each file.
+- **A birth certificate that was never collected.** See [Birth certificates](/guides/getting-a-birth-certificate).
+
+## Questions people ask
+
+- **Can someone else apply for me?** They can help you type. Your prints and photo have to be your own.
+- **I've married and changed my name.** Change the ID first, then the passport, so that they match.
+- **It's been more than a month.** Look at the status on eCitizen, then write with your application number, or go to the enquiries desk with the receipt.
 
 ## Next
 

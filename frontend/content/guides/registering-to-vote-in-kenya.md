@@ -3,7 +3,7 @@ title: How to register to vote in Kenya
 short_title: Registering to vote
 description: How to register as a voter in Kenya before the 2027 election - who qualifies, what to bring, IEBC offices and Huduma Centres, checking details, transfers.
 date_created: 2026-11-14
-date_updated: 2026-12-23
+date_updated: 2026-12-26
 ---
 
 To vote in Kenya's **general election on 10 August 2027**, you must be on
@@ -92,6 +92,44 @@ that window, and not on voting day.
 You may take a parent or a person with a disability, but they must come in person. Nobody may hold,
 buy or photograph your ID "for registration". It's an offence, and it's how names get misused. See
 [Kenya's 2027 general election](/guides/kenyas-2027-general-election).
+
+## What you might bring, and what doesn't count
+
+| | Accepted? |
+| --- | --- |
+| Original ID or Maisha Card | Yes |
+| Valid Kenyan passport | Yes |
+| Photocopy, or a photo on your phone | No |
+| Waiting slip for a new ID | No. Collect the card first. |
+| Driving licence | No |
+
+Bring the **same** document on voting day. If you lose it in between, replace it early: see [Reporting lost documents](/guides/reporting-a-crime-and-lost-documents).
+
+## Where should I register? Three examples
+
+- **Brian** rents in Umoja, and goes home to Busia every second Christmas. The road outside his door and his child's school are Nairobi's business. He registers in Embakasi.
+- **Wambui** works in town, but farms in Nyandarua at weekends, and will retire there. She registers at home, and has already asked for the two days off.
+- **Ali** moves flat every year inside the same constituency. He picks a polling station he can walk to, and needn't change it each time.
+
+## A calendar until August 2027
+
+- **Now:** ID in your hand, name spelt properly
+- **In the next few weeks:** register or apply for a transfer
+- **A month after that:** check yourself in the system
+- **When the register is opened for inspection:** check again, and correct mistakes
+- **The week before:** look up your polling station and stream, and plan the way there
+- **10 August:** go early, with the original document, water and patience
+
+## What the clerk writes down
+
+Your names, date of birth, sex, ID number, and the constituency, ward and polling station. **Read the screen** before you confirm. The ward matters most, because it decides which ward representative and MP you vote for. Your vote itself is never linked to your name.
+
+## Questions people ask
+
+- **I'll be 18 in March 2027. Can I register now?** You need the ID first, and that's issued at 18. Apply for it at once, and then register before the register closes.
+- **Do I have to vote if I'm registered?** No.
+- **My name's gone from the list.** Go to the constituency office with your slip and ID while there's still time to correct it.
+- **Does it cost anything?** No. Registering and voting are both free.
 
 ## Next
 

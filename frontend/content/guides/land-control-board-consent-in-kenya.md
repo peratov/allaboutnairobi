@@ -86,6 +86,52 @@ Source: the [Land Control Act](https://new.kenyalaw.org/akn/ke/act/1967/34),
 Kenya Law, and the [lands ministry's service
 charter](https://lands.go.ke/sites/default/files/2025-04/Lands%20English%20Service%20Charter.pdf).
 
+## A sale with the deadline in view: an example
+
+| Date | |
+| --- | --- |
+| 1 March | Sale agreement signed. **The six months start today.** |
+| 10 March | Application handed in, receipt kept |
+| April | Sitting. The seller's wife is abroad, so it's put off. |
+| May | Sitting. Both come, and consent is given. |
+| 20 May | Letter collected. The buyer's lawyer rings the board to confirm it. |
+| June | Transfer, stamp duty, registration |
+| 1 September | The last day, had there been no consent |
+
+There was time, because the application went in during the first week. If you wait for the balance to be paid first, one missed sitting can be enough to sink it.
+
+## Do I need consent? A quick check
+
+| Dealing | Consent? |
+| --- | --- |
+| Buying an acre of farmland in Kajiado | Yes |
+| Buying a flat in Kilimani | Normally no |
+| Father gives a son half of the farm | Yes |
+| Inheriting the whole farm, in one name | Normally no |
+| The same farm, divided between three | Yes |
+| Leasing five acres for onions | Yes, for most leases |
+| A "plot" in a new estate, with the title still agricultural | Ask a lawyer. Probably yes. |
+
+## What to bring on the day
+
+Original IDs, copies for the file, the search, the agreement, the fee receipt, husband or wife, and grown-up children if they live on the land. Come early, dressed as you would for church. Boards call the names in order, and if you're in the canteen when yours is called you may have to wait a month.
+
+Answer briefly and truthfully. "Why are you selling?" "To pay for my daughter's nursing college. We're keeping two acres and the house." That's all they need.
+
+## What to write into the sale agreement
+
+- who applies, and by which date (within 14 days is reasonable)
+- who pays the fee, and who pays for a special sitting
+- that the seller brings their spouse
+- that the deposit is held by a lawyer until consent is given
+- that it's **paid back in full** within so many days if consent is refused
+
+## Questions people ask
+
+- **Can my lawyer go for me?** Ask that board. Most want to see the owner.
+- **The seller wants the full price before the sitting.** Don't. Without consent you'd only have a claim against someone who has spent it.
+- **We bought in 2015 and never had consent.** See a lawyer now, while the seller is alive and friendly.
+
 ## Next
 
 - [Subdividing land](/guides/subdividing-land-in-kenya)

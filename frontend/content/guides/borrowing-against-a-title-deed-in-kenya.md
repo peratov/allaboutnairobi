@@ -82,6 +82,44 @@ ten years later.
 Source: the [Land Act](https://new.kenyalaw.org/akn/ke/act/2012/6), Kenya Law, Part VII. This is
 general information, not advice on your loan.
 
+## What reaches your account: an example
+
+You borrow KES 2,000,000 against a plot in Ruiru:
+
+| | KES |
+| --- | --- |
+| Loan | 2,000,000 |
+| Bank's fee, 2% | -40,000 |
+| Valuation | -20,000 |
+| Lawyer | -45,000 |
+| Stamp duty and registration | -7,000 |
+| Life and property insurance, first year | -18,000 |
+| **In your hands** | **1,870,000** |
+
+You pay interest on the two million. The amounts are only examples, so ask for this same table in writing. For a loan of 300,000, several of these lines would be just as big. That's why small loans on a title are poor value.
+
+## How much will they lend?
+
+Say the plot would sell for 4 million, and the valuer puts the forced-sale value at 3 million. A lender who gives 70% of that would go up to 2.1 million. Then they look at your income, and the **lower** of the two counts. Don't take the most you're offered. Take what the business needs, and leave some room.
+
+## Test it against a bad year
+
+An instalment of 48,000 a month looks easy with 150,000 coming in. Now cut the income by half for six months. What's left after food, fees and the instalment? If the answer is minus 20,000, you need 120,000 set aside **before** you sign, or a smaller loan. Do the sum as a family, on paper.
+
+## A letter, when you first see trouble
+
+> Loan number ... I've lost my main customer, and can't pay the full instalment from April. I can pay KES 20,000 a month until September, and then the full amount. I enclose six months of statements. I'd like to meet you this week.
+
+Write it before the first missed payment. Banks have more ways of helping someone who's early: a longer term, interest only for some months, time to sell a part of the land yourself.
+
+## Someone asks you to pledge **your** title for **their** loan
+
+A brother, a friend, a church. You'd lose the land for something you never had. If you want to help, give what you can afford to lose. If you still say yes, see your own lawyer, limit the amount in the charge, and have the bank send you every notice as well.
+
+## Two dates to keep
+
+The day of the last instalment, and four weeks later: "Is the discharge registered?" Do a search, print it, and put it with the title.
+
 ## Next
 
 - [Mortgages](/guides/mortgages-in-kenya)

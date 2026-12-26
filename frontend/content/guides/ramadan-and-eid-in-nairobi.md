@@ -63,6 +63,48 @@ This ends the month: morning prayers on open grounds such as Sir Ali Muslim Club
 
 *Zakat al-fitr*, given before the Eid prayer, helps poorer families to celebrate. Give through your mosque or a charity you know. Beggars and fake collectors multiply this month. Anyone can bring food to an iftar table.
 
+## A day in the month
+
+| Time | |
+| --- | --- |
+| 4.15am | *Suhoor*: up, eat, drink |
+| About 5.15 | Dawn. The fast begins. |
+| 8 to 1 | The best hours for work that needs a clear head |
+| 2 to 5 | Tired. Emails, short errands, a nap if you can. |
+| 5.30 | Cooking, last shopping, traffic |
+| About 6.45 | Sunset. Dates, water, prayer, food. |
+| 8 to 9.30 | Long evening prayers at the mosque |
+| Until late | Visits, tea, shopping |
+
+Whoever plans a meeting should look at this table first.
+
+## Your first iftar as a guest
+
+1. Come a little early. Take off your shoes where the others are.
+2. You'll be shown where to sit, perhaps men and women apart.
+3. When the call to prayer sounds, take a date and some water when your hosts do.
+4. They'll go to pray for ten minutes. Just stay seated.
+5. Then comes the real meal. Eat with your right hand, take a little of everything, and leave room for the second round.
+6. Leave after tea. People have to get up at four.
+
+You don't have to fast to be invited. Some guests do it for that one day, out of curiosity. If you do, drink plenty the night before.
+
+## Cooking for ten: a simple plan
+
+Dates, water and cut fruit first. Then lentil or oat soup. *Sambusa* made on Sunday, frozen, and baked rather than fried. One big pot: *pilau*, or beans in coconut with *chapati*. Salad. Tea with ginger. Everything except the *sambusa* can be ready at five, so that the cook can sit down as well.
+
+## Ramadan on a budget
+
+Prices for dates, meat and cooking oil go up in the first week. Buy dry goods **before** the month begins, share a goat with two families, and set an amount for each evening. More is thrown away in this month than in any other, so cook less than you think you want when you're hungry at five.
+
+## For schools and sports teams
+
+Ask the child and the parents, not the class. Offer the library at lunchtime. Move hard training to the morning or after sunset, and let someone who's fasting be the scorer or referee for a while. Young children often fast for half a day, or only at weekends, and they're proud of it. Watch for dizziness, and let nobody be teased either way.
+
+## The last ten nights
+
+They're the holiest. Many people pray far into the night, and some stay at the mosque. Don't be surprised if colleagues look pale. A shorter meeting is a real present.
+
 ## Next
 
 - [Places of worship](/guides/places-of-worship-in-nairobi)

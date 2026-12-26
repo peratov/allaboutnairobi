@@ -196,7 +196,8 @@ and travel to Tanzania on an ID card.
 A count of all 503 guides found 147 under 600 words, 52 live and 95 scheduled, so
 the note above was wrong to call its batch the last. 145 of them now have budgets,
 timetables, decision tables, sample letters and step-by-steps. The 47 counties and
-national honours stay as reference lists. Another 239 guides are 600 to 699 words.
+national honours stay as reference lists. A stricter count found 21 more at 572 to 599, done
+the same day. About 210 guides are 600 to 699 words.
 
 The new parts are general guidance. Example budgets and prices are illustrations
 and labelled so; they are not survey figures and need no yearly update.

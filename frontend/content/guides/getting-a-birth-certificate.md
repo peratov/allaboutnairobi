@@ -3,7 +3,7 @@ title: How to get a birth certificate in Kenya, and where to go
 short_title: Birth certificates
 description: Applying for a Kenyan birth certificate on eCitizen, the Nairobi offices, finding the entry number, late registration for adults, and replacements.
 date_created: 2026-09-28
-date_updated: 2026-12-02
+date_updated: 2026-12-26
 ---
 
 A **birth certificate** is needed for almost everything: a passport, school
@@ -84,6 +84,44 @@ laws, so register the birth with your embassy too. See
 [Giving birth in Nairobi](/guides/giving-birth-in-nairobi).
 
 Sources: [Civil Registration Services](https://usajili.go.ke/civil-registration-services); [Ministry of Foreign and Diaspora Affairs, authentication](https://www.diaspora.go.ke/authentication.html).
+
+## Which way is yours?
+
+| Your situation | Start with |
+| --- | --- |
+| Baby born last week in hospital | The birth notification. Check it before you go home. |
+| Baby born at home | The assistant chief, this month |
+| Child of seven, never registered | Late registration, with the clinic card and school letter |
+| You had one and lost it | A replacement on eCitizen |
+| You're 30 and never had one | Late registration as an adult |
+| A letter is wrong | A correction, before you use it anywhere else |
+
+## Read the notification before you leave the ward
+
+It takes two minutes, and it saves months. Look at:
+
+- the child's names, in the order you want them for life
+- both parents' names, letter by letter as on the **ID**
+- the date and place of birth, and the sex
+- the number, which you should photograph
+
+Ask the records desk to correct anything now. Once it has gone to the registrar, it's a formal correction with proof.
+
+## The names
+
+Think of forms. A child with four names will be asked for "first, middle, last" all their life, and different offices will leave out a different one. Decide which three matter, and use the same three in the same order for the clinic card, school and passport.
+
+## A folder for each child
+
+Keep the certificate, the notification, the clinic booklet and two certified copies in one envelope, and a colour scan in your email. Give schools a **copy** and show the original. If a school insists on holding the original, ask for a signed receipt.
+
+## Questions people ask
+
+- **How long does it take?** For a birth that was registered on time, usually days to a few weeks. For late registration, plan in months.
+- **Can a relative collect it?** Often, with a letter from you and both IDs. Ask the office named on the invoice.
+- **We aren't married.** The child can still be registered. For the father's name, he has to agree.
+- **The father is abroad.** Ask the registrar which form of written consent they accept before he sends it.
+- **It's from another county.** Apply on eCitizen and choose the office where the birth was registered.
 
 ## Next
 

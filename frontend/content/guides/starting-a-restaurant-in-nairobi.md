@@ -77,6 +77,44 @@ Spend no more than two-thirds of what you have on opening. Hold **six months of 
 
 Set a line before you open: "If after nine months we lose more than X for three months running, we change or we close." A clean [exit](/guides/closing-a-company-in-kenya) leaves you able to try again. Most good owners in this city are on their second.
 
+## One month in figures: an example
+
+A small place with 24 seats, 70 meals a day at KES 450 on average, open 26 days:
+
+| | KES a month | Share |
+| --- | --- | --- |
+| Sales | 819,000 | 100% |
+| Food | -270,000 | 33% |
+| Staff | -200,000 | 24% |
+| Rent and service charge | -110,000 | 13% |
+| Gas, power, water | -55,000 | 7% |
+| Apps, packaging, advertising | -50,000 | 6% |
+| Repairs, permits, losses | -45,000 | 5% |
+| **Left, before tax and loans** | **89,000** | **11%** |
+
+Now take away ten meals a day. Sales fall by 117,000, but only the food gets cheaper, by about 39,000. The 89,000 becomes **11,000**. That's how thin it is. So work out your own version with **50** meals before you sign for the premises.
+
+## What opening eats up
+
+List it before you look at tables and lamps: deposit and rent during the building work, drains and power, extraction, kitchen, cold storage, furniture, permits, crockery, first stock, wages for training, and a sign. Then add a fifth. If the list is more than two-thirds of your money, choose a smaller place or one that was a restaurant before.
+
+## The week before you open
+
+- **Monday:** cook the whole menu, and weigh every portion.
+- **Tuesday:** staff eat, and serve each other.
+- **Wednesday:** 15 friends, free, all at once. Time it.
+- **Thursday:** mend whatever broke. Drop two dishes.
+- **Friday:** 30 guests at half price. Ask them what they'd change.
+- **Weekend:** rest. Then open quietly, on a Tuesday, without a party.
+
+## Reading your day
+
+Each evening, five numbers: guests, sales, average bill, food bought, food thrown away. After four weeks you'll see that Mondays lose money, that one dish makes up a third of all orders, and that somebody's portions are too large. Those three facts are worth more than any review.
+
+## When a table complains
+
+Listen to the end. Say sorry once, without "but". Mend it at once: a new plate, or that dish off the bill. Then find out in the kitchen what happened, quietly. A guest who was treated well after a mistake often comes back. One who had an argument tells everybody at the office.
+
 ## Next
 
 - [Starting a food business](/guides/starting-a-food-business-in-nairobi)

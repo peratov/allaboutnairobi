@@ -64,6 +64,48 @@ For most people one of these is better, with a walk or a ten-minute ride to the 
 
 Traders, night-shift and hotel workers, students at the city campuses, and people new to town who need a month to find their feet.
 
+## Two people, two sums: an example
+
+Both work in town for about KES 40,000 a month:
+
+| KES a month | Room off River Road | One-roomed flat in Kahawa |
+| --- | --- | --- |
+| Rent | 13,000 | 8,500 |
+| Transport | 500 | 6,000 |
+| Food | 10,000 | 8,000 |
+| Water, power | 1,500 | 1,300 |
+| **Together** | **25,000** | **23,800** |
+| Hours on the road | 5 | 55 |
+
+About 1,200 more buys back 50 hours. For someone with a second job or evening classes, that's a bargain. For someone who wants to sleep with the window open, it isn't. Prices differ from building to building, so fill in your own.
+
+## A viewing in three visits
+
+1. **At eleven in the morning.** Look at the room, tap, toilet, stairs, roof and wiring. Ask who else lives on the floor.
+2. **At nine at night.** Walk from the matatu to the door. Is the gate open? Is the stairwell lit? What's booming downstairs?
+3. **On a Sunday.** Speak with a neighbour who has time. "Do you get your deposit back here?" is the best question.
+
+## Fire: five things to look at
+
+Two ways out, both unlocked. No goods, mattresses or gas cylinders on the stairs. No heap of cables on one socket. Windows without fixed bars, or bars that open from the inside. An extinguisher that's been checked this year. If the building fails two of these, don't take it at any price.
+
+## Living in one room, well
+
+- A bed with storage under it, a folding table, hooks on every wall
+- Earplugs, a thick curtain, a fan for the noise as much as for the air
+- One small gas burner by the window, and never charcoal
+- Dry washing on the roof, with your name on the line, and collect it before dark
+- A water filter and two covered jerricans
+- Valuables in a locked box fixed to the bed frame
+
+## What's good about it
+
+You walk to work. Libraries, archives, cinemas, cheap food, tailors and every repairer in the city are ten minutes away. On Sunday mornings you've got wide, empty streets to yourself. And you'll know Nairobi at hours when others are asleep.
+
+## How long?
+
+Six months to a year is a sensible plan. Pay by the month, avoid long contracts, and put aside what you save in fares. When you've got three rents together, go and look at Ngara, Pangani or Madaraka.
+
 ## Next
 
 - [Living in Ngara and Pangani](/guides/living-in-ngara-and-pangani)

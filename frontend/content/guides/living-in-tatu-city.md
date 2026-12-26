@@ -68,6 +68,50 @@ calculator](/tools/rental-yield-calculator), and use rents people are paying, no
 It suits you less if you like street life, if you work in Upper Hill, or if you want freedom to build as you please. Compare it with
 [Ruiru](/guides/living-in-ruiru) outside the gate, at a much lower price, and with [Kiambu town](/guides/living-in-kiambu-town).
 
+## A day's visit: what to do
+
+1. Come by yourself, **without** an appointment with a salesperson, at least for the first hour.
+2. Drive in at half past seven, against or with the school traffic, as you would have to.
+3. Count: how many windows have curtains? How many shops are open?
+4. Have a coffee, and ask someone at the next table how long they've lived here, and what they'd change.
+5. Look at a finished building that's three or four years old, not at the show flat. Lift, stairs, paint, drains.
+6. Go to the sales office last, with your questions written down.
+
+## The monthly bill: an example
+
+For a two-bedroom flat, with amounts that are only there to be replaced by real ones:
+
+| KES | Tatu City | A flat outside, in Ruiru |
+| --- | --- | --- |
+| Rent | 45,000 | 28,000 |
+| Service and management | 8,000 | 2,000 |
+| Water, power | 7,000 | 6,500 |
+| Tank lorries, generator share | 0 | 2,500 |
+| Fuel | 14,000 | 14,000 |
+| **Together** | **74,000** | **53,000** |
+
+You'd be paying about 21,000 more for order, lights, pavements and children on bicycles. Is that worth it to you? For some families, plainly yes.
+
+## Buying to let: be strict
+
+Take the rent people are **really paying** in that building. Take off the service charge, management fee, one empty month a year and the tax on rental income. Divide what's left by the full price, including stamp duty and lawyer. If the result is less than a Treasury bond pays, you're betting on the price going up. Ask yourself who'd buy it from you, when there are new flats for sale
+next door.
+
+## For families
+
+Ask at the school about places **before** you choose a flat, and about the fees in the third year, not only the first. Try the way there on foot. Look for the clinic, and ask what happens at two in the morning. Teenagers may find it too quiet, so ask how they'd get to Thika Road on a Saturday without you.
+
+## Before you sign
+
+- Read the rules from beginning to end, and mark three that you'd break.
+- Who may raise the service charge, and by how much? Do residents have a vote?
+- What's going to be built on the empty plot opposite?
+- Can you sublet, and may you let by the night?
+- What happens to the charges if the block is half empty?
+- Which law and which court apply to a dispute?
+
+Take the answers home, and let two weeks go by. Good flats will still be there.
+
 ## Next
 
 - [Living in Ruiru](/guides/living-in-ruiru)

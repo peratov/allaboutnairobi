@@ -70,6 +70,48 @@ You will probably be the ones who make him go. Book it with a full [health check
 
 *General information, not advice on your own case.*
 
+## Score your own symptoms
+
+Think of the past month, and give each a number from 0 (never) to 5 (nearly always):
+
+1. My bladder doesn't feel empty.
+2. I have to go again within two hours.
+3. It stops and starts.
+4. I can hardly hold it.
+5. The stream is weak.
+6. I have to push.
+7. How many times I get up at night (0 to 5)
+
+Doctors use questions like these. Up to 7 is mild, 8 to 19 moderate, 20 and more severe. Take the sheet with you. It's much easier than explaining.
+
+## What the numbers don't mean
+
+| You hear | It doesn't mean |
+| --- | --- |
+| "Your PSA is 6" | That you have cancer |
+| "Your PSA is normal" | That you can't have it |
+| "It's enlarged" | That it will turn into cancer |
+| "It's a slow type" | That you can stop coming |
+
+Ask for the figure itself, and write it down with the date. A PSA that climbs year after year says more than a single high one.
+
+## The appointment, minute by minute
+
+First you talk. Then you give urine and blood. For the examination you lie on your side or bend over the couch, and the doctor uses a glove and gel. You'll feel pressure, and perhaps the urge to urinate. It's over before you've counted to thirty. Then you get dressed, sit down and ask your questions. Few men find it as bad as they'd feared.
+
+## Night after night
+
+Getting up four times isn't only a nuisance. People fall on the stairs, and they're tired at the wheel. Until your appointment: last drink two hours before bed, a night light on the way, a bottle by the bed if it's far, legs up in the early evening if they swell. Ask whether one of your **blood pressure tablets** should be taken in the morning. Cold and flu
+medicines can make it hard to urinate at all, so ask the pharmacist.
+
+## After treatment
+
+Leaking urine and trouble with erections are common at first, and often get better over months. Say it out loud. There are exercises, tablets and devices for both, but nobody offers them to a man who says, "I'm fine." A physiotherapist can teach pelvic floor exercises **before** the operation, which helps.
+
+## What sons can do
+
+If your father had it, tell your brothers. Put your own test in the calendar for your forty-fifth birthday, or earlier if your doctor advises it. And go with him: two men in a waiting room are braver than one.
+
 ## Next
 
 - [Cancer care](/guides/cancer-care-in-nairobi)

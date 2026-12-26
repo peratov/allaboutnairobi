@@ -81,6 +81,40 @@ certificate. See [Changing your name](/guides/changing-your-name-in-kenya).
 Sources: [The Star on the fee waiver](https://www.the-star.co.ke/news/2026-05-02-state-extends-id-fee-waiver-by-6-months);
 [Kenyans.co.ke on Huduma's guidance](https://www.kenyans.co.ke/news/125734-huduma-kenya-explains-how-replace-lost-id-without-id-number).
 
+## The first day, in order
+
+1. **Phone gone too?** Block the line first. Everything else can wait an hour.
+2. Retrace the day: the matatu stage, the bank, the building where you left it at the gate. Guards keep forgotten IDs in a drawer.
+3. Police station, abstract. Two photocopies.
+4. Tell your bank and SACCO that the ID is lost, and ask them to note it.
+5. Go to the registration office or Huduma Centre with the papers.
+
+Many people wait a month in the hope that it'll turn up. Report it now. If it's found, you've lost nothing.
+
+## What to say for the abstract
+
+Give the officer the facts in one go: "My national ID, number 12345678, in the name of Jane Achieng Otieno. I last had it on Tuesday 5 January at about 6pm at the Ronald Ngala stage. I noticed on Wednesday morning." If you were robbed, say so, since that's a crime report and not only a loss. Read it through before you leave: **a wrong digit in the ID number
+makes it useless**.
+
+## What works while you wait?
+
+| You need to | Try |
+| --- | --- |
+| Take cash out at the bank | Passport, at your own branch |
+| Withdraw M-Pesa | A bank card or ATM withdrawal, or pay by till instead |
+| Fly to Mombasa | Passport or licence. Ask the airline. |
+| Enter an office block | Licence, work badge |
+| Sit an exam | Write to the exam body **before** the day, with the abstract |
+| Start a job | Slip, abstract and a copy of the old ID |
+
+## If somebody calls and says they've found it
+
+Meet in a public place by day, or ask them to leave it at a police station. A small thank-you is normal. Paying first, by M-Pesa, isn't: people read lost-ID posts for exactly that. If you've already applied for a new card, hand the old one in.
+
+## So that it hurts less next time
+
+Photograph both sides and keep the picture somewhere other than on the phone you carry. Write the number in a notebook at home. When a building holds IDs at the gate, offer another card. And don't leave your new one uncollected: put a reminder in your calendar for every second week until you're holding it.
+
 ## Next
 
 - [First national ID](/guides/getting-your-first-national-id)
