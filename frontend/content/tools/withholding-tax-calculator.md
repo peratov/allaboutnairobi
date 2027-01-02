@@ -1,5 +1,5 @@
 ---
-title: Withholding tax calculator for freelancers and consultants in Kenya
+title: "Withholding tax calculator for consultants in Kenya"
 short_title: Withholding tax calculator
 description: What you receive after a Kenyan client withholds tax on professional or consultancy fees - 5% for residents, 20% for non-residents - and what to invoice.
 date_created: 2026-09-23

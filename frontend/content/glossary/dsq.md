@@ -1,9 +1,9 @@
 ---
-title: "DSQ meaning: what a DSQ is in a Kenyan house listing"
+title: "What is a DSQ in a house? Meaning, and renting one"
 local_term: DSQ
 english_term: Domestic staff quarters
 language: Acronym
-description: What DSQ means in a Kenyan house listing, what "3 bed + DSQ" gets you, renting a DSQ on its own, and what to check before you take one.
+description: "Seen \"3 bedroom + DSQ\" in a Kenyan listing? What the letters stand for, what you actually get, and what to check before renting a DSQ on its own."
 indexed: true
 date_created: 2026-09-22
 date_updated: 2026-12-02

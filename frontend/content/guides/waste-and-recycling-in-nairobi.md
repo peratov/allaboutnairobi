@@ -1,7 +1,7 @@
 ---
-title: Rubbish collection and recycling in Nairobi
+title: "Garbage collection in Nairobi, and where to recycle"
 short_title: Waste and recycling
-description: How rubbish collection works in Nairobi, the law on sorting waste at home, the plastic bag ban, and where to recycle, compost and get rid of bulky or e-waste.
+description: "Who collects rubbish in Nairobi and how often, what to do when nobody comes, changing collector, sorting waste at home, and where to recycle or dump e-waste."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

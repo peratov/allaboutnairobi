@@ -1,7 +1,7 @@
 ---
-title: Minimum wage in Kenya - the 2026 rates for Nairobi
+title: "Kenya minimum wage 2026/27: Nairobi monthly pay by job"
 short_title: Minimum wage
-description: Kenya's 2026 minimum wages for Nairobi by job, the housing allowance on top, who the rates cover, and what to do if you are paid less.
+description: "What a cleaner, house help, watchman, waiter, driver or cashier must be paid in Nairobi, the housing allowance on top, and what to do if you're paid less."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

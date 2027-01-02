@@ -1,7 +1,7 @@
 ---
-title: Changing your name in Kenya by deed poll
+title: "How to change your name in Kenya: deed poll and Gazette"
 short_title: Changing your name
-description: How to change your name legally in Kenya - the deed poll, registration and the Kenya Gazette, updating your ID, passport, KRA and bank accounts.
+description: "The deed poll step by step, taking a husband's or wife's name, changing a child's name, how long it takes, and updating your ID, passport, KRA and bank."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

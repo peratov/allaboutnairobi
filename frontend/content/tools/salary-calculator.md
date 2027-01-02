@@ -1,5 +1,5 @@
 ---
-title: Kenyan salary calculator - take-home pay after PAYE, NSSF, SHIF and Housing Levy
+title: "Kenya salary calculator: net pay after PAYE, NSSF and SHA"
 short_title: Salary calculator
 description: Work out your take-home pay in Kenya from your gross salary, or the gross you need for a take-home figure, with 2026 PAYE, NSSF, SHIF and Housing Levy.
 date_created: 2026-09-23

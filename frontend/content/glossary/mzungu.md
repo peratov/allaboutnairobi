@@ -1,9 +1,9 @@
 ---
-title: "Mzungu meaning: what Kenyans call white people, and why"
+title: "Mzungu: what Kenyans call white people, and is it rude?"
 local_term: Mzungu
 english_term: Foreigner, usually a white person
 language: Swahili
-description: What mzungu means, where the word comes from, whether it is rude, why children shout it, and the plural wazungu.
+description: "What mzungu means and where the word comes from, when it is friendly and when it means a higher price, and related words such as wazungu and kizungu."
 indexed: true
 date_created: 2026-09-22
 date_updated: 2026-12-02

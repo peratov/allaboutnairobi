@@ -1,7 +1,7 @@
 ---
-title: "When someone dies in Kenya: burial, succession and how long"
+title: "When someone dies in Kenya: burial permit to succession"
 short_title: Death and succession
-description: What to do when someone dies in Kenya - the burial permit and death certificate, funerals and repatriation, and how succession works for the estate.
+description: "Who issues a burial permit in Kenya, how to get the death certificate, what to do in the first week, who inherits without a will, and how long it all takes."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

@@ -1,7 +1,7 @@
 ---
-title: Sending parcels in Kenya - couriers and buses
+title: "How to send a parcel in Kenya: bus, courier or Posta"
 short_title: Sending parcels
-description: How to send a parcel or documents within Kenya and abroad from Nairobi - couriers, Posta, bus and matatu parcel services, boda deliveries, and tips.
+description: "Which is best for what: bus and matatu parcel offices, couriers, Posta or a boda. How to send by bus step by step, and what to do if a parcel is lost."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Weather in Nairobi by month, and the best time to visit"
+title: "Nairobi weather by month: rain, temperature, what to pack"
 short_title: Weather and seasons
-description: "Nairobi weather for every month: average highs, lows, rainfall and rainy days, the best time to visit for safaris or the city, and what to pack."
+description: "Nairobi's climate month by month: highs, lows and rainy days, when the long and short rains come, the coldest month, and the best time to visit."
 date_created: 2026-09-23
 date_updated: 2026-12-24
 ---

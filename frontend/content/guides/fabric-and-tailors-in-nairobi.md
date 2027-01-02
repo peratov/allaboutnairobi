@@ -1,7 +1,7 @@
 ---
-title: Fabric shops and tailors in Nairobi
+title: "Where to buy fabric in Nairobi, and find a good tailor"
 short_title: Fabric and tailors
-description: Where to buy fabric in Nairobi - kitenge, kikoy, kanga and suiting from Biashara Street and Eastleigh - and how to get clothes made by a tailor or fundi.
+description: "Kitenge, kikoy, kanga and suiting on Biashara Street and in Eastleigh, how much to buy, what a dress costs to make, and how to choose a fundi."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

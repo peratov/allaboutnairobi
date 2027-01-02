@@ -1,7 +1,7 @@
 ---
-title: Housing Levy and Boma Yangu explained
+title: "Boma Yangu and the Housing Levy: how to get a house"
 short_title: Housing Levy and Boma Yangu
-description: What the Housing Levy on your payslip pays for, and how to register on Boma Yangu, save a deposit and apply for an affordable housing unit in Nairobi.
+description: "How affordable housing works in Kenya: registering on Boma Yangu, saving the deposit by M-Pesa, who can apply, and what the Housing Levy takes from your pay."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

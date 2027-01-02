@@ -1,7 +1,7 @@
 ---
-title: Monthly budget planner for living in Nairobi
+title: "Monthly budget planner for Nairobi: rent, food, transport"
 short_title: Budget planner
-description: Plan a monthly budget for Nairobi - rent, tokens, food, transport, family and the rest - and see what is left to save. Saved only in your browser.
+description: "A free budget calculator for Nairobi. Start from example figures, change each line to yours, and see what's left to save. Saved only in your browser."
 date_created: 2026-09-23
 date_updated: 2026-12-12
 tool: budget-planner

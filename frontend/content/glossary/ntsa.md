@@ -1,9 +1,9 @@
 ---
-title: "NTSA meaning: what Kenya's transport authority does"
+title: "NTSA in full, what it does, and how to use its services"
 local_term: NTSA
 english_term: National Transport and Safety Authority
 language: Acronym
-description: What NTSA stands for, what it handles (driving licences, logbooks, inspection, matatu licensing) and how you deal with it on eCitizen.
+description: "What NTSA stands for in Kenya, and using it on eCitizen for a driving licence, a logbook, a car transfer or an inspection, and when to go in person."
 indexed: true
 date_created: 2026-09-22
 date_updated: 2026-12-02

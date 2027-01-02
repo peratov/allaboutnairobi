@@ -1,7 +1,7 @@
 ---
-title: Paying for Netflix, Spotify and online services from Kenya
+title: "Paying online from Kenya: cards, M-Pesa GlobalPay and fees"
 short_title: Paying online from Kenya
-description: How to pay for streaming, apps and foreign websites from Kenya - bank cards, M-Pesa GlobalPay, currency charges, VAT and stopping repeat payments.
+description: "How to pay foreign websites, apps and subscriptions from Kenya, what the exchange rate and VAT add, why a payment is refused, and stopping a free trial."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

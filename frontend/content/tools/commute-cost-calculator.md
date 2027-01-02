@@ -1,7 +1,7 @@
 ---
-title: Commuting cost calculator for Nairobi
+title: "Nairobi commute cost calculator: matatu, Uber or car"
 short_title: Commute calculator
-description: Compare what a month of commuting in Nairobi costs by matatu, by ride-hailing and by driving your own car.
+description: "What does getting to work cost a month in Nairobi? Enter your distance and fares to compare a matatu, Uber or Bolt, and fuel and parking for your own car."
 date_created: 2026-09-23
 date_updated: 2026-12-12
 tool: commute-cost-calculator

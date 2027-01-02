@@ -1,7 +1,7 @@
 ---
-title: Getting your first national ID (Maisha Card) at 18
+title: "How to get your first national ID in Kenya (Maisha Card)"
 short_title: First national ID
-description: How young Kenyans get their first ID - now the Maisha Card - at 18 - documents, the chief's letter, the registration office, fingerprints and collection.
+description: "Turning 18? What to take, the chief's letter, where to apply, what the first ID costs, how long the Maisha Card takes, and fixing a mistake on it."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

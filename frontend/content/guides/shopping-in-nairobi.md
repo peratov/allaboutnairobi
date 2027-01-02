@@ -1,7 +1,7 @@
 ---
-title: "Shopping in Nairobi: where to buy what, and prices"
+title: "Shopping in Nairobi: supermarkets, markets and malls"
 short_title: Shopping
-description: Supermarkets, open-air markets, malls, the Maasai Market, second-hand clothes, delivery apps and bargaining - where Nairobi shops and what to expect.
+description: "Where Nairobi shops: Naivas, Quickmart, Carrefour and Chandarana, open-air markets, malls, the Maasai Market and mitumba, plus delivery and bargaining."
 date_created: 2026-09-22
 date_updated: 2026-12-24
 ---

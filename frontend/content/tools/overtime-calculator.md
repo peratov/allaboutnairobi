@@ -1,7 +1,7 @@
 ---
-title: Overtime calculator for Kenya
+title: "Overtime pay calculator for Kenya: weekdays and holidays"
 short_title: Overtime calculator
-description: Work out overtime pay in Kenya - one and a half times the hourly rate on working days, double on rest days and public holidays.
+description: "Enter your monthly pay and the extra hours you worked to see what overtime you're owed in Kenya on working days, rest days and public holidays."
 date_created: 2026-09-23
 date_updated: 2026-12-12
 tool: overtime-calculator

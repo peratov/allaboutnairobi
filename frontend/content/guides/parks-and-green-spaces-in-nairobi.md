@@ -1,7 +1,7 @@
 ---
-title: Parks, forests and green spaces in Nairobi
+title: "Best parks in Nairobi: Karura, the Arboretum and more"
 short_title: Parks and green spaces
-description: Nairobi's best green spaces - Karura Forest, the Arboretum, City Park, Ngong Road Forest, Oloolua and Uhuru Park - for walks, runs, cycling and picnics.
+description: "Where to walk, run, cycle or picnic in Nairobi: Karura Forest, the Arboretum, City Park, Oloolua and Uhuru Park, how to pay, and which to pick today."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

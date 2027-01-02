@@ -1,7 +1,7 @@
 ---
-title: Final dues calculator - redundancy, termination and resignation in Kenya
+title: "Final dues calculator for Kenya: redundancy or resigning"
 short_title: Final dues calculator
-description: What you are owed when a job in Kenya ends - salary to your last day, untaken leave, pay in lieu of notice and redundancy severance.
+description: "Work out what you're owed when a job in Kenya ends: salary to your last day, untaken leave, notice pay and severance, and what to do if you aren't paid."
 date_created: 2026-09-23
 date_updated: 2026-12-12
 tool: final-dues-calculator

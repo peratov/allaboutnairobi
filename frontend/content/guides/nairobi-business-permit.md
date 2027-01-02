@@ -1,7 +1,7 @@
 ---
-title: How to get Nairobi's Unified Business Permit
+title: "Unified Business Permit, Nairobi: cost, apply and renew"
 short_title: Nairobi business permit
-description: Step by step - applying for or renewing Nairobi's Unified Business Permit online, what it costs, the start-up waiver, and what happens without one.
+description: "Applying for or renewing your Nairobi business permit online: how the fee is set, when it runs out, the start-up waiver, and what happens without one."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

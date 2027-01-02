@@ -1,7 +1,7 @@
 ---
-title: Schools in Nairobi
+title: "Schools in Nairobi: public or private, and how to choose"
 short_title: Schools
-description: How Kenya's Competency-Based Education system works, public and private schools, the international schools, and how to choose and apply.
+description: "How public, private and international schools in Nairobi compare, the costs that aren't in the fees, what to look for on a visit, and how to apply."
 date_created: 2026-09-22
 date_updated: 2026-12-26
 ---

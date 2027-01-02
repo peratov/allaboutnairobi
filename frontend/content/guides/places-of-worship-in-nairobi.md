@@ -1,7 +1,7 @@
 ---
-title: Places of worship in Nairobi
+title: "Churches, mosques and temples in Nairobi: where to go"
 short_title: Places of worship
-description: Finding a place of worship in Nairobi - churches, mosques, Hindu and Sikh temples and a synagogue - with landmark buildings and visiting etiquette.
+description: "Nairobi's best-known churches, Jamia Mosque, Hindu and Sikh temples and the synagogue, how to find a congregation near you, and what to wear when you visit."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

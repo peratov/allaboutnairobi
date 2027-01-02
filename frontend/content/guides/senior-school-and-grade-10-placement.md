@@ -1,9 +1,9 @@
 ---
-title: "Grade 10 placement in Kenya: results, reporting and pathways"
+title: "Grade 10 placement 2027: admission letter and reporting"
 short_title: Senior school and Grade 10
-description: How Grade 10 placement works, when KJSEA results and placements come out, the 2027 reporting date and term dates, and choosing a pathway.
+description: "Check your Grade 10 placement on the KEMIS portal, download the admission letter, see what to pay and bring, and when to report: 11 to 18 January 2027."
 date_created: 2026-09-28
-date_updated: 2026-12-26
+date_updated: 2027-01-02
 ---
 
 Under Kenya's **Competency-Based Education (CBE)** system, learners move
@@ -14,12 +14,27 @@ refined, so check announcements from the Ministry of Education and KNEC each
 year.
 
 !!! info "For January 2027"
-    - **KJSEA results:** the Ministry said on 20 November 2026 that it aims to
-      release them in December 2026. KNEC names the day.
-    - **Placement:** follows the results, before schools open.
-    - **Reporting:** Term 1 opens on **Monday 4 January 2027** for all schools,
-      Grade 10 included. Your child's admission letter gives the school's own
-      reporting arrangements.
+    - **Reporting:** Grade 10 starts from **Monday 11 January 2027**, and by
+      **18 January** at the latest. Other classes open on 4 January.
+    - **Admission letter:** ready to download now, free, from the Ministry's
+      [selection and placement portal](https://selection-placement.kemis.go.ke/).
+    - **Changes:** requests closed on 28 December. The answers are on the portal.
+
+## Check your placement and get the letter
+
+1. Open the **Learner Portal** at
+   [selection-placement.kemis.go.ke](https://selection-placement.kemis.go.ke/).
+2. Sign in with the learner's **KJSEA assessment number** and the **KNEC code
+   of their junior school**. The junior school can give you both.
+3. Look at the school, pathway and subject combination you have been given.
+4. Open **Admission Letter**, and download and print it.
+
+The letter is the only one that counts. The Ministry has told principals not to
+issue letters from outside the portal.
+
+If you asked for a change, look again even if you checked before Christmas. The
+Ministry said on 30 December that 85% of the requests were granted. If yours
+was not, the first placement still stands, so report there on time.
 
 ## The KJSEA
 
@@ -68,11 +83,18 @@ Placement then depends on:
 
 ## When results and placement come out
 
-KNEC releases KJSEA results first, and placement to senior schools follows.
-For the class going into Grade 10 in January 2027, the Ministry has said it
-aims to release results in December 2026 and place learners before schools
-open. Exact days, and how to check (online, by SMS or through the school),
-are announced by KNEC and the Ministry at release, so wait for them.
+KNEC releases the KJSEA results first, and placement follows. For the class
+starting in January 2027 it went like this:
+
+| | |
+| --- | --- |
+| KJSEA results | 9 December 2026 |
+| Placement | 20 December |
+| Requests to change | 21 to 28 December |
+| Answers and admission letters | 30 December |
+| Reporting to school | 11 to 18 January 2027 |
+
+The dates move each year, so wait for the Ministry's own announcement.
 
 **Do not pay anyone** who offers results early, a better placement or an
 admission letter. KNEC warns about these every year; placement letters come
@@ -80,12 +102,12 @@ only through official channels.
 
 ## Reporting to senior school
 
-Once placed, download or collect the **admission letter**, which lists what
-to bring, the fees and the reporting arrangements. Boarding schools send a
-list of items; day schools much less. Fees for public senior schools are set
-by the Ministry, and government capitation covers part of tuition, but
-boarding and other charges are paid by parents. Check the letter rather than
-a fee figure from social media.
+The **admission letter** lists what to bring, the fees and the reporting
+arrangements. Boarding schools send a list of items; day schools much less.
+
+Fees for public senior schools are set by the Ministry. Boarding costs parents
+at most KES {{ SENIOR_BOARDING_FEE_CAP|shillings }} a year, and less at some schools.
+Check the letter rather than a fee figure from social media.
 
 ## The 2027 school calendar
 
@@ -93,7 +115,7 @@ From the Ministry of Education's circular of 19 October 2026, as reported:
 
 | | Senior school | Pre-primary to junior school |
 | --- | --- | --- |
-| Term 1 | 4 January to 2 April | 4 January to 9 April |
+| Term 1 | 4 January to 2 April (Grade 10 from 11 January) | 4 January to 9 April |
 | Half-term | 19 to 28 February | 19 to 28 February |
 | Term 2 | 3 May to 30 July, half-term 9 to 20 June | the same |
 | Term 3 | 30 August to 5 November | the same |
@@ -106,10 +128,11 @@ so check with the school before booking travel.
 ## Changing pathway
 
 The Ministry has allowed some learners to request a change of pathway or
-school after placement, within set windows. Ask the school's head, and follow
-official guidance.
+school after placement, within set windows. For January 2027 the window ran
+from 21 to 28 December, through the junior school. After that, ask the head of
+the senior school, and follow official guidance.
 
-Sources: [Education News, 23 November 2026, on the 2027 calendar](https://educationnews.co.ke/news/2027-school-calendar-term-dates-holidays-and-national-examination-window); [Kahawatungu on the KJSEA release, November 2026](https://kahawatungu.com/kjsea-results-to-be-released-in-december-ahead-of-grade-10-placement-in-january-says-ogamba).
+Sources: [the Ministry's placement portal](https://selection-placement.kemis.go.ke/); [Pulse, 30 December 2026, on the changes and reporting dates](https://www.pulse.co.ke/story/grade-10-placement-review-results-2027-2026123014514275486); [Kenyans.co.ke, 20 December 2026, on the placement](https://www.kenyans.co.ke/news/130446-education-ministry-releases-2026-grade-10-placement-results-how-check); [Education News, 23 November 2026, on the 2027 calendar](https://educationnews.co.ke/news/2027-school-calendar-term-dates-holidays-and-national-examination-window).
 
 ## The week before reporting
 

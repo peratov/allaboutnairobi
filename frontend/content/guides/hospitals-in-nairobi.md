@@ -1,7 +1,7 @@
 ---
-title: Nairobi's main hospitals - which to use and what to expect
+title: "Hospitals in Nairobi: public, private and emergencies"
 short_title: Hospitals in Nairobi
-description: A guide to Nairobi's major private and public hospitals - where they are, what they are known for, emergencies, costs and paying with SHA or insurance.
+description: "The main public and private hospitals in Nairobi: what each is known for, where to go in an emergency, deposits, and paying with SHA or insurance."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

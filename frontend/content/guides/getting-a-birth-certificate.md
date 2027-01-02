@@ -1,7 +1,7 @@
 ---
-title: How to get a birth certificate in Kenya, and where to go
+title: "Birth certificate in Kenya: how to apply and which office"
 short_title: Birth certificates
-description: Applying for a Kenyan birth certificate on eCitizen, the Nairobi offices, finding the entry number, late registration for adults, and replacements.
+description: "Hass Plaza, ACK Bishop House or a Huduma Centre? Which office handles your Kenyan birth certificate, applying on eCitizen, and late or lost ones."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

@@ -1,7 +1,7 @@
 ---
-title: Annual leave calculator for Kenya
+title: "Leave days calculator for Kenya: how many you have left"
 short_title: Leave calculator
-description: Work out how much annual leave you have built up under Kenya's Employment Act, and how much is left to take this year.
+description: "How many leave days have you earned so far this year? Enter the months you've worked and the days you've taken to see what Kenyan law gives you now."
 date_created: 2026-09-23
 date_updated: 2026-12-12
 tool: leave-calculator

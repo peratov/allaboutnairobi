@@ -1,7 +1,7 @@
 ---
-title: How to get a certificate of good conduct in Kenya
+title: "Good conduct certificate in Kenya: price and how to apply"
 short_title: Good conduct certificate
-description: Applying for a DCI good conduct certificate on eCitizen, where to give fingerprints, how long it takes, applying from abroad, and fixing delays.
+description: "What a certificate of good conduct costs on eCitizen, where to give fingerprints, how long it takes, how long it is valid, and applying from abroad."
 date_created: 2026-09-28
 date_updated: 2026-12-26
 ---

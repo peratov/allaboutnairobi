@@ -1,7 +1,7 @@
 ---
-title: Sheng - a beginner's guide to Nairobi slang
+title: "Sheng words and phrases: Nairobi slang and what it means"
 short_title: Sheng
-description: What Sheng is and how it's used in Nairobi - common greetings, money, transport and everyday words - and when to stick to Swahili or English instead.
+description: "Sheng words for money, friends, greetings and the matatu, with what each one means in English, sentences you can use, and when it's better not to."
 date_created: 2026-11-14
 date_updated: 2026-12-26
 ---

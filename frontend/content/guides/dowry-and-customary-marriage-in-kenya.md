@@ -1,7 +1,7 @@
 ---
-title: Dowry and customary marriage ceremonies in Kenya
+title: "Dowry in Kenya: how ruracio works, and what is paid"
 short_title: Dowry and customary marriage
-description: How dowry and customary marriage ceremonies work in Kenya - the visits, the negotiations, ruracio and other traditions, and registering the marriage.
+description: "What happens at each visit, what families ask for and how it's agreed, whether dowry is required by law, foreign partners, and registering the marriage."
 date_created: 2026-11-14
 date_updated: 2026-12-24
 ---
