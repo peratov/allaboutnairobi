@@ -21,6 +21,9 @@
  * mean showing people instructions that do not match their browser. Every
  * branch here is something that browser can really do.
  *
+ * The footer's "Install the app" ([data-install-link]) shows whenever the
+ * browser can do it, whatever was said to the card: it is there to be found.
+ *
  * Dismissal is remembered. Being asked twice is how a banner becomes an
  * advert.
  */
@@ -98,16 +101,20 @@ export default function initializeInstallPrompt() {
 
 	const panel = document.querySelector('[data-install]');
 	if (!panel) return;
+	const links = [...document.querySelectorAll('[data-install-link]')];
+	const showLinks = (on) => { for (const link of links) link.hidden = !on; };
 
 	// Before the "dismissed" check: a reader who once said no can still install
 	// from the browser's own menu, and that is an install.
 	window.addEventListener('appinstalled', () => {
 		report('installed');
 		panel.hidden = true;
+		showLinks(false);
 		remember();
 	});
 
-	if (wasDismissed()) return;
+	const quiet = wasDismissed();
+	const ios = isIosSafari() && Boolean(panel.querySelector('[data-install-ios]'));
 
 	const button = panel.querySelector('[data-install-button]');
 	const dismiss = panel.querySelector('[data-install-dismiss]');
@@ -147,31 +154,51 @@ export default function initializeInstallPrompt() {
 		deferred = event;
 		button.hidden = false;
 		if (iosNote) iosNote.hidden = true;
-		show();
+		showLinks(true);
+		if (!quiet) show();
 	});
 
-	button.addEventListener('click', async () => {
+	async function install() {
 		if (!deferred) return;
 
-		deferred.prompt();
-		const { outcome } = await deferred.userChoice;
-		report(outcome === 'accepted' ? 'accept' : 'refuse');
+		// The event works once: the browser sends another if it may be asked again.
+		const event = deferred;
 		deferred = null;
+		showLinks(false);
+		event.prompt();
+		const { outcome } = await event.userChoice;
+		report(outcome === 'accepted' ? 'accept' : 'refuse');
 		hide();
 
 		// A refusal is an answer. Asking again next week is what makes these
 		// things hated.
 		if (outcome === 'dismissed') remember();
-	});
+	}
+
+	function showIosSteps() {
+		button.hidden = true;
+		iosNote.hidden = false;
+		show();
+	}
+
+	button.addEventListener('click', install);
+	for (const link of links) {
+		link.addEventListener('click', () => {
+			if (deferred) { install(); return; }
+			if (!ios) return;
+			showIosSteps();
+			panel.scrollIntoView({ block: 'center' });
+		});
+	}
 
 	// iOS Safari: no event is coming, so show the instructions instead - but
 	// only after a moment, so it is never the first thing a reader meets.
-	if (isIosSafari() && iosNote) {
+	if (ios) {
+		showLinks(true);
+		if (quiet) return;
 		window.setTimeout(() => {
 			if (deferred || panel.hidden === false) return;
-			button.hidden = true;
-			iosNote.hidden = false;
-			show();
+			showIosSteps();
 		}, 4000);
 	}
 }

@@ -1,0 +1,103 @@
+{#
+	The foot of every page but the admin, after All About Accra's (2027-01):
+	the skyline, the name and search, the site's links in four groups, then
+	whose site this is and the small print. Plain links, so it works with no
+	script; "Install the app" shows itself when the browser can do it.
+
+	"Popular guides" is chosen by hand, from what people search for most
+	(see seo/): a link here is a link from every page. Look at it again with
+	each Search Console export. Keep each group to eight, so a phone's two
+	columns end level.
+
+	google-anno-skip is AdSense's own class: it keeps Auto ads from putting an
+	advert inside the sentence saying the site is not the government's.
+#}
+{% from "_blocks/supportAsk.html" import support_button with context %}
+<footer class="site-footer no-print google-anno-skip" aria-label="Bottom menu">
+	<div class="footer-skyline" aria-hidden="true"></div>
+	<div class="footer-ground">
+	<div class="footer-inner">
+		<div class="footer-top">
+			<div class="footer-brand">
+				<a class="footer-wordmark" href="{{ SITE_URL }}/">allabout<span>nairobi</span></a>
+				<p>{{ SITE_TAGLINE }}</p>
+			</div>
+			<form class="footer-search" role="search" aria-label="Search, at the foot of the page" action="{{ SITE_URL }}/search" method="get">
+				<label class="visually-hidden" for="footer-search">Search {{ SITE_NAME }}</label>
+				<input id="footer-search" type="search" name="q" placeholder="Search every guide" autocomplete="off" data-clarity-mask="true">
+				<button type="submit">Search</button>
+			</form>
+			<div class="footer-actions">
+				<a class="footer-pill" href="{{ SITE_URL }}/newsletter">Newsletter</a>
+				{{ support_button('footer') }}
+			</div>
+		</div>
+
+		<nav class="footer-groups" aria-label="Footer links">
+			<div class="footer-group">
+				<h2>Popular guides</h2>
+				<ul>
+					<li><a href="{{ SITE_URL }}/guides/public-holidays-in-kenya">Public holidays</a></li>
+					<li><a href="{{ SITE_URL }}/guides/checking-sim-cards-registered-in-your-name">SIM cards on your ID</a></li>
+					<li><a href="{{ SITE_URL }}/guides/senior-school-and-grade-10-placement">Grade 10 placement</a></li>
+					<li><a href="{{ SITE_URL }}/guides/certificate-of-good-conduct">Good conduct</a></li>
+					<li><a href="{{ SITE_URL }}/guides/nairobi-business-permit">Business permit</a></li>
+					<li><a href="{{ SITE_URL }}/guides/parking-in-nairobi">Parking fees</a></li>
+					<li><a href="{{ SITE_URL }}/guides/cost-of-living-in-nairobi">Cost of living</a></li>
+					<li><a class="footer-all" href="{{ SITE_URL }}/guides">All guides</a></li>
+				</ul>
+			</div>
+			<div class="footer-group">
+				<h2>Tools and look-ups</h2>
+				<ul>
+					<li><a href="{{ SITE_URL }}/tools/salary-calculator">Salary calculator</a></li>
+					<li><a href="{{ SITE_URL }}/tools/commute-cost-calculator">Commute costs</a></li>
+					<li><a href="{{ SITE_URL }}/tools/budget-planner">Budget planner</a></li>
+					<li><a href="{{ SITE_URL }}/tools/mmf-comparer">Money market funds</a></li>
+					<li><a href="{{ SITE_URL }}/tools/phrasebook">Swahili phrases</a></li>
+					<li><a href="{{ SITE_URL }}/glossary">Glossary</a></li>
+					<li><a href="{{ SITE_URL }}/data">Nairobi in numbers</a></li>
+					<li><a class="footer-all" href="{{ SITE_URL }}/tools">All tools</a></li>
+				</ul>
+			</div>
+			<div class="footer-group">
+				<h2>Around Nairobi</h2>
+				<ul>
+					<li><a href="{{ SITE_URL }}/events">Events</a></li>
+					<li><a href="{{ SITE_URL }}/afcon">AFCON 2027</a></li>
+					<li><a href="{{ SITE_URL }}/map">Map</a></li>
+					<li><a href="{{ SITE_URL }}/pulse">Nairobi Pulse</a></li>
+					<li><a href="{{ SITE_URL }}/lost-and-found">Lost and found</a></li>
+					<li><a href="{{ SITE_URL }}/radio">Live radio</a></li>
+					<li><a href="{{ SITE_URL }}/flights">Flights</a></li>
+					<li><a href="{{ SITE_URL }}/seasons">Food in season</a></li>
+				</ul>
+			</div>
+			<div class="footer-group">
+				<h2>This site</h2>
+				<ul>
+					<li><a href="{{ SITE_URL }}/about">About</a></li>
+					<li><a href="{{ SITE_URL }}/contact">Contact</a></li>
+					{% if FEEDBACK_LIVE %}<li><a href="{{ SITE_URL }}/feedback">Ideas and fixes</a></li>{% endif %}
+					{% if PUSH_LIVE %}<li><a href="{{ SITE_URL }}/notifications">Notifications</a></li>{% endif %}
+					<li><button type="button" class="footer-install" data-install-link hidden>Install the app</button></li>
+					<li><a href="{{ X_URL }}" target="_blank" rel="noopener me">@{{ X_HANDLE }} on X</a></li>
+					<li><a href="{{ CANONICAL_ORIGIN }}/feed.xml">RSS feed</a></li>
+				</ul>
+			</div>
+		</nav>
+
+		<div class="footer-base">
+			<p class="footer-blurb">
+				{{ SITE_NAME }} is free and independent. It is not affiliated with the
+				Government of Kenya, KRA, Nairobi City County or any of the agencies it describes.
+			</p>
+			<p class="footer-meta">
+				<a href="{{ SITE_URL }}/terms">Terms and privacy</a>
+				<a href="{{ SITE_URL }}/terms#your-rights" data-privacy-settings>Privacy and cookie settings</a>
+				<span>Built in Nairobi. Last generated {{ now.strftime('%d %B %Y').lstrip('0') }}.</span>
+			</p>
+		</div>
+	</div>
+	</div>
+</footer>

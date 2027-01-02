@@ -368,41 +368,7 @@
 	{% block footer %}
 		{% include "_blocks/installPrompt.html" %}
 
-		<footer class="site-footer no-print" aria-label="Bottom menu">
-			<div class="footer-inner">
-				<p class="footer-blurb">
-					{{ SITE_NAME }} is free and independent. It is not affiliated with the
-					Government of Kenya, KRA, Nairobi City County or any of the agencies it describes.
-				</p>
-				<nav aria-label="Footer links">
-					<a href="{{ SITE_URL }}/about">About</a>
-					<a href="{{ SITE_URL }}/contact">Contact</a>
-					{% if FEEDBACK_LIVE %}<a href="{{ SITE_URL }}/feedback">Ideas and fixes</a>{% endif %}
-					{% if PUSH_LIVE %}<a href="{{ SITE_URL }}/notifications">Notifications</a>{% endif %}
-					<a href="{{ SITE_URL }}/events">Events</a>
-					<a href="{{ SITE_URL }}/afcon">AFCON 2027</a>
-					<a href="{{ SITE_URL }}/seasons">In season</a>
-					<a href="{{ SITE_URL }}/pulse">Nairobi Pulse</a>
-					<a href="{{ SITE_URL }}/radio">Live radio</a>
-					<a href="{{ SITE_URL }}/map">Map</a>
-					<a href="{{ SITE_URL }}/flights">Flights</a>
-					<a href="{{ SITE_URL }}/data">In numbers</a>
-					<a href="{{ SITE_URL }}/lost-and-found">Lost and found</a>
-					<a href="{{ SITE_URL }}/glossary">Glossary</a>
-					<a href="{{ SITE_URL }}/terms">Terms and privacy</a>
-					<a href="{{ SITE_URL }}/terms#your-rights" data-privacy-settings>Privacy and cookie settings</a>
-					<a href="{{ SITE_URL }}/newsletter">Newsletter</a>
-					<a href="{{ SITE_URL }}/search">Search</a>
-					<a href="{{ CANONICAL_ORIGIN }}/feed.xml">Feed</a>
-					<a href="{{ X_URL }}" target="_blank" rel="noopener me">@{{ X_HANDLE }}</a>
-					{% from "_blocks/supportAsk.html" import cup with context %}
-					<a class="footer-cup" href="{{ SUPPORT_URL }}" target="_blank" rel="noopener" data-support-link data-support-where="footer">{{ cup(20)|safe }}Buy me a coffee</a>
-				</nav>
-				<p class="footer-meta">
-					Built in Nairobi. Last generated {{ now.strftime('%d %B %Y') }}.
-				</p>
-			</div>
-		</footer>
+		{% include "_blocks/siteFooter.html" %}
 	{% endblock %}
 {% endblock %}
 

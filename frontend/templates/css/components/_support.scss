@@ -151,13 +151,7 @@
 	.support-button { margin-top: 0.6rem; }
 }
 
-.footer-cup {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.4rem;
-
-	.cup-art { width: 20px; height: 20px; box-shadow: 0 0 0 1px #fff; }
-}
+// The footer's button is placed in layout/_footer.scss.
 
 @media (prefers-reduced-motion: reduce) {
 	.support-button { transition: none; }

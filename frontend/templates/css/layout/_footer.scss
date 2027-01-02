@@ -1,24 +1,213 @@
+// The foot of the page (_blocks/siteFooter.html), after All About Accra's: the
+// skyline standing on a deep forest green in both colour schemes, so every page
+// ends on the same solid base. Its colours are its own: the palette's would be
+// dark text on a dark ground in light mode. Every text colour here is over 7:1
+// on the ground.
 .site-footer {
-	border-top: 1px solid var(--c-border);
-	background: var(--c-bg-page);
-	padding: var(--xxl) var(--m);
+	--ft-ground: #14271d;
+	--ft-field: #1e3629;
+	--ft-line: #33503f;
+	--ft-edge: #7d9a89;        // over 3:1, the edge of a control
+	--ft-text: #f2efe4;
+	--ft-soft: #c0cec3;
+	--ft-accent: #f2b46f;
+
+	margin-top: var(--xxl);
 	font-size: var(--f-s);
-	color: var(--c-text-light);
+	color: var(--ft-soft);
+
+	a { color: var(--ft-text); text-decoration: none; }
+	a:visited { color: var(--ft-text); }
+	a:hover { text-decoration: underline; text-decoration-color: var(--ft-accent); }
+	:focus-visible { outline: 2px solid var(--ft-accent); outline-offset: 3px; border-radius: 3px; }
+
+	// The yellow button keeps its own dark ink.
+	.support-button, .support-button:visited { color: #14100c; }
+	.support-button:hover { text-decoration: none; }
 }
 
-.footer-inner {
-	max-width: var(--w-page);
-	margin: 0 auto;
+// Nairobi from the park: the Ngong Hills, a giraffe, KICC, Times Tower, Jamia
+// Mosque, Britam and the Old Mutual tower. One small drawing used as a mask, so
+// it takes the ground's colour; fixed height, cut at the sides on a phone.
+.footer-skyline {
+	height: 5.6rem;
+	margin-bottom: -1px;       // no hairline between it and the ground
+	background: var(--ft-ground);
+	-webkit-mask: url("/staticimages/skyline.svg") center bottom / auto 100% no-repeat;
+	mask: url("/staticimages/skyline.svg") center bottom / auto 100% no-repeat;
+}
+
+.footer-ground { padding: var(--xxl) 0; background: var(--ft-ground); }
+
+// The gutter is inside the width, as it is for the header and the page, so
+// the footer's edges line up with both.
+.footer-inner { box-sizing: border-box; max-width: var(--w-page); margin: 0 auto; padding: 0 var(--m); }
+
+// --- the name, search and the two buttons ----------------------------------
+
+.footer-top {
 	display: grid;
-	gap: var(--m);
+	grid-template-columns: minmax(0, 1fr) minmax(0, 24rem) auto;
+	align-items: center;
+	gap: var(--m) var(--xxl);
+	padding-bottom: var(--xxl);
 }
 
-.footer-blurb { max-width: 44rem; margin: 0; }
+.footer-brand p { margin: 0.15rem 0 0; }
 
-.site-footer nav {
+.site-footer .footer-wordmark {
+	font-size: 1.5rem;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+
+	span { color: var(--ft-accent); }
+	&:hover { text-decoration: none; }
+}
+
+.footer-search {
+	display: flex;
+	margin: 0;
+	background: var(--ft-field);
+	border: 1px solid var(--ft-edge);
+	border-radius: 999px;
+
+	&:focus-within { border-color: var(--ft-accent); box-shadow: 0 0 0 1px var(--ft-accent); }
+
+	// The type is named to outrank the site's own rule for a search field.
+	input[type="search"] {
+		flex: 1;
+		min-width: 0;
+		min-height: 2.9rem;
+		padding: 0 0.5rem 0 1.15rem;
+		font: inherit;
+		font-size: 1rem;           // under 16px, iOS zooms the page on focus
+		color: var(--ft-text);
+		background: none;
+		border: 0;
+		border-radius: 999px;
+		box-shadow: none;
+		outline: 0;
+
+		&::placeholder { color: var(--ft-soft); opacity: 1; }
+	}
+
+	button {
+		min-height: 2.9rem;
+		padding: 0 1.15rem;
+		font: inherit;
+		font-weight: 700;
+		color: var(--ft-accent);
+		background: none;
+		border: 0;
+		border-radius: 999px;
+		cursor: pointer;
+
+		&:hover { color: var(--ft-text); }
+	}
+}
+
+.footer-actions { display: flex; gap: 0.6rem; }
+
+.site-footer .footer-pill {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 3rem;
+	padding: 0 1.25rem;
+	font-weight: 700;
+	white-space: nowrap;
+	border: 1px solid var(--ft-edge);
+	border-radius: 999px;
+
+	&:hover { text-decoration: none; background: var(--ft-field); border-color: var(--ft-accent); }
+}
+
+// --- the four groups --------------------------------------------------------
+
+.footer-groups {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: var(--xxl);
+	padding: var(--xxl) 0;
+	border-top: 1px solid var(--ft-line);
+	border-bottom: 1px solid var(--ft-line);
+}
+
+.footer-group {
+	h2 {
+		margin: 0 0 0.5rem;
+		font-family: var(--font-body);
+		font-size: var(--f-s);
+		font-weight: 700;
+		letter-spacing: 0;
+		color: var(--ft-accent);
+	}
+
+	ul { margin: 0; padding: 0; list-style: none; }
+	li { margin: 0; }
+
+	a, .footer-install {
+		display: inline-flex;
+		align-items: center;
+		min-height: 2.1rem;
+		font-size: 0.95rem;
+	}
+}
+
+.site-footer .footer-all { font-weight: 700; }
+
+// "Install the app": a button, because it opens the browser's own dialog
+// rather than going anywhere, dressed as the links beside it.
+.footer-install {
+	padding: 0;
+	font: inherit;
+	color: var(--ft-text);
+	background: none;
+	border: 0;
+	cursor: pointer;
+
+	&:hover { text-decoration: underline; text-decoration-color: var(--ft-accent); text-underline-offset: 2px; }
+}
+.footer-group .footer-install[hidden] { display: none; }
+
+// --- whose site this is, and the small print --------------------------------
+
+.footer-base {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: start;
+	gap: var(--m) var(--xxl);
+	padding-top: var(--xl);
+	font-size: 0.85rem;
+}
+
+.footer-blurb { max-width: 38rem; margin: 0; }
+
+.footer-meta {
 	display: flex;
 	flex-wrap: wrap;
-	gap: var(--m);
+	gap: 0.35rem 1.25rem;
+	margin: 0;
+
+	a { text-decoration: underline; text-decoration-color: var(--ft-edge); }
 }
 
-.footer-meta { margin: 0; font-size: var(--f-xs); }
+// --- narrower ---------------------------------------------------------------
+
+@media (max-width: 64rem) {
+	.footer-top { grid-template-columns: minmax(0, 1fr) auto; }
+	.footer-search { grid-column: 1 / -1; grid-row: 2; }
+	.footer-base { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 40rem) {
+	.footer-skyline { height: 4rem; }
+	.footer-ground { padding: var(--xl) 0; }
+	.footer-top { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; padding-bottom: var(--l); }
+	.footer-search { grid-row: auto; }
+	// Each as wide as its words need, then sharing what is left.
+	.footer-actions > * { flex: 1 1 auto; padding-right: 0.75rem; padding-left: 0.75rem; }
+	.footer-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--m); padding: var(--l) 0; }
+	.footer-group h2 { margin-bottom: 0.2rem; }
+	.footer-base { padding-top: var(--m); gap: 0.75rem; }
+}
